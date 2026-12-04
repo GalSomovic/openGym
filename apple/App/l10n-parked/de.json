@@ -1,0 +1,6998 @@
+{
+ "GymFree/Localizable.xcstrings": {
+  " · superset": {
+   "stringUnit": {
+    "state": "translated",
+    "value": " · Supersatz"
+   }
+  },
+  "%@ / %@ kcal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ / %@ kcal"
+   }
+  },
+  "%@ / %@ kcal · %lld / %lld g protein": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ / %@ kcal · %lld / %lld g Protein"
+   }
+  },
+  "%@ = %@ g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ = %@ g"
+   }
+  },
+  "%@ Applies to every exercise in this routine that doesn’t set its own rule.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ Gilt für jede Übung dieser Routine, die keine eigene Regel hat."
+   }
+  },
+  "%@ a day from Apple Health (last 7 days)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ pro Tag aus Apple Health (letzte 7 Tage)"
+   }
+  },
+  "%@ gets %lld sets in one session; past about 10, more add little.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$@ bekommt %2$lld Satz in einer Einheit; über etwa 10 hinaus bringen weitere wenig."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$@ bekommt %2$lld Sätze in einer Einheit; über etwa 10 hinaus bringen weitere wenig."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%@ gets little work this week. About %lld min more.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ wird diese Woche wenig trainiert. Etwa %lld min mehr."
+   }
+  },
+  "%@ is on the plan today. Let's go!": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ steht heute auf dem Plan. Los geht’s!"
+   }
+  },
+  "%@ is trained on one day only; twice a week is better. About %lld min more.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ wird nur an einem Tag trainiert; zweimal pro Woche ist besser. Etwa %lld min mehr."
+   }
+  },
+  "%@ kcal a day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ kcal pro Tag"
+   }
+  },
+  "%@ sets a week, all on one day: twice a week is better.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ Sätze pro Woche, alle an einem Tag: zweimal pro Woche ist besser."
+   }
+  },
+  "%@ sets a week: little or no work.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ Sätze pro Woche: wenig oder kein Training."
+   }
+  },
+  "%@ sets a week: more than 20 rarely adds anything.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ Sätze pro Woche: mehr als 20 bringen selten etwas."
+   }
+  },
+  "%@ will get the new routines. Your existing routines are kept.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Neue Routinen für %@. Deine bestehenden Routinen bleiben erhalten."
+   }
+  },
+  "%@ with %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ mit %@"
+   }
+  },
+  "%@ · %@ · %@ g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ · %@ · %@ g"
+   }
+  },
+  "%@; the new one on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@; die neue am %@"
+   }
+  },
+  "%lld / %lld sets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld / %2$lld Satz"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld / %2$lld Sätze"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld PR": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld PR"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld PRs"
+      }
+     }
+    }
+   }
+  },
+  "%lld days a week": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Tag pro Woche"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Tage pro Woche"
+      }
+     }
+    }
+   }
+  },
+  "%lld days already have data here and will be left alone.": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Tag hat hier bereits Daten und bleibt unverändert."
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Tage haben hier bereits Daten und bleiben unverändert."
+      }
+     }
+    }
+   }
+  },
+  "%lld days per week · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Tag pro Woche · %2$@"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Tage pro Woche · %2$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld days per week · about %lld min · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Tag pro Woche · etwa %2$lld min · %3$@"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Tage pro Woche · etwa %2$lld min · %3$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld exercises": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Übung"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Übungen"
+      }
+     }
+    }
+   }
+  },
+  "%lld exercises in the file aren't in your library and were left out.": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Übung aus der Datei ist nicht in deiner Bibliothek und wurde weggelassen."
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Übungen aus der Datei sind nicht in deiner Bibliothek und wurden weggelassen."
+      }
+     }
+    }
+   }
+  },
+  "%lld exercises is a lot for one session.": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Übung ist viel für eine Einheit."
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Übungen sind viel für eine Einheit."
+      }
+     }
+    }
+   }
+  },
+  "%lld g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld g"
+   }
+  },
+  "%lld g · %lld g protein": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld g · %lld g Protein"
+   }
+  },
+  "%lld hard sets": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld harter Satz"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld harte Sätze"
+      }
+     }
+    }
+   }
+  },
+  "%lld kcal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld kcal"
+   }
+  },
+  "%lld kcal / 100 g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld kcal / 100 g"
+   }
+  },
+  "%lld kcal · %@ g protein per 100 g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld kcal · %@ g Protein pro 100 g"
+   }
+  },
+  "%lld min": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld min"
+   }
+  },
+  "%lld minutes": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Minute"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Minuten"
+      }
+     }
+    }
+   }
+  },
+  "%lld of %lld exercises need equipment you don’t have. Replace them, or change your equipment in Settings.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld von %2$lld Übung braucht Ausrüstung, die du nicht hast. Ersetze sie oder ändere deine Ausrüstung in den Einstellungen."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld von %2$lld Übungen brauchen Ausrüstung, die du nicht hast. Ersetze sie oder ändere deine Ausrüstung in den Einstellungen."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld pairs": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Paar"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Paar"
+      }
+     }
+    }
+   }
+  },
+  "%lld reps": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Wiederholung"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Wiederholungen"
+      }
+     }
+    }
+   }
+  },
+  "%lld reps at %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Wiederholung mit %2$@"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Wiederholungen mit %2$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld routines": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Routine"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Routinen"
+      }
+     }
+    }
+   }
+  },
+  "%lld routines · %lld exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@a@ · %#@b@"
+   },
+   "substitutions": {
+    "a": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%arg Routine"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%arg Routinen"
+        }
+       }
+      }
+     }
+    },
+    "b": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%arg Übung"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%arg Übungen"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld selected": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld ausgewählt"
+   }
+  },
+  "%lld sessions · %@ → %@ %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Einheit · %2$@ → %3$@ %4$@"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Einheiten · %2$@ → %3$@ %4$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld sessions · about %@ a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Einheit · etwa %2$@ pro Woche"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Einheiten · etwa %2$@ pro Woche"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld sets bring an %@ with them — switch on Effort per set in Settings to see it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Satz bringt einen %2$@-Wert mit – aktiviere „Anstrengung pro Satz“ in den Einstellungen, um ihn zu sehen."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Sätze bringen einen %2$@-Wert mit – aktiviere „Anstrengung pro Satz“ in den Einstellungen, um ihn zu sehen."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld sets bring an %@ with them.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Satz bringt einen %2$@-Wert mit."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Sätze bringen einen %2$@-Wert mit."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld sets still unchecked. Finish the workout now?": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Satz ist noch nicht abgehakt. Training jetzt beenden?"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Sätze sind noch nicht abgehakt. Training jetzt beenden?"
+      }
+     }
+    }
+   }
+  },
+  "%lld weigh-ins imported": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Gewichtseintrag importiert"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Gewichtseinträge importiert"
+      }
+     }
+    }
+   }
+  },
+  "%lld workouts imported": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Training importiert"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Trainings importiert"
+      }
+     }
+    }
+   }
+  },
+  "%lld × %lld s": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld × %lld s"
+   }
+  },
+  "%lld × %lld–%lld reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld × %lld–%lld Wdh."
+   }
+  },
+  "%lld → %lld sets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld → %2$lld Satz"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld → %2$lld Sätze"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "+15 s": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "+15 s"
+   }
+  },
+  "10 seconds.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "10 Sekunden."
+   }
+  },
+  "1M": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1M"
+   }
+  },
+  "1RM calculator": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1RM-Rechner"
+   }
+  },
+  "1Y": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1J"
+   }
+  },
+  "1–3 years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1–3 Jahre"
+   }
+  },
+  "3M": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "3M"
+   }
+  },
+  "6 months to 2 years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "6 Monate bis 2 Jahre"
+   }
+  },
+  "75 or older": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "75 oder älter"
+   }
+  },
+  "A backup is one JSON file with your plan, workouts, body weight and settings. openGym reads it too, and GymFree reads openGym’s.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ein Backup ist eine JSON-Datei mit deinem Plan, deinen Trainings, deinem Körpergewicht und deinen Einstellungen. openGym kann sie ebenfalls lesen, und GymFree liest die Backups von openGym."
+   }
+  },
+  "A bench": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Eine Hantelbank"
+   }
+  },
+  "A daily calorie and protein target and a simple food log, based on independent research. Off unless you turn it on.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ein tägliches Kalorien- und Proteinziel und ein einfaches Ernährungstagebuch, basierend auf unabhängiger Forschung. Aus, solange du es nicht einschaltest."
+   }
+  },
+  "A deload routine opens at the numbers set here, so progression doesn’t apply to it. Its workouts still show in history and statistics.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Eine Deload-Routine startet mit den hier eingestellten Werten, daher gilt die Progression für sie nicht. Ihre Trainings erscheinen trotzdem im Verlauf und in der Statistik."
+   }
+  },
+  "A few exercise videos and one illustration.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Einige Übungsvideos und eine Illustration."
+   }
+  },
+  "A free directory of helplines in many more countries; choose Eating & body image.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ein kostenloses Verzeichnis von Hilfsangeboten in vielen weiteren Ländern; wähle „Essen & Körperbild“."
+   }
+  },
+  "A heart, metabolic or kidney condition": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Eine Herz-, Stoffwechsel- oder Nierenerkrankung"
+   }
+  },
+  "A light session: fewer than 6 hard sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Eine leichte Einheit: weniger als 6 harte Sätze."
+   }
+  },
+  "A quick health note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ein kurzer Gesundheitshinweis"
+   }
+  },
+  "A timer runs while you hold the set. Leave the weight at 0 for bodyweight holds.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Während du die Position hältst, läuft ein Timer. Lass das Gewicht bei 0 für Halteübungen mit Eigengewicht."
+   }
+  },
+  "About": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Info"
+   }
+  },
+  "About %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Etwa %@"
+   }
+  },
+  "About %@ a week. A realistic aim is 5–10%% of your weight over six months.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Etwa %@ pro Woche. Ein realistisches Ziel sind 5–10 %% deines Gewichts in sechs Monaten."
+   }
+  },
+  "About %@ a week; strength rises faster than size.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Etwa %@ pro Woche; die Kraft steigt schneller als die Muskelmasse."
+   }
+  },
+  "About %@ and %lld hard sets: a long session.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Etwa %1$@ und %2$lld harter Satz: eine lange Einheit."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Etwa %1$@ und %2$lld harte Sätze: eine lange Einheit."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "About GymFree": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Über GymFree"
+   }
+  },
+  "About you": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Über dich"
+   }
+  },
+  "Activity": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aktivität"
+   }
+  },
+  "Add": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hinzufügen"
+   }
+  },
+  "Add %lld exercises for %@ to %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Übung für %2$@ zu „%3$@“ hinzufügen"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld Übungen für %2$@ zu „%3$@“ hinzufügen"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add 15 seconds of rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "15 Sekunden Pause hinzufügen"
+   }
+  },
+  "Add a cool-down stretch": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dehnen zum Cool-down hinzufügen"
+   }
+  },
+  "Add a core routine (%lld exercises, ~%lld min) on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Core-Routine hinzufügen (%1$lld Übung, ~%2$lld min) am %3$@"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Core-Routine hinzufügen (%1$lld Übungen, ~%2$lld min) am %3$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add a leg routine (%lld exercises, ~%lld min) on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Bein-Routine hinzufügen (%1$lld Übung, ~%2$lld min) am %3$@"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Bein-Routine hinzufügen (%1$lld Übungen, ~%2$lld min) am %3$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add a set to each exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jeder Übung einen Satz hinzufügen"
+   }
+  },
+  "Add an exercise for %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übung für %@ hinzufügen"
+   }
+  },
+  "Add an exercise for %@ to %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übung für %@ zu „%@“ hinzufügen"
+   }
+  },
+  "Add an exercise to a routine first; an empty plan has nothing to share.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Füge zuerst einer Routine eine Übung hinzu; ein leerer Plan hat nichts zum Teilen."
+   }
+  },
+  "Add an extra routine (%lld exercises, ~%lld min) on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Zusätzliche Routine hinzufügen (%1$lld Übung, ~%2$lld min) am %3$@"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Zusätzliche Routine hinzufügen (%1$lld Übungen, ~%2$lld min) am %3$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add an upper-body routine (%lld exercises, ~%lld min) on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Oberkörper-Routine hinzufügen (%1$lld Übung, ~%2$lld min) am %3$@"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Oberkörper-Routine hinzufügen (%1$lld Übungen, ~%2$lld min) am %3$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add as second workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Als zweites Training hinzufügen"
+   }
+  },
+  "Add exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übung hinzufügen"
+   }
+  },
+  "Add food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lebensmittel hinzufügen"
+   }
+  },
+  "Add note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Notiz hinzufügen"
+   }
+  },
+  "Add now": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jetzt hinzufügen"
+   }
+  },
+  "Add plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Plan hinzufügen"
+   }
+  },
+  "Add routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Routine hinzufügen"
+   }
+  },
+  "Add set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Satz hinzufügen"
+   }
+  },
+  "Add to a routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zu einer Routine hinzufügen"
+   }
+  },
+  "Add to favourites": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zu Favoriten hinzufügen"
+   }
+  },
+  "Add to my plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zu meinem Plan hinzufügen"
+   }
+  },
+  "Add to my weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zu meinen Gewichtseinträgen hinzufügen"
+   }
+  },
+  "Add to routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zur Routine hinzufügen"
+   }
+  },
+  "Add to this workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zu diesem Training hinzufügen"
+   }
+  },
+  "Add warm-up set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aufwärmsatz hinzufügen"
+   }
+  },
+  "Add your first exercise to get going.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Füge deine erste Übung hinzu, um loszulegen."
+   }
+  },
+  "Add “%@”": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "„%@“ hinzufügen"
+   }
+  },
+  "Added": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hinzugefügt"
+   }
+  },
+  "Added as new routines.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Als neue Routinen hinzugefügt."
+   }
+  },
+  "Added as your own": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Als eigene hinzugefügt"
+   }
+  },
+  "Added before your work sets and left out of volume, records and progression.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wird vor deinen Arbeitssätzen eingefügt und nicht in Volumen, Rekorde und Progression eingerechnet."
+   }
+  },
+  "Added to your weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zu deinen Gewichtseinträgen hinzugefügt"
+   }
+  },
+  "Added weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zusatzgewicht"
+   }
+  },
+  "Age": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alter"
+   }
+  },
+  "Age: %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alter: %lld"
+   }
+  },
+  "All": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle"
+   }
+  },
+  "All data reset": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Daten zurückgesetzt"
+   }
+  },
+  "All equipment is shown.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die gesamte Ausrüstung wird angezeigt."
+   }
+  },
+  "All exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Übungen"
+   }
+  },
+  "All sets done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Sätze geschafft"
+   }
+  },
+  "All sets done. Great work.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Sätze geschafft. Starke Leistung."
+   }
+  },
+  "All weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Gewichtseinträge"
+   }
+  },
+  "Also saved to Apple Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Auch in Apple Health gesichert"
+   }
+  },
+  "Also works": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Trainiert auch"
+   }
+  },
+  "Always": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Immer"
+   }
+  },
+  "Amount eaten": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gegessene Menge"
+   }
+  },
+  "Another long-term condition, or a diet from my doctor": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Eine andere chronische Erkrankung oder eine ärztlich verordnete Diät"
+   }
+  },
+  "Answered by therapists. Monday to Friday, 9am–7pm Eastern.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Beantwortet von Therapeutinnen und Therapeuten. Montag bis Freitag, 9–19 Uhr (Eastern Time)."
+   }
+  },
+  "Answers stay on this phone. They only make the plan gentler and suggest when to check with a doctor; this is not medical advice.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Antworten bleiben auf diesem iPhone. Sie machen den Plan nur schonender und schlagen vor, wann du ärztlichen Rat einholen solltest; dies ist keine medizinische Beratung."
+   }
+  },
+  "Answers stay on this phone. This is general information, not medical advice.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Antworten bleiben auf diesem iPhone. Dies sind allgemeine Informationen, keine medizinische Beratung."
+   }
+  },
+  "Any country": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Länder"
+   }
+  },
+  "Any equipment": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jede Ausrüstung"
+   }
+  },
+  "Apache License 2.0": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Apache License 2.0"
+   }
+  },
+  "Appearance": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Darstellung"
+   }
+  },
+  "Apple Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Apple Health"
+   }
+  },
+  "Apple Health isn’t available on this device.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Apple Health ist auf diesem Gerät nicht verfügbar."
+   }
+  },
+  "Apple Standard EULA": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Apple Standard EULA"
+   }
+  },
+  "Apply": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Anwenden"
+   }
+  },
+  "Are you sure?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bist du sicher?"
+   }
+  },
+  "As far as the law allows, the people who make GymFree are not liable for any injury, loss or damage that comes from using it. Nothing here takes away rights you have under the law of your country that can't be excluded.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Soweit gesetzlich zulässig, haften die Personen, die GymFree entwickeln, nicht für Verletzungen, Verluste oder Schäden, die durch die Nutzung entstehen. Nichts hiervon schränkt Rechte ein, die dir nach dem Recht deines Landes zustehen und nicht ausgeschlossen werden können."
+   }
+  },
+  "AscendAPI's terms for the free V1 dataset allow personal projects, educational tools, non-commercial apps and community fitness platforms. Commercial or monetised products need a paid plan. Credit to AscendAPI is required in any project that uses it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Bedingungen von AscendAPI für den kostenlosen V1-Datensatz erlauben persönliche Projekte, Lernwerkzeuge, nicht kommerzielle Apps und gemeinschaftliche Fitnessplattformen. Kommerzielle oder monetarisierte Produkte benötigen einen kostenpflichtigen Tarif. Jedes Projekt, das den Datensatz nutzt, muss AscendAPI nennen."
+   }
+  },
+  "Association against Anorexia and Bulimia, Barcelona. Weekday phone and email advice.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Verein gegen Anorexie und Bulimie, Barcelona. Beratung per Telefon und E-Mail montags bis freitags."
+   }
+  },
+  "Average pace": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Durchschnittstempo"
+   }
+  },
+  "Average speed": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Durchschnittsgeschwindigkeit"
+   }
+  },
+  "Average values per 100 g from USDA FoodData Central. A product's own label may differ.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Durchschnittswerte pro 100 g aus USDA FoodData Central. Die Angaben auf dem Etikett eines Produkts können abweichen."
+   }
+  },
+  "Avg %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ø %@"
+   }
+  },
+  "Avg pace": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ø Tempo"
+   }
+  },
+  "Avg pace /%@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ø Tempo /%@"
+   }
+  },
+  "Avg speed": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ø Geschw."
+   }
+  },
+  "Back to the standard set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zurück zum Standardsatz"
+   }
+  },
+  "Back to weekly plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zurück zum Wochenplan"
+   }
+  },
+  "Back up, restore, import from FitNotes, Strong, Hevy or Apple Health, or start over.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sichern, wiederherstellen, aus FitNotes, Strong, Hevy oder Apple Health importieren oder neu beginnen."
+   }
+  },
+  "Backup exported": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Backup exportiert"
+   }
+  },
+  "Backup imported": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Backup importiert"
+   }
+  },
+  "Balanced": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ausgewogen"
+   }
+  },
+  "Bar": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stange"
+   }
+  },
+  "Base weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Grundgewicht"
+   }
+  },
+  "Best": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bestwert"
+   }
+  },
+  "Best %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bestwert %@"
+   }
+  },
+  "Best set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bester Satz"
+   }
+  },
+  "Body diagram": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Körperdiagramm"
+   }
+  },
+  "Body map": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Körperkarte"
+   }
+  },
+  "Body part": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Körperpartie"
+   }
+  },
+  "Body weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Körpergewicht"
+   }
+  },
+  "Body weight chart": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Körpergewichtsdiagramm"
+   }
+  },
+  "Bodyweight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Eigengewicht"
+   }
+  },
+  "Bodyweight only": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nur Eigengewicht"
+   }
+  },
+  "Break of 3 months or more": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause von 3 Monaten oder mehr"
+   }
+  },
+  "Break under 3 months": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause unter 3 Monaten"
+   }
+  },
+  "Breastfeeding": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stillzeit"
+   }
+  },
+  "Browse": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Durchsuchen"
+   }
+  },
+  "Build a plan first": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erstelle zuerst einen Plan"
+   }
+  },
+  "Build muscle": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Muskelaufbau"
+   }
+  },
+  "Build your own, or start from a plan and change anything you like.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erstelle deinen eigenen oder starte mit einem Plan und ändere, was du möchtest."
+   }
+  },
+  "Built from independent research reviews, filled with exercises for the equipment in Settings.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Basierend auf unabhängigen Forschungsübersichten, gefüllt mit Übungen für die Ausrüstung aus den Einstellungen."
+   }
+  },
+  "Burst %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Mini %lld"
+   }
+  },
+  "By muscle": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nach Muskel"
+   }
+  },
+  "CC BY-SA 3.0 licence": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lizenz CC BY-SA 3.0"
+   }
+  },
+  "CC BY-SA 3.0 or CC BY-SA 4.0 (each item's own)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "CC BY-SA 3.0 oder CC BY-SA 4.0 (je nach Element)"
+   }
+  },
+  "CC BY-SA 4.0 (the pictures; Feeel's code, which GymFree doesn't use, is AGPL-3.0)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "CC BY-SA 4.0 (die Bilder; der Code von Feeel, den GymFree nicht verwendet, steht unter AGPL-3.0)"
+   }
+  },
+  "CC BY-SA 4.0 licence": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lizenz CC BY-SA 4.0"
+   }
+  },
+  "CC BY-SA lets anyone share and adapt the work, even commercially, as long as they credit the author, link to the licence, say whether they changed it, and share their changed version under the same licence. Public-domain files have no conditions.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "CC BY-SA erlaubt allen, das Werk zu teilen und zu bearbeiten, auch kommerziell, solange sie die Urheberin oder den Urheber nennen, auf die Lizenz verlinken, angeben, ob sie es verändert haben, und ihre veränderte Fassung unter derselben Lizenz weitergeben. Gemeinfreie Dateien haben keine Bedingungen."
+   }
+  },
+  "Calendar": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kalender"
+   }
+  },
+  "Call %@, %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ anrufen, %@"
+   }
+  },
+  "Calorie and energy numbers are estimates: for most people the starting figure is within about 10–15%, and it improves as you log. The plan builder's health check only makes a plan gentler; it is not a medical screening.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kalorien- und Energiewerte sind Schätzungen: Für die meisten Menschen liegt der Startwert innerhalb von etwa 10–15 %, und er wird genauer, je mehr du protokollierst. Der Gesundheitscheck des Planerstellers macht einen Plan nur schonender; er ist keine medizinische Untersuchung."
+   }
+  },
+  "Calorie targets and food logging can make an eating disorder harder, so GymFree doesn't show them. If you'd like support, your doctor or an eating-disorder helpline can help; you'll find one for your country below.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kalorienziele und ein Ernährungstagebuch können eine Essstörung verschlimmern, deshalb zeigt GymFree sie nicht an. Wenn du dir Unterstützung wünschst, können deine Ärztin oder dein Arzt oder eine Beratungsstelle für Essstörungen helfen; unten findest du eine für dein Land."
+   }
+  },
+  "Calorie targets aren't designed for under-18s. Training, sleep and regular meals matter most at your age. A doctor can help if you're worried about your weight.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kalorienziele sind nicht für Menschen unter 18 gedacht. In deinem Alter zählen Training, Schlaf und regelmäßige Mahlzeiten am meisten. Wenn du dir Sorgen um dein Gewicht machst, kann dir eine Ärztin oder ein Arzt helfen."
+   }
+  },
+  "Calories": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kalorien"
+   }
+  },
+  "Calories & food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kalorien & Ernährung"
+   }
+  },
+  "Calories & food (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kalorien & Ernährung (optional)"
+   }
+  },
+  "Calories (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kalorien (optional)"
+   }
+  },
+  "Cancel": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Abbrechen"
+   }
+  },
+  "Carbs": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kohlenhydrate"
+   }
+  },
+  "Cardio": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Cardio"
+   }
+  },
+  "Cardio and steps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Cardio und Schritte"
+   }
+  },
+  "Cardio logged": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Cardio erfasst"
+   }
+  },
+  "Cards": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Karten"
+   }
+  },
+  "Center on my position": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Auf meine Position zentrieren"
+   }
+  },
+  "Change date & time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Datum & Uhrzeit ändern"
+   }
+  },
+  "Change duration": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dauer ändern"
+   }
+  },
+  "Change exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übung ändern"
+   }
+  },
+  "Changes save automatically": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Änderungen werden automatisch gesichert"
+   }
+  },
+  "Check with a doctor before you start exercising or change how you eat, especially if you have a health condition, take medicine, are pregnant or have recently given birth, or have had an eating disorder.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sprich mit einer Ärztin oder einem Arzt, bevor du mit dem Training beginnst oder deine Ernährung umstellst, besonders wenn du eine Erkrankung hast, Medikamente nimmst, schwanger bist oder kürzlich entbunden hast oder eine Essstörung hattest."
+   }
+  },
+  "Chest pain, faintness or unusual breathlessness when active": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Brustschmerzen, Ohnmachtsgefühl oder ungewöhnliche Atemnot bei Belastung"
+   }
+  },
+  "Choose": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Auswählen"
+   }
+  },
+  "Choose another food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Anderes Lebensmittel wählen"
+   }
+  },
+  "Choose starter plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Startplan wählen"
+   }
+  },
+  "Classic": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Klassisch"
+   }
+  },
+  "Clear": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Löschen"
+   }
+  },
+  "Clear selection": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Auswahl aufheben"
+   }
+  },
+  "Climb": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Höhenmeter"
+   }
+  },
+  "Close": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schließen"
+   }
+  },
+  "Compact": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kompakt"
+   }
+  },
+  "Complete days let GymFree tune your target to your real weight trend each week.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vollständige Tage lassen GymFree dein Ziel jede Woche an deinen tatsächlichen Gewichtsverlauf anpassen."
+   }
+  },
+  "Complete source code": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vollständiger Quellcode"
+   }
+  },
+  "Connect to Apple Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Mit Apple Health verbinden"
+   }
+  },
+  "Contact": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kontakt"
+   }
+  },
+  "Continue": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Weiter"
+   }
+  },
+  "Convert the numbers": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Werte umrechnen"
+   }
+  },
+  "Convert to %@?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "In %@ umrechnen?"
+   }
+  },
+  "Copied": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kopiert"
+   }
+  },
+  "Copy": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kopie"
+   }
+  },
+  "Copy as text": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Als Text kopieren"
+   }
+  },
+  "Copy routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Routine kopieren"
+   }
+  },
+  "Core": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Core"
+   }
+  },
+  "Could not copy": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kopieren fehlgeschlagen"
+   }
+  },
+  "Could not read that file": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Datei konnte nicht gelesen werden"
+   }
+  },
+  "Couldn't read that file.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Datei konnte nicht gelesen werden."
+   }
+  },
+  "Counted in sets a week (a set for a helping muscle counts less). Research: about 4 sets a week is the least that builds a muscle, 10–20 builds most, over 20 rarely adds more, and twice a week beats once.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gezählt in Sätzen pro Woche (ein Satz für einen unterstützenden Muskel zählt weniger). Forschung: Etwa 4 Sätze pro Woche sind das Minimum für Muskelaufbau, 10–20 bringen am meisten, über 20 bringen selten mehr, und zweimal pro Woche ist besser als einmal."
+   }
+  },
+  "Create an independent routine from these exercise targets. Your workout history is kept.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erstelle aus diesen Übungszielen eine eigenständige Routine. Dein Trainingsverlauf bleibt erhalten."
+   }
+  },
+  "Credited in the food search and here: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Genannt in der Lebensmittelsuche und hier: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov."
+   }
+  },
+  "Cues play over your music: it ducks while GymFree speaks, then comes back up. The rest alarm rings through silent mode and Focus when a rest ends while your phone is locked.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ansagen laufen über deiner Musik: Sie wird leiser, während GymFree spricht, und danach wieder lauter. Der Pausenalarm klingelt auch im Stummmodus und bei aktivem Fokus, wenn eine Pause endet, während dein iPhone gesperrt ist."
+   }
+  },
+  "Curve": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kurve"
+   }
+  },
+  "Custom": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Eigene"
+   }
+  },
+  "DVIDS copyright and use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "DVIDS: Urheberrecht und Nutzung"
+   }
+  },
+  "DVIDS, U.S. Department of War": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "DVIDS, U.S. Department of War"
+   }
+  },
+  "DVIDS: FAQ (\"Is content on DVIDS copyrighted?\")": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "DVIDS: FAQ („Is content on DVIDS copyrighted?“)"
+   }
+  },
+  "DVIDS: copyright, trademark and privacy information": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "DVIDS: Informationen zu Urheberrecht, Marken und Datenschutz"
+   }
+  },
+  "Daily steps, if you know (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Tägliche Schritte, falls bekannt (optional)"
+   }
+  },
+  "Dark": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dunkel"
+   }
+  },
+  "Data": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Daten"
+   }
+  },
+  "Date": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Datum"
+   }
+  },
+  "Decrease": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Verringern"
+   }
+  },
+  "Decrease %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ verringern"
+   }
+  },
+  "Decrease by %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Um %@ verringern"
+   }
+  },
+  "Delete": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Löschen"
+   }
+  },
+  "Delete everything": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alles löschen"
+   }
+  },
+  "Delete exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übung löschen"
+   }
+  },
+  "Delete routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Routine löschen"
+   }
+  },
+  "Delete routine?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Routine löschen?"
+   }
+  },
+  "Delete weigh-in": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewichtseintrag löschen"
+   }
+  },
+  "Delete weigh-in?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewichtseintrag löschen?"
+   }
+  },
+  "Delete workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training löschen"
+   }
+  },
+  "Delete workout?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training löschen?"
+   }
+  },
+  "Delete “%@”?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "„%@“ löschen?"
+   }
+  },
+  "Deletes your plan, workouts and body weight on this device. This cannot be undone.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Löscht deinen Plan, deine Trainings und dein Körpergewicht auf diesem Gerät. Dies kann nicht rückgängig gemacht werden."
+   }
+  },
+  "Deload 1RM (%)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Deload-1RM (%)"
+   }
+  },
+  "Deload routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Deload-Routine"
+   }
+  },
+  "Diabetes treated with insulin or sulfonylureas": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Diabetes, behandelt mit Insulin oder Sulfonylharnstoffen"
+   }
+  },
+  "Discard": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Verwerfen"
+   }
+  },
+  "Discard ride": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Radfahrt verwerfen"
+   }
+  },
+  "Discard ride?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Radfahrt verwerfen?"
+   }
+  },
+  "Discard run": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lauf verwerfen"
+   }
+  },
+  "Discard run?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lauf verwerfen?"
+   }
+  },
+  "Discard walk": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Spaziergang verwerfen"
+   }
+  },
+  "Discard walk?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Spaziergang verwerfen?"
+   }
+  },
+  "Discard workout?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training verwerfen?"
+   }
+  },
+  "Dismiss": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ausblenden"
+   }
+  },
+  "Distance": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Distanz"
+   }
+  },
+  "Done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Fertig"
+   }
+  },
+  "Don’t count for progression": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nicht für Progression zählen"
+   }
+  },
+  "Don’t save": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nicht sichern"
+   }
+  },
+  "Drag the handles to change the order. Supersets move together.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ziehe an den Griffen, um die Reihenfolge zu ändern. Supersätze werden gemeinsam verschoben."
+   }
+  },
+  "Drop": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Entfernen"
+   }
+  },
+  "Drop %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Drop %lld"
+   }
+  },
+  "Drop a set from %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Einen Satz von %@ entfernen"
+   }
+  },
+  "Drop set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dropsatz"
+   }
+  },
+  "Drop-set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dropsatz"
+   }
+  },
+  "Drop-set / rest-pause": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dropsatz / Rest-Pause"
+   }
+  },
+  "Drops": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Drops"
+   }
+  },
+  "Dumbbells": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kurzhanteln"
+   }
+  },
+  "Duration": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dauer"
+   }
+  },
+  "Duration changed": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dauer geändert"
+   }
+  },
+  "During a workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Während des Trainings"
+   }
+  },
+  "During pregnancy, energy needs change in ways a calculator can't follow. Your midwife or doctor can advise you; training features stay available.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "In der Schwangerschaft verändert sich der Energiebedarf auf eine Weise, der ein Rechner nicht folgen kann. Deine Hebamme oder deine Ärztin bzw. dein Arzt kann dich beraten; die Trainingsfunktionen bleiben verfügbar."
+   }
+  },
+  "ERAN emotional first aid. Free and anonymous, any time; also chat and WhatsApp.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ERAN, emotionale Erste Hilfe. Kostenlos und anonym, rund um die Uhr; auch per Chat und WhatsApp."
+   }
+  },
+  "Each clean session adds a rep. Set “Top of the range” above and, once you reach it, a set is added and the reps start over.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jede saubere Einheit fügt eine Wiederholung hinzu. Lege oben „Obergrenze des Bereichs“ fest; sobald du sie erreichst, kommt ein Satz hinzu und die Wiederholungen beginnen von vorn."
+   }
+  },
+  "Each file's own licence: CC BY-SA 4.0, or public domain (U.S. Army)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lizenz der jeweiligen Datei: CC BY-SA 4.0 oder gemeinfrei (U.S. Army)"
+   }
+  },
+  "Each item shows its author and licence and says it was modified (GIFs turned into video, trimmed and resized). Its Commons page, linked from the list, has the original. GymFree's modified versions are shared under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jedes Element zeigt Urheber und Lizenz und gibt an, dass es verändert wurde (GIFs in Video umgewandelt, gekürzt und skaliert). Die zugehörige Commons-Seite, in der Liste verlinkt, enthält das Original. Die veränderten Fassungen von GymFree werden unter derselben Lizenz weitergegeben."
+   }
+  },
+  "Each item shows its author and licence and says it was modified (trimmed, resized, re-encoded). Licences and authors come from wger's own records for each file. GymFree's modified versions are shared under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jedes Element zeigt Urheber und Lizenz und gibt an, dass es verändert wurde (gekürzt, skaliert, neu kodiert). Lizenzen und Urheber stammen aus den eigenen Angaben von wger zu jeder Datei. Die veränderten Fassungen von GymFree werden unter derselben Lizenz weitergegeben."
+   }
+  },
+  "Each picture keeps Feeel's full credit, including the photo it was made from, and says it was modified (put on a dark background, resized). GymFree's modified versions are shared under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jedes Bild behält die vollständige Quellenangabe von Feeel, einschließlich des Fotos, aus dem es entstanden ist, und gibt an, dass es verändert wurde (auf dunklen Hintergrund gesetzt, skaliert). Die veränderten Fassungen von GymFree werden unter derselben Lizenz weitergegeben."
+   }
+  },
+  "Easy: warm-up territory": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Leicht: Aufwärmniveau"
+   }
+  },
+  "Eating-disorder support": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Unterstützung bei Essstörungen"
+   }
+  },
+  "Edit": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bearbeiten"
+   }
+  },
+  "Edit exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übung bearbeiten"
+   }
+  },
+  "Edit note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Notiz bearbeiten"
+   }
+  },
+  "Edit the session note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Notiz zur Einheit bearbeiten"
+   }
+  },
+  "Edit workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training bearbeiten"
+   }
+  },
+  "Effort per set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Anstrengung pro Satz"
+   }
+  },
+  "Effort per set asks how hard each set was: reps in reserve (RIR) or rate of perceived exertion (RPE). Timed sets that keep timing continue up to 15 extra minutes; tap Done to log the actual duration.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "„Anstrengung pro Satz“ fragt, wie schwer jeder Satz war: Wiederholungen in Reserve (RIR) oder wahrgenommene Anstrengung (RPE). Zeitsätze, deren Timer weiterläuft, laufen bis zu 15 zusätzliche Minuten weiter; tippe auf „Fertig“, um die tatsächliche Dauer zu erfassen."
+   }
+  },
+  "Enosh eating-disorder information centre, in Hebrew. Sunday to Thursday, 8:00–15:30.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Enosh, Informationszentrum für Essstörungen, auf Hebräisch. Sonntag bis Donnerstag, 8:00–15:30 Uhr."
+   }
+  },
+  "Enter a label instead": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stattdessen Nährwertangaben eingeben"
+   }
+  },
+  "Enter a positive step to use this progression rule.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gib eine positive Schrittweite ein, um diese Progressionsregel zu nutzen."
+   }
+  },
+  "Enter how long it took — at least 1 minute.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gib ein, wie lange es gedauert hat – mindestens 1 Minute."
+   }
+  },
+  "Equation": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Formel"
+   }
+  },
+  "Equipment": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ausrüstung"
+   }
+  },
+  "Equipment you have": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Deine Ausrüstung"
+   }
+  },
+  "Est. 1RM": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gesch. 1RM"
+   }
+  },
+  "Estimated 1RM %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Geschätztes 1RM %@"
+   }
+  },
+  "Every answer has a sensible default; change only what matters to you.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jede Antwort hat einen sinnvollen Standardwert; ändere nur, was dir wichtig ist."
+   }
+  },
+  "Every clip is credited to the unit or people who filmed it and links to its DVIDS page. GymFree is free, has no ads and doesn't use the clips in advertising. Clips are trimmed, resized and have no sound. The disclaimer is shown here and in About.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jeder Clip nennt die Einheit oder die Personen, die ihn gefilmt haben, und verlinkt auf seine DVIDS-Seite. GymFree ist kostenlos, hat keine Werbung und verwendet die Clips nicht für Werbung. Die Clips sind gekürzt, skaliert und ohne Ton. Der Haftungsausschluss wird hier und unter „Info“ angezeigt."
+   }
+  },
+  "Every item: title, author, licence (%lld)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Elemente: Titel, Urheber, Lizenz (%lld)"
+   }
+  },
+  "Every major muscle gets enough work, at least twice a week.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Jeder große Muskel wird ausreichend trainiert, mindestens zweimal pro Woche."
+   }
+  },
+  "Every planned day added up; darker is more sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle geplanten Tage zusammengerechnet; dunkler bedeutet mehr Sätze."
+   }
+  },
+  "Every set becomes a drop-set: after the main set, %lld drop(s) with no rest, each about %lld%% lighter.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Jeder Satz wird zum Dropsatz: Nach dem Hauptsatz folgt %1$lld Drop ohne Pause, etwa %2$lld %% leichter."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Jeder Satz wird zum Dropsatz: Nach dem Hauptsatz folgen %1$lld Drops ohne Pause, jeweils etwa %2$lld %% leichter."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Every set becomes rest-pause: %lld reps to start, then %lld more split into short bursts, %llds rest before each.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Jeder Satz wird zum Rest-Pause-Satz: %1$lld Wiederholung zu Beginn, dann %2$lld weitere, aufgeteilt in kurze Mini-Sätze, mit je %3$lld s Pause davor."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Jeder Satz wird zum Rest-Pause-Satz: %1$lld Wiederholungen zu Beginn, dann %2$lld weitere, aufgeteilt in kurze Mini-Sätze, mit je %3$lld s Pause davor."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Every set is done. Finish and save the workout?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Sätze erledigt. Training beenden und sichern?"
+   }
+  },
+  "Every stored weight — logged sets, working weights, routine targets, body weight, bar weights — is in %@. Convert the numbers, or keep them and only change the label?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle gespeicherten Gewichte – erfasste Sätze, Arbeitsgewichte, Routineziele, Körpergewicht, Stangengewichte – sind in %@. Werte umrechnen oder beibehalten und nur die Einheit ändern?"
+   }
+  },
+  "Everything in GymFree goes back to how it was on the first launch. Export a backup first if you might want it back.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alles in GymFree wird auf den Stand beim ersten Start zurückgesetzt. Exportiere vorher ein Backup, falls du die Daten später zurückhaben möchtest."
+   }
+  },
+  "Evidence-based": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Evidenzbasiert"
+   }
+  },
+  "Exercise animations © AscendAPI (ExerciseDB)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übungsanimationen © AscendAPI (ExerciseDB)"
+   }
+  },
+  "Exercise demonstration": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übungsdemonstration"
+   }
+  },
+  "Exercise media credits": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Quellen der Übungsmedien"
+   }
+  },
+  "Exercise name": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übungsname"
+   }
+  },
+  "Exercise progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übungsfortschritt"
+   }
+  },
+  "Exercise videos and drawings contributed by the wger community.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übungsvideos und Zeichnungen aus der wger-Community."
+   }
+  },
+  "ExerciseDB V1 free version: non-commercial use, credit required": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kostenlose Version von ExerciseDB V1: nicht kommerzielle Nutzung, Namensnennung erforderlich"
+   }
+  },
+  "ExerciseDB V1 terms (\"Usage Restrictions\")": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nutzungsbedingungen von ExerciseDB V1 („Usage Restrictions“)"
+   }
+  },
+  "ExerciseDB by AscendAPI": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ExerciseDB von AscendAPI"
+   }
+  },
+  "Exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übungen"
+   }
+  },
+  "Exercises matched": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zugeordnete Übungen"
+   }
+  },
+  "Experience": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erfahrung"
+   }
+  },
+  "Export backup": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Backup exportieren"
+   }
+  },
+  "Extra work": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zusatztraining"
+   }
+  },
+  "Faster · 0.75% a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schneller · 0,75 % pro Woche"
+   }
+  },
+  "Fastest · 1% a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Am schnellsten · 1 % pro Woche"
+   }
+  },
+  "Fat": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Fett"
+   }
+  },
+  "Federal Institute for Public Health (formerly BZgA). Every day; normal call rate to Cologne.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bundesinstitut für Öffentliche Gesundheit (ehemals BZgA). Täglich; Kosten eines normalen Anrufs nach Köln."
+   }
+  },
+  "Feeel on GitLab": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Feeel auf GitLab"
+   }
+  },
+  "Feeel: credits and licence of each picture": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Feeel: Quellenangaben und Lizenz jedes Bildes"
+   }
+  },
+  "Female": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Weiblich"
+   }
+  },
+  "Fibre (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ballaststoffe (optional)"
+   }
+  },
+  "Fibre, at least": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ballaststoffe, mindestens"
+   }
+  },
+  "Finding GPS…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GPS wird gesucht …"
+   }
+  },
+  "Finish": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Beenden"
+   }
+  },
+  "Finish anyway": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Trotzdem beenden"
+   }
+  },
+  "Finish early?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vorzeitig beenden?"
+   }
+  },
+  "Finish ride?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Radfahrt beenden?"
+   }
+  },
+  "Finish run?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lauf beenden?"
+   }
+  },
+  "Finish the current workout first.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Beende zuerst das aktuelle Training."
+   }
+  },
+  "Finish to save the workout and see your records.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Beende das Training, um es zu sichern und deine Rekorde zu sehen."
+   }
+  },
+  "Finish walk?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Spaziergang beenden?"
+   }
+  },
+  "Finish workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training beenden"
+   }
+  },
+  "Finish your first workout to see progress curves here.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Beende dein erstes Training, um hier Fortschrittskurven zu sehen."
+   }
+  },
+  "FitNotes, Strong, Hevy or any CSV with a date, exercise, weight and reps — or body weight from Apple Health (unzip export.zip in Files and pick export.xml). Days you already logged are left alone.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "FitNotes, Strong, Hevy oder jede CSV-Datei mit Datum, Übung, Gewicht und Wiederholungen – oder Körpergewicht aus Apple Health (entpacke export.zip in der Dateien-App und wähle export.xml). Bereits erfasste Tage bleiben unverändert."
+   }
+  },
+  "Five sets of five on the main barbell lifts.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Fünf Sätze à fünf Wiederholungen bei den wichtigsten Langhantelübungen."
+   }
+  },
+  "Flash the screen when a rest ends": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bildschirm am Pausenende aufblitzen lassen"
+   }
+  },
+  "Follow the routine (%@)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Der Routine folgen (%@)"
+   }
+  },
+  "Food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lebensmittel"
+   }
+  },
+  "Food today": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Heute gegessen"
+   }
+  },
+  "Foods": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lebensmittel"
+   }
+  },
+  "For %@, twice a week.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Für %@, zweimal pro Woche."
+   }
+  },
+  "Forgot to finish on time? Set how long the session really took. It keeps its start time and its sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vergessen, rechtzeitig zu beenden? Lege fest, wie lange die Einheit wirklich gedauert hat. Startzeit und Sätze bleiben erhalten."
+   }
+  },
+  "Free call or text, any time, with a trained counsellor.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kostenlos anrufen oder per SMS schreiben, rund um die Uhr, mit geschulten Beraterinnen und Beratern."
+   }
+  },
+  "Free forever. No ads, no account, no subscription. Your data stays on your device.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Für immer kostenlos. Keine Werbung, kein Konto, kein Abo. Deine Daten bleiben auf deinem Gerät."
+   }
+  },
+  "Free peer support. Monday to Friday, 9am–9pm Central.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kostenlose Peer-Unterstützung. Montag bis Freitag, 9–21 Uhr (Central Time)."
+   }
+  },
+  "Free software: you may use, study, share and change it. If you share it, changed or not, you must share its source under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Freie Software: Du darfst sie nutzen, untersuchen, weitergeben und verändern. Wenn du sie weitergibst, verändert oder nicht, musst du ihren Quellcode unter derselben Lizenz weitergeben."
+   }
+  },
+  "Free to share and adapt, even commercially, if you credit the author, link to the licence, say whether you changed it, and share your changed version under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Darf geteilt und bearbeitet werden, auch kommerziell, wenn du die Urheberin oder den Urheber nennst, auf die Lizenz verlinkst, angibst, ob du es verändert hast, und deine veränderte Fassung unter derselben Lizenz weitergibst."
+   }
+  },
+  "Free to share and adapt, even commercially, if you credit the author, link to the licence, say whether you changed it, and share your changed version under the same licence. Many pictures are traced from other people's photos; each credit names them.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Darf geteilt und bearbeitet werden, auch kommerziell, wenn du die Urheberin oder den Urheber nennst, auf die Lizenz verlinkst, angibst, ob du es verändert hast, und deine veränderte Fassung unter derselben Lizenz weitergibst. Viele Bilder sind von Fotos anderer Personen abgezeichnet; die jeweilige Quellenangabe nennt sie."
+   }
+  },
+  "Free to use and change, commercially or not, without credit. Not allowed: selling or sharing the files on their own, using them in a misleading way or one that harms the people shown, using content that shows trademarks or logos, or using it as a trademark.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Darf genutzt und verändert werden, kommerziell oder nicht, ohne Namensnennung. Nicht erlaubt: die Dateien für sich allein zu verkaufen oder weiterzugeben, sie irreführend oder auf eine Weise zu verwenden, die den abgebildeten Personen schadet, Inhalte mit Marken oder Logos zu verwenden oder sie als Marke zu nutzen."
+   }
+  },
+  "Free to use, change and share, as long as the copyright notice and the licence text come with it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Darf genutzt, verändert und weitergegeben werden, solange der Urheberrechtshinweis und der Lizenztext beiliegen."
+   }
+  },
+  "Free, 7 days, 8am–midnight. Webchat and email too.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kostenlos, 7 Tage die Woche, 8–24 Uhr. Auch per Webchat und E-Mail."
+   }
+  },
+  "Free, Monday to Friday 3pm–8pm. England; Scotland 0808 801 0432, Wales 0808 801 0433, Northern Ireland 0808 801 0434.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kostenlos, Montag bis Freitag 15–20 Uhr. England; Schottland 0808 801 0432, Wales 0808 801 0433, Nordirland 0808 801 0434."
+   }
+  },
+  "Freestyle": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Freies Training"
+   }
+  },
+  "Freestyle workout (pick as you go)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Freies Training (Übungen spontan wählen)"
+   }
+  },
+  "French Federation for Anorexia and Bulimia (FFAB). Normal call rate; afternoons on weekdays except Wednesday.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Französischer Verband für Anorexie und Bulimie (FFAB). Normaler Telefontarif; montags bis freitags nachmittags, außer mittwochs."
+   }
+  },
+  "From Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aus Health"
+   }
+  },
+  "From the label, per 100 g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Laut Etikett, pro 100 g"
+   }
+  },
+  "Full Body": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ganzkörper"
+   }
+  },
+  "Full gym": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Voll ausgestattetes Studio"
+   }
+  },
+  "Full licence text": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vollständiger Lizenztext"
+   }
+  },
+  "Full screen": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vollbild"
+   }
+  },
+  "GNU AGPL v3.0: full text": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GNU AGPL v3.0: vollständiger Text"
+   }
+  },
+  "GNU Affero General Public License v3.0": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GNU Affero General Public License v3.0"
+   }
+  },
+  "GNU Affero General Public License v3.0 or later": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GNU Affero General Public License v3.0 oder später"
+   }
+  },
+  "GPS fair": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GPS mittel"
+   }
+  },
+  "GPS good": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GPS gut"
+   }
+  },
+  "GPS weak": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GPS schwach"
+   }
+  },
+  "General": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Allgemein"
+   }
+  },
+  "General fitness information, not medical advice. Eating-disorder support and helplines are under Health & safety.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Allgemeine Fitnessinformationen, keine medizinische Beratung. Unterstützung bei Essstörungen und Hilfsangebote findest du unter „Gesundheit & Sicherheit“."
+   }
+  },
+  "Gentle · 0.25% a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sanft · 0,25 % pro Woche"
+   }
+  },
+  "Get healthier, start moving": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gesünder werden, in Bewegung kommen"
+   }
+  },
+  "Get stronger": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stärker werden"
+   }
+  },
+  "Give it a name.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gib ihr einen Namen."
+   }
+  },
+  "Go!": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Los!"
+   }
+  },
+  "Go.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Los."
+   }
+  },
+  "Goal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ziel"
+   }
+  },
+  "Got a plan from a friend?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Plan von Freunden bekommen?"
+   }
+  },
+  "Guided mode": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Geführter Modus"
+   }
+  },
+  "Guided workouts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Geführte Trainings"
+   }
+  },
+  "GymFree": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree"
+   }
+  },
+  "GymFree and openGym: GNU AGPL v3.0 or later": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree und openGym: GNU AGPL v3.0 oder später"
+   }
+  },
+  "GymFree animation": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree-Animation"
+   }
+  },
+  "GymFree can save your workouts, walks, runs, rides and weigh-ins to Apple Health, and read your body weight and steps. Health data stays on your iPhone and in Apple Health: GymFree has no server and never sends it anywhere.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree kann deine Trainings, Spaziergänge, Läufe, Fahrten und Gewichtseinträge in Apple Health sichern und dein Körpergewicht und deine Schritte lesen. Gesundheitsdaten bleiben auf deinem iPhone und in Apple Health: GymFree hat keinen Server und sendet sie nirgendwohin."
+   }
+  },
+  "GymFree collects no data. Everything you enter stays on this device; Apple Health and location are optional and never shared.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree erfasst keine Daten. Alles, was du eingibst, bleibt auf diesem Gerät; Apple Health und Standort sind optional und werden nie geteilt."
+   }
+  },
+  "GymFree gives general fitness and nutrition information, not medical advice. Check with a doctor before you start, and stop if something feels wrong. You exercise at your own risk.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree bietet allgemeine Fitness- und Ernährungsinformationen, keine medizinische Beratung. Sprich vor dem Start mit einer Ärztin oder einem Arzt und hör auf, wenn sich etwas nicht richtig anfühlt. Du trainierst auf eigenes Risiko."
+   }
+  },
+  "GymFree gives general fitness and nutrition information. It is not medical advice and does not diagnose or treat any condition.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree bietet allgemeine Fitness- und Ernährungsinformationen. Es ist keine medizinische Beratung und dient nicht der Diagnose oder Behandlung von Erkrankungen."
+   }
+  },
+  "GymFree is a modified version of openGym. It replaces openGym's web interface with a native iPhone and iPad app that runs openGym's own training engine, and adds guided workouts, exercise videos, walks with GPS, Apple Health, calories & food and more. The changes were made in 2026; the dated history of every change is public.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree ist eine veränderte Version von openGym. Es ersetzt die Weboberfläche von openGym durch eine native iPhone- und iPad-App, die die eigene Trainings-Engine von openGym ausführt, und ergänzt geführte Trainings, Übungsvideos, Spaziergänge mit GPS, Apple Health, Kalorien & Ernährung und mehr. Die Änderungen wurden 2026 vorgenommen; der datierte Verlauf jeder Änderung ist öffentlich."
+   }
+  },
+  "GymFree is an independent app. It is not affiliated with, sponsored by or endorsed by the U.S. Department of War (Department of Defense), the U.S. Marine Corps, Army, Navy or Air Force, DVIDS, the U.S. Department of Agriculture, AscendAPI or ExerciseDB, wger, the Wikimedia Foundation, Feeel, Pixabay, Airbnb or Apple. It isn't an official openGym app either: it is an independent version of it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree ist eine unabhängige App. Sie steht in keiner Verbindung zum U.S. Department of War (Department of Defense), zum U.S. Marine Corps, zur Army, Navy oder Air Force, zu DVIDS, zum U.S. Department of Agriculture, zu AscendAPI oder ExerciseDB, wger, der Wikimedia Foundation, Feeel, Pixabay, Airbnb oder Apple und wird von diesen weder gesponsert noch befürwortet. Sie ist auch keine offizielle openGym-App, sondern eine unabhängige Version davon."
+   }
+  },
+  "GymFree is an independent native version of openGym and runs openGym’s own training engine. Exercise animations © AscendAPI (ExerciseDB), used under its free non-commercial terms. Most videos are U.S. military fitness clips from DVIDS (public domain); others come from wger, Wikimedia Commons, Feeel and Pixabay under their own licences (mostly CC BY-SA, modified). Food values: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, public domain (CC0). %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree ist eine unabhängige native Version von openGym und nutzt die eigene Trainings-Engine von openGym. Übungsanimationen © AscendAPI (ExerciseDB), verwendet gemäß den kostenlosen, nicht kommerziellen Nutzungsbedingungen. Die meisten Videos sind Fitnessclips des US-Militärs von DVIDS (gemeinfrei); weitere stammen von wger, Wikimedia Commons, Feeel und Pixabay unter deren eigenen Lizenzen (meist CC BY-SA, verändert). Nährwerte: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, gemeinfrei (CC0). %@"
+   }
+  },
+  "GymFree is built from free and openly licensed work. Here is where each part comes from, the licence it is used under, what that licence asks, and what GymFree does about it. Links open the licence or terms themselves.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree basiert auf freien und offen lizenzierten Werken. Hier steht, woher jeder Teil stammt, unter welcher Lizenz er verwendet wird, was diese Lizenz verlangt und was GymFree dafür tut. Links öffnen die Lizenz oder die Bedingungen selbst."
+   }
+  },
+  "GymFree is free, with no ads, no in-app purchases and nothing to pay for, and credits AscendAPI on every Classic animation and in the exercise library. The animations aren't part of GymFree's public source code. The exercise text reached openGym through the exercises-dataset project, under the MIT licence below; openGym's notice explains where the media comes from.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree ist kostenlos, ohne Werbung, ohne In-App-Käufe und ohne irgendetwas, wofür man zahlen müsste, und nennt AscendAPI bei jeder klassischen Animation und in der Übungsbibliothek. Die Animationen sind nicht Teil des öffentlichen Quellcodes von GymFree. Die Übungstexte gelangten über das Projekt exercises-dataset zu openGym, unter der unten stehenden MIT-Lizenz; der Hinweis von openGym erklärt, woher die Medien stammen."
+   }
+  },
+  "GymFree is provided \"as is\", free of charge, without warranty of any kind. This program comes with ABSOLUTELY NO WARRANTY, as set out in sections 15 and 16 of the GNU AGPL.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree wird „wie besehen“ und kostenlos bereitgestellt, ohne jegliche Gewährleistung. Dieses Programm wird OHNE JEGLICHE GEWÄHRLEISTUNG bereitgestellt, wie in den Abschnitten 15 und 16 der GNU AGPL dargelegt."
+   }
+  },
+  "GymFree needs your location to draw the route and measure the distance. Turn it on in Settings → Privacy & Security → Location Services → GymFree.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree braucht deinen Standort, um die Route zu zeichnen und die Distanz zu messen. Aktiviere ihn unter „Einstellungen“ → „Datenschutz & Sicherheit“ → „Ortungsdienste“ → „GymFree“."
+   }
+  },
+  "GymFree source code": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Quellcode von GymFree"
+   }
+  },
+  "GymFree's own exercise animations and everything else in the app.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die eigenen Übungsanimationen von GymFree und alles andere in der App."
+   }
+  },
+  "GymFree, AGPL-3.0": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree, AGPL-3.0"
+   }
+  },
+  "Halfway.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Halbzeit."
+   }
+  },
+  "Hard": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schwer"
+   }
+  },
+  "Hard exercise: %lld min/week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Intensives Training: %lld min/Woche"
+   }
+  },
+  "Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gesundheit"
+   }
+  },
+  "Health & safety": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gesundheit & Sicherheit"
+   }
+  },
+  "Health & safety, and support if food or eating feels hard": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gesundheit & Sicherheit und Unterstützung, wenn dir Essen schwerfällt"
+   }
+  },
+  "Health check": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gesundheitscheck"
+   }
+  },
+  "Health doesn’t let GymFree save all of this. Change it in the Health app: tap your picture, then Apps → GymFree.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Health erlaubt GymFree nicht, all dies zu sichern. Ändere das in der Health-App: Tippe auf dein Profilbild und dann auf „Apps“ → „GymFree“."
+   }
+  },
+  "Health notice": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gesundheitshinweis"
+   }
+  },
+  "Heavy manual work": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schwere körperliche Arbeit"
+   }
+  },
+  "Height (cm)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Größe (cm)"
+   }
+  },
+  "Help and feedback": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hilfe und Feedback"
+   }
+  },
+  "Hide demonstration": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Demonstration ausblenden"
+   }
+  },
+  "History": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Verlauf"
+   }
+  },
+  "History of changes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Änderungsverlauf"
+   }
+  },
+  "Hold": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Halten"
+   }
+  },
+  "Hold %lld seconds": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "Halte %lld Sekunde"
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "Halte %lld Sekunden"
+      }
+     }
+    }
+   }
+  },
+  "Hold logged": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Halten erfasst"
+   }
+  },
+  "How did it go? Anything to remember?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wie lief es? Etwas, das du dir merken willst?"
+   }
+  },
+  "How hard was that set?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wie schwer war dieser Satz?"
+   }
+  },
+  "How the session went as a whole.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wie die Einheit insgesamt lief."
+   }
+  },
+  "How to do it (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ausführung (optional)"
+   }
+  },
+  "I have fallen in the last year, or feel unsteady": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ich bin im letzten Jahr gestürzt oder fühle mich unsicher auf den Beinen"
+   }
+  },
+  "I have, or have had, an eating disorder": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ich habe oder hatte eine Essstörung"
+   }
+  },
+  "I've logged everything today": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ich habe heute alles erfasst"
+   }
+  },
+  "If food, eating or your body is worrying you, you don't have to deal with it alone. These free, confidential services are run by eating-disorder charities and health services, for you or for someone you care about.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wenn dir Essen, Essverhalten oder dein Körper Sorgen machen, musst du damit nicht allein umgehen. Diese kostenlosen, vertraulichen Angebote werden von gemeinnützigen Organisationen für Essstörungen und von Gesundheitsdiensten betrieben – für dich oder für jemanden, der dir wichtig ist."
+   }
+  },
+  "If you or someone else is in immediate danger, call your local emergency number.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wenn du oder jemand anderes in unmittelbarer Gefahr ist, ruf die örtliche Notrufnummer an."
+   }
+  },
+  "Illustration · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Illustration · %@"
+   }
+  },
+  "Import": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Importieren"
+   }
+  },
+  "Import a plan file": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Plandatei importieren"
+   }
+  },
+  "Import backup": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Backup importieren"
+   }
+  },
+  "Import backup?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Backup importieren?"
+   }
+  },
+  "Import from %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aus %@ importieren"
+   }
+  },
+  "Import from another app": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aus einer anderen App importieren"
+   }
+  },
+  "Import history": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Verlauf importieren"
+   }
+  },
+  "Import this plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Diesen Plan importieren"
+   }
+  },
+  "Import “%@”": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "„%@“ importieren"
+   }
+  },
+  "Improve my plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Meinen Plan verbessern"
+   }
+  },
+  "In use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Verwendet"
+   }
+  },
+  "Include equipment I don’t have": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ausrüstung einbeziehen, die ich nicht habe"
+   }
+  },
+  "Increase": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erhöhen"
+   }
+  },
+  "Increase %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ erhöhen"
+   }
+  },
+  "Increase by %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Um %@ erhöhen"
+   }
+  },
+  "Instructions": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Anleitung"
+   }
+  },
+  "Intensifier": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Intensitätstechnik"
+   }
+  },
+  "Intervals": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Intervalle"
+   }
+  },
+  "It doesn't replace a doctor, physiotherapist, dietitian or other professional who knows you.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Es ersetzt keine Ärztinnen und Ärzte, Physiotherapeuten, Ernährungsfachkräfte oder andere Fachleute, die dich kennen."
+   }
+  },
+  "It goes into your history and Apple Health.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Es wird in deinem Verlauf und in Apple Health gesichert."
+   }
+  },
+  "It goes into your history.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Es wird in deinem Verlauf gesichert."
+   }
+  },
+  "It will be removed from your routines. Logged workouts keep their sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sie wird aus deinen Routinen entfernt. Erfasste Trainings behalten ihre Sätze."
+   }
+  },
+  "Its routines are added as new ones; nothing you already have changes.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Seine Routinen werden als neue hinzugefügt; an deinen bestehenden ändert sich nichts."
+   }
+  },
+  "Keep editing": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Weiter bearbeiten"
+   }
+  },
+  "Keep going": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Weitermachen"
+   }
+  },
+  "Keep my weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewicht halten"
+   }
+  },
+  "Keep screen awake": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bildschirm aktiv lassen"
+   }
+  },
+  "Keep the numbers, change the label": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Werte behalten, Einheit ändern"
+   }
+  },
+  "Keep timing after target": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nach der Zielzeit weiterzählen"
+   }
+  },
+  "Kidney disease": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nierenerkrankung"
+   }
+  },
+  "L": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "L"
+   }
+  },
+  "LRUCache: MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "LRUCache: MIT License"
+   }
+  },
+  "Latest body weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Letztes Körpergewicht"
+   }
+  },
+  "Layout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Layout"
+   }
+  },
+  "Leave calories empty to work them out from protein, fat and carbs. Labels can be off by about 20%, so round numbers are fine. On US labels, take fibre away from total carbs.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lass die Kalorien leer, um sie aus Protein, Fett und Kohlenhydraten zu berechnen. Etiketten können um etwa 20 % abweichen, runde Zahlen sind also in Ordnung. Ziehe bei US-Etiketten die Ballaststoffe von den Gesamtkohlenhydraten ab."
+   }
+  },
+  "Legal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Rechtliches"
+   }
+  },
+  "Legs": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Beine"
+   }
+  },
+  "Licences & credits": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lizenzen & Quellen"
+   }
+  },
+  "Licences and terms checked on %@.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lizenzen und Bedingungen geprüft am %@."
+   }
+  },
+  "Lifting experience": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Krafttrainingserfahrung"
+   }
+  },
+  "Light": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hell"
+   }
+  },
+  "Limitation of liability": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Haftungsbeschränkung"
+   }
+  },
+  "List": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Liste"
+   }
+  },
+  "Little or no work: %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wenig oder kein Training: %@"
+   }
+  },
+  "Load %@?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "„%@“ laden?"
+   }
+  },
+  "Load plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Plan laden"
+   }
+  },
+  "Location is off": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Standort ist aus"
+   }
+  },
+  "Log": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Eintragen"
+   }
+  },
+  "Log a past workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vergangenes Training erfassen"
+   }
+  },
+  "Log body weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Körpergewicht erfassen"
+   }
+  },
+  "Log the anchor lift to score this one.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erfasse die Ankerübung, um diese Übung zu bewerten."
+   }
+  },
+  "Log this workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dieses Training erfassen"
+   }
+  },
+  "Log your body weight to score this lift.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erfasse dein Körpergewicht, um diese Übung zu bewerten."
+   }
+  },
+  "Logged": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erfasst"
+   }
+  },
+  "Logged on the usual workout screen, without timers.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erfasst im normalen Trainingsbildschirm, ohne Timer."
+   }
+  },
+  "Lose fat": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Fettabbau"
+   }
+  },
+  "Lose weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Abnehmen"
+   }
+  },
+  "Low-carb and low-fat work the same for weight when calories and protein match, so the split is your preference.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Low Carb und Low Fat wirken bei gleichen Kalorien und gleichem Protein gleich aufs Gewicht, die Aufteilung ist also Geschmackssache."
+   }
+  },
+  "Low-poly exercise pictures from the Feeel workout app.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Low-Poly-Übungsbilder aus der Trainings-App Feeel."
+   }
+  },
+  "Lower body": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Unterkörper"
+   }
+  },
+  "Lower carb": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Weniger Kohlenhydrate"
+   }
+  },
+  "Lower fat": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Weniger Fett"
+   }
+  },
+  "MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "MIT License"
+   }
+  },
+  "Main goal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hauptziel"
+   }
+  },
+  "Main muscles": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hauptmuskeln"
+   }
+  },
+  "Make me a plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erstelle mir einen Plan"
+   }
+  },
+  "Make superset with next": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Supersatz mit nächster Übung"
+   }
+  },
+  "Make superset with previous": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Supersatz mit vorheriger Übung"
+   }
+  },
+  "Male": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Männlich"
+   }
+  },
+  "Map": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Karte"
+   }
+  },
+  "Mark all sets done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Sätze als erledigt markieren"
+   }
+  },
+  "Mark set done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Satz als erledigt markieren"
+   }
+  },
+  "Maybe half a rep left": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vielleicht noch eine halbe Wiederholung drin"
+   }
+  },
+  "Media credits": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Medienquellen"
+   }
+  },
+  "Metric": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Messgröße"
+   }
+  },
+  "Minimize": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Minimieren"
+   }
+  },
+  "Minutes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Minuten"
+   }
+  },
+  "Moderate": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Moderat"
+   }
+  },
+  "Moderate exercise: %lld min/week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Moderates Training: %lld min/Woche"
+   }
+  },
+  "Modified for GymFree: trimmed, resized and re-encoded (pictures put on a dark background). Shared under the same licence as the original.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Für GymFree verändert: gekürzt, skaliert und neu kodiert (Bilder auf dunklen Hintergrund gesetzt). Weitergegeben unter derselben Lizenz wie das Original."
+   }
+  },
+  "More": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Mehr"
+   }
+  },
+  "More sets build more; about 10 a week per muscle is a good target.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Mehr Sätze bringen mehr; etwa 10 pro Woche und Muskel sind ein gutes Ziel."
+   }
+  },
+  "More than 2 years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Mehr als 2 Jahre"
+   }
+  },
+  "More than 3 years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Mehr als 3 Jahre"
+   }
+  },
+  "Most exercise videos: fitness clips filmed by the U.S. Marine Corps, Army, Navy and Air Force, published on DVIDS.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die meisten Übungsvideos: Fitnessclips, gefilmt vom U.S. Marine Corps, der Army, Navy und Air Force, veröffentlicht auf DVIDS."
+   }
+  },
+  "Mostly sitting": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Überwiegend sitzend"
+   }
+  },
+  "Move down": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nach unten"
+   }
+  },
+  "Move up": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nach oben"
+   }
+  },
+  "Moving time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bewegungszeit"
+   }
+  },
+  "MuscleMap by Melih Colpan (MIT)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "MuscleMap von Melih Colpan (MIT)"
+   }
+  },
+  "MuscleMap on GitHub": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "MuscleMap auf GitHub"
+   }
+  },
+  "MuscleMap: MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "MuscleMap: MIT License"
+   }
+  },
+  "My doctor is happy for me to follow a calorie target": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Meine Ärztin bzw. mein Arzt ist einverstanden, dass ich einem Kalorienziel folge"
+   }
+  },
+  "My equipment": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Meine Ausrüstung"
+   }
+  },
+  "Name": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Name"
+   }
+  },
+  "Name it and pick a body part; it behaves like any other exercise.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gib ihr einen Namen und wähle eine Körperpartie; sie verhält sich wie jede andere Übung."
+   }
+  },
+  "Names and logos of the organisations above belong to their owners and are used only to credit their work. None of them endorses GymFree.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Namen und Logos der oben genannten Organisationen gehören ihren Inhabern und werden nur verwendet, um deren Arbeit zu nennen. Keine von ihnen befürwortet GymFree."
+   }
+  },
+  "Names, logos, insignia and uniforms that appear in the app or its videos belong to their owners. They are shown only to credit where content comes from or because they appear in the original footage, never to suggest a connection. Apple, iPhone, iPad and Apple Health are trademarks of Apple Inc.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Namen, Logos, Abzeichen und Uniformen, die in der App oder ihren Videos zu sehen sind, gehören ihren Inhabern. Sie werden nur gezeigt, um die Herkunft von Inhalten anzugeben oder weil sie im Originalmaterial vorkommen, und niemals, um eine Verbindung anzudeuten. Apple, iPhone, iPad und Apple Health sind Marken von Apple Inc."
+   }
+  },
+  "National Eating Disorder Information Centre. Free; phone Monday to Friday (Eastern), live chat on the website.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nationales Informationszentrum für Essstörungen. Kostenlos; Telefon Montag bis Freitag (Eastern Time), Live-Chat auf der Website."
+   }
+  },
+  "National freephone, Monday to Friday 9:00–21:00.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Landesweite kostenlose Nummer, Montag bis Freitag 9:00–21:00 Uhr."
+   }
+  },
+  "Needs equipment you don’t have": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erfordert Ausrüstung, die du nicht hast"
+   }
+  },
+  "New": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Neu"
+   }
+  },
+  "New exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Neue Übung"
+   }
+  },
+  "New records": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Neue Rekorde"
+   }
+  },
+  "New routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Neue Routine"
+   }
+  },
+  "New, or not in years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Neu oder seit Jahren nicht"
+   }
+  },
+  "Next": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Weiter"
+   }
+  },
+  "Next month": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nächster Monat"
+   }
+  },
+  "Next set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nächster Satz"
+   }
+  },
+  "Next version": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nächste Version"
+   }
+  },
+  "Next week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nächste Woche"
+   }
+  },
+  "No bar": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ohne Stange"
+   }
+  },
+  "No data yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch keine Daten"
+   }
+  },
+  "No endorsement": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Keine Befürwortung"
+   }
+  },
+  "No entries yet — log your weight to start the curve.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch keine Einträge – erfasse dein Gewicht, um die Kurve zu starten."
+   }
+  },
+  "No exercises logged yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch keine Übungen erfasst"
+   }
+  },
+  "No exercises yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch keine Übungen"
+   }
+  },
+  "No history yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch kein Verlauf"
+   }
+  },
+  "No match": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kein Treffer"
+   }
+  },
+  "No matches in the food list.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Keine Treffer in der Lebensmittelliste."
+   }
+  },
+  "No muscles worked": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Keine Muskeln trainiert"
+   }
+  },
+  "No permission is needed. USDA asks that FoodData Central be named as the source.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Es ist keine Genehmigung nötig. Das USDA bittet darum, FoodData Central als Quelle zu nennen."
+   }
+  },
+  "No plate line under the sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Keine Scheibenzeile unter den Sätzen."
+   }
+  },
+  "No route was recorded.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Es wurde keine Route aufgezeichnet."
+   }
+  },
+  "No routines yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch keine Routinen"
+   }
+  },
+  "No sessions logged yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch keine Einheiten erfasst"
+   }
+  },
+  "No sets are left in this workout, so there is nothing to save. Delete it from your history?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "In diesem Training sind keine Sätze mehr übrig, es gibt also nichts zu sichern. Aus deinem Verlauf löschen?"
+   }
+  },
+  "No targets for these answers.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Keine Ziele für diese Antworten."
+   }
+  },
+  "No warranty": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Keine Gewährleistung"
+   }
+  },
+  "No workouts yet.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch keine Trainings."
+   }
+  },
+  "None": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Keine"
+   }
+  },
+  "Not counted for progression": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zählt nicht für Progression"
+   }
+  },
+  "Not in the library — added as your own exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nicht in der Bibliothek – als eigene Übungen hinzugefügt"
+   }
+  },
+  "Not rated": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nicht bewertet"
+   }
+  },
+  "Not yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch nicht"
+   }
+  },
+  "Note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Notiz"
+   }
+  },
+  "Note (optional): loading cues, anything worth remembering": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Notiz (optional): Hinweise zum Beladen, alles Wissenswerte"
+   }
+  },
+  "Nothing left: went to failure": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nichts mehr drin: bis zum Muskelversagen"
+   }
+  },
+  "Nothing logged yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch nichts erfasst"
+   }
+  },
+  "Nothing new to import": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nichts Neues zu importieren"
+   }
+  },
+  "Nothing of it is saved.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nichts davon wird gesichert."
+   }
+  },
+  "Nothing to import from that file": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Diese Datei enthält nichts zum Importieren"
+   }
+  },
+  "Notifications are off for GymFree. Turn them on in the Settings app to get reminders.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Mitteilungen für GymFree sind deaktiviert. Aktiviere sie in der App „Einstellungen“, um Erinnerungen zu erhalten."
+   }
+  },
+  "OK": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "OK"
+   }
+  },
+  "Off": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aus"
+   }
+  },
+  "On": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ein"
+   }
+  },
+  "On my feet most of the day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Den Großteil des Tages auf den Beinen"
+   }
+  },
+  "One more rep in the tank": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch eine Wiederholung drin"
+   }
+  },
+  "One set at a time, with spoken cues over your music": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ein Satz nach dem anderen, mit Sprachansagen über deiner Musik"
+   }
+  },
+  "One stack: a belt, a landmine, a plate-loaded machine, a sled.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ein Stapel: Gürtel, Landmine, scheibenbeladene Maschine, Schlitten."
+   }
+  },
+  "Online chat every evening 19:00–21:00, and a forum.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Online-Chat jeden Abend 19:00–21:00 Uhr und ein Forum."
+   }
+  },
+  "Open Settings": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Einstellungen öffnen"
+   }
+  },
+  "Open the Health app": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Health-App öffnen"
+   }
+  },
+  "Open-source licences": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Open-Source-Lizenzen"
+   }
+  },
+  "Opening hours change from time to time; the website has the current ones. Freephone numbers usually work only from inside their country.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Öffnungszeiten ändern sich von Zeit zu Zeit; die Website nennt die aktuellen. Kostenlose Nummern funktionieren meist nur innerhalb des jeweiligen Landes."
+   }
+  },
+  "Optional. A daily calorie target and a protein, fat and carb split from your answers, based on independent research. No meal plans, and you can turn it off any time.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Optional. Ein tägliches Kalorienziel und eine Aufteilung in Protein, Fett und Kohlenhydrate auf Grundlage deiner Antworten, basierend auf unabhängiger Forschung. Keine Ernährungspläne, und du kannst es jederzeit ausschalten."
+   }
+  },
+  "Optional. Dismissed suggestions stay hidden for this routine.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Optional. Ausgeblendete Vorschläge bleiben für diese Routine verborgen."
+   }
+  },
+  "Original": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Original"
+   }
+  },
+  "Other countries": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Andere Länder"
+   }
+  },
+  "Other routines": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Andere Routinen"
+   }
+  },
+  "PR": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "PR"
+   }
+  },
+  "Pace": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Tempo"
+   }
+  },
+  "Pace /%@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Tempo /%@"
+   }
+  },
+  "Part of Lottie.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Teil von Lottie."
+   }
+  },
+  "Pause": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pausieren"
+   }
+  },
+  "Paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pausiert"
+   }
+  },
+  "Per side": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pro Seite"
+   }
+  },
+  "Period": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zeitraum"
+   }
+  },
+  "Pick a body part.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wähle eine Körperpartie."
+   }
+  },
+  "Pick a routine. Sets, reps and weight come next.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wähle eine Routine. Sätze, Wiederholungen und Gewicht folgen als Nächstes."
+   }
+  },
+  "Pick an icon": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Symbol wählen"
+   }
+  },
+  "Pick equipment.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wähle die Ausrüstung."
+   }
+  },
+  "Pixabay Content License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pixabay Content License"
+   }
+  },
+  "Pixabay Content License (summary)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pixabay Content License (Zusammenfassung)"
+   }
+  },
+  "Pixabay terms, section 5: Content License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pixabay-Nutzungsbedingungen, Abschnitt 5: Content License"
+   }
+  },
+  "Plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Plan"
+   }
+  },
+  "Planned": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Geplant"
+   }
+  },
+  "Planned sessions start from": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Startwerte für geplante Einheiten"
+   }
+  },
+  "Plate loading": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Scheibenbeladung"
+   }
+  },
+  "Plates": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hantelscheiben"
+   }
+  },
+  "Plates split over both sides of a bar.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Scheiben auf beide Seiten einer Stange verteilt."
+   }
+  },
+  "Plays GymFree's exercise animations.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Spielt die Übungsanimationen von GymFree ab."
+   }
+  },
+  "Precise Location is off, so the route will be rough. Turn it on in Settings → GymFree → Location.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "„Genauer Standort“ ist aus, daher wird die Route ungenau. Aktiviere ihn unter „Einstellungen“ → „GymFree“ → „Standort“."
+   }
+  },
+  "Precise location is off": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Genauer Standort ist aus"
+   }
+  },
+  "Pregnant": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schwangerschaft"
+   }
+  },
+  "Pregnant or recently gave birth": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schwanger oder kürzlich entbunden"
+   }
+  },
+  "Prev": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zurück"
+   }
+  },
+  "Previous month": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vorheriger Monat"
+   }
+  },
+  "Previous version": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vorherige Version"
+   }
+  },
+  "Previous week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vorherige Woche"
+   }
+  },
+  "Print or save as PDF": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Drucken oder als PDF sichern"
+   }
+  },
+  "Privacy": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Datenschutz"
+   }
+  },
+  "Privacy policy": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Datenschutzrichtlinie"
+   }
+  },
+  "Privacy policy on the web": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Datenschutzrichtlinie im Web"
+   }
+  },
+  "Progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Fortschritt"
+   }
+  },
+  "Progress chart": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Fortschrittsdiagramm"
+   }
+  },
+  "Progression": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Progression"
+   }
+  },
+  "Progression settings": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Progressionseinstellungen"
+   }
+  },
+  "Protein": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Protein"
+   }
+  },
+  "Protein (for information)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Protein (zur Information)"
+   }
+  },
+  "Protein · fat · carbs": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Protein · Fett · Kohlenhydrate"
+   }
+  },
+  "Public domain": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gemeinfrei"
+   }
+  },
+  "Public domain (CC0 1.0)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gemeinfrei (CC0 1.0)"
+   }
+  },
+  "Public domain (U.S. government work), under the Department's conditions of use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gemeinfrei (Werk der US-Regierung), gemäß den Nutzungsbedingungen des Ministeriums"
+   }
+  },
+  "Pull-up bar": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Klimmzugstange"
+   }
+  },
+  "Push / Pull / Legs": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Push / Pull / Beine"
+   }
+  },
+  "Push, pull and legs each get their own day.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Drücken, Ziehen und Beine bekommen jeweils einen eigenen Tag."
+   }
+  },
+  "Quick check-in": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kurzer Check-in"
+   }
+  },
+  "R": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "R"
+   }
+  },
+  "RIR": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "RIR"
+   }
+  },
+  "RPE": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "RPE"
+   }
+  },
+  "Ramp-up sets added before the work sets, so you don’t have to add them by hand each session.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aufwärmsätze, die vor den Arbeitssätzen eingefügt werden, damit du sie nicht in jeder Einheit von Hand hinzufügen musst."
+   }
+  },
+  "Range": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zeitraum"
+   }
+  },
+  "Read the privacy policy online": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Datenschutzrichtlinie online lesen"
+   }
+  },
+  "Reading…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wird gelesen …"
+   }
+  },
+  "Ready": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bereit"
+   }
+  },
+  "Recent weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Letzte Gewichtseinträge"
+   }
+  },
+  "Recent workouts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Letzte Trainings"
+   }
+  },
+  "Recovery": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erholung"
+   }
+  },
+  "Reminds you at this time on days that have a routine planned, unless you've already trained.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erinnert dich zu dieser Uhrzeit an Tagen mit geplanter Routine, sofern du noch nicht trainiert hast."
+   }
+  },
+  "Remove": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Entfernen"
+   }
+  },
+  "Remove %@ from %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ von %@ entfernen"
+   }
+  },
+  "Remove %@?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ entfernen?"
+   }
+  },
+  "Remove burst": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Mini-Satz entfernen"
+   }
+  },
+  "Remove drop": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Drop entfernen"
+   }
+  },
+  "Remove exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übung entfernen"
+   }
+  },
+  "Remove from favourites": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aus Favoriten entfernen"
+   }
+  },
+  "Remove from routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aus Routine entfernen"
+   }
+  },
+  "Remove goal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ziel entfernen"
+   }
+  },
+  "Remove this set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Diesen Satz entfernen"
+   }
+  },
+  "Rename workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training umbenennen"
+   }
+  },
+  "Reorder": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Neu ordnen"
+   }
+  },
+  "Rep maxes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wiederholungsmaxima"
+   }
+  },
+  "Replace": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ersetzen"
+   }
+  },
+  "Replace exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übung ersetzen"
+   }
+  },
+  "Replace planned days?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Geplante Tage ersetzen?"
+   }
+  },
+  "Replace · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ersetzen · %@"
+   }
+  },
+  "Replaces your current Monday–Sunday assignments.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ersetzt deine aktuellen Zuweisungen für Montag bis Sonntag."
+   }
+  },
+  "Reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wiederholungen"
+   }
+  },
+  "Reps climb by one whenever every set was clean. Set a ceiling to add sets instead of reps forever.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Wiederholungen steigen um eins, wenn alle Sätze sauber waren. Lege eine Obergrenze fest, damit dann Sätze statt endlos weiterer Wiederholungen hinzukommen."
+   }
+  },
+  "Reps climb to %lld, then a set is added and the reps start over. At %lld sets it asks you to add weight instead.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Die Wiederholungen steigen bis %1$lld, dann kommt ein Satz hinzu und die Wiederholungen beginnen von vorn. Bei %2$lld Satz wirst du stattdessen gebeten, Gewicht hinzuzufügen."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Die Wiederholungen steigen bis %1$lld, dann kommt ein Satz hinzu und die Wiederholungen beginnen von vorn. Bei %2$lld Sätzen wirst du stattdessen gebeten, Gewicht hinzuzufügen."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Reps from": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wdh. von"
+   }
+  },
+  "Reps left in the tank": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wiederholungen in Reserve"
+   }
+  },
+  "Reps per side": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wiederholungen pro Seite"
+   }
+  },
+  "Reps up to": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wdh. bis"
+   }
+  },
+  "Rescheduled": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Verschoben"
+   }
+  },
+  "Reset everything": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alles zurücksetzen"
+   }
+  },
+  "Reset everything?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alles zurücksetzen?"
+   }
+  },
+  "Resistance bands": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Widerstandsbänder"
+   }
+  },
+  "Rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause"
+   }
+  },
+  "Rest %lld minutes.": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Minute Pause."
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Minuten Pause."
+      }
+     }
+    }
+   }
+  },
+  "Rest %lld seconds.": {
+   "variations": {
+    "plural": {
+     "one": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Sekunde Pause."
+      }
+     },
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld Sekunden Pause."
+      }
+     }
+    }
+   }
+  },
+  "Rest (s)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause (s)"
+   }
+  },
+  "Rest / skip this day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause / Tag überspringen"
+   }
+  },
+  "Rest after each set of this exercise. Leave at 0 to use your default rest timer.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause nach jedem Satz dieser Übung. Lass sie bei 0, um deinen Standard-Pausentimer zu nutzen."
+   }
+  },
+  "Rest alarm": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pausenalarm"
+   }
+  },
+  "Rest day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ruhetag"
+   }
+  },
+  "Rest day, but no one’s stopping you.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ruhetag, aber niemand hält dich auf."
+   }
+  },
+  "Rest over": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause vorbei"
+   }
+  },
+  "Rest timer": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pausentimer"
+   }
+  },
+  "Rest-pause": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Rest-Pause"
+   }
+  },
+  "Rest-pause always trains as one warm-up set at this rep count, then one rest-pause work set. “Sets” is not used.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Rest-Pause trainiert immer mit einem Aufwärmsatz bei dieser Wiederholungszahl und dann einem Rest-Pause-Arbeitssatz. „Sätze“ wird nicht verwendet."
+   }
+  },
+  "Rest-pause burst": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Rest-Pause-Mini-Satz"
+   }
+  },
+  "Rest-pause reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Rest-Pause-Wiederholungen"
+   }
+  },
+  "Rest-pause rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause bei Rest-Pause"
+   }
+  },
+  "Resting": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause läuft"
+   }
+  },
+  "Resume": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Fortsetzen"
+   }
+  },
+  "Ride": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Radfahren"
+   }
+  },
+  "Ride in progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Radfahrt aktiv"
+   }
+  },
+  "Ride paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Radfahrt pausiert"
+   }
+  },
+  "Ride saved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Radfahrt gesichert"
+   }
+  },
+  "Route": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Route"
+   }
+  },
+  "Route map": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Routenkarte"
+   }
+  },
+  "Routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Routine"
+   }
+  },
+  "Routine deleted": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Routine gelöscht"
+   }
+  },
+  "Routine name": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Routinenname"
+   }
+  },
+  "Routines": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Routinen"
+   }
+  },
+  "Rule": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Regel"
+   }
+  },
+  "Run": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Laufen"
+   }
+  },
+  "Run in progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lauf aktiv"
+   }
+  },
+  "Run paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lauf pausiert"
+   }
+  },
+  "Run saved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lauf gesichert"
+   }
+  },
+  "Save": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sichern"
+   }
+  },
+  "Save & start workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sichern & Training starten"
+   }
+  },
+  "Save as routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Als Routine sichern"
+   }
+  },
+  "Save as routine?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Als Routine sichern?"
+   }
+  },
+  "Save changes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Änderungen sichern"
+   }
+  },
+  "Save goal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ziel sichern"
+   }
+  },
+  "Save it": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sichern"
+   }
+  },
+  "Save this food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dieses Lebensmittel sichern"
+   }
+  },
+  "Save to Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "In Health sichern"
+   }
+  },
+  "Save workout changes?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Änderungen am Training sichern?"
+   }
+  },
+  "Save workouts, walks and weigh-ins to Apple Health, and read your weight and steps. Off unless you turn it on.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sichere Trainings, Spaziergänge und Gewichtseinträge in Apple Health und lies dein Gewicht und deine Schritte. Aus, solange du es nicht einschaltest."
+   }
+  },
+  "Save your edits to this workout, or keep the original record.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sichere deine Änderungen an diesem Training oder behalte den ursprünglichen Eintrag."
+   }
+  },
+  "Saved as routine “%@”": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Als Routine „%@“ gesichert"
+   }
+  },
+  "Saved food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gesichertes Lebensmittel"
+   }
+  },
+  "Saved foods": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gesicherte Lebensmittel"
+   }
+  },
+  "Saved to Apple Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "In Apple Health gesichert"
+   }
+  },
+  "Search exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übungen suchen"
+   }
+  },
+  "Search foods": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lebensmittel suchen"
+   }
+  },
+  "Search foods instead": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stattdessen Lebensmittel suchen"
+   }
+  },
+  "Search for another food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nach anderem Lebensmittel suchen"
+   }
+  },
+  "Search…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Suchen …"
+   }
+  },
+  "Seat 4, pin 7…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sitz 4, Stift 7 …"
+   }
+  },
+  "Seconds": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sekunden"
+   }
+  },
+  "See which lift is holding back the rest.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sieh, welche Übung die anderen ausbremst."
+   }
+  },
+  "Select all": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle auswählen"
+   }
+  },
+  "Send plan file": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Plandatei senden"
+   }
+  },
+  "Session note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Notiz zur Einheit"
+   }
+  },
+  "Sessions with this exercise show up here.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Einheiten mit dieser Übung erscheinen hier."
+   }
+  },
+  "Set %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Satz %lld"
+   }
+  },
+  "Set %lld of %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Satz %lld von %lld"
+   }
+  },
+  "Set done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Satz erledigt"
+   }
+  },
+  "Sets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sätze"
+   }
+  },
+  "Settings": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Einstellungen"
+   }
+  },
+  "Share plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Plan teilen"
+   }
+  },
+  "Share the privacy policy link": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Link zur Datenschutzrichtlinie teilen"
+   }
+  },
+  "Share your plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Teile deinen Plan"
+   }
+  },
+  "Show demo": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Demo zeigen"
+   }
+  },
+  "Show it next time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Beim nächsten Mal anzeigen"
+   }
+  },
+  "Show plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Plan anzeigen"
+   }
+  },
+  "Show the map full screen": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Karte im Vollbild anzeigen"
+   }
+  },
+  "Show the whole workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ganzes Training anzeigen"
+   }
+  },
+  "Showing %lld of %lld kinds of equipment, plus bodyweight exercises.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Angezeigt: %1$lld von %2$lld Ausrüstungsart, plus Übungen mit Eigengewicht."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Angezeigt: %1$lld von %2$lld Ausrüstungsarten, plus Übungen mit Eigengewicht."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Showing maintenance only until your doctor is happy for you to follow a target.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Es wird nur der Erhaltungsbedarf angezeigt, bis deine Ärztin oder dein Arzt einverstanden ist, dass du einem Ziel folgst."
+   }
+  },
+  "Shown every time you do this exercise.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wird jedes Mal angezeigt, wenn du diese Übung machst."
+   }
+  },
+  "Sick, missed a day or want a different session? Pick what to train instead.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Krank, einen Tag verpasst oder Lust auf eine andere Einheit? Wähle, was du stattdessen trainierst."
+   }
+  },
+  "Single stack": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Einzelner Stapel"
+   }
+  },
+  "Skip rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause überspringen"
+   }
+  },
+  "Slide or tap to set your weight — tracked before every workout so your curve stays honest.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schiebe oder tippe, um dein Gewicht einzustellen – vor jedem Training erfasst, damit deine Kurve ehrlich bleibt."
+   }
+  },
+  "Software": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Software"
+   }
+  },
+  "Something went wrong": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Etwas ist schiefgelaufen"
+   }
+  },
+  "Sounds": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Töne"
+   }
+  },
+  "Source code": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Quellcode"
+   }
+  },
+  "Speed (km/h)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Geschwindigkeit (km/h)"
+   }
+  },
+  "Speed (mph)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Geschwindigkeit (mph)"
+   }
+  },
+  "Speed unit": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Geschwindigkeitseinheit"
+   }
+  },
+  "Split": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aufteilen"
+   }
+  },
+  "Split into two routines": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "In zwei Routinen aufteilen"
+   }
+  },
+  "Split superset": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Supersatz auflösen"
+   }
+  },
+  "Spoken cues": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sprachansagen"
+   }
+  },
+  "Start": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Start"
+   }
+  },
+  "Start %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ starten"
+   }
+  },
+  "Start hold": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Halten starten"
+   }
+  },
+  "Start ride": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Radfahrt starten"
+   }
+  },
+  "Start run": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lauf starten"
+   }
+  },
+  "Start set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Satz starten"
+   }
+  },
+  "Start time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Startzeit"
+   }
+  },
+  "Start walk": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Spaziergang starten"
+   }
+  },
+  "Start without weighing in": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ohne Wiegen starten"
+   }
+  },
+  "Start workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training starten"
+   }
+  },
+  "Start workouts in guided mode": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Trainings im geführten Modus starten"
+   }
+  },
+  "Starter plans": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Startpläne"
+   }
+  },
+  "Stats": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Statistik"
+   }
+  },
+  "Stay strong and steady": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stark und stabil bleiben"
+   }
+  },
+  "Steady · 0.5% a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stetig · 0,5 % pro Woche"
+   }
+  },
+  "Step (%@)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schrittweite (%@)"
+   }
+  },
+  "Step (seconds)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schrittweite (Sekunden)"
+   }
+  },
+  "Steps, 7-day average": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Schritte, 7-Tage-Durchschnitt"
+   }
+  },
+  "Steps, cues, setup…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ablauf, Hinweise, Einstellung …"
+   }
+  },
+  "Stop": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stopp"
+   }
+  },
+  "Stop and get help if you feel chest pain or pressure, faintness or dizziness, unusual breathlessness, a racing or irregular heartbeat, or sharp pain.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hör auf und hol dir Hilfe, wenn du Schmerzen oder Druck in der Brust, ein Ohnmachtsgefühl oder Schwindel, ungewöhnliche Atemnot, Herzrasen oder unregelmäßigen Herzschlag oder stechende Schmerzen spürst."
+   }
+  },
+  "Strength": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kraft"
+   }
+  },
+  "Strength workouts are saved with their start and end time; GymFree does not estimate calories. Walks, runs and rides are saved with their distance and route.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Krafttrainings werden mit Start- und Endzeit gesichert; GymFree schätzt keine Kalorien. Spaziergänge, Läufe und Radfahrten werden mit Distanz und Route gesichert."
+   }
+  },
+  "Structural balance": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Strukturelle Balance"
+   }
+  },
+  "Sturdy table or low bar to row under": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stabiler Tisch oder niedrige Stange zum Rudern darunter"
+   }
+  },
+  "Suggestions": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vorschläge"
+   }
+  },
+  "Superset": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Supersatz"
+   }
+  },
+  "Superset with above": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Supersatz mit der Übung darüber"
+   }
+  },
+  "Support and helplines": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Unterstützung und Hilfsangebote"
+   }
+  },
+  "Support for families and carers of someone with an eating disorder.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Unterstützung für Familien und Betreuende von Menschen mit einer Essstörung."
+   }
+  },
+  "Swap exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Übung tauschen"
+   }
+  },
+  "Switching the unit offers to convert every stored weight. Weight decimals only change how precisely weights are shown.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Beim Wechsel der Einheit wird angeboten, alle gespeicherten Gewichte umzurechnen. Die Dezimalstellen für Gewichte ändern nur, wie genau Gewichte angezeigt werden."
+   }
+  },
+  "System": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "System"
+   }
+  },
+  "Table": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Tabelle"
+   }
+  },
+  "Tap a trained day for details · tap any other day to plan a session": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Tippe auf einen Trainingstag für Details · tippe auf einen anderen Tag, um eine Einheit zu planen"
+   }
+  },
+  "Tap an exercise to change its sets and reps. Swipe right to superset it with the one above, left to remove it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Tippe auf eine Übung, um ihre Sätze und Wiederholungen zu ändern. Wische nach rechts, um sie mit der Übung darüber zu einem Supersatz zu verbinden, nach links, um sie zu entfernen."
+   }
+  },
+  "Target weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zielgewicht"
+   }
+  },
+  "Targets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ziele"
+   }
+  },
+  "Terms & disclaimers": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bedingungen & Haftungsausschlüsse"
+   }
+  },
+  "Terms of use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nutzungsbedingungen"
+   }
+  },
+  "Thanks to": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dank an"
+   }
+  },
+  "That file is empty": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Datei ist leer"
+   }
+  },
+  "That file’s columns aren’t recognised. GymFree reads exports from FitNotes, Strong and Hevy, and any CSV with a date, exercise, weight and reps.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Spalten dieser Datei werden nicht erkannt. GymFree liest Exporte aus FitNotes, Strong und Hevy sowie jede CSV-Datei mit Datum, Übung, Gewicht und Wiederholungen."
+   }
+  },
+  "That is not a GymFree or openGym backup.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Das ist kein Backup von GymFree oder openGym."
+   }
+  },
+  "That isn't a plan file.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Das ist keine Plandatei."
+   }
+  },
+  "That's": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Das sind"
+   }
+  },
+  "The \"Classic\" exercise animations, and the exercise names, muscles and instructions that openGym's catalogue is built from.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Übungsanimationen „Klassisch“ sowie die Übungsnamen, Muskeln und Anleitungen, aus denen der Katalog von openGym besteht."
+   }
+  },
+  "The App Store version is licensed to you under Apple's standard licence agreement (EULA). It doesn't limit your rights under the GNU AGPL to GymFree's source code.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die App-Store-Version wird dir unter Apples Standard-Lizenzvereinbarung (EULA) lizenziert. Sie schränkt deine Rechte nach der GNU AGPL am Quellcode von GymFree nicht ein."
+   }
+  },
+  "The Eating Disorders Association of Ireland. Evening and morning sessions; see the website for times.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Der irische Verband für Essstörungen. Sprechzeiten abends und morgens; die Zeiten stehen auf der Website."
+   }
+  },
+  "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Das Erscheinen visueller Informationen des U.S. Department of War (DoW) impliziert oder bedeutet keine Billigung durch das DoW."
+   }
+  },
+  "The complete source code is public; see Open-source licences.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Der vollständige Quellcode ist öffentlich; siehe „Open-Source-Lizenzen“."
+   }
+  },
+  "The energy equations were built separately for female and male bodies; pick the one that fits best. Weight updates from your weigh-ins.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Energieformeln wurden getrennt für weibliche und männliche Körper entwickelt; wähle die, die am besten passt. Das Gewicht wird aus deinen Gewichtseinträgen übernommen."
+   }
+  },
+  "The exercise names and instructions in openGym's catalogue (originally from ExerciseDB by AscendAPI).": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Übungsnamen und Anleitungen im Katalog von openGym (ursprünglich aus ExerciseDB von AscendAPI)."
+   }
+  },
+  "The file does not say which unit it uses — numbers are imported as they are.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Datei gibt nicht an, welche Einheit sie verwendet – die Werte werden unverändert importiert."
+   }
+  },
+  "The file has your routines only, none of your workouts or weigh-ins. A friend imports it into GymFree or openGym.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Datei enthält nur deine Routinen, keine Trainings oder Gewichtseinträge. Freunde können sie in GymFree oder openGym importieren."
+   }
+  },
+  "The file is in %@ and your profile is in %@ — weights will be converted.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Datei ist in %@ und dein Profil in %@ – die Gewichte werden umgerechnet."
+   }
+  },
+  "The file mixes kg and lb — each set is converted to %@.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Datei mischt kg und lb – jeder Satz wird in %@ umgerechnet."
+   }
+  },
+  "The food database in calories & food: about 7,700 generic foods (Foundation Foods and SR Legacy).": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Lebensmitteldatenbank in „Kalorien & Ernährung“: etwa 7.700 allgemeine Lebensmittel (Foundation Foods und SR Legacy)."
+   }
+  },
+  "The full licence is included in the app, below and under Open-source licences.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die vollständige Lizenz ist in der App enthalten, unten und unter „Open-Source-Lizenzen“."
+   }
+  },
+  "The licence text is provided in English.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Der Lizenztext liegt nur auf Englisch vor."
+   }
+  },
+  "The muscle outlines in the body diagrams (through openGym).": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Muskelumrisse in den Körperdiagrammen (über openGym)."
+   }
+  },
+  "The muscle outlines of the body diagrams.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Muskelumrisse der Körperdiagramme."
+   }
+  },
+  "The new plan will be scheduled on %@. Existing routines are kept; only those days of the weekly plan change.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Der neue Plan wird für %@ eingeplant. Bestehende Routinen bleiben erhalten; nur diese Tage des Wochenplans ändern sich."
+   }
+  },
+  "The pace is limited to keep it safe for your body size and age.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Das Tempo ist begrenzt, damit es für deine Körpergröße und dein Alter sicher bleibt."
+   }
+  },
+  "The plates you own; the plate line under each set loads from them.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Hantelscheiben, die du besitzt; die Scheibenzeile unter jedem Satz wird daraus berechnet."
+   }
+  },
+  "The privacy policy is provided in English.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Datenschutzrichtlinie liegt nur auf Englisch vor."
+   }
+  },
+  "The session keeps its length. Personal records are worked out again from the new order.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Einheit behält ihre Dauer. Persönliche Rekorde werden anhand der neuen Reihenfolge neu berechnet."
+   }
+  },
+  "The sets you logged for this exercise in this session will be lost.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Sätze, die du in dieser Einheit für diese Übung erfasst hast, gehen verloren."
+   }
+  },
+  "The sets you logged in this session will be lost.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Sätze, die du in dieser Einheit erfasst hast, gehen verloren."
+   }
+  },
+  "The standard set, plenty of each. Change any count to make it yours.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Der Standardsatz, von jeder Scheibe reichlich. Ändere eine beliebige Anzahl, um ihn anzupassen."
+   }
+  },
+  "The step average can set the activity in Calories & food. A dash means Health has none, or GymFree may not read it (Health never says which).": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Der Schrittdurchschnitt kann die Aktivität in „Kalorien & Ernährung“ festlegen. Ein Strich bedeutet, dass Health keine Daten hat oder GymFree sie nicht lesen darf (Health sagt nie, was zutrifft)."
+   }
+  },
+  "The videos appear only inside exercise demos, never as files on their own, and their creators are credited anyway.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Die Videos erscheinen nur in Übungsdemos, nie als eigenständige Dateien, und ihre Urheber werden trotzdem genannt."
+   }
+  },
+  "Theme": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Design"
+   }
+  },
+  "Then": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Danach"
+   }
+  },
+  "There is already a workout on that day.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "An diesem Tag gibt es bereits ein Training."
+   }
+  },
+  "This is the lowest target GymFree sets; a slower pace is the safe option here.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Das ist das niedrigste Ziel, das GymFree festlegt; ein langsameres Tempo ist hier die sichere Wahl."
+   }
+  },
+  "This licence text is missing from the app.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dieser Lizenztext fehlt in der App."
+   }
+  },
+  "This month": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Diesen Monat"
+   }
+  },
+  "This removes it from your history for good.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dadurch wird es endgültig aus deinem Verlauf entfernt."
+   }
+  },
+  "This removes it from your history for good. The copy in Apple Health stays; delete it there if you want.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dadurch wird es endgültig aus deinem Verlauf entfernt. Die Kopie in Apple Health bleibt erhalten; lösche sie dort, wenn du möchtest."
+   }
+  },
+  "This removes the exercise from your current session.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dadurch wird die Übung aus deiner aktuellen Einheit entfernt."
+   }
+  },
+  "This replaces all current data with the backup file: %lld workouts and %lld routines.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dadurch werden alle aktuellen Daten durch die Backup-Datei ersetzt: %#@a@ und %#@b@."
+   },
+   "substitutions": {
+    "a": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%arg Training"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%arg Trainings"
+        }
+       }
+      }
+     }
+    },
+    "b": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%arg Routine"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%arg Routinen"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Three more reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch drei Wiederholungen drin"
+   }
+  },
+  "Three sessions, the whole body each time.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Drei Einheiten, jedes Mal der ganze Körper."
+   }
+  },
+  "Ticks off the current set and starts the rest.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hakt den aktuellen Satz ab und startet die Pause."
+   }
+  },
+  "Time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zeit"
+   }
+  },
+  "Time for your next set.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zeit für deinen nächsten Satz."
+   }
+  },
+  "Time per session": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zeit pro Einheit"
+   }
+  },
+  "Tip: at your body size, training while eating around maintenance can build muscle and lose fat at once.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Tipp: Bei deiner Körpergröße kannst du mit Training und einer Kalorienzufuhr um den Erhaltungsbedarf gleichzeitig Muskeln aufbauen und Fett verlieren."
+   }
+  },
+  "Today": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Heute"
+   }
+  },
+  "Today · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Heute · %@"
+   }
+  },
+  "Top of the range": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Obergrenze des Bereichs"
+   }
+  },
+  "Top set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Topsatz"
+   }
+  },
+  "Trademarks": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Marken"
+   }
+  },
+  "Trained": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Trainiert"
+   }
+  },
+  "Training right now?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Trainierst du derzeit?"
+   }
+  },
+  "Trimmed, cropped and resized. Credit isn't required by the Pixabay Content License but is given anyway.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gekürzt, zugeschnitten und skaliert. Die Pixabay Content License verlangt keine Namensnennung, sie erfolgt aber trotzdem."
+   }
+  },
+  "Trimmed, resized, without sound. %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gekürzt, skaliert, ohne Ton. %@"
+   }
+  },
+  "Turn off calories & food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kalorien & Ernährung ausschalten"
+   }
+  },
+  "Turn voice cues off": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sprachansagen ausschalten"
+   }
+  },
+  "Turn voice cues on": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sprachansagen einschalten"
+   }
+  },
+  "Two exercise videos.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zwei Übungsvideos."
+   }
+  },
+  "Two halves": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zwei Hälften"
+   }
+  },
+  "Two halves, about %lld and %lld min": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zwei Hälften, etwa %lld und %lld min"
+   }
+  },
+  "Two more reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Noch zwei Wiederholungen drin"
+   }
+  },
+  "Type": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Typ"
+   }
+  },
+  "U.S. copyright law, 17 U.S.C. § 105": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "US-Urheberrecht, 17 U.S.C. § 105"
+   }
+  },
+  "USDA FoodData Central": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "USDA FoodData Central"
+   }
+  },
+  "USDA average, per 100 g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "USDA-Durchschnitt, pro 100 g"
+   }
+  },
+  "Under 40": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Unter 40"
+   }
+  },
+  "Under a year": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Weniger als ein Jahr"
+   }
+  },
+  "Undo": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Widerrufen"
+   }
+  },
+  "Unfinished ride": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nicht beendete Radfahrt"
+   }
+  },
+  "Unfinished run": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nicht beendeter Lauf"
+   }
+  },
+  "Unfinished walk": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Nicht beendeter Spaziergang"
+   }
+  },
+  "Unlink": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Trennen"
+   }
+  },
+  "Unlink from above": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Von der Übung darüber trennen"
+   }
+  },
+  "Up next": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Als Nächstes"
+   }
+  },
+  "Up to 6 months": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bis zu 6 Monate"
+   }
+  },
+  "Upper / Lower": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Oberkörper / Unterkörper"
+   }
+  },
+  "Upper and lower body": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ober- und Unterkörper"
+   }
+  },
+  "Upper and lower body, about %lld and %lld min": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ober- und Unterkörper, etwa %lld und %lld min"
+   }
+  },
+  "Upper body": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Oberkörper"
+   }
+  },
+  "Upper body twice, lower body twice.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Zweimal Oberkörper, zweimal Unterkörper."
+   }
+  },
+  "Use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Verwenden"
+   }
+  },
+  "Use default exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Standardübung verwenden"
+   }
+  },
+  "Use for %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Für %@ verwenden"
+   }
+  },
+  "Use in this workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "In diesem Training verwenden"
+   }
+  },
+  "Use its weekly schedule": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Seinen Wochenplan übernehmen"
+   }
+  },
+  "Use the arrows to switch between the versions available for this exercise.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wechsle mit den Pfeilen zwischen den verfügbaren Versionen dieser Übung."
+   }
+  },
+  "Value": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wert"
+   }
+  },
+  "Values from USDA FoodData Central are averages; your food's label may differ, so edit any number. Weigh it the way it's described (raw or cooked). Carbs don't include fibre, as on EU labels; US labels count fibre in carbs.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Werte aus USDA FoodData Central sind Durchschnittswerte; das Etikett deines Lebensmittels kann abweichen, also bearbeite gern jede Zahl. Wiege es so, wie es beschrieben ist (roh oder gekocht). Kohlenhydrate enthalten keine Ballaststoffe, wie auf EU-Etiketten; US-Etiketten zählen Ballaststoffe zu den Kohlenhydraten."
+   }
+  },
+  "Version %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Version %@"
+   }
+  },
+  "Very hard": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Sehr schwer"
+   }
+  },
+  "Vibrate": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vibration"
+   }
+  },
+  "Video · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Video · %@"
+   }
+  },
+  "Videos made by U.S. service members as part of their duties are not protected by copyright in the United States, so anyone may use them. The Department's conditions: don't use them in a way that suggests the Department endorses any person, business, product or service; everyone who uses them must show the disclaimer below; military names and insignia are trademarks; the people shown keep their privacy and publicity rights; and credit to whoever made the footage is requested.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Videos, die von US-Militärangehörigen im Rahmen ihres Dienstes erstellt wurden, sind in den USA nicht urheberrechtlich geschützt, daher darf sie jeder nutzen. Die Bedingungen des Ministeriums: Sie dürfen nicht so verwendet werden, dass der Eindruck entsteht, das Ministerium befürworte eine Person, ein Unternehmen, ein Produkt oder eine Dienstleistung; alle, die sie nutzen, müssen den unten stehenden Haftungsausschluss anzeigen; militärische Namen und Abzeichen sind Marken; die gezeigten Personen behalten ihre Rechte auf Privatsphäre und am eigenen Bild; und um Nennung der Urheber des Materials wird gebeten."
+   }
+  },
+  "Volume": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Volumen"
+   }
+  },
+  "W": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "A"
+   }
+  },
+  "Waiting for permission": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Warte auf Erlaubnis"
+   }
+  },
+  "Walk": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gehen"
+   }
+  },
+  "Walk in progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Spaziergang aktiv"
+   }
+  },
+  "Walk paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Spaziergang pausiert"
+   }
+  },
+  "Walk saved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Spaziergang gesichert"
+   }
+  },
+  "Walk, run or ride (GPS)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gehen, Laufen oder Radfahren (GPS)"
+   }
+  },
+  "Warm-up": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aufwärmen"
+   }
+  },
+  "Warm-up %lld of %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aufwärmsatz %lld von %lld"
+   }
+  },
+  "Warm-up set %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aufwärmsatz %lld"
+   }
+  },
+  "Warm-up sets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aufwärmsätze"
+   }
+  },
+  "Week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Woche"
+   }
+  },
+  "Week schedule": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wochenplan"
+   }
+  },
+  "Week starts on": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Woche beginnt am"
+   }
+  },
+  "Week streak": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wochenserie"
+   }
+  },
+  "Weekly check skipped: the numbers don't add up yet. Weighing at the same time each day and logging whole days helps.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wöchentliche Prüfung übersprungen: Die Zahlen passen noch nicht zusammen. Es hilft, dich jeden Tag zur selben Zeit zu wiegen und ganze Tage zu erfassen."
+   }
+  },
+  "Weekly check: from your weigh-ins and logs, your daily energy use looks like about %@ kcal; your target has been adjusted.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wöchentliche Prüfung: Laut deinen Gewichtseinträgen und Protokollen liegt dein täglicher Energieverbrauch bei etwa %@ kcal; dein Ziel wurde angepasst."
+   }
+  },
+  "Weekly plan:": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wochenplan:"
+   }
+  },
+  "Weekly training plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wöchentlicher Trainingsplan"
+   }
+  },
+  "Weigh in before workouts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Vor dem Training wiegen"
+   }
+  },
+  "Weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewichtseinträge"
+   }
+  },
+  "Weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewicht"
+   }
+  },
+  "Weight (%@)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewicht (%@)"
+   }
+  },
+  "Weight (kg)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewicht (kg)"
+   }
+  },
+  "Weight (lb)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewicht (lb)"
+   }
+  },
+  "Weight 30d": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewicht 30 Tage"
+   }
+  },
+  "Weight decimals": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dezimalstellen Gewicht"
+   }
+  },
+  "Weight drop (%)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewichtsreduktion (%)"
+   }
+  },
+  "Weight saved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewicht gesichert"
+   }
+  },
+  "Weight unit": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Gewichtseinheit"
+   }
+  },
+  "What this session hits": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Was diese Einheit trainiert"
+   }
+  },
+  "What your plan covers": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Was dein Plan abdeckt"
+   }
+  },
+  "Why this plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Warum dieser Plan"
+   }
+  },
+  "Wikimedia Commons: reusing content": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wikimedia Commons: Inhalte weiterverwenden"
+   }
+  },
+  "With kidney disease, protein is best set with your doctor.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Bei einer Nierenerkrankung legst du die Proteinmenge am besten mit deiner Ärztin oder deinem Arzt fest."
+   }
+  },
+  "With nothing at all you get a bodyweight plan; it builds muscle as well as weights when sets are hard enough.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ganz ohne Ausrüstung bekommst du einen Plan mit Eigengewicht; er baut genauso gut Muskeln auf wie Gewichte, wenn die Sätze hart genug sind."
+   }
+  },
+  "Work": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Arbeit"
+   }
+  },
+  "Workout complete": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training abgeschlossen"
+   }
+  },
+  "Workout complete!": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training abgeschlossen!"
+   }
+  },
+  "Workout day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Trainingstag"
+   }
+  },
+  "Workout day reminder": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Erinnerung am Trainingstag"
+   }
+  },
+  "Workout deleted": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training gelöscht"
+   }
+  },
+  "Workout moved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training verschoben"
+   }
+  },
+  "Workout updated": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Training aktualisiert"
+   }
+  },
+  "Workouts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Trainings"
+   }
+  },
+  "Workouts, walks, runs and rides": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Trainings, Spaziergänge, Läufe und Radfahrten"
+   }
+  },
+  "Yes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ja"
+   }
+  },
+  "You": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Du"
+   }
+  },
+  "You can read this again any time in Settings → About → Health & safety.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Du kannst das jederzeit erneut lesen unter „Einstellungen“ → „Info“ → „Gesundheit & Sicherheit“."
+   }
+  },
+  "You haven’t checked off any sets. Finish the workout anyway?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Du hast keine Sätze abgehakt. Training trotzdem beenden?"
+   }
+  },
+  "You still log the total: %lld is %lld per side.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Du erfasst trotzdem die Gesamtzahl: %lld sind %lld pro Seite."
+   }
+  },
+  "Your goal is drawn as a line through the weight charts, and gains/losses are colored by whether they move toward it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dein Ziel wird als Linie in den Gewichtsdiagrammen dargestellt, und Zu- und Abnahmen werden danach eingefärbt, ob sie sich darauf zubewegen."
+   }
+  },
+  "Your last session": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Deine letzte Einheit"
+   }
+  },
+  "Your note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Deine Notiz"
+   }
+  },
+  "Your own list for %@.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Deine eigene Liste für %@."
+   }
+  },
+  "Your plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dein Plan"
+   }
+  },
+  "Your targets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Deine Ziele"
+   }
+  },
+  "Your week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Deine Woche"
+   }
+  },
+  "Your weight is already in the underweight range, so GymFree won't set a weight-loss target. A doctor can help if you're unsure what's right for you.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Dein Gewicht liegt bereits im Untergewichtsbereich, daher legt GymFree kein Abnehmziel fest. Wenn du unsicher bist, was für dich richtig ist, kann dir eine Ärztin oder ein Arzt helfen."
+   }
+  },
+  "ZIPFoundation: MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ZIPFoundation: MIT License"
+   }
+  },
+  "about %lld g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "etwa %lld g"
+   }
+  },
+  "about %lld min, after lifting": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "etwa %lld min, nach dem Krafttraining"
+   }
+  },
+  "already added": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "bereits hinzugefügt"
+   }
+  },
+  "already in": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "bereits enthalten"
+   }
+  },
+  "an easy start": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ein leichter Einstieg"
+   }
+  },
+  "and %lld more": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "und %lld weitere"
+   }
+  },
+  "cm": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "cm"
+   }
+  },
+  "difficulty.light": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Leicht"
+   }
+  },
+  "exercises-dataset: MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "exercises-dataset: MIT License"
+   }
+  },
+  "for experienced lifters": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "für erfahrene Kraftsportler"
+   }
+  },
+  "heavy main lifts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "schwere Grundübungen"
+   }
+  },
+  "kilometres": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kilometer"
+   }
+  },
+  "left side": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "linke Seite"
+   }
+  },
+  "macro.split": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Aufteilung"
+   }
+  },
+  "map.finish": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ziel"
+   }
+  },
+  "map.start": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Start"
+   }
+  },
+  "miles": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Meilen"
+   }
+  },
+  "modified": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "verändert"
+   }
+  },
+  "no exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "keine Übungen"
+   }
+  },
+  "openGym by Duarte Santos": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGym von Duarte Santos"
+   }
+  },
+  "openGym classics": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGym-Klassiker"
+   }
+  },
+  "openGym notices": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGym-Hinweise"
+   }
+  },
+  "openGym notices and app-store permission": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGym-Hinweise und App-Store-Erlaubnis"
+   }
+  },
+  "openGym © 2026 Duarte Santos. GymFree changes © 2026 the GymFree contributors. GymFree is a modified version of openGym and is free software under the GNU Affero General Public License v3.0 or later: you may share and change it under that licence, whose full text is under Open-source licences. It comes with ABSOLUTELY NO WARRANTY. The complete source code is at the Source code link.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGym © 2026 Duarte Santos. GymFree-Änderungen © 2026 die GymFree-Mitwirkenden. GymFree ist eine veränderte Version von openGym und freie Software unter der GNU Affero General Public License v3.0 oder später: Du darfst sie unter dieser Lizenz weitergeben und verändern; ihren vollständigen Text findest du unter „Open-Source-Lizenzen“. Sie wird OHNE JEGLICHE GEWÄHRLEISTUNG bereitgestellt. Der vollständige Quellcode ist über den Link „Quellcode“ verfügbar."
+   }
+  },
+  "openGym's author allows distribution through app stores as an additional permission under section 7 of the licence, provided the source code stays available under the AGPL. It is.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Der Autor von openGym erlaubt die Verbreitung über App-Stores als zusätzliche Erlaubnis nach Abschnitt 7 der Lizenz, sofern der Quellcode unter der AGPL verfügbar bleibt. Das ist der Fall."
+   }
+  },
+  "reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wdh."
+   }
+  },
+  "right side": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "rechte Seite"
+   }
+  },
+  "strength and balance": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kraft und Gleichgewicht"
+   }
+  },
+  "strength plus cardio": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Kraft plus Cardio"
+   }
+  },
+  "the least that works": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "das Minimum, das wirkt"
+   }
+  },
+  "the whole body each time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "jedes Mal der ganze Körper"
+   }
+  },
+  "upper and lower body twice each": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Ober- und Unterkörper je zweimal"
+   }
+  },
+  "wger: licences of its exercise media": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "wger: Lizenzen der Übungsmedien"
+   }
+  },
+  "· Left": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "· Links"
+   }
+  },
+  "· Right": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "· Rechts"
+   }
+  },
+  "· changed for this day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "· für diesen Tag geändert"
+   }
+  },
+  "· rescheduled": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "· verschoben"
+   }
+  },
+  "“%@” already exists.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "„%@“ existiert bereits."
+   }
+  },
+  "“%@” and its exercises will be removed.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "„%@“ und die zugehörigen Übungen werden entfernt."
+   }
+  },
+  "−15 s": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "−15 s"
+   }
+  }
+ },
+ "GymFree/InfoPlist.xcstrings": {
+  "NSAlarmKitUsageDescription": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree klingelt, wenn eine Pause vorbei ist, auch im Stummmodus, damit du weißt, wann dein nächster Satz beginnt."
+   }
+  },
+  "NSHealthShareUsageDescription": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree liest dein Körpergewicht, um es auf Wunsch zu deinen Gewichtseinträgen hinzuzufügen, und deine täglichen Schritte für den Aktivitätsanteil deiner Kalorienschätzung. Nichts verlässt dein iPhone."
+   }
+  },
+  "NSHealthUpdateUsageDescription": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree sichert deine Trainings, Spaziergänge, Läufe und Radfahrten (mit ihren Routen) sowie deine Gewichtseinträge in Apple Health."
+   }
+  },
+  "NSLocationWhenInUseUsageDescription": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree verwendet deinen Standort nur, während du einen Spaziergang, einen Lauf oder eine Radfahrt aufzeichnest, um deine Route zu zeichnen und Distanz und Tempo zu messen. Er bleibt auf deinem iPhone."
+   }
+  }
+ },
+ "GymFreeWidgets/Localizable.xcstrings": {
+  "%@ · Paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ · Pausiert"
+   }
+  },
+  "+15 s": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "+15 s"
+   }
+  },
+  "Add 15 seconds of rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "15 Sekunden Pause hinzufügen"
+   }
+  },
+  "All sets done. Open GymFree to finish.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Alle Sätze geschafft. Öffne GymFree zum Beenden."
+   }
+  },
+  "Rest over": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause vorbei"
+   }
+  },
+  "Rest · next up": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause · als Nächstes"
+   }
+  },
+  "Resting": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause läuft"
+   }
+  },
+  "Set done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Satz erledigt"
+   }
+  },
+  "Skip rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pause überspringen"
+   }
+  },
+  "Stop": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Stopp"
+   }
+  },
+  "Ticks off the current set and starts the rest.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Hakt den aktuellen Satz ab und startet die Pause."
+   }
+  }
+ }
+}

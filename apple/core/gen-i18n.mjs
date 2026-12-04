@@ -27,6 +27,9 @@ const ENGINE = path.resolve(here, '../OpenGymCore/Sources/OpenGymCore/Resources/
 
 /** Every language with a pack: openGym's 16 plus Hebrew and Japanese (en needs none). */
 export const PACK_LANGS = ['ar', 'de', 'es', 'fr', 'hi', 'hu', 'it', 'ko', 'pl', 'pt', 'pt-BR', 'ru', 'th', 'tr', 'uk', 'zh', 'he', 'ja']
+/** The packs the app ships: the languages its screens are translated into (the String Catalogs).
+ *  The rest stay buildable here and join once their screens are translated too. */
+export const SHIP_LANGS = ['fr', 'he', 'ru']
 
 // Where a language without an instruction pack of its own borrows one, rather than going English.
 const INSTR_FALLBACK = { pt: 'pt-BR' }
@@ -82,13 +85,13 @@ async function main() {
   fs.mkdirSync(OUT, { recursive: true })
   for (const f of fs.readdirSync(OUT)) if (f.endsWith('.json')) fs.rmSync(path.join(OUT, f))
   let total = 0
-  for (const l of PACK_LANGS) {
+  for (const l of SHIP_LANGS) {
     const pack = await packFor(l, { keepUi })
     const text = JSON.stringify(pack)
     fs.writeFileSync(path.join(OUT, l + '.json'), text)
     total += Buffer.byteLength(text)
   }
-  console.log(`i18n packs: ${PACK_LANGS.length} languages, ${total} bytes`)
+  console.log(`i18n packs: ${SHIP_LANGS.length} languages, ${total} bytes`)
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main()

@@ -114,8 +114,8 @@ public final class GymStore {
 
     private struct LanguageChoice: Decodable { var lang: String; var pack: String?; var showEn: Bool; var enOnly: Bool }
 
-    /// Puts the engine in the device's language (or the one the profile chose, for an openGym
-    /// profile that picked one) and follows the device when its language changes.
+    /// Puts the engine in the language the app is shown in (an openGym profile's own choice is
+    /// ignored) and follows it when it changes.
     public func followSystemLanguage() {
         followsSystemLanguage = true
         applyLanguage()

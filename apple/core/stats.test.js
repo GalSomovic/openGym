@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach } from 'vitest'
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import * as A from './actions.js'
 import * as St from './stats.js'
 
@@ -37,7 +37,9 @@ function fresh(extra = {}) {
 }
 
 describe('overview', () => {
-  beforeEach(() => fresh())
+  // openGym's streak counts back from the real clock; pin it to the fixtures' week.
+  beforeEach(() => { vi.useFakeTimers({ toFake: ['Date'] }); vi.setSystemTime(NOW); fresh() })
+  afterEach(() => vi.useRealTimers())
 
   it('counts workouts, this month and the streak, and the 30-day weight change', () => {
     const o = St.overview(NOW, '2026-10-05')

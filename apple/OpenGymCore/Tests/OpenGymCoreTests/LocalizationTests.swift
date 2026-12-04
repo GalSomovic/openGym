@@ -22,8 +22,9 @@ struct LocalizationTests {
         #expect(EngineLanguage.match(["nb-NO"]) == "en")
     }
 
-    @Test func everyLanguageHasAPackFile() {
-        for lang in EngineLanguage.supported where lang != "en" && lang != "de-CH" {
+    /// The languages the app ships (apple/core/gen-i18n.mjs SHIP_LANGS).
+    @Test func everyShippedLanguageHasAPackFile() {
+        for lang in ["fr", "he", "ru"] {
             #expect(EngineLanguage.packURL(lang) != nil, "\(lang)")
         }
     }
@@ -43,21 +44,23 @@ struct LocalizationTests {
         #expect(store.catalogue().first { $0.id == "0025" }?.displayName == name)
         #expect(Terms.label("barbell") != "Barbell")
 
-        store.applyLanguage(system: "de")
-        #expect(store.language.lang == "de")
-        #expect(store.labels()["barbell"] == "Langhantel")
+        store.applyLanguage(system: "fr")
+        #expect(store.language.lang == "fr")
+        #expect(store.labels()["barbell"]?.lowercased() == "barre")
 
         store.applyLanguage(system: "en")
         #expect(store.exerciseDetail("0025")?.displayName == "Barbell Bench Press")
         #expect(Terms.label("barbell") == "Barbell")
     }
 
-    @Test func aProfileThatChoseALanguageKeepsIt() throws {
+    /// Profiles saved before GymFree was translated (or openGym backups) carry `lang: "en"`; the
+    /// engine still follows the app's language.
+    @Test func anOldProfileFollowsTheAppLanguage() throws {
         let engine = Engine()
-        let store = GymStore(storage: MemoryStorage(#"{"lang": "ja"}"#), engine: engine)
+        let store = GymStore(storage: MemoryStorage(#"{"lang": "en"}"#), engine: engine)
         store.applyLanguage(system: "he")
-        #expect(store.language.lang == "ja")
+        #expect(store.language.lang == "he")
         store.applyLanguage(system: "en")
-        #expect(store.language.lang == "ja")
+        #expect(store.language.lang == "en")
     }
 }

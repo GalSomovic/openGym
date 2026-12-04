@@ -44,8 +44,16 @@ public enum EngineLanguage {
         }
     }
 
-    /// The device's language for the engine.
-    public static var device: String { match(Locale.preferredLanguages) }
+    /// The language the app's screens are shown in, for the engine: the app's own localisation
+    /// (so a phone in a language GymFree's screens aren't translated into gets English
+    /// throughout, not English screens with translated exercise names), in the user's regional
+    /// variant of it when they have one.
+    public static var device: String {
+        guard let app = Bundle.main.preferredLocalizations.first else { return "en" }
+        let code = Locale(identifier: app).language.languageCode
+        let tag = Locale.preferredLanguages.first { Locale(identifier: $0).language.languageCode == code } ?? app
+        return match([tag])
+    }
 
     /// The pack file for a language's strings (de-CH reads de's); nil for English or a missing file.
     public static func packURL(_ pack: String) -> URL? {

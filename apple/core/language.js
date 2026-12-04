@@ -1,9 +1,9 @@
-// Which language the engine speaks (GymFree addition). The app works out the device's language
-// (Locale.preferredLanguages, matched to one GymFree has packs for) and asks here what to load:
-// a profile that never picked a language (`langAuto`, set on every new profile, see actions.js
-// load) follows the device; a profile that did (an openGym backup with `lang` chosen in its
-// Settings) keeps its own. openGym's per-language display switches come along: `enParens`
-// (show the English name in parentheses after a translated one, on unless turned off) and
+// Which language the engine speaks (GymFree addition). The app works out the language its screens
+// are shown in (EngineLanguage.device: the app's own localisation, which iOS sets per app in
+// Settings → GymFree → Language) and the engine always follows it, so exercise names and the
+// screens around them never disagree. A `lang` an openGym backup carries is ignored; GymFree has
+// no language picker of its own. openGym's per-language display switches still apply:
+// `enParens` (the English name in parentheses after a translated one, on unless turned off) and
 // `enOnly` (English exercise names only).
 import { need } from './actions.js'
 import { LANGS, baseLang, getLang, dateLocale, isRTL, setLangPacksJSON } from './i18n-native.js'
@@ -15,9 +15,7 @@ import { LANGS, baseLang, getLang, dateLocale, isRTL, setLangPacksJSON } from '.
  */
 export function resolve(system = null) {
   const S = need()
-  const device = system && LANGS[system] ? system : 'en'
-  const own = typeof S.lang === 'string' && LANGS[S.lang] ? S.lang : null
-  const lang = S.langAuto === true || !own ? device : own
+  const lang = system && LANGS[system] ? system : 'en'
   const base = baseLang(lang)
   return {
     lang,

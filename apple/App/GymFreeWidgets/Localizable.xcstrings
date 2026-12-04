@@ -3,28 +3,10 @@
   "strings" : {
     "%@ · Paused" : {
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ · متوقف مؤقتًا"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ · Pausiert"
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ · בהשהיה"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ · 一時停止中"
           }
         }
       }
@@ -34,84 +16,30 @@
     },
     "+15 s" : {
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+15 ث"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+15 s"
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "+15 שנ׳"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+15秒"
           }
         }
       }
     },
     "Add 15 seconds of rest" : {
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إضافة 15 ثانية راحة"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "15 Sekunden Pause hinzufügen"
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "הוספת 15 שניות מנוחה"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "休憩を15秒延長"
           }
         }
       }
     },
     "All sets done. Open GymFree to finish." : {
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اكتملت كل المجموعات. افتح GymFree للإنهاء."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alle Sätze geschafft. Öffne GymFree zum Beenden."
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "כל הסטים הושלמו. לסיום, יש לפתוח את GymFree."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "全セット完了。GymFreeを開いて終了してください。"
           }
         }
       }
@@ -120,56 +48,20 @@
       "comment" : "Rest alarm (AlarmKit) text the widget shows, created in the app",
       "extractionState" : "manual",
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "انتهت الراحة"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pause vorbei"
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "המנוחה הסתיימה"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "休憩終了"
           }
         }
       }
     },
     "Rest · next up" : {
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "راحة · التالي"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pause · als Nächstes"
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "מנוחה · הבא בתור"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "休憩 · 次の種目"
           }
         }
       }
@@ -178,84 +70,30 @@
       "comment" : "Rest alarm (AlarmKit) text the widget shows, created in the app",
       "extractionState" : "manual",
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "في استراحة"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pause läuft"
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "במנוחה"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "休憩中"
           }
         }
       }
     },
     "Set done" : {
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اكتملت المجموعة"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Satz erledigt"
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "סיום סט"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "セット完了"
           }
         }
       }
     },
     "Skip rest" : {
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تخطي الراحة"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pause überspringen"
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "דילוג על המנוחה"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "休憩をスキップ"
           }
         }
       }
@@ -264,56 +102,20 @@
       "comment" : "Rest alarm (AlarmKit) text the widget shows, created in the app",
       "extractionState" : "manual",
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إيقاف"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stopp"
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "עצירה"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "停止"
           }
         }
       }
     },
     "Ticks off the current set and starts the rest." : {
       "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يؤشّر على المجموعة الحالية ويبدأ الراحة."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hakt den aktuellen Satz ab und startet die Pause."
-          }
-        },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "מסמן את הסט הנוכחי כבוצע ומתחיל את המנוחה."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在のセットを完了にして休憩を開始します。"
           }
         }
       }

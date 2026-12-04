@@ -1,0 +1,6746 @@
+{
+ "GymFree/Localizable.xcstrings": {
+  " · superset": {
+   "stringUnit": {
+    "state": "translated",
+    "value": " · スーパーセット"
+   }
+  },
+  "%@ / %@ kcal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ / %@ kcal"
+   }
+  },
+  "%@ / %@ kcal · %lld / %lld g protein": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ / %@ kcal · たんぱく質 %lld / %lld g"
+   }
+  },
+  "%@ = %@ g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ = %@ g"
+   }
+  },
+  "%@ Applies to every exercise in this routine that doesn’t set its own rule.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ このルーティン内で独自のルールを設定していないすべての種目に適用されます。"
+   }
+  },
+  "%@ a day from Apple Health (last 7 days)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスケアの記録で1日あたり%@歩（過去7日間）"
+   }
+  },
+  "%@ gets %lld sets in one session; past about 10, more add little.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$@は1回のセッションで%2$lldセットです。約10セットを超えると、増やしても効果はわずかです。"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%@ gets little work this week. About %lld min more.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@の今週のトレーニング量が少なめです。あと約%lld分が目安です。"
+   }
+  },
+  "%@ is on the plan today. Let's go!": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "今日のプランは%@です。始めましょう！"
+   }
+  },
+  "%@ is trained on one day only; twice a week is better. About %lld min more.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@は週1日しか鍛えていません。週2回が理想です。あと約%lld分が目安です。"
+   }
+  },
+  "%@ kcal a day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1日%@ kcal"
+   }
+  },
+  "%@ sets a week, all on one day: twice a week is better.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週%@セット、すべて1日に集中しています。週2回に分けるのが理想です。"
+   }
+  },
+  "%@ sets a week: little or no work.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週%@セット：トレーニング量がほとんどありません。"
+   }
+  },
+  "%@ sets a week: more than 20 rarely adds anything.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週%@セット：20セットを超えても効果はほとんど増えません。"
+   }
+  },
+  "%@ will get the new routines. Your existing routines are kept.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@に新しいルーティンが追加されます。既存のルーティンはそのまま残ります。"
+   }
+  },
+  "%@ with %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%2$@で%1$@"
+   }
+  },
+  "%@ · %@ · %@ g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ · %@ · %@ g"
+   }
+  },
+  "%@; the new one on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%1$@（新しいものは%2$@）"
+   }
+  },
+  "%lld / %lld sets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld / %2$lldセット"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld PR": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld PR"
+      }
+     }
+    }
+   }
+  },
+  "%lld days a week": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "週%lld日"
+      }
+     }
+    }
+   }
+  },
+  "%lld days already have data here and will be left alone.": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld日分はすでにデータがあるため、変更されません。"
+      }
+     }
+    }
+   }
+  },
+  "%lld days per week · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "週%1$lld日 · %2$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld days per week · about %lld min · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "週%1$lld日 · 約%2$lld分 · %3$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld exercises": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld種目"
+      }
+     }
+    }
+   }
+  },
+  "%lld exercises in the file aren't in your library and were left out.": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "ファイル内の%lld種目はライブラリにないため、除外されました。"
+      }
+     }
+    }
+   }
+  },
+  "%lld exercises is a lot for one session.": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "1回のセッションに%lld種目は多すぎます。"
+      }
+     }
+    }
+   }
+  },
+  "%lld g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld g"
+   }
+  },
+  "%lld g · %lld g protein": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld g · たんぱく質 %lld g"
+   }
+  },
+  "%lld hard sets": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "ハードセット %lld"
+      }
+     }
+    }
+   }
+  },
+  "%lld kcal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld kcal"
+   }
+  },
+  "%lld kcal / 100 g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld kcal / 100 g"
+   }
+  },
+  "%lld kcal · %@ g protein per 100 g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "100 gあたり %lld kcal · たんぱく質 %@ g"
+   }
+  },
+  "%lld min": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld分"
+   }
+  },
+  "%lld minutes": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld分"
+      }
+     }
+    }
+   }
+  },
+  "%lld of %lld exercises need equipment you don’t have. Replace them, or change your equipment in Settings.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%2$lld種目中%1$lld種目に、持っていない器具が必要です。置き換えるか、設定で器具を変更してください。"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld pairs": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lldペア"
+      }
+     }
+    }
+   }
+  },
+  "%lld reps": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld回"
+      }
+     }
+    }
+   }
+  },
+  "%lld reps at %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%2$@で%1$lld回"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld routines": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld件のルーティン"
+      }
+     }
+    }
+   }
+  },
+  "%lld routines · %lld exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@a@ · %#@b@"
+   },
+   "substitutions": {
+    "a": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "ルーティン%arg件"
+        }
+       }
+      }
+     }
+    },
+    "b": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%arg種目"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld selected": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld個選択中"
+   }
+  },
+  "%lld sessions · %@ → %@ %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lldセッション · %2$@ → %3$@ %4$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld sessions · about %@ a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lldセッション · 週約%2$@"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld sets bring an %@ with them — switch on Effort per set in Settings to see it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lldセットに%2$@が含まれています。表示するには、設定で「セットごとの強度」をオンにしてください。"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld sets bring an %@ with them.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lldセットに%2$@が含まれています。"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld sets still unchecked. Finish the workout now?": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lldセットが未チェックです。ワークアウトを終了しますか？"
+      }
+     }
+    }
+   }
+  },
+  "%lld weigh-ins imported": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld件の体重記録を読み込みました"
+      }
+     }
+    }
+   }
+  },
+  "%lld workouts imported": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld件のワークアウトを読み込みました"
+      }
+     }
+    }
+   }
+  },
+  "%lld × %lld s": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld × %lld秒"
+   }
+  },
+  "%lld × %lld–%lld reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lld × %lld–%lld回"
+   }
+  },
+  "%lld → %lld sets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%1$lld → %2$lldセット"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "+15 s": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "+15秒"
+   }
+  },
+  "10 seconds.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あと10秒。"
+   }
+  },
+  "1M": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1か月"
+   }
+  },
+  "1RM calculator": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1RM計算"
+   }
+  },
+  "1Y": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1年"
+   }
+  },
+  "1–3 years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1～3年"
+   }
+  },
+  "3M": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "3か月"
+   }
+  },
+  "6 months to 2 years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "6か月～2年"
+   }
+  },
+  "75 or older": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "75歳以上"
+   }
+  },
+  "A backup is one JSON file with your plan, workouts, body weight and settings. openGym reads it too, and GymFree reads openGym’s.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バックアップは、プラン、ワークアウト、体重、設定をまとめた1つのJSONファイルです。openGymでも読み込めます。また、GymFreeはopenGymのバックアップも読み込めます。"
+   }
+  },
+  "A bench": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ベンチ"
+   }
+  },
+  "A daily calorie and protein target and a simple food log, based on independent research. Off unless you turn it on.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "独立した研究に基づく、1日のカロリーとたんぱく質の目標、そしてシンプルな食事記録。オンにしない限りオフのままです。"
+   }
+  },
+  "A deload routine opens at the numbers set here, so progression doesn’t apply to it. Its workouts still show in history and statistics.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ディロードルーティンはここで設定した数値で始まるため、プログレッションは適用されません。ディロードのワークアウトも履歴と統計に表示されます。"
+   }
+  },
+  "A few exercise videos and one illustration.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "いくつかの種目動画と1点のイラスト。"
+   }
+  },
+  "A free directory of helplines in many more countries; choose Eating & body image.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "さらに多くの国のヘルプラインを掲載した無料のディレクトリです。「Eating & body image」（摂食・ボディイメージ）を選択してください。"
+   }
+  },
+  "A heart, metabolic or kidney condition": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "心臓・代謝・腎臓の病気"
+   }
+  },
+  "A light session: fewer than 6 hard sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "軽めのセッション：ハードセットが6未満です。"
+   }
+  },
+  "A quick health note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "健康に関する簡単なお知らせ"
+   }
+  },
+  "A timer runs while you hold the set. Leave the weight at 0 for bodyweight holds.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セットをホールドしている間、タイマーが作動します。自重でのホールドは重量を0のままにしてください。"
+   }
+  },
+  "About": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "情報"
+   }
+  },
+  "About %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "約%@"
+   }
+  },
+  "About %@ a week. A realistic aim is 5–10%% of your weight over six months.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週約%@。現実的な目標は、6か月で体重の5～10%%です。"
+   }
+  },
+  "About %@ a week; strength rises faster than size.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週約%@。筋力は筋肉のサイズより早く向上します。"
+   }
+  },
+  "About %@ and %lld hard sets: a long session.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "約%1$@、ハードセット%2$lld：長めのセッションです。"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "About GymFree": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeについて"
+   }
+  },
+  "About you": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あなたについて"
+   }
+  },
+  "Activity": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "アクティビティ"
+   }
+  },
+  "Add": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "追加"
+   }
+  },
+  "Add %lld exercises for %@ to %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%3$@に%2$@の種目を%1$lld個追加"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add 15 seconds of rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩を15秒延長"
+   }
+  },
+  "Add a cool-down stretch": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "クールダウンのストレッチを追加"
+   }
+  },
+  "Add a core routine (%lld exercises, ~%lld min) on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%3$@に体幹のルーティン（%1$lld種目、約%2$lld分）を追加"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add a leg routine (%lld exercises, ~%lld min) on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%3$@に脚のルーティン（%1$lld種目、約%2$lld分）を追加"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add a set to each exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "各種目にセットを1つ追加"
+   }
+  },
+  "Add an exercise for %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@の種目を追加"
+   }
+  },
+  "Add an exercise for %@ to %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%2$@に%1$@の種目を追加"
+   }
+  },
+  "Add an exercise to a routine first; an empty plan has nothing to share.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まずルーティンに種目を追加してください。空のプランは共有できません。"
+   }
+  },
+  "Add an extra routine (%lld exercises, ~%lld min) on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%3$@に追加のルーティン（%1$lld種目、約%2$lld分）を追加"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add an upper-body routine (%lld exercises, ~%lld min) on %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%3$@に上半身のルーティン（%1$lld種目、約%2$lld分）を追加"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Add as second workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "2つ目のワークアウトとして追加"
+   }
+  },
+  "Add exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目を追加"
+   }
+  },
+  "Add food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食品を追加"
+   }
+  },
+  "Add note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "メモを追加"
+   }
+  },
+  "Add now": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "今すぐ追加"
+   }
+  },
+  "Add plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランを追加"
+   }
+  },
+  "Add routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンを追加"
+   }
+  },
+  "Add set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セットを追加"
+   }
+  },
+  "Add to a routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンに追加"
+   }
+  },
+  "Add to favourites": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "お気に入りに追加"
+   }
+  },
+  "Add to my plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "マイプランに追加"
+   }
+  },
+  "Add to my weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重記録に追加"
+   }
+  },
+  "Add to routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンに追加"
+   }
+  },
+  "Add to this workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このワークアウトに追加"
+   }
+  },
+  "Add warm-up set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォームアップセットを追加"
+   }
+  },
+  "Add your first exercise to get going.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "最初の種目を追加して始めましょう。"
+   }
+  },
+  "Add “%@”": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "「%@」を追加"
+   }
+  },
+  "Added": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "追加済み"
+   }
+  },
+  "Added as new routines.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "新しいルーティンとして追加されます。"
+   }
+  },
+  "Added as your own": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "独自の種目として追加"
+   }
+  },
+  "Added before your work sets and left out of volume, records and progression.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークセットの前に追加され、ボリューム、記録、プログレッションには含まれません。"
+   }
+  },
+  "Added to your weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重記録に追加済み"
+   }
+  },
+  "Added weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "追加重量"
+   }
+  },
+  "Age": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "年齢"
+   }
+  },
+  "Age: %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "年齢：%lld"
+   }
+  },
+  "All": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべて"
+   }
+  },
+  "All data reset": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべてのデータをリセットしました"
+   }
+  },
+  "All equipment is shown.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべての器具が表示されています。"
+   }
+  },
+  "All exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべての種目"
+   }
+  },
+  "All sets done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "全セット完了"
+   }
+  },
+  "All sets done. Great work.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "全セット完了。お疲れさまでした。"
+   }
+  },
+  "All weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべての体重記録"
+   }
+  },
+  "Also saved to Apple Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスケアにも保存済み"
+   }
+  },
+  "Also works": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "補助的に使う筋肉"
+   }
+  },
+  "Always": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "常に表示"
+   }
+  },
+  "Amount eaten": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食べた量"
+   }
+  },
+  "Another long-term condition, or a diet from my doctor": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "その他の慢性疾患、または医師から指示された食事療法"
+   }
+  },
+  "Answered by therapists. Monday to Friday, 9am–7pm Eastern.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セラピストが対応します。月曜～金曜、午前9時～午後7時（米国東部時間）。"
+   }
+  },
+  "Answers stay on this phone. They only make the plan gentler and suggest when to check with a doctor; this is not medical advice.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "回答はこのiPhoneにのみ保存されます。回答はプランを無理のない内容にすることと、医師に相談すべきタイミングを提案することにのみ使われます。これは医学的アドバイスではありません。"
+   }
+  },
+  "Answers stay on this phone. This is general information, not medical advice.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "回答はこのiPhoneにのみ保存されます。これは一般的な情報であり、医学的アドバイスではありません。"
+   }
+  },
+  "Any country": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべての国"
+   }
+  },
+  "Any equipment": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべての器具"
+   }
+  },
+  "Apache License 2.0": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Apache License 2.0"
+   }
+  },
+  "Appearance": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "外観"
+   }
+  },
+  "Apple Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスケア"
+   }
+  },
+  "Apple Health isn’t available on this device.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このデバイスではヘルスケアを利用できません。"
+   }
+  },
+  "Apple Standard EULA": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Apple標準EULA"
+   }
+  },
+  "Apply": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "適用"
+   }
+  },
+  "Are you sure?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "よろしいですか？"
+   }
+  },
+  "As far as the law allows, the people who make GymFree are not liable for any injury, loss or damage that comes from using it. Nothing here takes away rights you have under the law of your country that can't be excluded.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "法律で認められる範囲において、GymFreeの制作者は、本アプリの使用によって生じたいかなる怪我、損失、損害についても責任を負いません。ここに記載された内容は、お住まいの国の法律上、排除することのできない権利を奪うものではありません。"
+   }
+  },
+  "AscendAPI's terms for the free V1 dataset allow personal projects, educational tools, non-commercial apps and community fitness platforms. Commercial or monetised products need a paid plan. Credit to AscendAPI is required in any project that uses it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "AscendAPIの無料V1データセットの利用規約では、個人プロジェクト、教育用ツール、非営利アプリ、コミュニティのフィットネスプラットフォームでの利用が認められています。商用または収益化された製品には有料プランが必要です。これを利用するすべてのプロジェクトで、AscendAPIのクレジット表記が必要です。"
+   }
+  },
+  "Association against Anorexia and Bulimia, Barcelona. Weekday phone and email advice.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バルセロナの拒食症・過食症対策協会。平日に電話とメールで相談を受け付けています。"
+   }
+  },
+  "Average pace": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "平均ペース"
+   }
+  },
+  "Average speed": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "平均速度"
+   }
+  },
+  "Average values per 100 g from USDA FoodData Central. A product's own label may differ.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "USDA FoodData Centralによる100 gあたりの平均値です。製品自体の表示とは異なる場合があります。"
+   }
+  },
+  "Avg %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "平均%@"
+   }
+  },
+  "Avg pace": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "平均ペース"
+   }
+  },
+  "Avg pace /%@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "平均ペース/%@"
+   }
+  },
+  "Avg speed": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "平均速度"
+   }
+  },
+  "Back to the standard set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "標準セットに戻す"
+   }
+  },
+  "Back to weekly plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週間プランに戻す"
+   }
+  },
+  "Back up, restore, import from FitNotes, Strong, Hevy or Apple Health, or start over.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バックアップ、復元、FitNotes・Strong・Hevy・ヘルスケアからの読み込み、または最初からやり直す。"
+   }
+  },
+  "Backup exported": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バックアップを書き出しました"
+   }
+  },
+  "Backup imported": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バックアップを読み込みました"
+   }
+  },
+  "Balanced": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バランス型"
+   }
+  },
+  "Bar": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バー"
+   }
+  },
+  "Base weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "基本重量"
+   }
+  },
+  "Best": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ベスト"
+   }
+  },
+  "Best %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ベスト %@"
+   }
+  },
+  "Best set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ベストセット"
+   }
+  },
+  "Body diagram": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ボディ図"
+   }
+  },
+  "Body map": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ボディマップ"
+   }
+  },
+  "Body part": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "部位"
+   }
+  },
+  "Body weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重"
+   }
+  },
+  "Body weight chart": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重グラフ"
+   }
+  },
+  "Bodyweight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "自重"
+   }
+  },
+  "Bodyweight only": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "自重のみ"
+   }
+  },
+  "Break of 3 months or more": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "3か月以上のブランク"
+   }
+  },
+  "Break under 3 months": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "3か月未満のブランク"
+   }
+  },
+  "Breastfeeding": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "授乳中"
+   }
+  },
+  "Browse": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "表示方法"
+   }
+  },
+  "Build a plan first": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まずプランを作成"
+   }
+  },
+  "Build muscle": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "筋肉をつける"
+   }
+  },
+  "Build your own, or start from a plan and change anything you like.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "自分で作成するか、プランをもとに自由に変更できます。"
+   }
+  },
+  "Built from independent research reviews, filled with exercises for the equipment in Settings.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "独立した研究レビューに基づき、設定した器具に合わせた種目で構成されています。"
+   }
+  },
+  "Burst %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ミニ%lld"
+   }
+  },
+  "By muscle": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "筋肉別"
+   }
+  },
+  "CC BY-SA 3.0 licence": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "CC BY-SA 3.0ライセンス"
+   }
+  },
+  "CC BY-SA 3.0 or CC BY-SA 4.0 (each item's own)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "CC BY-SA 3.0またはCC BY-SA 4.0（各素材ごとのライセンス）"
+   }
+  },
+  "CC BY-SA 4.0 (the pictures; Feeel's code, which GymFree doesn't use, is AGPL-3.0)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "CC BY-SA 4.0（画像。GymFreeでは使用していないFeeelのコードはAGPL-3.0）"
+   }
+  },
+  "CC BY-SA 4.0 licence": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "CC BY-SA 4.0ライセンス"
+   }
+  },
+  "CC BY-SA lets anyone share and adapt the work, even commercially, as long as they credit the author, link to the licence, say whether they changed it, and share their changed version under the same licence. Public-domain files have no conditions.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "CC BY-SAでは、作者のクレジットを表示し、ライセンスへのリンクを示し、変更の有無を明記し、変更したものを同じライセンスで共有する限り、誰でも作品を共有・改変でき、商用利用も可能です。パブリックドメインのファイルには条件がありません。"
+   }
+  },
+  "Calendar": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カレンダー"
+   }
+  },
+  "Call %@, %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%1$@に電話、%2$@"
+   }
+  },
+  "Calorie and energy numbers are estimates: for most people the starting figure is within about 10–15%, and it improves as you log. The plan builder's health check only makes a plan gentler; it is not a medical screening.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリーやエネルギーの数値は推定値です。ほとんどの人では、最初の数値の誤差は約10～15%以内で、記録を続けるほど精度が上がります。プラン作成時のヘルスチェックはプランを無理のない内容にするためだけのもので、医学的なスクリーニングではありません。"
+   }
+  },
+  "Calorie targets and food logging can make an eating disorder harder, so GymFree doesn't show them. If you'd like support, your doctor or an eating-disorder helpline can help; you'll find one for your country below.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリー目標や食事の記録は摂食障害を悪化させるおそれがあるため、GymFreeでは表示しません。サポートが必要な場合は、医師や摂食障害のヘルプラインに相談できます。お住まいの国の窓口は下に記載しています。"
+   }
+  },
+  "Calorie targets aren't designed for under-18s. Training, sleep and regular meals matter most at your age. A doctor can help if you're worried about your weight.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリー目標は18歳未満向けには作られていません。あなたの年齢では、トレーニング、睡眠、規則正しい食事が何より大切です。体重について心配な場合は、医師に相談してください。"
+   }
+  },
+  "Calories": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリー"
+   }
+  },
+  "Calories & food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリーと食事"
+   }
+  },
+  "Calories & food (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリーと食事（オプション）"
+   }
+  },
+  "Calories (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリー（オプション）"
+   }
+  },
+  "Cancel": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "キャンセル"
+   }
+  },
+  "Carbs": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "炭水化物"
+   }
+  },
+  "Cardio": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "有酸素運動"
+   }
+  },
+  "Cardio and steps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "有酸素運動と歩数"
+   }
+  },
+  "Cardio logged": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "有酸素運動を記録しました"
+   }
+  },
+  "Cards": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カード"
+   }
+  },
+  "Center on my position": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "現在地を中心に表示"
+   }
+  },
+  "Change date & time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "日時を変更"
+   }
+  },
+  "Change duration": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "時間を変更"
+   }
+  },
+  "Change exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目を変更"
+   }
+  },
+  "Changes save automatically": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "変更は自動的に保存されます"
+   }
+  },
+  "Check with a doctor before you start exercising or change how you eat, especially if you have a health condition, take medicine, are pregnant or have recently given birth, or have had an eating disorder.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "運動を始める前や食生活を変える前に、医師に相談してください。特に、持病がある場合、薬を服用している場合、妊娠中または出産後間もない場合、摂食障害の経験がある場合は必ず相談してください。"
+   }
+  },
+  "Chest pain, faintness or unusual breathlessness when active": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "運動時の胸の痛み、失神しそうな感覚、異常な息切れ"
+   }
+  },
+  "Choose": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "選択"
+   }
+  },
+  "Choose another food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "別の食品を選択"
+   }
+  },
+  "Choose starter plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "スタータープランを選択"
+   }
+  },
+  "Classic": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "クラシック"
+   }
+  },
+  "Clear": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "消去"
+   }
+  },
+  "Clear selection": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "選択を解除"
+   }
+  },
+  "Climb": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "獲得標高"
+   }
+  },
+  "Close": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "閉じる"
+   }
+  },
+  "Compact": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "コンパクト"
+   }
+  },
+  "Complete days let GymFree tune your target to your real weight trend each week.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "記録がそろった日があると、GymFreeは毎週の実際の体重の推移に合わせて目標を調整できます。"
+   }
+  },
+  "Complete source code": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "完全なソースコード"
+   }
+  },
+  "Connect to Apple Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスケアに接続"
+   }
+  },
+  "Contact": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "連絡先"
+   }
+  },
+  "Continue": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "続ける"
+   }
+  },
+  "Convert the numbers": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "数値を換算"
+   }
+  },
+  "Convert to %@?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@に換算しますか？"
+   }
+  },
+  "Copied": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "コピーしました"
+   }
+  },
+  "Copy": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "コピー"
+   }
+  },
+  "Copy as text": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "テキストとしてコピー"
+   }
+  },
+  "Copy routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンをコピー"
+   }
+  },
+  "Core": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体幹"
+   }
+  },
+  "Could not copy": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "コピーできませんでした"
+   }
+  },
+  "Could not read that file": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "そのファイルを読み込めませんでした"
+   }
+  },
+  "Couldn't read that file.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "そのファイルを読み込めませんでした。"
+   }
+  },
+  "Counted in sets a week (a set for a helping muscle counts less). Research: about 4 sets a week is the least that builds a muscle, 10–20 builds most, over 20 rarely adds more, and twice a week beats once.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週あたりのセット数で計算しています（補助的に使われる筋肉のセットは少なめにカウント）。研究によると、筋肉をつけるには週約4セットが最低限で、10～20セットで効果が最大に近づき、20セットを超えても効果はほとんど増えません。また、週1回より週2回のほうが効果的です。"
+   }
+  },
+  "Create an independent routine from these exercise targets. Your workout history is kept.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "これらの種目の目標から独立したルーティンを作成します。ワークアウト履歴はそのまま残ります。"
+   }
+  },
+  "Credited in the food search and here: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食品検索とこのページでクレジットを表示しています：U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov."
+   }
+  },
+  "Cues play over your music: it ducks while GymFree speaks, then comes back up. The rest alarm rings through silent mode and Focus when a rest ends while your phone is locked.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "音声ガイドは音楽に重ねて再生されます。GymFreeが話している間は音楽の音量が下がり、その後元に戻ります。iPhoneがロックされている間に休憩が終わると、消音モードや集中モード中でも休憩アラームが鳴ります。"
+   }
+  },
+  "Curve": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "グラフ"
+   }
+  },
+  "Custom": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カスタム"
+   }
+  },
+  "DVIDS copyright and use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "DVIDSの著作権と利用"
+   }
+  },
+  "DVIDS, U.S. Department of War": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "DVIDS（米国戦争省）"
+   }
+  },
+  "DVIDS: FAQ (\"Is content on DVIDS copyrighted?\")": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "DVIDS：FAQ（「DVIDSのコンテンツには著作権がありますか？」）"
+   }
+  },
+  "DVIDS: copyright, trademark and privacy information": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "DVIDS：著作権、商標、プライバシーに関する情報"
+   }
+  },
+  "Daily steps, if you know (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1日の歩数（わかれば・オプション）"
+   }
+  },
+  "Dark": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ダーク"
+   }
+  },
+  "Data": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "データ"
+   }
+  },
+  "Date": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "日付"
+   }
+  },
+  "Decrease": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "減らす"
+   }
+  },
+  "Decrease %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@を減らす"
+   }
+  },
+  "Decrease by %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@減らす"
+   }
+  },
+  "Delete": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "削除"
+   }
+  },
+  "Delete everything": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべて削除"
+   }
+  },
+  "Delete exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目を削除"
+   }
+  },
+  "Delete routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンを削除"
+   }
+  },
+  "Delete routine?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンを削除しますか？"
+   }
+  },
+  "Delete weigh-in": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重記録を削除"
+   }
+  },
+  "Delete weigh-in?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重記録を削除しますか？"
+   }
+  },
+  "Delete workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトを削除"
+   }
+  },
+  "Delete workout?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトを削除しますか？"
+   }
+  },
+  "Delete “%@”?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "「%@」を削除しますか？"
+   }
+  },
+  "Deletes your plan, workouts and body weight on this device. This cannot be undone.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このデバイス上のプラン、ワークアウト、体重のデータを削除します。この操作は取り消せません。"
+   }
+  },
+  "Deload 1RM (%)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ディロード 1RM（%）"
+   }
+  },
+  "Deload routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ディロードルーティン"
+   }
+  },
+  "Diabetes treated with insulin or sulfonylureas": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "インスリンまたはスルホニル尿素薬で治療中の糖尿病"
+   }
+  },
+  "Discard": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "破棄"
+   }
+  },
+  "Discard ride": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライドを破棄"
+   }
+  },
+  "Discard ride?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライドを破棄しますか？"
+   }
+  },
+  "Discard run": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ランを破棄"
+   }
+  },
+  "Discard run?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ランを破棄しますか？"
+   }
+  },
+  "Discard walk": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォーキングを破棄"
+   }
+  },
+  "Discard walk?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォーキングを破棄しますか？"
+   }
+  },
+  "Discard workout?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトを破棄しますか？"
+   }
+  },
+  "Dismiss": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "閉じる"
+   }
+  },
+  "Distance": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "距離"
+   }
+  },
+  "Done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "完了"
+   }
+  },
+  "Don’t count for progression": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プログレッションに含めない"
+   }
+  },
+  "Don’t save": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "保存しない"
+   }
+  },
+  "Drag the handles to change the order. Supersets move together.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ハンドルをドラッグして順序を変更します。スーパーセットはまとめて移動します。"
+   }
+  },
+  "Drop": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "減らす"
+   }
+  },
+  "Drop %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ドロップ%lld"
+   }
+  },
+  "Drop a set from %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@のセットを1つ減らす"
+   }
+  },
+  "Drop set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ドロップセット"
+   }
+  },
+  "Drop-set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ドロップセット"
+   }
+  },
+  "Drop-set / rest-pause": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ドロップセット / レストポーズ"
+   }
+  },
+  "Drops": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ドロップ回数"
+   }
+  },
+  "Dumbbells": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ダンベル"
+   }
+  },
+  "Duration": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "時間"
+   }
+  },
+  "Duration changed": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "時間を変更しました"
+   }
+  },
+  "During a workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト中"
+   }
+  },
+  "During pregnancy, energy needs change in ways a calculator can't follow. Your midwife or doctor can advise you; training features stay available.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "妊娠中は、必要なエネルギー量が計算では追えない形で変化します。助産師や医師に相談してください。トレーニング機能は引き続き利用できます。"
+   }
+  },
+  "ERAN emotional first aid. Free and anonymous, any time; also chat and WhatsApp.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ERANの心の応急手当。無料・匿名でいつでも利用でき、チャットやWhatsAppでも相談できます。"
+   }
+  },
+  "Each clean session adds a rep. Set “Top of the range” above and, once you reach it, a set is added and the reps start over.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "問題なく終えたセッションごとに1回ずつ増えます。上で「レンジの上限」を設定すると、そこに達した時点でセットが1つ追加され、回数は最初に戻ります。"
+   }
+  },
+  "Each file's own licence: CC BY-SA 4.0, or public domain (U.S. Army)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "各ファイルのライセンス：CC BY-SA 4.0、またはパブリックドメイン（米国陸軍）"
+   }
+  },
+  "Each item shows its author and licence and says it was modified (GIFs turned into video, trimmed and resized). Its Commons page, linked from the list, has the original. GymFree's modified versions are shared under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "各素材には作者とライセンスを表示し、改変したこと（GIFを動画に変換、トリミング、サイズ変更）を明記しています。一覧からリンクしているCommonsのページで元の素材を確認できます。GymFreeによる改変版は同じライセンスで共有しています。"
+   }
+  },
+  "Each item shows its author and licence and says it was modified (trimmed, resized, re-encoded). Licences and authors come from wger's own records for each file. GymFree's modified versions are shared under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "各素材には作者とライセンスを表示し、改変したこと（トリミング、サイズ変更、再エンコード）を明記しています。ライセンスと作者は、各ファイルについてのwger自身の記録に基づいています。GymFreeによる改変版は同じライセンスで共有しています。"
+   }
+  },
+  "Each picture keeps Feeel's full credit, including the photo it was made from, and says it was modified (put on a dark background, resized). GymFree's modified versions are shared under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "各画像には、もとになった写真を含むFeeelのクレジットをすべて残し、改変したこと（暗い背景に配置、サイズ変更）を明記しています。GymFreeによる改変版は同じライセンスで共有しています。"
+   }
+  },
+  "Easy: warm-up territory": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "楽：ウォームアップ程度"
+   }
+  },
+  "Eating-disorder support": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "摂食障害のサポート"
+   }
+  },
+  "Edit": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "編集"
+   }
+  },
+  "Edit exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目を編集"
+   }
+  },
+  "Edit note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "メモを編集"
+   }
+  },
+  "Edit the session note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セッションのメモを編集します"
+   }
+  },
+  "Edit workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトを編集"
+   }
+  },
+  "Effort per set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セットごとの強度"
+   }
+  },
+  "Effort per set asks how hard each set was: reps in reserve (RIR) or rate of perceived exertion (RPE). Timed sets that keep timing continue up to 15 extra minutes; tap Done to log the actual duration.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "「セットごとの強度」では、各セットのきつさを、余力回数（RIR）または主観的運動強度（RPE）で入力します。時間を計測し続けるタイムセットは最大15分延長されます。実際の時間を記録するには「完了」をタップしてください。"
+   }
+  },
+  "Enosh eating-disorder information centre, in Hebrew. Sunday to Thursday, 8:00–15:30.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Enosh摂食障害情報センター（ヘブライ語）。日曜～木曜、8:00～15:30。"
+   }
+  },
+  "Enter a label instead": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "代わりに栄養成分表示を入力"
+   }
+  },
+  "Enter a positive step to use this progression rule.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このプログレッションルールを使うには、正の増加量を入力してください。"
+   }
+  },
+  "Enter how long it took — at least 1 minute.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "かかった時間を入力してください（1分以上）。"
+   }
+  },
+  "Equation": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "計算式"
+   }
+  },
+  "Equipment": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "器具"
+   }
+  },
+  "Equipment you have": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "持っている器具"
+   }
+  },
+  "Est. 1RM": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "推定1RM"
+   }
+  },
+  "Estimated 1RM %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "推定1RM %@"
+   }
+  },
+  "Every answer has a sensible default; change only what matters to you.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべての項目に適切な初期値が設定されています。必要なところだけ変更してください。"
+   }
+  },
+  "Every clip is credited to the unit or people who filmed it and links to its DVIDS page. GymFree is free, has no ads and doesn't use the clips in advertising. Clips are trimmed, resized and have no sound. The disclaimer is shown here and in About.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべてのクリップに、撮影した部隊や人物のクレジットを表示し、DVIDSのページへリンクしています。GymFreeは無料で広告がなく、クリップを広告に使用することはありません。クリップはトリミングとサイズ変更を行い、音声はありません。免責事項はここと「情報」に表示しています。"
+   }
+  },
+  "Every item: title, author, licence (%lld)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべての素材：タイトル、作者、ライセンス（%lld）"
+   }
+  },
+  "Every major muscle gets enough work, at least twice a week.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべての主要な筋肉が、週2回以上、十分に鍛えられています。"
+   }
+  },
+  "Every planned day added up; darker is more sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランのすべての日を合計したものです。色が濃いほどセット数が多くなります。"
+   }
+  },
+  "Every set becomes a drop-set: after the main set, %lld drop(s) with no rest, each about %lld%% lighter.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "すべてのセットがドロップセットになります：メインのセットの後、休憩なしで%1$lld回ドロップし、それぞれ約%2$lld%%軽くします。"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Every set becomes rest-pause: %lld reps to start, then %lld more split into short bursts, %llds rest before each.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "すべてのセットがレストポーズになります：最初に%1$lld回、その後残り%2$lld回を短いミニセットに分け、各ミニセットの前に%3$lld秒休憩します。"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Every set is done. Finish and save the workout?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべてのセットが完了しました。ワークアウトを終了して保存しますか？"
+   }
+  },
+  "Every stored weight — logged sets, working weights, routine targets, body weight, bar weights — is in %@. Convert the numbers, or keep them and only change the label?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "記録したセット、使用重量、ルーティンの目標、体重、バーの重量など、保存されているすべての重量は%@です。数値を換算しますか？それとも数値はそのままで単位表示だけを変更しますか？"
+   }
+  },
+  "Everything in GymFree goes back to how it was on the first launch. Export a backup first if you might want it back.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeのすべてが初回起動時の状態に戻ります。元に戻したくなる可能性がある場合は、先にバックアップを書き出してください。"
+   }
+  },
+  "Evidence-based": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "エビデンスに基づくプラン"
+   }
+  },
+  "Exercise animations © AscendAPI (ExerciseDB)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目アニメーション © AscendAPI（ExerciseDB）"
+   }
+  },
+  "Exercise demonstration": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目のデモンストレーション"
+   }
+  },
+  "Exercise media credits": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目メディアのクレジット"
+   }
+  },
+  "Exercise name": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目名"
+   }
+  },
+  "Exercise progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目の推移"
+   }
+  },
+  "Exercise videos and drawings contributed by the wger community.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "wgerコミュニティから提供された種目の動画とイラスト。"
+   }
+  },
+  "ExerciseDB V1 free version: non-commercial use, credit required": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ExerciseDB V1無料版：非営利での利用、クレジット表記が必要"
+   }
+  },
+  "ExerciseDB V1 terms (\"Usage Restrictions\")": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ExerciseDB V1の利用規約（「Usage Restrictions」）"
+   }
+  },
+  "ExerciseDB by AscendAPI": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "AscendAPIのExerciseDB"
+   }
+  },
+  "Exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目"
+   }
+  },
+  "Exercises matched": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "一致した種目"
+   }
+  },
+  "Experience": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "経験"
+   }
+  },
+  "Export backup": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バックアップを書き出す"
+   }
+  },
+  "Extra work": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "追加トレーニング"
+   }
+  },
+  "Faster · 0.75% a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "速め · 週0.75%"
+   }
+  },
+  "Fastest · 1% a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "最速 · 週1%"
+   }
+  },
+  "Fat": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "脂質"
+   }
+  },
+  "Federal Institute for Public Health (formerly BZgA). Every day; normal call rate to Cologne.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "連邦公衆衛生研究所（旧BZgA）。毎日対応。ケルンへの通常の通話料金がかかります。"
+   }
+  },
+  "Feeel on GitLab": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GitLabのFeeel"
+   }
+  },
+  "Feeel: credits and licence of each picture": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Feeel：各画像のクレジットとライセンス"
+   }
+  },
+  "Female": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "女性"
+   }
+  },
+  "Fibre (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食物繊維（オプション）"
+   }
+  },
+  "Fibre, at least": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食物繊維（最低）"
+   }
+  },
+  "Finding GPS…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GPSを検索中…"
+   }
+  },
+  "Finish": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "終了"
+   }
+  },
+  "Finish anyway": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このまま終了"
+   }
+  },
+  "Finish early?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "途中で終了しますか？"
+   }
+  },
+  "Finish ride?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライドを終了しますか？"
+   }
+  },
+  "Finish run?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ランを終了しますか？"
+   }
+  },
+  "Finish the current workout first.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "先に現在のワークアウトを終了してください。"
+   }
+  },
+  "Finish to save the workout and see your records.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "終了するとワークアウトが保存され、記録を確認できます。"
+   }
+  },
+  "Finish walk?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォーキングを終了しますか？"
+   }
+  },
+  "Finish workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトを終了"
+   }
+  },
+  "Finish your first workout to see progress curves here.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "最初のワークアウトを終えると、ここに推移のグラフが表示されます。"
+   }
+  },
+  "FitNotes, Strong, Hevy or any CSV with a date, exercise, weight and reps — or body weight from Apple Health (unzip export.zip in Files and pick export.xml). Days you already logged are left alone.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "FitNotes、Strong、Hevy、または日付・種目・重量・回数を含む任意のCSV、あるいはヘルスケアの体重データ（「ファイル」でexport.zipを解凍し、export.xmlを選択）。すでに記録がある日は変更されません。"
+   }
+  },
+  "Five sets of five on the main barbell lifts.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "主要なバーベル種目を5回×5セット。"
+   }
+  },
+  "Flash the screen when a rest ends": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩終了時に画面を点滅"
+   }
+  },
+  "Follow the routine (%@)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンに従う（%@）"
+   }
+  },
+  "Food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食事"
+   }
+  },
+  "Food today": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "今日の食事"
+   }
+  },
+  "Foods": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食品"
+   }
+  },
+  "For %@, twice a week.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@を週2回。"
+   }
+  },
+  "Forgot to finish on time? Set how long the session really took. It keeps its start time and its sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "終了し忘れましたか？セッションに実際にかかった時間を設定してください。開始時刻とセットはそのまま残ります。"
+   }
+  },
+  "Free call or text, any time, with a trained counsellor.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "訓練を受けたカウンセラーに、無料でいつでも電話またはテキストで相談できます。"
+   }
+  },
+  "Free forever. No ads, no account, no subscription. Your data stays on your device.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ずっと無料。広告なし、アカウント不要、サブスクリプションなし。データはデバイス内に保存されます。"
+   }
+  },
+  "Free peer support. Monday to Friday, 9am–9pm Central.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "無料のピアサポート。月曜～金曜、午前9時～午後9時（米国中部時間）。"
+   }
+  },
+  "Free software: you may use, study, share and change it. If you share it, changed or not, you must share its source under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "フリーソフトウェア：使用、研究、共有、変更ができます。変更の有無にかかわらず共有する場合は、同じライセンスでソースコードも共有する必要があります。"
+   }
+  },
+  "Free to share and adapt, even commercially, if you credit the author, link to the licence, say whether you changed it, and share your changed version under the same licence.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "作者のクレジットを表示し、ライセンスへのリンクを示し、変更の有無を明記し、変更したものを同じライセンスで共有すれば、商用であっても自由に共有・改変できます。"
+   }
+  },
+  "Free to share and adapt, even commercially, if you credit the author, link to the licence, say whether you changed it, and share your changed version under the same licence. Many pictures are traced from other people's photos; each credit names them.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "作者のクレジットを表示し、ライセンスへのリンクを示し、変更の有無を明記し、変更したものを同じライセンスで共有すれば、商用であっても自由に共有・改変できます。多くの画像は他の人の写真をトレースしたもので、各クレジットにその人の名前を記載しています。"
+   }
+  },
+  "Free to use and change, commercially or not, without credit. Not allowed: selling or sharing the files on their own, using them in a misleading way or one that harms the people shown, using content that shows trademarks or logos, or using it as a trademark.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "商用・非商用を問わず、クレジット表記なしで自由に使用・変更できます。禁止事項：ファイルをそのままの形で販売または共有すること、誤解を招く方法や写っている人を傷つける方法で使用すること、商標やロゴが写っているコンテンツを使用すること、商標として使用すること。"
+   }
+  },
+  "Free to use, change and share, as long as the copyright notice and the licence text come with it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "著作権表示とライセンス文を添えれば、自由に使用、変更、共有できます。"
+   }
+  },
+  "Free, 7 days, 8am–midnight. Webchat and email too.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "無料、毎日、午前8時～午前0時。ウェブチャットやメールでも相談できます。"
+   }
+  },
+  "Free, Monday to Friday 3pm–8pm. England; Scotland 0808 801 0432, Wales 0808 801 0433, Northern Ireland 0808 801 0434.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "無料、月曜～金曜の午後3時～午後8時。イングランド向け。スコットランドは0808 801 0432、ウェールズは0808 801 0433、北アイルランドは0808 801 0434。"
+   }
+  },
+  "Freestyle": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "フリーワークアウト"
+   }
+  },
+  "Freestyle workout (pick as you go)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "フリーワークアウト（その場で選ぶ）"
+   }
+  },
+  "French Federation for Anorexia and Bulimia (FFAB). Normal call rate; afternoons on weekdays except Wednesday.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "フランス拒食症・過食症連盟（FFAB）。通常の通話料金がかかります。水曜を除く平日の午後に対応。"
+   }
+  },
+  "From Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスケアから"
+   }
+  },
+  "From the label, per 100 g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "栄養成分表示から（100 gあたり）"
+   }
+  },
+  "Full Body": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "全身"
+   }
+  },
+  "Full gym": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ジム設備一式"
+   }
+  },
+  "Full licence text": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライセンス全文"
+   }
+  },
+  "Full screen": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "フルスクリーン"
+   }
+  },
+  "GNU AGPL v3.0: full text": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GNU AGPL v3.0：全文"
+   }
+  },
+  "GNU Affero General Public License v3.0": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GNU Affero General Public License v3.0"
+   }
+  },
+  "GNU Affero General Public License v3.0 or later": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GNU Affero General Public License v3.0以降"
+   }
+  },
+  "GPS fair": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GPS：普通"
+   }
+  },
+  "GPS good": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GPS：良好"
+   }
+  },
+  "GPS weak": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GPS：弱い"
+   }
+  },
+  "General": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "一般"
+   }
+  },
+  "General fitness information, not medical advice. Eating-disorder support and helplines are under Health & safety.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "一般的なフィットネス情報であり、医学的アドバイスではありません。摂食障害のサポートとヘルプラインは「健康と安全」にあります。"
+   }
+  },
+  "Gentle · 0.25% a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ゆるやか · 週0.25%"
+   }
+  },
+  "Get healthier, start moving": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "健康になる、体を動かし始める"
+   }
+  },
+  "Get stronger": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "筋力をつける"
+   }
+  },
+  "Give it a name.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "名前を入力してください。"
+   }
+  },
+  "Go!": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "スタート！"
+   }
+  },
+  "Go.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "スタート。"
+   }
+  },
+  "Goal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "目標"
+   }
+  },
+  "Got a plan from a friend?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "友だちからプランをもらいましたか？"
+   }
+  },
+  "Guided mode": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ガイドモード"
+   }
+  },
+  "Guided workouts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ガイド付きワークアウト"
+   }
+  },
+  "GymFree": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree"
+   }
+  },
+  "GymFree and openGym: GNU AGPL v3.0 or later": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeとopenGym：GNU AGPL v3.0以降"
+   }
+  },
+  "GymFree animation": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeアニメーション"
+   }
+  },
+  "GymFree can save your workouts, walks, runs, rides and weigh-ins to Apple Health, and read your body weight and steps. Health data stays on your iPhone and in Apple Health: GymFree has no server and never sends it anywhere.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは、ワークアウト、ウォーキング、ラン、ライド、体重記録をヘルスケアに保存し、体重と歩数を読み取ることができます。ヘルスケアデータはiPhoneとヘルスケア内にとどまります。GymFreeにはサーバがなく、データをどこにも送信しません。"
+   }
+  },
+  "GymFree collects no data. Everything you enter stays on this device; Apple Health and location are optional and never shared.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeはデータを一切収集しません。入力した内容はすべてこのデバイス内にとどまります。ヘルスケアと位置情報の利用は任意で、共有されることはありません。"
+   }
+  },
+  "GymFree gives general fitness and nutrition information, not medical advice. Check with a doctor before you start, and stop if something feels wrong. You exercise at your own risk.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは一般的なフィットネスと栄養に関する情報を提供するものであり、医学的アドバイスではありません。始める前に医師に相談し、異常を感じたら中止してください。運動はご自身の責任で行ってください。"
+   }
+  },
+  "GymFree gives general fitness and nutrition information. It is not medical advice and does not diagnose or treat any condition.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは一般的なフィットネスと栄養に関する情報を提供します。医学的アドバイスではなく、いかなる疾患の診断や治療も行いません。"
+   }
+  },
+  "GymFree is a modified version of openGym. It replaces openGym's web interface with a native iPhone and iPad app that runs openGym's own training engine, and adds guided workouts, exercise videos, walks with GPS, Apple Health, calories & food and more. The changes were made in 2026; the dated history of every change is public.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeはopenGymの改変版です。openGymのWebインターフェイスを、openGym自身のトレーニングエンジンで動作するネイティブのiPhone・iPadアプリに置き換え、ガイド付きワークアウト、種目動画、GPSを使ったウォーキング、ヘルスケア連携、カロリーと食事の記録などを追加しています。変更は2026年に行われ、すべての変更の日付入りの履歴が公開されています。"
+   }
+  },
+  "GymFree is an independent app. It is not affiliated with, sponsored by or endorsed by the U.S. Department of War (Department of Defense), the U.S. Marine Corps, Army, Navy or Air Force, DVIDS, the U.S. Department of Agriculture, AscendAPI or ExerciseDB, wger, the Wikimedia Foundation, Feeel, Pixabay, Airbnb or Apple. It isn't an official openGym app either: it is an independent version of it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは独立したアプリです。米国戦争省（国防総省）、米国海兵隊・陸軍・海軍・空軍、DVIDS、米国農務省、AscendAPIまたはExerciseDB、wger、Wikimedia Foundation、Feeel、Pixabay、Airbnb、Appleとは提携しておらず、これらの組織による後援や推奨を受けているものでもありません。また、openGymの公式アプリでもなく、openGymの独立したバージョンです。"
+   }
+  },
+  "GymFree is an independent native version of openGym and runs openGym’s own training engine. Exercise animations © AscendAPI (ExerciseDB), used under its free non-commercial terms. Most videos are U.S. military fitness clips from DVIDS (public domain); others come from wger, Wikimedia Commons, Feeel and Pixabay under their own licences (mostly CC BY-SA, modified). Food values: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, public domain (CC0). %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeはopenGymの独立したネイティブ版で、openGym自身のトレーニングエンジンで動作します。種目アニメーション © AscendAPI（ExerciseDB）、同社の無料・非営利の利用規約に基づいて使用しています。動画の大部分はDVIDSの米軍フィットネスクリップ（パブリックドメイン）です。その他はwger、Wikimedia Commons、Feeel、Pixabayのもので、それぞれのライセンス（主にCC BY-SA、改変あり）に基づいています。食品の数値：U.S. Department of Agriculture, Agricultural Research Service. FoodData Central、パブリックドメイン（CC0）。%@"
+   }
+  },
+  "GymFree is built from free and openly licensed work. Here is where each part comes from, the licence it is used under, what that licence asks, and what GymFree does about it. Links open the licence or terms themselves.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは、フリーかつオープンなライセンスの作品をもとに作られています。ここでは、各部分の出典、使用しているライセンス、そのライセンスが求める内容、それに対してGymFreeが行っていることを示します。リンクからライセンスや利用規約そのものを開けます。"
+   }
+  },
+  "GymFree is free, with no ads, no in-app purchases and nothing to pay for, and credits AscendAPI on every Classic animation and in the exercise library. The animations aren't part of GymFree's public source code. The exercise text reached openGym through the exercises-dataset project, under the MIT licence below; openGym's notice explains where the media comes from.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは無料で、広告もアプリ内課金もなく、支払いが必要なものは一切ありません。また、すべてのクラシックアニメーションと種目ライブラリでAscendAPIのクレジットを表示しています。アニメーションはGymFreeの公開ソースコードには含まれていません。種目のテキストはexercises-datasetプロジェクトを通じて、下記のMITライセンスのもとでopenGymに取り込まれたものです。メディアの出典についてはopenGymの告知に説明があります。"
+   }
+  },
+  "GymFree is provided \"as is\", free of charge, without warranty of any kind. This program comes with ABSOLUTELY NO WARRANTY, as set out in sections 15 and 16 of the GNU AGPL.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは「現状のまま」無料で提供され、いかなる種類の保証もありません。GNU AGPLの第15条および第16条に定めるとおり、本プログラムは完全に無保証（ABSOLUTELY NO WARRANTY）です。"
+   }
+  },
+  "GymFree needs your location to draw the route and measure the distance. Turn it on in Settings → Privacy & Security → Location Services → GymFree.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルートを描いて距離を測定するために、GymFreeは位置情報を必要とします。「設定」→「プライバシーとセキュリティ」→「位置情報サービス」→「GymFree」でオンにしてください。"
+   }
+  },
+  "GymFree source code": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeのソースコード"
+   }
+  },
+  "GymFree's own exercise animations and everything else in the app.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree独自の種目アニメーションと、アプリ内のその他すべて。"
+   }
+  },
+  "GymFree, AGPL-3.0": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree、AGPL-3.0"
+   }
+  },
+  "Halfway.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "半分経過。"
+   }
+  },
+  "Hard": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "きつい"
+   }
+  },
+  "Hard exercise: %lld min/week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "激しい運動：週%lld分"
+   }
+  },
+  "Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "健康"
+   }
+  },
+  "Health & safety": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "健康と安全"
+   }
+  },
+  "Health & safety, and support if food or eating feels hard": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "健康と安全、食べることがつらいときのサポート"
+   }
+  },
+  "Health check": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスチェック"
+   }
+  },
+  "Health doesn’t let GymFree save all of this. Change it in the Health app: tap your picture, then Apps → GymFree.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスケアで、GymFreeがこれらすべてを保存することが許可されていません。ヘルスケアAppでプロフィール写真をタップし、「App」→「GymFree」の順に選択して変更してください。"
+   }
+  },
+  "Health notice": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "健康に関するお知らせ"
+   }
+  },
+  "Heavy manual work": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "重い肉体労働"
+   }
+  },
+  "Height (cm)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "身長（cm）"
+   }
+  },
+  "Help and feedback": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルプとフィードバック"
+   }
+  },
+  "Hide demonstration": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "デモンストレーションを隠す"
+   }
+  },
+  "History": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "履歴"
+   }
+  },
+  "History of changes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "変更履歴"
+   }
+  },
+  "Hold": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ホールド"
+   }
+  },
+  "Hold %lld seconds": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld秒ホールド"
+      }
+     }
+    }
+   }
+  },
+  "Hold logged": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ホールドを記録しました"
+   }
+  },
+  "How did it go? Anything to remember?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "どうでしたか？覚えておきたいことは？"
+   }
+  },
+  "How hard was that set?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このセットはどのくらいきつかったですか？"
+   }
+  },
+  "How the session went as a whole.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セッション全体の感想。"
+   }
+  },
+  "How to do it (optional)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "やり方（オプション）"
+   }
+  },
+  "I have fallen in the last year, or feel unsteady": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "この1年で転倒したことがある、またはふらつきを感じる"
+   }
+  },
+  "I have, or have had, an eating disorder": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "摂食障害がある、または過去にあった"
+   }
+  },
+  "I've logged everything today": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "今日の分はすべて記録した"
+   }
+  },
+  "If food, eating or your body is worrying you, you don't have to deal with it alone. These free, confidential services are run by eating-disorder charities and health services, for you or for someone you care about.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食べ物や食べること、自分の体について悩んでいるなら、ひとりで抱え込む必要はありません。これらの無料・秘密厳守のサービスは、摂食障害の支援団体や保健サービスが運営しており、あなた自身や大切な人のために利用できます。"
+   }
+  },
+  "If you or someone else is in immediate danger, call your local emergency number.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あなたや他の誰かに差し迫った危険がある場合は、地域の緊急通報番号に電話してください。"
+   }
+  },
+  "Illustration · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "イラスト · %@"
+   }
+  },
+  "Import": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "読み込む"
+   }
+  },
+  "Import a plan file": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランファイルを読み込む"
+   }
+  },
+  "Import backup": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バックアップを読み込む"
+   }
+  },
+  "Import backup?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バックアップを読み込みますか？"
+   }
+  },
+  "Import from %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@から読み込む"
+   }
+  },
+  "Import from another app": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "別のアプリから読み込む"
+   }
+  },
+  "Import history": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "履歴を読み込む"
+   }
+  },
+  "Import this plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このプランを読み込む"
+   }
+  },
+  "Import “%@”": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "「%@」を読み込む"
+   }
+  },
+  "Improve my plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランを改善"
+   }
+  },
+  "In use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "使用中"
+   }
+  },
+  "Include equipment I don’t have": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "持っていない器具も含める"
+   }
+  },
+  "Increase": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "増やす"
+   }
+  },
+  "Increase %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@を増やす"
+   }
+  },
+  "Increase by %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@増やす"
+   }
+  },
+  "Instructions": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "やり方"
+   }
+  },
+  "Intensifier": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "強化テクニック"
+   }
+  },
+  "Intervals": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "インターバル数"
+   }
+  },
+  "It doesn't replace a doctor, physiotherapist, dietitian or other professional who knows you.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あなたのことを知っている医師、理学療法士、管理栄養士などの専門家の代わりになるものではありません。"
+   }
+  },
+  "It goes into your history and Apple Health.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "履歴とヘルスケアに保存されます。"
+   }
+  },
+  "It goes into your history.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "履歴に保存されます。"
+   }
+  },
+  "It will be removed from your routines. Logged workouts keep their sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンから削除されます。記録済みのワークアウトのセットはそのまま残ります。"
+   }
+  },
+  "Its routines are added as new ones; nothing you already have changes.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このプランのルーティンは新しいルーティンとして追加され、既存のものは何も変更されません。"
+   }
+  },
+  "Keep editing": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "編集を続ける"
+   }
+  },
+  "Keep going": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "続ける"
+   }
+  },
+  "Keep my weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重を維持する"
+   }
+  },
+  "Keep screen awake": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "画面をスリープさせない"
+   }
+  },
+  "Keep the numbers, change the label": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "数値はそのままで単位表示を変更"
+   }
+  },
+  "Keep timing after target": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "目標時間後も計測を続ける"
+   }
+  },
+  "Kidney disease": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "腎臓病"
+   }
+  },
+  "L": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "左"
+   }
+  },
+  "LRUCache: MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "LRUCache：MIT License"
+   }
+  },
+  "Latest body weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "最新の体重"
+   }
+  },
+  "Layout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "レイアウト"
+   }
+  },
+  "Leave calories empty to work them out from protein, fat and carbs. Labels can be off by about 20%, so round numbers are fine. On US labels, take fibre away from total carbs.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリーを空欄にすると、たんぱく質・脂質・炭水化物から計算します。栄養成分表示は約20%ずれることがあるので、おおよその数値で構いません。米国の表示では、総炭水化物から食物繊維を差し引いてください。"
+   }
+  },
+  "Legal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "法的事項"
+   }
+  },
+  "Legs": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "脚"
+   }
+  },
+  "Licences & credits": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライセンスとクレジット"
+   }
+  },
+  "Licences and terms checked on %@.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライセンスと利用規約の確認日：%@"
+   }
+  },
+  "Lifting experience": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "筋トレ経験"
+   }
+  },
+  "Light": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライト"
+   }
+  },
+  "Limitation of liability": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "責任の制限"
+   }
+  },
+  "List": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "リスト"
+   }
+  },
+  "Little or no work: %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "トレーニング量がほとんどない部位：%@"
+   }
+  },
+  "Load %@?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@を読み込みますか？"
+   }
+  },
+  "Load plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランを読み込む"
+   }
+  },
+  "Location is off": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "位置情報がオフです"
+   }
+  },
+  "Log": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "記録"
+   }
+  },
+  "Log a past workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "過去のワークアウトを記録"
+   }
+  },
+  "Log body weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重を記録"
+   }
+  },
+  "Log the anchor lift to score this one.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "評価するには、基準となる種目を記録してください。"
+   }
+  },
+  "Log this workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このワークアウトを記録"
+   }
+  },
+  "Log your body weight to score this lift.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このリフトを評価するには、体重を記録してください。"
+   }
+  },
+  "Logged": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "記録済み"
+   }
+  },
+  "Logged on the usual workout screen, without timers.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "通常のワークアウト画面で、タイマーなしで記録します。"
+   }
+  },
+  "Lose fat": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "脂肪を落とす"
+   }
+  },
+  "Lose weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重を減らす"
+   }
+  },
+  "Low-carb and low-fat work the same for weight when calories and protein match, so the split is your preference.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリーとたんぱく質が同じなら、低炭水化物でも低脂質でも体重への効果は同じです。配分はお好みで選んでください。"
+   }
+  },
+  "Low-poly exercise pictures from the Feeel workout app.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Feeelワークアウトアプリのローポリ種目画像。"
+   }
+  },
+  "Lower body": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "下半身"
+   }
+  },
+  "Lower carb": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "炭水化物控えめ"
+   }
+  },
+  "Lower fat": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "脂質控えめ"
+   }
+  },
+  "MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "MIT License"
+   }
+  },
+  "Main goal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "主な目標"
+   }
+  },
+  "Main muscles": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "主に使う筋肉"
+   }
+  },
+  "Make me a plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランを作成"
+   }
+  },
+  "Make superset with next": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "次の種目とスーパーセットにする"
+   }
+  },
+  "Make superset with previous": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "前の種目とスーパーセットにする"
+   }
+  },
+  "Male": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "男性"
+   }
+  },
+  "Map": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "マップ"
+   }
+  },
+  "Mark all sets done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべてのセットを完了にする"
+   }
+  },
+  "Mark set done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セットを完了にする"
+   }
+  },
+  "Maybe half a rep left": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あと半回できるかどうか"
+   }
+  },
+  "Media credits": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "メディアのクレジット"
+   }
+  },
+  "Metric": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "指標"
+   }
+  },
+  "Minimize": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "最小化"
+   }
+  },
+  "Minutes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "分"
+   }
+  },
+  "Moderate": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "普通"
+   }
+  },
+  "Moderate exercise: %lld min/week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "中程度の運動：週%lld分"
+   }
+  },
+  "Modified for GymFree: trimmed, resized and re-encoded (pictures put on a dark background). Shared under the same licence as the original.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFree用に改変：トリミング、サイズ変更、再エンコード（画像は暗い背景に配置）。元の素材と同じライセンスで共有しています。"
+   }
+  },
+  "More": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "その他"
+   }
+  },
+  "More sets build more; about 10 a week per muscle is a good target.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セット数が多いほど筋肉がつきます。1つの筋肉あたり週約10セットが良い目標です。"
+   }
+  },
+  "More than 2 years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "2年以上"
+   }
+  },
+  "More than 3 years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "3年以上"
+   }
+  },
+  "Most exercise videos: fitness clips filmed by the U.S. Marine Corps, Army, Navy and Air Force, published on DVIDS.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目動画の大部分：米国海兵隊・陸軍・海軍・空軍が撮影し、DVIDSで公開されたフィットネスクリップ。"
+   }
+  },
+  "Mostly sitting": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ほとんど座っている"
+   }
+  },
+  "Move down": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "下へ移動"
+   }
+  },
+  "Move up": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上へ移動"
+   }
+  },
+  "Moving time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "移動時間"
+   }
+  },
+  "MuscleMap by Melih Colpan (MIT)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "MuscleMap（Melih Colpan作、MIT）"
+   }
+  },
+  "MuscleMap on GitHub": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GitHubのMuscleMap"
+   }
+  },
+  "MuscleMap: MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "MuscleMap：MIT License"
+   }
+  },
+  "My doctor is happy for me to follow a calorie target": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "医師からカロリー目標に従ってよいと言われている"
+   }
+  },
+  "My equipment": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "マイ器具"
+   }
+  },
+  "Name": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "名前"
+   }
+  },
+  "Name it and pick a body part; it behaves like any other exercise.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "名前を付けて部位を選択してください。他の種目と同じように使えます。"
+   }
+  },
+  "Names and logos of the organisations above belong to their owners and are used only to credit their work. None of them endorses GymFree.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上記の組織の名称およびロゴはそれぞれの所有者に帰属し、その成果物のクレジット表示のためにのみ使用しています。いずれの組織もGymFreeを推奨していません。"
+   }
+  },
+  "Names, logos, insignia and uniforms that appear in the app or its videos belong to their owners. They are shown only to credit where content comes from or because they appear in the original footage, never to suggest a connection. Apple, iPhone, iPad and Apple Health are trademarks of Apple Inc.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "アプリやその動画に表示される名称、ロゴ、記章、制服はそれぞれの所有者に帰属します。これらはコンテンツの出典を示すため、または元の映像に映っているために表示しているだけであり、関係があることを示唆するものではありません。Apple、iPhone、iPad、Apple HealthはApple Inc.の商標です。"
+   }
+  },
+  "National Eating Disorder Information Centre. Free; phone Monday to Friday (Eastern), live chat on the website.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "全国摂食障害情報センター。無料。電話は月曜～金曜（米国東部時間）、ウェブサイトではライブチャットも利用できます。"
+   }
+  },
+  "National freephone, Monday to Friday 9:00–21:00.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "全国共通のフリーダイヤル、月曜～金曜 9:00～21:00。"
+   }
+  },
+  "Needs equipment you don’t have": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "持っていない器具が必要です"
+   }
+  },
+  "New": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "新規"
+   }
+  },
+  "New exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "新しい種目"
+   }
+  },
+  "New records": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "新記録"
+   }
+  },
+  "New routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "新しいルーティン"
+   }
+  },
+  "New, or not in years": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "初めて、または何年もやっていない"
+   }
+  },
+  "Next": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "次へ"
+   }
+  },
+  "Next month": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "翌月"
+   }
+  },
+  "Next set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "次のセット"
+   }
+  },
+  "Next version": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "次のバージョン"
+   }
+  },
+  "Next week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "翌週"
+   }
+  },
+  "No bar": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バーなし"
+   }
+  },
+  "No data yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだデータがありません"
+   }
+  },
+  "No endorsement": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "推奨・提携の否定"
+   }
+  },
+  "No entries yet — log your weight to start the curve.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだ記録がありません。体重を記録するとグラフが表示されます。"
+   }
+  },
+  "No exercises logged yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだ記録した種目がありません"
+   }
+  },
+  "No exercises yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだ種目がありません"
+   }
+  },
+  "No history yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだ履歴がありません"
+   }
+  },
+  "No match": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "一致する項目なし"
+   }
+  },
+  "No matches in the food list.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食品リストに一致するものがありません。"
+   }
+  },
+  "No muscles worked": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "鍛えた筋肉なし"
+   }
+  },
+  "No permission is needed. USDA asks that FoodData Central be named as the source.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "許可は不要です。USDAは、出典としてFoodData Centralを明記するよう求めています。"
+   }
+  },
+  "No plate line under the sets.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セットの下にプレートの行を表示しません。"
+   }
+  },
+  "No route was recorded.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルートは記録されませんでした。"
+   }
+  },
+  "No routines yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだルーティンがありません"
+   }
+  },
+  "No sessions logged yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだ記録したセッションがありません"
+   }
+  },
+  "No sets are left in this workout, so there is nothing to save. Delete it from your history?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このワークアウトにはセットが残っていないため、保存するものがありません。履歴から削除しますか？"
+   }
+  },
+  "No targets for these answers.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "これらの回答に対する目標はありません。"
+   }
+  },
+  "No warranty": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "無保証"
+   }
+  },
+  "No workouts yet.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだワークアウトがありません。"
+   }
+  },
+  "None": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "なし"
+   }
+  },
+  "Not counted for progression": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プログレッションに含めない"
+   }
+  },
+  "Not in the library — added as your own exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライブラリにない種目：独自の種目として追加"
+   }
+  },
+  "Not rated": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "未評価"
+   }
+  },
+  "Not yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだ終了しない"
+   }
+  },
+  "Note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "メモ"
+   }
+  },
+  "Note (optional): loading cues, anything worth remembering": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "メモ（オプション）：重量設定のコツなど、覚えておきたいこと"
+   }
+  },
+  "Nothing left: went to failure": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "余力なし：限界まで"
+   }
+  },
+  "Nothing logged yet": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "まだ何も記録していません"
+   }
+  },
+  "Nothing new to import": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "新しく読み込むものはありません"
+   }
+  },
+  "Nothing of it is saved.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "何も保存されません。"
+   }
+  },
+  "Nothing to import from that file": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "そのファイルから読み込めるものはありません"
+   }
+  },
+  "Notifications are off for GymFree. Turn them on in the Settings app to get reminders.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeの通知がオフになっています。リマインダーを受け取るには、設定Appで通知をオンにしてください。"
+   }
+  },
+  "OK": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "OK"
+   }
+  },
+  "Off": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "オフ"
+   }
+  },
+  "On": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "オン"
+   }
+  },
+  "On my feet most of the day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1日のほとんど立っている"
+   }
+  },
+  "One more rep in the tank": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あと1回できる"
+   }
+  },
+  "One set at a time, with spoken cues over your music": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1セットずつ、音楽に重ねて音声ガイドが流れます"
+   }
+  },
+  "One stack: a belt, a landmine, a plate-loaded machine, a sled.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1か所に積む：ベルト、ランドマイン、プレート式マシン、スレッド。"
+   }
+  },
+  "Online chat every evening 19:00–21:00, and a forum.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "毎晩19:00～21:00のオンラインチャットと掲示板。"
+   }
+  },
+  "Open Settings": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "設定を開く"
+   }
+  },
+  "Open the Health app": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスケアAppを開く"
+   }
+  },
+  "Open-source licences": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "オープンソースライセンス"
+   }
+  },
+  "Opening hours change from time to time; the website has the current ones. Freephone numbers usually work only from inside their country.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "受付時間は変更されることがあります。最新の情報はウェブサイトで確認してください。フリーダイヤルは通常、その国の国内からのみ利用できます。"
+   }
+  },
+  "Optional. A daily calorie target and a protein, fat and carb split from your answers, based on independent research. No meal plans, and you can turn it off any time.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "オプション。独立した研究に基づき、回答から1日のカロリー目標と、たんぱく質・脂質・炭水化物の配分を算出します。食事プランはなく、いつでもオフにできます。"
+   }
+  },
+  "Optional. Dismissed suggestions stay hidden for this routine.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "オプション。非表示にした提案は、このルーティンでは表示されないままになります。"
+   }
+  },
+  "Original": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "オリジナル"
+   }
+  },
+  "Other countries": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "その他の国"
+   }
+  },
+  "Other routines": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "その他のルーティン"
+   }
+  },
+  "PR": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "PR"
+   }
+  },
+  "Pace": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ペース"
+   }
+  },
+  "Pace /%@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ペース/%@"
+   }
+  },
+  "Part of Lottie.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Lottieの一部。"
+   }
+  },
+  "Pause": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "一時停止"
+   }
+  },
+  "Paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "一時停止中"
+   }
+  },
+  "Per side": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "片側ごと"
+   }
+  },
+  "Period": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "期間"
+   }
+  },
+  "Pick a body part.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "部位を選択してください。"
+   }
+  },
+  "Pick a routine. Sets, reps and weight come next.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンを選択してください。セット数、回数、重量は次に設定します。"
+   }
+  },
+  "Pick an icon": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "アイコンを選択"
+   }
+  },
+  "Pick equipment.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "器具を選択してください。"
+   }
+  },
+  "Pixabay Content License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pixabay Content License"
+   }
+  },
+  "Pixabay Content License (summary)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pixabay Content License（概要）"
+   }
+  },
+  "Pixabay terms, section 5: Content License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Pixabay利用規約 第5条：Content License"
+   }
+  },
+  "Plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プラン"
+   }
+  },
+  "Planned": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "予定"
+   }
+  },
+  "Planned sessions start from": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "予定セッションの初期値"
+   }
+  },
+  "Plate loading": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プレートの付け方"
+   }
+  },
+  "Plates": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プレート"
+   }
+  },
+  "Plates split over both sides of a bar.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プレートをバーの両側に振り分けます。"
+   }
+  },
+  "Plays GymFree's exercise animations.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeの種目アニメーションを再生します。"
+   }
+  },
+  "Precise Location is off, so the route will be rough. Turn it on in Settings → GymFree → Location.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "正確な位置情報がオフのため、ルートは大まかになります。「設定」→「GymFree」→「位置情報」でオンにしてください。"
+   }
+  },
+  "Precise location is off": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "正確な位置情報がオフです"
+   }
+  },
+  "Pregnant": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "妊娠中"
+   }
+  },
+  "Pregnant or recently gave birth": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "妊娠中または出産後間もない"
+   }
+  },
+  "Prev": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "前へ"
+   }
+  },
+  "Previous month": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "前月"
+   }
+  },
+  "Previous version": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "前のバージョン"
+   }
+  },
+  "Previous week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "前週"
+   }
+  },
+  "Print or save as PDF": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プリントまたはPDFとして保存"
+   }
+  },
+  "Privacy": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プライバシー"
+   }
+  },
+  "Privacy policy": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プライバシーポリシー"
+   }
+  },
+  "Privacy policy on the web": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Web上のプライバシーポリシー"
+   }
+  },
+  "Progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "推移"
+   }
+  },
+  "Progress chart": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "推移グラフ"
+   }
+  },
+  "Progression": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プログレッション"
+   }
+  },
+  "Progression settings": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プログレッション設定"
+   }
+  },
+  "Protein": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "たんぱく質"
+   }
+  },
+  "Protein (for information)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "たんぱく質（参考）"
+   }
+  },
+  "Protein · fat · carbs": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "たんぱく質 · 脂質 · 炭水化物"
+   }
+  },
+  "Public domain": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "パブリックドメイン"
+   }
+  },
+  "Public domain (CC0 1.0)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "パブリックドメイン（CC0 1.0）"
+   }
+  },
+  "Public domain (U.S. government work), under the Department's conditions of use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "パブリックドメイン（米国政府の著作物）、同省の利用条件に基づく"
+   }
+  },
+  "Pull-up bar": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "懸垂バー"
+   }
+  },
+  "Push / Pull / Legs": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プッシュ / プル / 脚"
+   }
+  },
+  "Push, pull and legs each get their own day.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プッシュ、プル、脚をそれぞれ別の日に行います。"
+   }
+  },
+  "Quick check-in": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "クイックチェックイン"
+   }
+  },
+  "R": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "右"
+   }
+  },
+  "RIR": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "RIR"
+   }
+  },
+  "RPE": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "RPE"
+   }
+  },
+  "Ramp-up sets added before the work sets, so you don’t have to add them by hand each session.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークセットの前に追加される段階的なウォームアップセット。毎回手動で追加する必要はありません。"
+   }
+  },
+  "Range": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "期間"
+   }
+  },
+  "Read the privacy policy online": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プライバシーポリシーをオンラインで読む"
+   }
+  },
+  "Reading…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "読み込み中…"
+   }
+  },
+  "Ready": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "準備完了"
+   }
+  },
+  "Recent weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "最近の体重記録"
+   }
+  },
+  "Recent workouts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "最近のワークアウト"
+   }
+  },
+  "Recovery": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "リカバリー"
+   }
+  },
+  "Reminds you at this time on days that have a routine planned, unless you've already trained.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンが予定されている日のこの時刻に通知します。すでにトレーニング済みの場合は通知しません。"
+   }
+  },
+  "Remove": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "削除"
+   }
+  },
+  "Remove %@ from %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%2$@から%1$@を削除"
+   }
+  },
+  "Remove %@?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@を削除しますか？"
+   }
+  },
+  "Remove burst": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ミニセットを削除"
+   }
+  },
+  "Remove drop": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ドロップを削除"
+   }
+  },
+  "Remove exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目を削除"
+   }
+  },
+  "Remove from favourites": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "お気に入りから削除"
+   }
+  },
+  "Remove from routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンから削除"
+   }
+  },
+  "Remove goal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "目標を削除"
+   }
+  },
+  "Remove this set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このセットを削除"
+   }
+  },
+  "Rename workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト名を変更"
+   }
+  },
+  "Reorder": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "並べ替え"
+   }
+  },
+  "Rep maxes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "回数別の最大重量"
+   }
+  },
+  "Replace": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "置き換える"
+   }
+  },
+  "Replace exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目を置き換える"
+   }
+  },
+  "Replace planned days?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "予定している日を置き換えますか？"
+   }
+  },
+  "Replace · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "置き換える · %@"
+   }
+  },
+  "Replaces your current Monday–Sunday assignments.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "現在の月曜～日曜の割り当てを置き換えます。"
+   }
+  },
+  "Reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "回数"
+   }
+  },
+  "Reps climb by one whenever every set was clean. Set a ceiling to add sets instead of reps forever.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべてのセットを問題なく終えるたびに、回数が1回ずつ増えます。上限を設定すると、回数を増やし続ける代わりにセットが追加されます。"
+   }
+  },
+  "Reps climb to %lld, then a set is added and the reps start over. At %lld sets it asks you to add weight instead.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "回数が%1$lld回まで増えると、セットが1つ追加され、回数は最初に戻ります。%2$lldセットに達すると、代わりに重量を増やすよう促します。"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Reps from": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "回数（下限）"
+   }
+  },
+  "Reps left in the tank": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "余力回数"
+   }
+  },
+  "Reps per side": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "片側ごとの回数"
+   }
+  },
+  "Reps up to": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "回数（上限）"
+   }
+  },
+  "Rescheduled": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "変更済み"
+   }
+  },
+  "Reset everything": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべてをリセット"
+   }
+  },
+  "Reset everything?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべてをリセットしますか？"
+   }
+  },
+  "Resistance bands": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "レジスタンスバンド"
+   }
+  },
+  "Rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩"
+   }
+  },
+  "Rest %lld minutes.": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld分休憩。"
+      }
+     }
+    }
+   }
+  },
+  "Rest %lld seconds.": {
+   "variations": {
+    "plural": {
+     "other": {
+      "stringUnit": {
+       "state": "translated",
+       "value": "%lld秒休憩。"
+      }
+     }
+    }
+   }
+  },
+  "Rest (s)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩（秒）"
+   }
+  },
+  "Rest / skip this day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩 / この日はスキップ"
+   }
+  },
+  "Rest after each set of this exercise. Leave at 0 to use your default rest timer.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "この種目の各セット後の休憩時間。0のままにすると、デフォルトの休憩タイマーが使われます。"
+   }
+  },
+  "Rest alarm": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩アラーム"
+   }
+  },
+  "Rest day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休養日"
+   }
+  },
+  "Rest day, but no one’s stopping you.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休養日ですが、トレーニングしても構いません。"
+   }
+  },
+  "Rest over": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩終了"
+   }
+  },
+  "Rest timer": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩タイマー"
+   }
+  },
+  "Rest-pause": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "レストポーズ"
+   }
+  },
+  "Rest-pause always trains as one warm-up set at this rep count, then one rest-pause work set. “Sets” is not used.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "レストポーズでは常に、この回数でウォームアップセットを1セット行い、その後レストポーズのワークセットを1セット行います。「セット数」は使用されません。"
+   }
+  },
+  "Rest-pause burst": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "レストポーズのミニセット"
+   }
+  },
+  "Rest-pause reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "レストポーズの回数"
+   }
+  },
+  "Rest-pause rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "レストポーズの休憩"
+   }
+  },
+  "Resting": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩中"
+   }
+  },
+  "Resume": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "再開"
+   }
+  },
+  "Ride": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライド"
+   }
+  },
+  "Ride in progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライド中"
+   }
+  },
+  "Ride paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライド一時停止中"
+   }
+  },
+  "Ride saved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライドを保存しました"
+   }
+  },
+  "Route": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルート"
+   }
+  },
+  "Route map": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルートマップ"
+   }
+  },
+  "Routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティン"
+   }
+  },
+  "Routine deleted": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンは削除されました"
+   }
+  },
+  "Routine name": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティン名"
+   }
+  },
+  "Routines": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティン"
+   }
+  },
+  "Rule": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルール"
+   }
+  },
+  "Run": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ラン"
+   }
+  },
+  "Run in progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ラン中"
+   }
+  },
+  "Run paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ラン一時停止中"
+   }
+  },
+  "Run saved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ランを保存しました"
+   }
+  },
+  "Save": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "保存"
+   }
+  },
+  "Save & start workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "保存してワークアウトを開始"
+   }
+  },
+  "Save as routine": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンとして保存"
+   }
+  },
+  "Save as routine?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティンとして保存しますか？"
+   }
+  },
+  "Save changes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "変更を保存"
+   }
+  },
+  "Save goal": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "目標を保存"
+   }
+  },
+  "Save it": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "保存する"
+   }
+  },
+  "Save this food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "この食品を保存"
+   }
+  },
+  "Save to Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスケアに保存"
+   }
+  },
+  "Save workout changes?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトの変更を保存しますか？"
+   }
+  },
+  "Save workouts, walks and weigh-ins to Apple Health, and read your weight and steps. Off unless you turn it on.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト、ウォーキング、体重記録をヘルスケアに保存し、体重と歩数を読み取ります。オンにしない限りオフのままです。"
+   }
+  },
+  "Save your edits to this workout, or keep the original record.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このワークアウトへの編集内容を保存するか、元の記録を残してください。"
+   }
+  },
+  "Saved as routine “%@”": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ルーティン「%@」として保存しました"
+   }
+  },
+  "Saved food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "保存した食品"
+   }
+  },
+  "Saved foods": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "保存した食品"
+   }
+  },
+  "Saved to Apple Health": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヘルスケアに保存済み"
+   }
+  },
+  "Search exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目を検索"
+   }
+  },
+  "Search foods": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "食品を検索"
+   }
+  },
+  "Search foods instead": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "代わりに食品を検索"
+   }
+  },
+  "Search for another food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "別の食品を検索"
+   }
+  },
+  "Search…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "検索…"
+   }
+  },
+  "Seat 4, pin 7…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "シート4、ピン7…"
+   }
+  },
+  "Seconds": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "秒"
+   }
+  },
+  "See which lift is holding back the rest.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "どのリフトが他の足を引っ張っているかを確認できます。"
+   }
+  },
+  "Select all": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "すべて選択"
+   }
+  },
+  "Send plan file": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランファイルを送信"
+   }
+  },
+  "Session note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セッションのメモ"
+   }
+  },
+  "Sessions with this exercise show up here.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "この種目を行ったセッションがここに表示されます。"
+   }
+  },
+  "Set %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%lldセット目"
+   }
+  },
+  "Set %lld of %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "全%2$lldセット中%1$lldセット目"
+   }
+  },
+  "Set done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セット完了"
+   }
+  },
+  "Sets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セット数"
+   }
+  },
+  "Settings": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "設定"
+   }
+  },
+  "Share plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランを共有"
+   }
+  },
+  "Share the privacy policy link": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プライバシーポリシーのリンクを共有"
+   }
+  },
+  "Share your plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランを共有"
+   }
+  },
+  "Show demo": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "デモを表示"
+   }
+  },
+  "Show it next time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "次回も表示する"
+   }
+  },
+  "Show plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランを表示"
+   }
+  },
+  "Show the map full screen": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "マップをフルスクリーンで表示"
+   }
+  },
+  "Show the whole workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト全体を表示"
+   }
+  },
+  "Showing %lld of %lld kinds of equipment, plus bodyweight exercises.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%#@p@"
+   },
+   "substitutions": {
+    "p": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%2$lld種類中%1$lld種類の器具と、自重種目を表示しています。"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Showing maintenance only until your doctor is happy for you to follow a target.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "医師から目標に従ってよいと言われるまでは、維持カロリーのみを表示します。"
+   }
+  },
+  "Shown every time you do this exercise.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "この種目を行うたびに表示されます。"
+   }
+  },
+  "Sick, missed a day or want a different session? Pick what to train instead.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体調不良、休んでしまった日、または別のセッションをしたいときは、代わりに行うトレーニングを選んでください。"
+   }
+  },
+  "Single stack": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1か所に積む"
+   }
+  },
+  "Skip rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩をスキップ"
+   }
+  },
+  "Slide or tap to set your weight — tracked before every workout so your curve stays honest.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "スライドまたはタップして体重を設定してください。毎回のワークアウト前に記録することで、グラフが正確に保たれます。"
+   }
+  },
+  "Software": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ソフトウェア"
+   }
+  },
+  "Something went wrong": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "問題が発生しました"
+   }
+  },
+  "Sounds": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "サウンド"
+   }
+  },
+  "Source code": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ソースコード"
+   }
+  },
+  "Speed (km/h)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "速度（km/h）"
+   }
+  },
+  "Speed (mph)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "速度（mph）"
+   }
+  },
+  "Speed unit": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "速度の単位"
+   }
+  },
+  "Split": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "分割"
+   }
+  },
+  "Split into two routines": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "2つのルーティンに分割"
+   }
+  },
+  "Split superset": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "スーパーセットを解除"
+   }
+  },
+  "Spoken cues": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "音声ガイド"
+   }
+  },
+  "Start": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "スタート"
+   }
+  },
+  "Start %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@を開始"
+   }
+  },
+  "Start hold": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ホールド開始"
+   }
+  },
+  "Start ride": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライドを開始"
+   }
+  },
+  "Start run": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ランを開始"
+   }
+  },
+  "Start set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セットを開始"
+   }
+  },
+  "Start time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "開始時刻"
+   }
+  },
+  "Start walk": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォーキングを開始"
+   }
+  },
+  "Start without weighing in": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重を記録せずに開始"
+   }
+  },
+  "Start workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトを開始"
+   }
+  },
+  "Start workouts in guided mode": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ガイドモードでワークアウトを開始"
+   }
+  },
+  "Starter plans": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "スタータープラン"
+   }
+  },
+  "Stats": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "統計"
+   }
+  },
+  "Stay strong and steady": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "強く安定した体を保つ"
+   }
+  },
+  "Steady · 0.5% a week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "標準 · 週0.5%"
+   }
+  },
+  "Step (%@)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "増加量（%@）"
+   }
+  },
+  "Step (seconds)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "増加量（秒）"
+   }
+  },
+  "Steps, 7-day average": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "歩数（7日間平均）"
+   }
+  },
+  "Steps, cues, setup…": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "手順、コツ、セットアップ…"
+   }
+  },
+  "Stop": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "停止"
+   }
+  },
+  "Stop and get help if you feel chest pain or pressure, faintness or dizziness, unusual breathlessness, a racing or irregular heartbeat, or sharp pain.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "胸の痛みや圧迫感、気が遠くなる感覚やめまい、異常な息切れ、動悸や不整脈、鋭い痛みを感じたら、運動を中止して助けを求めてください。"
+   }
+  },
+  "Strength": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "筋力"
+   }
+  },
+  "Strength workouts are saved with their start and end time; GymFree does not estimate calories. Walks, runs and rides are saved with their distance and route.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "筋力トレーニングのワークアウトは開始時刻と終了時刻とともに保存されます。GymFreeはカロリーを推定しません。ウォーキング、ラン、ライドは距離とルートとともに保存されます。"
+   }
+  },
+  "Structural balance": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "構造的バランス"
+   }
+  },
+  "Sturdy table or low bar to row under": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "下にもぐってロウができる丈夫なテーブルや低いバー"
+   }
+  },
+  "Suggestions": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "提案"
+   }
+  },
+  "Superset": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "スーパーセット"
+   }
+  },
+  "Superset with above": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上の種目とスーパーセットにする"
+   }
+  },
+  "Support and helplines": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "サポートとヘルプライン"
+   }
+  },
+  "Support for families and carers of someone with an eating disorder.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "摂食障害のある人の家族や介護者のためのサポート。"
+   }
+  },
+  "Swap exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目を入れ替える"
+   }
+  },
+  "Switching the unit offers to convert every stored weight. Weight decimals only change how precisely weights are shown.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "単位を切り替えると、保存されているすべての重量を換算するか確認されます。重量の小数点以下の桁数は、重量の表示の細かさだけを変更します。"
+   }
+  },
+  "System": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "システム"
+   }
+  },
+  "Table": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "基準表"
+   }
+  },
+  "Tap a trained day for details · tap any other day to plan a session": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "トレーニングした日をタップすると詳細を表示 · その他の日をタップするとセッションを予定できます"
+   }
+  },
+  "Tap an exercise to change its sets and reps. Swipe right to superset it with the one above, left to remove it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目をタップするとセット数と回数を変更できます。右にスワイプすると上の種目とスーパーセットになり、左にスワイプすると削除します。"
+   }
+  },
+  "Target weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "目標体重"
+   }
+  },
+  "Targets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "目標"
+   }
+  },
+  "Terms & disclaimers": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "規約と免責事項"
+   }
+  },
+  "Terms of use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "利用規約"
+   }
+  },
+  "Thanks to": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "謝辞"
+   }
+  },
+  "That file is empty": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "そのファイルは空です"
+   }
+  },
+  "That file’s columns aren’t recognised. GymFree reads exports from FitNotes, Strong and Hevy, and any CSV with a date, exercise, weight and reps.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "そのファイルの列を認識できません。GymFreeは、FitNotes、Strong、Hevyから書き出したファイル、および日付・種目・重量・回数を含む任意のCSVを読み込めます。"
+   }
+  },
+  "That is not a GymFree or openGym backup.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeまたはopenGymのバックアップではありません。"
+   }
+  },
+  "That isn't a plan file.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランファイルではありません。"
+   }
+  },
+  "That's": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリー換算"
+   }
+  },
+  "The \"Classic\" exercise animations, and the exercise names, muscles and instructions that openGym's catalogue is built from.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "「クラシック」の種目アニメーション、およびopenGymのカタログのもとになっている種目名、筋肉、やり方。"
+   }
+  },
+  "The App Store version is licensed to you under Apple's standard licence agreement (EULA). It doesn't limit your rights under the GNU AGPL to GymFree's source code.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "App Store版は、Appleの標準使用許諾契約（EULA）に基づいてあなたに使用許諾されます。これは、GymFreeのソースコードに関してGNU AGPLのもとであなたが持つ権利を制限するものではありません。"
+   }
+  },
+  "The Eating Disorders Association of Ireland. Evening and morning sessions; see the website for times.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "アイルランド摂食障害協会。夜と朝に対応しています。時間はウェブサイトで確認してください。"
+   }
+  },
+  "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "米国戦争省（DoW）の視覚情報が表示されていることは、DoWによる推奨を意味するものでも、推奨にあたるものでもありません。"
+   }
+  },
+  "The complete source code is public; see Open-source licences.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "完全なソースコードは公開されています。「オープンソースライセンス」を参照してください。"
+   }
+  },
+  "The energy equations were built separately for female and male bodies; pick the one that fits best. Weight updates from your weigh-ins.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "エネルギー計算式は、女性の体と男性の体で別々に作られています。最も当てはまるほうを選んでください。体重は体重記録から更新されます。"
+   }
+  },
+  "The exercise names and instructions in openGym's catalogue (originally from ExerciseDB by AscendAPI).": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGymのカタログにある種目名とやり方（元はAscendAPIのExerciseDBのもの）。"
+   }
+  },
+  "The file does not say which unit it uses — numbers are imported as they are.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ファイルに使用単位の記載がありません。数値はそのまま読み込まれます。"
+   }
+  },
+  "The file has your routines only, none of your workouts or weigh-ins. A friend imports it into GymFree or openGym.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このファイルにはルーティンのみが含まれ、ワークアウトや体重記録は含まれません。友だちがGymFreeまたはopenGymに読み込んで使います。"
+   }
+  },
+  "The file is in %@ and your profile is in %@ — weights will be converted.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ファイルの単位は%1$@、プロフィールの単位は%2$@です。重量は換算されます。"
+   }
+  },
+  "The file mixes kg and lb — each set is converted to %@.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ファイルにkgとlbが混在しています。各セットは%@に換算されます。"
+   }
+  },
+  "The food database in calories & food: about 7,700 generic foods (Foundation Foods and SR Legacy).": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "「カロリーと食事」の食品データベース：約7,700種類の一般的な食品（Foundation FoodsおよびSR Legacy）。"
+   }
+  },
+  "The full licence is included in the app, below and under Open-source licences.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライセンスの全文はアプリ内の下記および「オープンソースライセンス」に収録しています。"
+   }
+  },
+  "The licence text is provided in English.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ライセンス文は英語で提供されています。"
+   }
+  },
+  "The muscle outlines in the body diagrams (through openGym).": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ボディ図の筋肉の輪郭（openGym経由）。"
+   }
+  },
+  "The muscle outlines of the body diagrams.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ボディ図の筋肉の輪郭。"
+   }
+  },
+  "The new plan will be scheduled on %@. Existing routines are kept; only those days of the weekly plan change.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "新しいプランは%@に予定されます。既存のルーティンはそのまま残り、週間プランのその曜日だけが変更されます。"
+   }
+  },
+  "The pace is limited to keep it safe for your body size and age.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体格と年齢に対して安全な範囲になるよう、ペースを制限しています。"
+   }
+  },
+  "The plates you own; the plate line under each set loads from them.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "持っているプレート。各セットの下のプレート表示はこれをもとに計算されます。"
+   }
+  },
+  "The privacy policy is provided in English.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プライバシーポリシーは英語で提供されています。"
+   }
+  },
+  "The session keeps its length. Personal records are worked out again from the new order.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セッションの長さは変わりません。自己ベストは新しい順序に基づいて再計算されます。"
+   }
+  },
+  "The sets you logged for this exercise in this session will be lost.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このセッションでこの種目に記録したセットは失われます。"
+   }
+  },
+  "The sets you logged in this session will be lost.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このセッションで記録したセットは失われます。"
+   }
+  },
+  "The standard set, plenty of each. Change any count to make it yours.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "標準セットで、各プレートが十分にあります。数を変更して自分用にできます。"
+   }
+  },
+  "The step average can set the activity in Calories & food. A dash means Health has none, or GymFree may not read it (Health never says which).": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "歩数の平均値を「カロリーと食事」のアクティビティに設定できます。ダッシュは、ヘルスケアにデータがないか、GymFreeに読み取りが許可されていないことを示します（ヘルスケアはどちらなのかを知らせません）。"
+   }
+  },
+  "The videos appear only inside exercise demos, never as files on their own, and their creators are credited anyway.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "動画は種目のデモ内でのみ表示され、単独のファイルとして提供されることはありません。また、制作者のクレジットも表示しています。"
+   }
+  },
+  "Theme": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "テーマ"
+   }
+  },
+  "Then": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "その後"
+   }
+  },
+  "There is already a workout on that day.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "その日にはすでにワークアウトがあります。"
+   }
+  },
+  "This is the lowest target GymFree sets; a slower pace is the safe option here.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "これはGymFreeが設定する最も低い目標です。ここでは、よりゆるやかなペースが安全な選択です。"
+   }
+  },
+  "This licence text is missing from the app.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このライセンス文はアプリに含まれていません。"
+   }
+  },
+  "This month": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "今月"
+   }
+  },
+  "This removes it from your history for good.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "履歴から完全に削除されます。"
+   }
+  },
+  "This removes it from your history for good. The copy in Apple Health stays; delete it there if you want.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "履歴から完全に削除されます。ヘルスケア内のコピーは残るので、必要に応じてそちらで削除してください。"
+   }
+  },
+  "This removes the exercise from your current session.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "現在のセッションからこの種目を削除します。"
+   }
+  },
+  "This replaces all current data with the backup file: %lld workouts and %lld routines.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "現在のすべてのデータが、バックアップファイルの内容（%#@a@と%#@b@）に置き換えられます。"
+   },
+   "substitutions": {
+    "a": {
+     "argNum": 1,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "ワークアウト%arg件"
+        }
+       }
+      }
+     }
+    },
+    "b": {
+     "argNum": 2,
+     "formatSpecifier": "lld",
+     "variations": {
+      "plural": {
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "ルーティン%arg件"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Three more reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あと3回できる"
+   }
+  },
+  "Three sessions, the whole body each time.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週3回、毎回全身を鍛えます。"
+   }
+  },
+  "Ticks off the current set and starts the rest.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "現在のセットを完了にして休憩を開始します。"
+   }
+  },
+  "Time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "時間"
+   }
+  },
+  "Time for your next set.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "次のセットの時間です。"
+   }
+  },
+  "Time per session": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1回のセッション時間"
+   }
+  },
+  "Tip: at your body size, training while eating around maintenance can build muscle and lose fat at once.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ヒント：あなたの体格なら、維持カロリー程度の食事でトレーニングすることで、筋肉をつけながら脂肪を落とすことができます。"
+   }
+  },
+  "Today": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "今日"
+   }
+  },
+  "Today · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "今日 · %@"
+   }
+  },
+  "Top of the range": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "レンジの上限"
+   }
+  },
+  "Top set": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "トップセット"
+   }
+  },
+  "Trademarks": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "商標"
+   }
+  },
+  "Trained": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "トレーニング済み"
+   }
+  },
+  "Training right now?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "現在トレーニングしていますか？"
+   }
+  },
+  "Trimmed, cropped and resized. Credit isn't required by the Pixabay Content License but is given anyway.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "トリミング、切り抜き、サイズ変更を行っています。Pixabay Content Licenseではクレジット表記は不要ですが、表示しています。"
+   }
+  },
+  "Trimmed, resized, without sound. %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "トリミング、サイズ変更、音声なし。%@"
+   }
+  },
+  "Turn off calories & food": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "カロリーと食事をオフにする"
+   }
+  },
+  "Turn voice cues off": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "音声ガイドをオフにする"
+   }
+  },
+  "Turn voice cues on": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "音声ガイドをオンにする"
+   }
+  },
+  "Two exercise videos.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "2本の種目動画。"
+   }
+  },
+  "Two halves": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "前半と後半"
+   }
+  },
+  "Two halves, about %lld and %lld min": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "前半と後半、約%lld分と%lld分"
+   }
+  },
+  "Two more reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あと2回できる"
+   }
+  },
+  "Type": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種類"
+   }
+  },
+  "U.S. copyright law, 17 U.S.C. § 105": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "米国著作権法 17 U.S.C. § 105"
+   }
+  },
+  "USDA FoodData Central": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "USDA FoodData Central"
+   }
+  },
+  "USDA average, per 100 g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "USDA平均値（100 gあたり）"
+   }
+  },
+  "Under 40": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "40歳未満"
+   }
+  },
+  "Under a year": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "1年未満"
+   }
+  },
+  "Undo": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "取り消す"
+   }
+  },
+  "Unfinished ride": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "未完了のライド"
+   }
+  },
+  "Unfinished run": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "未完了のラン"
+   }
+  },
+  "Unfinished walk": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "未完了のウォーキング"
+   }
+  },
+  "Unlink": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "リンク解除"
+   }
+  },
+  "Unlink from above": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上の種目とのリンクを解除"
+   }
+  },
+  "Up next": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "次の種目"
+   }
+  },
+  "Up to 6 months": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "6か月まで"
+   }
+  },
+  "Upper / Lower": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上半身 / 下半身"
+   }
+  },
+  "Upper and lower body": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上半身と下半身"
+   }
+  },
+  "Upper and lower body, about %lld and %lld min": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上半身と下半身、約%lld分と%lld分"
+   }
+  },
+  "Upper body": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上半身"
+   }
+  },
+  "Upper body twice, lower body twice.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上半身を週2回、下半身を週2回。"
+   }
+  },
+  "Use": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "使用"
+   }
+  },
+  "Use default exercise": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "デフォルトの種目を使用"
+   }
+  },
+  "Use for %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@に使用"
+   }
+  },
+  "Use in this workout": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このワークアウトで使用"
+   }
+  },
+  "Use its weekly schedule": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランの週間スケジュールを使用"
+   }
+  },
+  "Use the arrows to switch between the versions available for this exercise.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "矢印を使って、この種目で利用できるバージョンを切り替えます。"
+   }
+  },
+  "Value": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "値"
+   }
+  },
+  "Values from USDA FoodData Central are averages; your food's label may differ, so edit any number. Weigh it the way it's described (raw or cooked). Carbs don't include fibre, as on EU labels; US labels count fibre in carbs.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "USDA FoodData Centralの数値は平均値です。お手元の食品の表示とは異なる場合があるので、必要に応じて数値を編集してください。記載どおりの状態（生または調理済み）で重さを量ってください。EUの表示と同様に、炭水化物には食物繊維を含みません。米国の表示では食物繊維が炭水化物に含まれています。"
+   }
+  },
+  "Version %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バージョン %@"
+   }
+  },
+  "Very hard": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "非常にきつい"
+   }
+  },
+  "Vibrate": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "バイブレーション"
+   }
+  },
+  "Video · %@": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "動画 · %@"
+   }
+  },
+  "Videos made by U.S. service members as part of their duties are not protected by copyright in the United States, so anyone may use them. The Department's conditions: don't use them in a way that suggests the Department endorses any person, business, product or service; everyone who uses them must show the disclaimer below; military names and insignia are trademarks; the people shown keep their privacy and publicity rights; and credit to whoever made the footage is requested.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "米軍の隊員が職務の一環として制作した動画は米国では著作権で保護されていないため、誰でも使用できます。同省の条件：同省が特定の個人、企業、製品、サービスを推奨していると示唆する方法で使用しないこと。使用する人は全員、下記の免責事項を表示すること。軍の名称と記章は商標であること。映っている人はプライバシー権とパブリシティ権を保持すること。また、映像を制作した人のクレジット表記が求められています。"
+   }
+  },
+  "Volume": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ボリューム"
+   }
+  },
+  "W": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "W"
+   }
+  },
+  "Waiting for permission": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "許可を待っています"
+   }
+  },
+  "Walk": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォーキング"
+   }
+  },
+  "Walk in progress": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォーキング中"
+   }
+  },
+  "Walk paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォーキング一時停止中"
+   }
+  },
+  "Walk saved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォーキングを保存しました"
+   }
+  },
+  "Walk, run or ride (GPS)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォーキング、ラン、ライド（GPS）"
+   }
+  },
+  "Warm-up": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォームアップ"
+   }
+  },
+  "Warm-up %lld of %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォームアップ 全%2$lldセット中%1$lldセット目"
+   }
+  },
+  "Warm-up set %lld": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォームアップセット%lld"
+   }
+  },
+  "Warm-up sets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ウォームアップセット数"
+   }
+  },
+  "Week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週"
+   }
+  },
+  "Week schedule": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週間スケジュール"
+   }
+  },
+  "Week starts on": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週の開始曜日"
+   }
+  },
+  "Week streak": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "連続週数"
+   }
+  },
+  "Weekly check skipped: the numbers don't add up yet. Weighing at the same time each day and logging whole days helps.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週次チェックをスキップしました：まだ数値のつじつまが合いません。毎日同じ時刻に体重を量り、1日分をすべて記録すると精度が上がります。"
+   }
+  },
+  "Weekly check: from your weigh-ins and logs, your daily energy use looks like about %@ kcal; your target has been adjusted.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週次チェック：体重記録と食事記録から、1日の消費エネルギーは約%@ kcalと推定されます。目標を調整しました。"
+   }
+  },
+  "Weekly plan:": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週間プラン："
+   }
+  },
+  "Weekly training plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "週間トレーニングプラン"
+   }
+  },
+  "Weigh in before workouts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト前に体重を記録"
+   }
+  },
+  "Weigh-ins": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重記録"
+   }
+  },
+  "Weight": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "重量"
+   }
+  },
+  "Weight (%@)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重（%@）"
+   }
+  },
+  "Weight (kg)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重（kg）"
+   }
+  },
+  "Weight (lb)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重（lb）"
+   }
+  },
+  "Weight 30d": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重（30日）"
+   }
+  },
+  "Weight decimals": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "重量の小数点以下の桁数"
+   }
+  },
+  "Weight drop (%)": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "重量の減少率（%）"
+   }
+  },
+  "Weight saved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "体重を保存しました"
+   }
+  },
+  "Weight unit": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "重量の単位"
+   }
+  },
+  "What this session hits": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このセッションで鍛える部位"
+   }
+  },
+  "What your plan covers": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プランでカバーしている部位"
+   }
+  },
+  "Why this plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "このプランの理由"
+   }
+  },
+  "Wikimedia Commons: reusing content": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "Wikimedia Commons：コンテンツの再利用"
+   }
+  },
+  "With kidney disease, protein is best set with your doctor.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "腎臓病がある場合、たんぱく質の量は医師と相談して決めるのが最適です。"
+   }
+  },
+  "With nothing at all you get a bodyweight plan; it builds muscle as well as weights when sets are hard enough.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "器具が何もない場合は自重のプランになります。セットが十分にきつければ、ウェイトと同じように筋肉がつきます。"
+   }
+  },
+  "Work": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "仕事"
+   }
+  },
+  "Workout complete": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト完了"
+   }
+  },
+  "Workout complete!": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト完了！"
+   }
+  },
+  "Workout day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトの日"
+   }
+  },
+  "Workout day reminder": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト日のリマインダー"
+   }
+  },
+  "Workout deleted": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトを削除しました"
+   }
+  },
+  "Workout moved": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトを移動しました"
+   }
+  },
+  "Workout updated": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウトを更新しました"
+   }
+  },
+  "Workouts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト"
+   }
+  },
+  "Workouts, walks, runs and rides": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ワークアウト、ウォーキング、ラン、ライド"
+   }
+  },
+  "Yes": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "はい"
+   }
+  },
+  "You": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あなた"
+   }
+  },
+  "You can read this again any time in Settings → About → Health & safety.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "この内容は「設定」→「情報」→「健康と安全」でいつでも読み返せます。"
+   }
+  },
+  "You haven’t checked off any sets. Finish the workout anyway?": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "チェックしたセットがありません。それでもワークアウトを終了しますか？"
+   }
+  },
+  "You still log the total: %lld is %lld per side.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "記録するのは合計回数です：%lld回は片側%lld回です。"
+   }
+  },
+  "Your goal is drawn as a line through the weight charts, and gains/losses are colored by whether they move toward it.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "目標は体重グラフに線で表示され、増減は目標に近づいているかどうかで色分けされます。"
+   }
+  },
+  "Your last session": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "前回のセッション"
+   }
+  },
+  "Your note": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "メモ"
+   }
+  },
+  "Your own list for %@.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@用の独自リスト。"
+   }
+  },
+  "Your plan": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "プラン"
+   }
+  },
+  "Your targets": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あなたの目標"
+   }
+  },
+  "Your week": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あなたの1週間"
+   }
+  },
+  "Your weight is already in the underweight range, so GymFree won't set a weight-loss target. A doctor can help if you're unsure what's right for you.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "あなたの体重はすでに低体重の範囲にあるため、GymFreeは減量の目標を設定しません。自分に合った目標がわからない場合は、医師に相談してください。"
+   }
+  },
+  "ZIPFoundation: MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ZIPFoundation：MIT License"
+   }
+  },
+  "about %lld g": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "約%lld g"
+   }
+  },
+  "about %lld min, after lifting": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "約%lld分、筋トレの後に"
+   }
+  },
+  "already added": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "追加済み"
+   }
+  },
+  "already in": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "追加済み"
+   }
+  },
+  "an easy start": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "無理のないスタート"
+   }
+  },
+  "and %lld more": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ほか%lld件"
+   }
+  },
+  "cm": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "cm"
+   }
+  },
+  "difficulty.light": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "軽め"
+   }
+  },
+  "exercises-dataset: MIT License": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "exercises-dataset：MIT License"
+   }
+  },
+  "for experienced lifters": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "経験者向け"
+   }
+  },
+  "heavy main lifts": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "重い主要種目"
+   }
+  },
+  "kilometres": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "キロメートル"
+   }
+  },
+  "left side": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "左側"
+   }
+  },
+  "macro.split": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "配分"
+   }
+  },
+  "map.finish": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "ゴール"
+   }
+  },
+  "map.start": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "スタート"
+   }
+  },
+  "miles": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "マイル"
+   }
+  },
+  "modified": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "改変あり"
+   }
+  },
+  "no exercises": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "種目なし"
+   }
+  },
+  "openGym by Duarte Santos": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGym（Duarte Santos作）"
+   }
+  },
+  "openGym classics": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGymクラシック"
+   }
+  },
+  "openGym notices": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGymの告知"
+   }
+  },
+  "openGym notices and app-store permission": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGymの告知とApp Storeでの配布許可"
+   }
+  },
+  "openGym © 2026 Duarte Santos. GymFree changes © 2026 the GymFree contributors. GymFree is a modified version of openGym and is free software under the GNU Affero General Public License v3.0 or later: you may share and change it under that licence, whose full text is under Open-source licences. It comes with ABSOLUTELY NO WARRANTY. The complete source code is at the Source code link.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGym © 2026 Duarte Santos。GymFreeの変更部分 © 2026 GymFreeのコントリビューター。GymFreeはopenGymの改変版であり、GNU Affero General Public License v3.0以降に基づくフリーソフトウェアです。このライセンスに従って共有・変更できます。ライセンスの全文は「オープンソースライセンス」にあります。本ソフトウェアは完全に無保証（ABSOLUTELY NO WARRANTY）です。完全なソースコードは「ソースコード」のリンク先にあります。"
+   }
+  },
+  "openGym's author allows distribution through app stores as an additional permission under section 7 of the licence, provided the source code stays available under the AGPL. It is.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "openGymの作者は、ライセンス第7条に基づく追加の許可として、ソースコードがAGPLのもとで引き続き入手可能であることを条件に、アプリストアを通じた配布を認めています。この条件は満たされています。"
+   }
+  },
+  "reps": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "回"
+   }
+  },
+  "right side": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "右側"
+   }
+  },
+  "strength and balance": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "筋力とバランス"
+   }
+  },
+  "strength plus cardio": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "筋トレと有酸素運動"
+   }
+  },
+  "the least that works": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "効果が出る最小限"
+   }
+  },
+  "the whole body each time": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "毎回全身"
+   }
+  },
+  "upper and lower body twice each": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "上半身と下半身を各2回"
+   }
+  },
+  "wger: licences of its exercise media": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "wger：種目メディアのライセンス"
+   }
+  },
+  "· Left": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "· 左"
+   }
+  },
+  "· Right": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "· 右"
+   }
+  },
+  "· changed for this day": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "· この日のみ変更"
+   }
+  },
+  "· rescheduled": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "· 予定変更"
+   }
+  },
+  "“%@” already exists.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "「%@」はすでに存在します。"
+   }
+  },
+  "“%@” and its exercises will be removed.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "「%@」とその種目が削除されます。"
+   }
+  },
+  "−15 s": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "−15秒"
+   }
+  }
+ },
+ "GymFree/InfoPlist.xcstrings": {
+  "NSAlarmKitUsageDescription": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは、消音モード中でも休憩が終わるとアラームを鳴らし、次のセットを始めるタイミングをお知らせします。"
+   }
+  },
+  "NSHealthShareUsageDescription": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは、体重を読み取って（選択した場合）体重記録に追加し、1日の歩数を読み取ってカロリー推定のアクティビティ部分に使用します。データがiPhoneの外に送信されることはありません。"
+   }
+  },
+  "NSHealthUpdateUsageDescription": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは、ワークアウト、ウォーキング、ラン、ライド（ルートを含む）、および体重記録をヘルスケアに保存します。"
+   }
+  },
+  "NSLocationWhenInUseUsageDescription": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "GymFreeは、ウォーキング、ラン、ライドを記録している間だけ位置情報を使用し、ルートを描いて距離とペースを測定します。位置情報はiPhone内にとどまります。"
+   }
+  }
+ },
+ "GymFreeWidgets/Localizable.xcstrings": {
+  "%@ · Paused": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "%@ · 一時停止中"
+   }
+  },
+  "+15 s": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "+15秒"
+   }
+  },
+  "Add 15 seconds of rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩を15秒延長"
+   }
+  },
+  "All sets done. Open GymFree to finish.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "全セット完了。GymFreeを開いて終了してください。"
+   }
+  },
+  "Rest over": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩終了"
+   }
+  },
+  "Rest · next up": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩 · 次の種目"
+   }
+  },
+  "Resting": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩中"
+   }
+  },
+  "Set done": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "セット完了"
+   }
+  },
+  "Skip rest": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "休憩をスキップ"
+   }
+  },
+  "Stop": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "停止"
+   }
+  },
+  "Ticks off the current set and starts the rest.": {
+   "stringUnit": {
+    "state": "translated",
+    "value": "現在のセットを完了にして休憩を開始します。"
+   }
+  }
+ }
+}

@@ -163,11 +163,11 @@ describe('which language to load (language.js)', () => {
     expect(LG.resolve('xx')).toMatchObject({ lang: 'en', pack: null })
   })
 
-  it('a profile that picked a language in openGym keeps it, with its name switches', () => {
-    A.load(JSON.stringify({ lang: 'fr', enParens: { fr: false }, enOnly: { fr: false } }))
-    expect(LG.resolve('he')).toEqual({ lang: 'fr', pack: 'fr', showEn: false, enOnly: false })
-    A.load(JSON.stringify({ lang: 'fr', langAuto: true }))
-    expect(LG.resolve('he')).toMatchObject({ lang: 'he' })
+  it('follows the app language even when an openGym profile picked one; name switches still apply', () => {
+    A.load(JSON.stringify({ lang: 'fr', enParens: { he: false }, enOnly: { he: false } }))
+    expect(LG.resolve('he')).toEqual({ lang: 'he', pack: 'he', showEn: false, enOnly: false })
+    A.load(JSON.stringify({ lang: 'en' }))
+    expect(LG.resolve('fr')).toMatchObject({ lang: 'fr', pack: 'fr' })
   })
 })
 
