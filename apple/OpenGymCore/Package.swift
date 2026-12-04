@@ -6,7 +6,7 @@ let package = Package(
     platforms: [.iOS(.v26), .macOS(.v15)],
     products: [.library(name: "OpenGymCore", targets: ["OpenGymCore"])],
     targets: [
-        .target(name: "OpenGymCore", resources: [.copy("Resources/engine.js"), .copy("Resources/body-paths.json")]),
+        .target(name: "OpenGymCore", resources: [.copy("Resources/engine.js"), .copy("Resources/body-paths.json"), .copy("Resources/i18n")]),
         .testTarget(name: "OpenGymCoreTests", dependencies: ["OpenGymCore"]),
     ]
 )

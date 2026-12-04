@@ -26,7 +26,9 @@ public final class Engine: @unchecked Sendable {
         }
     }
 
-    private init() {
+    /// A separate engine with its own state; the app uses `shared`. Tests that switch language
+    /// use their own so suites running alongside stay English.
+    init() {
         context = JSContext()!
         var lastError: String?
         context.exceptionHandler = { _, value in lastError = value?.toString() }

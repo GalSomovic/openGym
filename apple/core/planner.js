@@ -6,6 +6,7 @@
 import { need } from './actions.js'
 import { EXIDX } from '../../frontend/src/lib/exercises.js'
 import { uid } from '../../frontend/src/lib/format.js'
+import { t, tc, dateLocale } from './i18n-native.js'
 
 /* ------------------------------ slots → exercises (§13.3) ------------------------------ */
 
@@ -194,17 +195,17 @@ export function generatePlan(a = {}) {
   const safety = { level: 'ok', message: null }
   if (a.symptoms) {
     safety.level = 'stop'
-    safety.message = 'You mentioned chest pain, faintness or unusual breathlessness when active. Please see a doctor before starting; meanwhile this plan stays light.'
+    safety.message = t('You mentioned chest pain, faintness or unusual breathlessness when active. Please see a doctor before starting; meanwhile this plan stays light.')
   } else if (a.condition || a.pregnant) {
     safety.level = 'check'
     safety.message = a.pregnant
-      ? 'During pregnancy or after giving birth, check this plan with your doctor or midwife. It keeps the effort moderate and skips intervals.'
-      : 'With a heart, metabolic or kidney condition, get your doctor\'s OK before starting. The plan starts gently.'
+      ? t('During pregnancy or after giving birth, check this plan with your doctor or midwife. It keeps the effort moderate and skips intervals.')
+      : t('With a heart, metabolic or kidney condition, get your doctor\'s OK before starting. The plan starts gently.')
   }
 
   // 2. Level (§8.5): returning after 3+ months starts a level lower for two weeks
   if (a.timeOff === 'long' && level !== 'novice') {
-    notes.push('You have had a long break: the first two weeks are lighter than usual.')
+    notes.push(t('You have had a long break: the first two weeks are lighter than usual.'))
   }
 
   // 3. Template
@@ -220,7 +221,7 @@ export function generatePlan(a = {}) {
   else if (days === 4 || level === 'intermediate' || !equipment.includes('gym')) id = 'P06'
   else id = 'P09'
   if (level === 'novice' && days > 4) {
-    why.push('New lifters progress best on up to 4 strength days; extra days are for walking or cardio.')
+    why.push(t('New lifters progress best on up to 4 strength days; extra days are for walking or cardio.'))
     days = 4
   }
   return buildPreset(id, { days, minutes, equipment, level, older, safety, why, notes, answers: a })
@@ -261,24 +262,28 @@ export function buildPreset(id, { days, minutes, equipment = [], level = 'novice
       total += n
     }
     if (p.supersets) pairAntagonists(slots)
-    return { key, name: keys.length === 1 ? p.name : `${p.name.split(' · ')[0]} · ${key}`, emoji: emojiFor(id), ex: slots, prog: 'double' }
+    // The routine's name is saved with it, so it is written in the language in use. `key` stays
+    // the English session key the schedule refers to.
+    return { key, name: keys.length === 1 ? t(p.name) : `${t(p.name.split(' · ')[0])} · ${tc('session', key)}`, emoji: emojiFor(id), ex: slots, prog: 'double' }
   })
-  if (!equipment.some(e => e === 'gym' || e === 'bar' || e === 'band') && !notes.some(n => n.includes('vertical pull'))) {
-    notes.push('Without a pull-up bar or bands there is no vertical pull; rows cover your back instead.')
+  if (!equipment.some(e => e === 'gym' || e === 'bar' || e === 'band') && !notes.includes(t(NO_VERTICAL_PULL))) {
+    notes.push(t(NO_VERTICAL_PULL))
   }
 
   const weekdays = (answers.weekdays && answers.weekdays.length >= days ? answers.weekdays.slice(0, days) : DEFAULT_DAYS[days]).slice().sort()
   const seq = order || weekdays.map((_, i) => keys[i % keys.length])
   const schedule = weekdays.map((day, i) => ({ day, key: seq[i % seq.length] }))
 
-  why = [`${p.name}: ${days} days a week, about ${p.minutes} minutes, ${p.rir}.`, ...why]
-  if (['P02', 'P04', 'P05', 'P10'].includes(id)) why.push('Full-body sessions train every muscle at least twice a week, which matters more than the split.')
-  if (id === 'P11') why.push('Strength plus balance work at least three days a week lowers the risk of falls by about a third.')
-  if (id === 'P08') why.push('Strength grows fastest with heavy sets (3–6 reps) on the main lifts, a few times a week.')
-  why.push('Each exercise uses a rep range: when every set reaches the top, add a little weight (or a harder version) and start from the bottom again.')
+  why = [t('{0}: {1} days a week, about {2} minutes, {3}.', t(p.name), days, p.minutes, t(p.rir)), ...why]
+  if (['P02', 'P04', 'P05', 'P10'].includes(id)) why.push(t('Full-body sessions train every muscle at least twice a week, which matters more than the split.'))
+  if (id === 'P11') why.push(t('Strength plus balance work at least three days a week lowers the risk of falls by about a third.'))
+  if (id === 'P08') why.push(t('Strength grows fastest with heavy sets (3–6 reps) on the main lifts, a few times a week.'))
+  why.push(t('Each exercise uses a rep range: when every set reaches the top, add a little weight (or a harder version) and start from the bottom again.'))
 
-  return { preset: id, name: p.name, level, days, minutes, why, safety, notes, routines, schedule, cardio: cardioFor(p.cardio, answers, safety) }
+  return { preset: id, name: t(p.name), level, days, minutes, why, safety, notes, routines, schedule, cardio: cardioFor(p.cardio, answers, safety) }
 }
+
+const NO_VERTICAL_PULL = 'Without a pull-up bar or bands there is no vertical pull; rows cover your back instead.'
 
 function bodyweightOnly(eq) { return !eq.includes('gym') && !eq.includes('db') }
 
@@ -300,14 +305,18 @@ function pairAntagonists(slots) {
 function cardioFor(kind, a, safety) {
   const steps = a.steps > 0 ? Math.min(a.ageBand === '60-74' || a.ageBand === '75+' ? 8000 : 10000, Math.round(a.steps / 500) * 500 + 1000) : null
   const base = {
-    walk: 'Walk most days. Build up to 150 minutes a week of brisk walking.',
-    moderate: 'Aim for 150 minutes a week of moderate cardio (brisk walking, cycling), on other days or after lifting.',
-    separate: '2–3 sessions of 20–30 minutes of moderate cardio a week; cycling is easiest on the legs. Keep it a few hours away from leg days if you can.',
-    easy: '2 easy sessions of 20–30 minutes a week (walking or cycling).',
-    fatloss: 'Build from 150 to 300 minutes a week of moderate cardio (walking, cycling, swimming). From week 5, one short interval session a week is optional.',
+    walk: t('Walk most days. Build up to 150 minutes a week of brisk walking.'),
+    moderate: t('Aim for 150 minutes a week of moderate cardio (brisk walking, cycling), on other days or after lifting.'),
+    separate: t('2–3 sessions of 20–30 minutes of moderate cardio a week; cycling is easiest on the legs. Keep it a few hours away from leg days if you can.'),
+    easy: t('2 easy sessions of 20–30 minutes a week (walking or cycling).'),
+    fatloss: t('Build from 150 to 300 minutes a week of moderate cardio (walking, cycling, swimming).'),
   }[kind]
-  const text = safety.level !== 'ok' ? base.replace(/ From week 5.*$/, '') : base
-  return { text, steps, stepsNote: steps ? `Daily steps: aim for about ${steps.toLocaleString('en-US')}, adding 1,000 every week or two.` : null }
+  // Intervals only for a plan with no safety flag.
+  const text = kind === 'fatloss' && safety.level === 'ok'
+    ? `${base} ${t('From week 5, one short interval session a week is optional.')}` : base
+  // Numbers in the language's own format: a hardcoded en-US put "10,000" in front of everyone.
+  const num = n => n.toLocaleString(dateLocale())
+  return { text, steps, stepsNote: steps ? t('Daily steps: aim for about {0}, adding {1} every week or two.', num(steps), num(1000)) : null }
 }
 
 /* ------------------------------ applying ------------------------------ */
@@ -343,6 +352,6 @@ export function presetList(equipment = ['gym'], level = 'novice') {
     const p = PRESETS[id]
     const lvl = id === 'P09' ? 'advanced' : id === 'P06' ? 'intermediate' : level
     const plan = buildPreset(id, { equipment, level: lvl, days: p.days[p.days.length - 1], older: id === 'P11' })
-    return { id, name: p.name, days: plan.days, minutes: p.minutes, plan }
+    return { id, name: t(p.name), days: plan.days, minutes: p.minutes, plan }
   }).filter(x => x.plan.routines.every(r => r.ex.length >= 3))
 }

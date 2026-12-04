@@ -1,3 +1,4 @@
+import OpenGymCore
 import SwiftUI
 
 /// A horizontal row of filter chips with an "All" chip first.
@@ -5,7 +6,7 @@ struct ChipRow: View {
     let allLabel: LocalizedStringKey
     let options: [String]
     @Binding var selection: String
-    var title: (String) -> String = { $0.capitalizedWords }
+    var title: (String) -> String = { Terms.label($0) }
 
     var body: some View {
         ScrollView(.horizontal, showsIndicators: false) {

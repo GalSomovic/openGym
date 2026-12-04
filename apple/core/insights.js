@@ -14,6 +14,7 @@ import { modeOf, supersetUnits, defaultConfig, cleanupSg } from '../../frontend/
 import { activeProfile, exAvailable } from '../../frontend/src/lib/equipment.js'
 import { uid } from '../../frontend/src/lib/format.js'
 import { pickExercise } from './planner.js'
+import { t, tc } from './i18n-native.js'
 import { isStretch, pickStretches, stretchConfig } from './stretches.js'
 
 const routineOf = (s, id) => {
@@ -464,7 +465,7 @@ export function improvePlan() {
       const regions = new Set(chosen.map(c => regionOf(c.muscle)))
       const focus = regions.size > 1 ? 'mixed' : [...regions][0]
       const ex = chosen.map(c => c.cfg)
-      suggestions.push({ id: 'newRoutine', type: 'addRoutine', focus, name: FOCUS[focus][0], emoji: FOCUS[focus][1],
+      suggestions.push({ id: 'newRoutine', type: 'addRoutine', focus, name: t(FOCUS[focus][0]), emoji: FOCUS[focus][1],
         muscles: [...new Set(chosen.map(c => c.muscle))], ex, days: free, minutes: durationOf({ ex }, s).min })
     }
   }
@@ -554,7 +555,7 @@ export function applySuggestion(sug, name = null) {
       r.ex = plan.keep.map(i => r.ex[i])
       cleanupSg(r.ex)
       cleanupSg(moved)
-      const fallback = plan.moveRegion ? `${r.name} · ${plan.moveRegion === 'lower' ? 'Lower' : 'Upper'}` : `${r.name} · 2`
+      const fallback = plan.moveRegion ? `${r.name} · ${tc('session', plan.moveRegion === 'lower' ? 'Lower' : 'Upper')}` : `${r.name} · 2`
       const twin = { id: uid(), name: name || fallback, emoji: r.emoji, ex: moved }
       if (r.prog) twin.prog = r.prog
       if (r.excludeFromProgression) twin.excludeFromProgression = true

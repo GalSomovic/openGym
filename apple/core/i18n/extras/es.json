@@ -1,0 +1,2611 @@
+{
+ "gf-squat": {
+  "n": "sentadilla con peso corporal",
+  "st": [
+   "Ponte de pie con los pies separados aproximadamente a la anchura de los hombros y las puntas ligeramente hacia fuera.",
+   "Lleva las caderas hacia atrás y flexiona las rodillas, manteniendo el pecho arriba y los talones en el suelo; extiende los brazos hacia delante para mantener el equilibrio.",
+   "Baja hasta que los muslos queden al menos paralelos al suelo, con las rodillas alineadas sobre los dedos de los pies.",
+   "Empuja con todo el pie para volver a ponerte de pie, apretando los glúteos arriba."
+  ]
+ },
+ "gf-plank": {
+  "n": "plancha",
+  "st": [
+   "Apóyate sobre los antebrazos con los codos justo debajo de los hombros.",
+   "Lleva los pies hacia atrás para que el cuerpo forme una línea recta de la cabeza a los talones.",
+   "Activa el abdomen y aprieta los glúteos; no dejes que las caderas se hundan ni se eleven.",
+   "Respira de forma constante y mantén la posición durante el tiempo indicado."
+  ]
+ },
+ "gf-bulgarian-split-squat": {
+  "n": "sentadilla búlgara",
+  "st": [
+   "Colócate a un paso por delante de un banco y apoya el empeine del pie trasero sobre él.",
+   "Mantén el pecho arriba y baja en vertical hasta que el muslo delantero quede aproximadamente paralelo al suelo.",
+   "Mantén la rodilla delantera sobre el pie y la mayor parte del peso en la pierna delantera.",
+   "Empuja con el talón delantero para volver a subir. Completa todas las repeticiones y luego cambia de pierna."
+  ]
+ },
+ "gf-reverse-lunge": {
+  "n": "zancada inversa",
+  "st": [
+   "Ponte de pie, erguido, con los pies separados a la anchura de las caderas.",
+   "Da un paso atrás con un pie y baja hasta que ambas rodillas se flexionen a unos 90 grados, con la rodilla trasera justo por encima del suelo.",
+   "Mantén el torso erguido y la rodilla delantera sobre el tobillo.",
+   "Empuja con el talón delantero para llevar el pie trasero hacia delante y ponerte de pie. Alterna las piernas."
+  ]
+ },
+ "gf-wall-sit": {
+  "n": "sentadilla isométrica en la pared",
+  "st": [
+   "Ponte de pie con la espalda contra una pared y los pies a unos 60 centímetros por delante de ti.",
+   "Desliza la espalda por la pared hasta que los muslos queden paralelos al suelo y las rodillas sobre los tobillos.",
+   "Mantén la espalda pegada a la pared y el peso en los talones.",
+   "Mantén la posición durante el tiempo indicado, respirando de forma constante, y luego deslízate de vuelta hacia arriba."
+  ]
+ },
+ "gf-step-up": {
+  "n": "subida al cajón",
+  "st": [
+   "Ponte de pie frente a un cajón o escalón resistente de aproximadamente la altura de la rodilla.",
+   "Apoya todo un pie sobre el cajón y empuja con ese talón para subir.",
+   "Sube el otro pie y quédate erguido arriba.",
+   "Baja primero con la pierna de atrás y después con la pierna de apoyo. Repite y luego cambia la pierna de apoyo."
+  ]
+ },
+ "gf-dead-hang": {
+  "n": "colgado pasivo en barra",
+  "st": [
+   "Agarra una barra de dominadas en pronación, con las manos separadas aproximadamente a la anchura de los hombros.",
+   "Cuélgate con los brazos estirados y los pies sin tocar el suelo.",
+   "Mantén los hombros activos, sin encogerlos hacia las orejas, y el cuerpo quieto.",
+   "Mantén la posición durante el tiempo indicado y luego baja."
+  ]
+ },
+ "gf-negative-pull-up": {
+  "n": "dominada negativa",
+  "st": [
+   "Salta o súbete a un apoyo para que la barbilla quede por encima de la barra, agarrándola en pronación.",
+   "Mantén la posición arriba un momento, con el pecho elevado.",
+   "Baja lo más lentamente que puedas, durante tres a cinco segundos, hasta que los brazos queden estirados.",
+   "Baja al suelo, vuelve a colocarte y repite."
+  ]
+ },
+ "gf-toes-to-bar": {
+  "n": "pies a la barra",
+  "st": [
+   "Cuélgate de una barra de dominadas con los brazos estirados.",
+   "Activa el abdomen y eleva las piernas estiradas, empujando la barra hacia abajo con los brazos estirados.",
+   "Sube los dedos de los pies hasta tocar la barra entre las manos.",
+   "Baja las piernas de forma controlada y sin balancearte."
+  ]
+ },
+ "gf-jumping-jack": {
+  "n": "jumping jack",
+  "st": [
+   "Ponte de pie, erguido, con los pies juntos y los brazos a los lados.",
+   "Salta separando los pies más allá de la anchura de los hombros mientras llevas los brazos hacia fuera y por encima de la cabeza.",
+   "Salta de vuelta a la posición inicial, con los pies juntos y los brazos abajo.",
+   "Mantén un ritmo constante y aterriza suavemente sobre la parte delantera de los pies."
+  ]
+ },
+ "gf-high-knees": {
+  "n": "rodillas altas",
+  "st": [
+   "Ponte de pie, erguido, con los pies separados a la anchura de las caderas.",
+   "Corre en el sitio, subiendo cada rodilla hasta la altura de la cadera.",
+   "Mueve los brazos al ritmo de las piernas y mantente sobre la parte delantera de los pies.",
+   "Mantén el pecho arriba y el core firme durante el tiempo indicado."
+  ]
+ },
+ "gf-pike-push-up": {
+  "n": "flexiones pike",
+  "st": [
+   "Empieza en posición de flexión, luego acerca los pies caminando y eleva las caderas para que el cuerpo forme una V invertida.",
+   "Mantén las piernas lo más estiradas que puedas y la cabeza entre los brazos.",
+   "Flexiona los codos para bajar la coronilla hacia el suelo, un poco por delante de las manos.",
+   "Empuja de nuevo hasta estirar los brazos. Mantén las caderas altas en todo momento."
+  ]
+ },
+ "gf-lying-leg-raise": {
+  "n": "elevación de piernas acostado",
+  "st": [
+   "Túmbate boca arriba con las piernas estiradas y las manos a los lados o debajo de las caderas.",
+   "Presiona la zona lumbar contra el suelo y eleva las piernas estiradas hasta que apunten al techo.",
+   "Bájalas lentamente hasta que queden justo por encima del suelo, sin arquear la espalda.",
+   "Repite el número de repeticiones indicado."
+  ]
+ },
+ "gf-hollow-hold": {
+  "n": "hollow hold",
+  "st": [
+   "Túmbate boca arriba con los brazos estirados por encima de la cabeza y las piernas juntas.",
+   "Presiona la zona lumbar contra el suelo y eleva los hombros, los brazos y las piernas unos centímetros.",
+   "El cuerpo forma una curva suave como un plátano; mantén la zona lumbar pegada al suelo en todo momento.",
+   "Mantén la posición durante el tiempo indicado, respirando de forma constante."
+  ]
+ },
+ "gf-bird-dog": {
+  "n": "bird dog",
+  "st": [
+   "Colócate a cuatro patas, con las manos debajo de los hombros y las rodillas debajo de las caderas.",
+   "Activa el core y extiende un brazo hacia delante mientras estiras la pierna contraria hacia atrás.",
+   "Mantén un momento con la espalda recta y las caderas niveladas.",
+   "Vuelve a cuatro patas y cambia de lado."
+  ]
+ },
+ "gf-hand-release-push-up": {
+  "n": "flexiones con despegue de manos",
+  "st": [
+   "Empieza en plancha alta, con las manos debajo de los hombros y el cuerpo en línea recta.",
+   "Baja del todo hasta que el pecho, las caderas y los muslos toquen el suelo.",
+   "Levanta las manos del suelo y extiende los brazos hacia los lados formando una T; luego vuelve a colocarlas debajo de los hombros.",
+   "Empuja de nuevo hasta la plancha como una sola línea recta. Eso es una repetición."
+  ]
+ },
+ "gf-side-plank": {
+  "n": "plancha lateral",
+  "st": [
+   "Túmbate de lado con las piernas estiradas y una sobre otra, apoyado en el antebrazo con el codo debajo del hombro.",
+   "Eleva las caderas para que el cuerpo forme una línea recta de la cabeza a los pies.",
+   "Mantén las caderas altas y la mano de arriba en la cadera o estirada hacia el techo.",
+   "Mantén la posición durante el tiempo indicado y luego cambia de lado."
+  ]
+ },
+ "gf-v-up": {
+  "n": "V-up",
+  "st": [
+   "Túmbate boca arriba con los brazos estirados por encima de la cabeza y las piernas estiradas.",
+   "En un solo movimiento, eleva las piernas y el tronco y lleva las manos hacia los pies, equilibrándote sobre los glúteos.",
+   "Baja de forma controlada sin dejar que los pies ni los hombros descansen en el suelo.",
+   "Repite el número de repeticiones indicado."
+  ]
+ },
+ "gf-bicycle-crunch": {
+  "n": "abdominal bicicleta",
+  "st": [
+   "Túmbate boca arriba con las manos apoyadas suavemente detrás de la cabeza y los hombros elevados.",
+   "Lleva una rodilla hacia el pecho mientras estiras la otra pierna cerca del suelo.",
+   "Gira el torso para acercar el codo contrario a la rodilla flexionada.",
+   "Cambia de lado con un movimiento fluido de pedaleo."
+  ]
+ },
+ "gf-superman": {
+  "n": "superman",
+  "st": [
+   "Túmbate boca abajo con los brazos estirados por encima de la cabeza y las piernas estiradas.",
+   "Aprieta los glúteos y eleva una pierna estirada y el brazo contrario unos centímetros del suelo.",
+   "Mantén un momento, baja de forma controlada y luego eleva la otra pierna y el otro brazo; sigue alternando.",
+   "Mantén las caderas en el suelo y el cuello alargado. Más fácil: apoya la frente sobre las manos y eleva una pierna cada vez. Más difícil: eleva ambos brazos y ambas piernas a la vez."
+  ]
+ },
+ "gf-sit-to-stand": {
+  "n": "levantarse de la silla",
+  "st": [
+   "Siéntate en la parte delantera de una silla resistente con los pies apoyados y separados a la anchura de las caderas, con los brazos cruzados o extendidos hacia delante.",
+   "Inclina el pecho hacia delante y ponte de pie empujando con todo el pie, sin usar las manos si puedes.",
+   "Ponte completamente erguido y luego vuelve a sentarte despacio y de forma controlada.",
+   "Al principio apoya las manos en los reposabrazos si lo necesitas; intenta necesitarlas cada vez menos con el paso de las semanas."
+  ]
+ },
+ "gf-tandem-stance": {
+  "n": "posición en tándem",
+  "st": [
+   "Ponte de pie junto a una encimera o pared que puedas tocar como apoyo.",
+   "Coloca un pie justo delante del otro, con el talón tocando los dedos, como si estuvieras en una cuerda floja.",
+   "Mantente estable durante el tiempo indicado, mirando al frente y tocando el apoyo solo si lo necesitas.",
+   "Cambia el pie que va delante y repite."
+  ]
+ },
+ "gf-single-leg-stance": {
+  "n": "equilibrio a una pierna",
+  "st": [
+   "Ponte de pie junto a una encimera o pared que puedas tocar como apoyo.",
+   "Pasa el peso a un pie y levanta el otro un poco del suelo.",
+   "Mantente estable durante el tiempo indicado; apoya la punta de un dedo si te tambaleas.",
+   "Cambia de pierna. Más difícil: suelta el apoyo o gira la cabeza lentamente de un lado a otro."
+  ]
+ },
+ "gf-heel-to-toe-walk": {
+  "n": "caminar talón con punta",
+  "st": [
+   "Colócate al final de un pasillo o junto a una encimera, para poder alcanzar un apoyo.",
+   "Camina hacia delante colocando el talón de cada pie justo delante de los dedos del otro.",
+   "Mira al frente en lugar de a los pies y mantén un ritmo lento y constante.",
+   "Da de 10 a 20 pasos, gira con cuidado y vuelve caminando."
+  ]
+ },
+ "gf-walk": {
+  "n": "caminar",
+  "st": [
+   "Camina erguido con la cabeza alta, los hombros relajados y los brazos balanceándose de forma natural.",
+   "Apoya primero el talón y rueda el pie hasta impulsarte con los dedos.",
+   "Para una caminata a paso ligero, elige un ritmo al que puedas hablar pero no cantar."
+  ]
+ },
+ "gf-cycling": {
+  "n": "ciclismo",
+  "st": [
+   "Ajusta el sillín para que la rodilla quede solo ligeramente flexionada en la parte más baja de cada pedalada.",
+   "Agarra el manillar con suavidad, con los codos relajados y la espalda alargada.",
+   "Pedalea en círculos fluidos y cambia de marcha para mantener una cadencia constante en las cuestas.",
+   "Lleva casco y respeta las normas de circulación."
+  ]
+ },
+ "gf-half-kneeling-wall-rotation": {
+  "n": "rotación en la pared con media rodilla",
+  "st": [
+   "Arrodíllate sobre una rodilla con un costado hacia la pared y los brazos estirados al frente a la altura de los hombros.",
+   "Mantén las caderas al frente y abre el brazo de arriba cruzando el cuerpo hacia la pared que tienes detrás, siguiendo la mano con la mirada.",
+   "Gira solo desde la parte superior de la espalda; mantén quietas la zona lumbar y las caderas.",
+   "Vuelve de forma controlada y repite; luego cambia de lado."
+  ]
+ },
+ "gf-knee-to-wall-ankle-mobilization": {
+  "n": "rodilla a la pared en 3 direcciones",
+  "st": [
+   "Colócate en una posición de zancada corta frente a una pared, con la punta del pie delantero a unos centímetros de ella.",
+   "Manteniendo el talón delantero en el suelo, lleva la rodilla delantera hacia delante hasta tocar la pared justo por encima de los dedos.",
+   "Repite hacia el lado exterior del pie y luego hacia el lado interior.",
+   "Aleja el pie a medida que el tobillo gane movilidad; cambia de pierna."
+  ]
+ },
+ "gf-90-90-active-hamstring": {
+  "n": "estiramiento activo de isquiotibiales 90/90",
+  "st": [
+   "Túmbate boca arriba en el suelo.",
+   "Sube la pierna derecha o la izquierda de modo que la cadera quede flexionada a 90 grados y la rodilla también flexionada a 90 grados.",
+   "Agarra la parte posterior de la pierna con ambas manos mientras mantienes los hombros apoyados en el suelo.",
+   "Haz una flexión dorsal del pie y extiende la rodilla de la pierna elevada todo lo que puedas.",
+   "Mantén durante 2 tiempos y vuelve a flexionar la rodilla a 90 grados.",
+   "Evita: dejar que la rodilla contraria se flexione; llevar la cadera por debajo o más allá de 90 grados."
+  ]
+ },
+ "gf-arm-circles": {
+  "n": "círculos de brazos",
+  "st": [
+   "Ponte de pie con los brazos extendidos hacia los lados y las palmas hacia arriba.",
+   "Gira los brazos en el sentido de las agujas del reloj, aumentando el tamaño del círculo.",
+   "Evita: no mantener las palmas hacia arriba."
+  ]
+ },
+ "gf-cat-camel": {
+  "n": "gato-camello",
+  "st": [
+   "Empieza a cuatro patas, con las manos debajo de los hombros y las rodillas debajo de las caderas.",
+   "Redondea la espalda hacia el techo, metiendo la barbilla y la pelvis.",
+   "Después deja caer el abdomen y eleva el pecho y el coxis, arqueando la espalda.",
+   "Muévete lentamente entre las dos posiciones al ritmo de la respiración."
+  ]
+ },
+ "gf-childs-pose": {
+  "n": "postura del niño",
+  "st": [
+   "Arrodíllate con los dedos gordos de los pies juntos y las rodillas separadas.",
+   "Lleva las caderas hacia los talones y avanza las manos hasta que el pecho baje hacia el suelo.",
+   "Apoya la frente y estira bien los brazos.",
+   "Respira lentamente y mantén la posición."
+  ]
+ },
+ "gf-90-90-hip-switch": {
+  "n": "cambio de cadera 90/90",
+  "st": [
+   "Siéntate erguido con las rodillas flexionadas y los pies más separados que las caderas, con las manos detrás si lo necesitas.",
+   "Deja caer ambas rodillas hacia un lado para que la pierna delantera y la trasera formen cada una un ángulo de 90 grados.",
+   "Levanta las rodillas y gíralas hacia el otro lado.",
+   "Mantén el pecho arriba y muévete con fluidez de un lado a otro."
+  ]
+ },
+ "gf-couch-stretch": {
+  "n": "estiramiento en el sofá",
+  "st": [
+   "Arrodíllate de espaldas a una pared, banco o sofá y apoya una espinilla contra él, con la rodilla sobre una almohadilla.",
+   "Adelanta el otro pie hasta quedar en posición de zancada.",
+   "Aprieta el glúteo de la pierna trasera y eleva el pecho hasta notar un estiramiento en la parte delantera de la cadera y el muslo.",
+   "Mantén la posición y luego cambia de pierna."
+  ]
+ },
+ "gf-cross-body-shoulder-stretch": {
+  "n": "estiramiento de hombro cruzado",
+  "st": [
+   "Lleva un brazo estirado cruzando el pecho.",
+   "Sujétalo por encima del codo con la otra mano y tira suavemente hacia ti.",
+   "Mantén el hombro abajo, lejos de la oreja.",
+   "Mantén la posición y luego cambia de brazo."
+  ]
+ },
+ "gf-figure-4-stretch": {
+  "n": "estiramiento en figura 4",
+  "st": [
+   "Túmbate boca arriba con las rodillas flexionadas.",
+   "Cruza un tobillo sobre la rodilla contraria.",
+   "Pasa las manos y sujeta por detrás la parte baja del muslo; luego llévalo hacia el pecho hasta notar un estiramiento en la cadera.",
+   "Mantén la posición y luego cambia de lado."
+  ]
+ },
+ "gf-half-kneeling-ankle-mobilization": {
+  "n": "movilidad de tobillo con media rodilla",
+  "st": [
+   "Colócate en posición de media rodilla.",
+   "Mantén la espalda recta, con ambas rodillas flexionadas a 90°.",
+   "Coloca un palo de PVC por fuera del pie delantero, cerca del dedo pequeño.",
+   "Presiona el palo de PVC contra el suelo y activa el abdomen.",
+   "Mantén el talón del pie delantero apoyado en el suelo.",
+   "Lleva la rodilla hacia el lado exterior del palo de PVC.",
+   "Evita: que los talones se despeguen del suelo."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-rotation": {
+  "n": "estiramiento de flexor de cadera con media rodilla y rotación",
+  "st": [
+   "Colócate de rodillas con el pie derecho apoyado y la rodilla izquierda en el suelo.",
+   "Coloca un palo de PVC en horizontal sobre la parte posterior de los hombros y mantén ambas piernas, delantera y trasera, flexionadas a 90 grados.",
+   "Activa el core, tira ligeramente del palo de PVC hacia abajo y gira hacia la pierna delantera.",
+   "Activa el glúteo del lado que se está estirando y mantén la rodilla de la pierna delantera sobre el tobillo.",
+   "Evita: inclinarte hacia delante en lugar de contraer el glúteo."
+  ]
+ },
+ "gf-seated-hip-cross-stretch": {
+  "n": "estiramiento de cadera cruzado sentado",
+  "st": [
+   "Siéntate con ambas piernas estiradas.",
+   "Cruza un pie por encima de la otra rodilla y apóyalo en el suelo.",
+   "Abraza la rodilla flexionada hacia el pecho y siéntate erguido, girando el pecho hacia la rodilla flexionada.",
+   "Mantén la posición y luego cambia de lado."
+  ]
+ },
+ "gf-supine-knee-crossover": {
+  "n": "cruce de rodilla boca arriba",
+  "st": [
+   "Túmbate boca arriba con los brazos abiertos hacia los lados.",
+   "Flexiona una rodilla y déjala caer cruzando el cuerpo hacia el suelo.",
+   "Mantén ambos hombros abajo y gira la cabeza hacia el lado contrario a la rodilla.",
+   "Mantén la posición, vuelve y cambia de lado."
+  ]
+ },
+ "gf-seated-hip-internal-rotation": {
+  "n": "rotación interna de cadera sentado",
+  "st": [
+   "Siéntate inclinado hacia atrás sobre las manos, con las rodillas flexionadas y los pies más separados que las caderas.",
+   "Deja caer una rodilla hacia dentro, hacia el suelo, rotando esa cadera hacia dentro.",
+   "Vuelve a subirla y repite con la otra rodilla.",
+   "Mantén los pies en su sitio y muévete despacio."
+  ]
+ },
+ "gf-passive-strap-hamstring-stretch": {
+  "n": "estiramiento de isquiotibiales acostado con correa",
+  "st": [
+   "Túmbate boca arriba y pasa una correa o toalla alrededor de un pie.",
+   "Estira esa pierna hacia el techo, manteniendo la otra pierna apoyada en el suelo.",
+   "Usa la correa para acercar suavemente la pierna hacia ti hasta notar un estiramiento en la parte posterior del muslo.",
+   "Mantén la posición y luego cambia de pierna."
+  ]
+ },
+ "gf-seated-tibialis-stretch": {
+  "n": "estiramiento de tibial sentado",
+  "st": [
+   "Siéntate con una pierna estirada y cruza el otro tobillo sobre esa rodilla.",
+   "Sujeta el empeine del pie cruzado y tira de los dedos hacia abajo y hacia dentro.",
+   "Nota el estiramiento a lo largo de la parte delantera de la espinilla.",
+   "Mantén la posición y luego cambia de lado."
+  ]
+ },
+ "gf-kneeling-wrist-stretch": {
+  "n": "estiramiento de muñecas de rodillas",
+  "st": [
+   "Colócate a cuatro patas y gira las manos para que los dedos apunten hacia las rodillas.",
+   "Manteniendo las palmas apoyadas, lleva suavemente las caderas hacia atrás hasta notar un estiramiento en los antebrazos.",
+   "Balancéate lentamente hacia delante y hacia atrás; luego prueba con el dorso de las manos apoyado.",
+   "No llegues a sentir dolor."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-stretch": {
+  "n": "estiramiento de flexor de cadera con media rodilla",
+  "st": [
+   "Arrodíllate sobre una rodilla sujetando un palo de escoba o de PVC en vertical a tu lado para mantener el equilibrio.",
+   "Mete la pelvis hacia dentro y aprieta el glúteo de la pierna que está de rodillas.",
+   "Desplaza las caderas hacia delante hasta notar un estiramiento en la parte delantera de la cadera; eleva el brazo del mismo lado por encima de la cabeza para intensificarlo.",
+   "Mantén la posición y luego cambia de lado."
+  ]
+ },
+ "gf-dowel-hip-hinge": {
+  "n": "bisagra de cadera con palo",
+  "st": [
+   "Ponte de pie sujetando un palo de escoba o de PVC delante de los muslos con agarre prono.",
+   "Desbloquea las rodillas y lleva las caderas hacia atrás, deslizando el palo por los muslos con la espalda recta.",
+   "Baja hasta notar un estiramiento en los isquiotibiales y luego lleva las caderas hacia delante para subir.",
+   "Mantén la espalda recta en todo momento."
+  ]
+ },
+ "gf-standing-quad-stretch": {
+  "n": "estiramiento de cuádriceps de pie",
+  "st": [
+   "Ponte de pie, erguido, y flexiona una rodilla, llevando el talón hacia los glúteos.",
+   "Sujeta el tobillo con la mano del mismo lado.",
+   "Mantén las rodillas juntas y empuja la cadera ligeramente hacia delante hasta notar un estiramiento en la parte delantera del muslo.",
+   "Mantén la posición y luego cambia de pierna."
+  ]
+ },
+ "gf-side-sitting-forward-lean": {
+  "n": "inclinación hacia delante sentado de lado",
+  "st": [
+   "Siéntate con una pierna flexionada delante de ti y la otra flexionada detrás, ambas a unos 90 grados.",
+   "Siéntate erguido sobre la espinilla delantera.",
+   "Inclínate desde la cadera sobre la pierna delantera con la espalda alargada hasta notar un estiramiento en la cadera.",
+   "Mantén la posición y luego cambia de lado."
+  ]
+ },
+ "gf-slant-board-calf-stretch": {
+  "n": "estiramiento de gemelos en tabla inclinada",
+  "st": [
+   "Ponte de pie sobre una tabla inclinada o un escalón con los talones más bajos que los dedos.",
+   "Mantén las piernas estiradas y el cuerpo erguido.",
+   "Inclina ligeramente las caderas hacia delante hasta notar un estiramiento en los gemelos.",
+   "Mantén la posición y luego flexiona un poco las rodillas para estirar la parte baja de la pantorrilla."
+  ]
+ },
+ "gf-star-stretch": {
+  "n": "estiramiento en estrella",
+  "st": [
+   "Ponte de pie con los pies bien separados y los brazos abiertos hacia los lados.",
+   "Lleva una mano hacia el pie contrario mientras el otro brazo se estira hacia arriba.",
+   "Vuelve a la posición de estrella y repite hacia el otro lado.",
+   "Mantén las piernas estiradas, pero sin bloquearlas."
+  ]
+ },
+ "gf-overhead-strap-triceps-stretch": {
+  "n": "estiramiento de tríceps sobre la cabeza con correa",
+  "st": [
+   "Sujeta una correa o toalla con una mano y déjala caer detrás de la cabeza, con el codo apuntando hacia arriba.",
+   "Lleva la otra mano detrás de la espalda y agarra la correa.",
+   "Tira suavemente hacia abajo con la mano de abajo para estirar el brazo de arriba.",
+   "Mantén la posición y luego cambia de lado."
+  ]
+ },
+ "gf-sumo-squat-stretch": {
+  "n": "estiramiento en sentadilla sumo",
+  "st": [
+   "Ponte de pie con los pies más separados que los hombros y las puntas hacia fuera.",
+   "Baja a una sentadilla profunda con el pecho arriba.",
+   "Presiona los codos contra la cara interna de las rodillas para empujarlas hacia fuera.",
+   "Mantén la posición, respirando lentamente."
+  ]
+ },
+ "gf-supine-knee-to-chest": {
+  "n": "estiramiento de rodilla al pecho boca arriba",
+  "st": [
+   "Túmbate boca arriba con ambas piernas estiradas.",
+   "Lleva una rodilla al pecho con ambas manos.",
+   "Mantén la otra pierna apoyada en el suelo.",
+   "Mantén la posición y luego cambia de pierna."
+  ]
+ },
+ "gf-supine-leg-over": {
+  "n": "cruce de pierna boca arriba",
+  "st": [
+   "Empieza tumbado boca arriba con la cabeza en el suelo.",
+   "Los pies juntos y los brazos extendidos hacia los lados, con las palmas hacia abajo.",
+   "Intenta tocar la mano contraria con el pie mientras mantienes los hombros apoyados en el suelo.",
+   "Alterna las piernas.",
+   "Evita: despegar los hombros del suelo; flexionar la rodilla."
+  ]
+ },
+ "gf-supine-straight-leg-raise": {
+  "n": "elevación de pierna recta boca arriba",
+  "st": [
+   "Empieza tumbado boca arriba en el suelo.",
+   "Un pie apoyado en el suelo y la otra pierna estirada.",
+   "Los brazos extendidos hacia los lados, con las palmas hacia abajo, y la cabeza en el suelo.",
+   "Eleva la pierna lo más alto que puedas manteniendo los glúteos en el suelo, la pierna estirada y el pie en flexión dorsal.",
+   "Baja la pierna rápidamente hacia el suelo, deteniéndote unos 5 centímetros antes de que el talón lo toque.",
+   "Evita: no flexionar el pie; golpear el suelo con el talón; despegar las caderas del suelo."
+  ]
+ },
+ "gf-t-spine-heel-sit-reach": {
+  "n": "rotación torácica sentado sobre los talones",
+  "st": [
+   "Arrodíllate y lleva las caderas hacia atrás sobre los talones; luego apoya una mano en el suelo delante de ti.",
+   "Coloca la otra mano detrás de la cabeza.",
+   "Gira ese codo hacia el techo, siguiéndolo con la mirada, y luego llévalo hacia abajo, hacia el brazo de apoyo.",
+   "Repite y luego cambia de lado."
+  ]
+ },
+ "gf-t-spine-rib-grab": {
+  "n": "rotación torácica sujetando las costillas",
+  "st": [
+   "Túmbate de lado con las rodillas flexionadas a la altura de la cadera y los brazos estirados delante de ti.",
+   "Coloca la mano de arriba sobre las costillas inferiores.",
+   "Gira el hombro de arriba hacia atrás, hacia el suelo, manteniendo las rodillas juntas.",
+   "Vuelve y repite; luego cambia de lado."
+  ]
+ },
+ "gf-trunk-circles": {
+  "n": "círculos de tronco",
+  "st": [
+   "Empieza de pie, erguido, con las manos en las caderas y los pies separados a la anchura de las caderas.",
+   "Inclínate desde la cadera hasta que el pecho quede paralelo al suelo.",
+   "Gira el tronco describiendo círculos, manteniendo las piernas estiradas.",
+   "Al completar el número de repeticiones indicado, invierte el sentido de la rotación.",
+   "Evita: redondear la espalda."
+  ]
+ },
+ "gf-trunk-flexion-extension": {
+  "n": "flexión y extensión de tronco",
+  "st": [
+   "Ponte de pie, erguido, con las manos en las caderas.",
+   "Mantén las piernas estiradas mientras te inclinas desde la cadera hacia delante todo lo que puedas sin redondear la espalda.",
+   "Extiende la cadera hacia atrás.",
+   "Evita: redondear la parte superior de la espalda."
+  ]
+ },
+ "gf-trunk-twists": {
+  "n": "giros de tronco",
+  "st": [
+   "Ponte de pie, erguido, con los pies separados a la anchura de las caderas y los brazos extendidos hacia los lados.",
+   "Manteniendo los hombros sobre las caderas, gira el tronco pivotando sobre el pie del lado contrario al giro.",
+   "Gira hacia el lado opuesto, pivotando sobre el otro pie.",
+   "Evita: no mantener los hombros sobre las caderas; no girar el talón."
+  ]
+ },
+ "gf-long-arm-chest-stretch": {
+  "n": "estiramiento de pecho con brazo estirado",
+  "st": [
+   "Ponte de pie junto a un poste o marco de puerta y apoya la mano en él a la altura del hombro, por detrás de ti, con el brazo estirado.",
+   "Da un paso hacia delante con el pie más cercano.",
+   "Gira lentamente el pecho alejándolo del brazo hasta notar un estiramiento en el pecho y la parte delantera del brazo.",
+   "Mantén la posición y luego cambia de lado."
+  ]
+ },
+ "gf-4-way-bear-crawl": {
+  "n": "caminata del oso en 4 direcciones",
+  "st": [
+   "Apóyate sobre manos y pies con las rodillas flexionadas, suspendidas justo por encima del suelo.",
+   "Avanza unos pasos gateando, moviendo a la vez la mano y el pie contrarios.",
+   "Después gatea hacia un lado, hacia atrás y hacia el otro lado.",
+   "Mantén la espalda recta y las rodillas bajas."
+  ]
+ },
+ "gf-butt-kicks": {
+  "n": "talones al glúteo",
+  "st": [
+   "Empieza de pie, erguido.",
+   "Flexiona una pierna hacia atrás por la rodilla, intentando acercar el talón lo máximo posible al glúteo mientras elevas a la vez el brazo contrario.",
+   "Repite con el otro lado y alterna.",
+   "Evita: mover los pies demasiado despacio; patear hacia la zona lumbar en lugar de por debajo de la cadera."
+  ]
+ },
+ "gf-carioca": {
+  "n": "carioca",
+  "st": [
+   "Empieza de pie, erguido, con los brazos extendidos hacia los lados y las palmas hacia arriba.",
+   "Da un paso rápido con el pie izquierdo por detrás del pie derecho.",
+   "Lleva el pie derecho hasta quedar paralelo al izquierdo y luego cruza el pie izquierdo por delante del derecho, repitiendo durante la distancia indicada.",
+   "El movimiento sale de las caderas; la parte superior del cuerpo no debe girar.",
+   "Evita: girar la parte superior del cuerpo."
+  ]
+ },
+ "gf-carioca-knee-drive": {
+  "n": "carioca con elevación de rodilla",
+  "st": [
+   "Empieza de pie, erguido, con los brazos extendidos hacia los lados y las palmas hacia arriba.",
+   "Da un paso rápido con el pie izquierdo por detrás del pie derecho.",
+   "Lleva el pie derecho, con la rodilla alta, hasta quedar paralelo al izquierdo y luego cruza el pie izquierdo por delante del derecho, repitiendo durante la distancia indicada.",
+   "El movimiento sale de las caderas; la parte superior del cuerpo no debe girar.",
+   "Evita: no subir la rodilla hasta la altura de la cadera."
+  ]
+ },
+ "gf-crab-walk": {
+  "n": "caminata del cangrejo",
+  "st": [
+   "Empieza con las manos y los pies en el suelo y la espalda mirando hacia el suelo.",
+   "Intenta empujar las caderas hacia el techo.",
+   "Mantén el torso recto mientras adelantas el brazo derecho y el pie izquierdo, alternando el movimiento hasta recorrer la distancia indicada.",
+   "Evita: dejar caer las caderas al suelo; no mantener la cabeza hacia atrás."
+  ]
+ },
+ "gf-crossover-lunge": {
+  "n": "zancada cruzada",
+  "st": [
+   "Empieza de pie, erguido, con los pies separados a la anchura de los hombros y las manos a los lados.",
+   "Cruza el pie izquierdo por delante del derecho.",
+   "Baja en sentadilla, colocando la rodilla derecha por detrás del talón izquierdo.",
+   "El pie izquierdo debe quedar apoyado en el suelo y la rodilla izquierda sobre el tobillo.",
+   "Vuelve a ponerte de pie en la posición inicial.",
+   "Evita: no volver a la línea al retroceder; no adelantar lo suficiente la pierna que cruza."
+  ]
+ },
+ "gf-crossover-walk": {
+  "n": "caminata cruzada",
+  "st": [
+   "Empieza en posición de sentadilla.",
+   "Cruza una pierna por delante de la otra y luego da un paso lateral.",
+   "Las caderas deben mantenerse bajas durante todo el movimiento.",
+   "Continúa el movimiento hasta completar la distancia indicada.",
+   "Evita: dejar que las caderas suban."
+  ]
+ },
+ "gf-diagonal-lunge": {
+  "n": "zancada diagonal",
+  "st": [
+   "Empieza de pie, erguido, con los pies separados a la anchura de las caderas.",
+   "Da un paso con una pierna en un ángulo de 45 grados, manteniendo los hombros orientados hacia el frente.",
+   "Baja las caderas hacia el suelo mientras mantienes el pie delantero apoyado y el pecho arriba.",
+   "La rodilla trasera no debe tocar el suelo.",
+   "Empuja con la pierna delantera y vuelve a la posición inicial; repite con el otro lado.",
+   "Evita: girar el pecho hacia la dirección del paso."
+  ]
+ },
+ "gf-fire-hydrants": {
+  "n": "patada de perrito (fire hydrant)",
+  "st": [
+   "Empieza a cuatro patas, con las manos debajo de los hombros y las rodillas debajo de las caderas.",
+   "Manteniendo la rodilla flexionada, eleva una pierna hacia el lado hasta que el muslo quede aproximadamente a la altura de la cadera.",
+   "Mantén un instante sin inclinar las caderas y luego baja de forma controlada.",
+   "Termina la serie y luego cambia de lado."
+  ]
+ },
+ "gf-frankenstein-walk": {
+  "n": "caminata frankenstein",
+  "st": [
+   "Empieza de pie, erguido, con las manos a los lados.",
+   "Da un paso adelante y eleva la otra pierna estirada lo más alto que puedas mientras estiras el brazo contrario para tocar la punta del pie.",
+   "Baja la pierna al suelo, da un paso adelante con ella y eleva la pierna contraria estirada, estirando el brazo opuesto para tocar la punta del pie.",
+   "Evita: ponerte de puntillas con la pierna trasera; flexionar la rodilla de la pierna que patea."
+  ]
+ },
+ "gf-lateral-leg-swing": {
+  "n": "balanceo lateral de pierna",
+  "st": [
+   "Ponte de pie, erguido y sin desplazarte.",
+   "Puedes apoyarte en una pared.",
+   "Balancea la pierna hacia fuera, alejándola del cuerpo.",
+   "Balancea la pierna cruzándola por delante del cuerpo, manteniéndola estirada y con el pie en flexión dorsal.",
+   "Repite este movimiento.",
+   "Evita: dejar caer el pecho; rotar en exceso las caderas."
+  ]
+ },
+ "gf-front-leg-swing": {
+  "n": "balanceo de pierna adelante y atrás",
+  "st": [
+   "Ponte de pie, erguido, con una mano apoyada en una pared o superficie estable.",
+   "Balancea una pierna hacia delante lo más alto que puedas sin que el pecho se incline hacia atrás y, en un solo movimiento, llévala hacia atrás sin inclinar el pecho hacia delante.",
+   "Evita: dejar que el pecho se incline."
+  ]
+ },
+ "gf-groiners": {
+  "n": "groiner",
+  "st": [
+   "Empieza en posición de flexión.",
+   "Lleva un pie por fuera de la mano del mismo lado.",
+   "Lleva ese pie de vuelta atrás y luego sube el otro pie por fuera de la mano contraria.",
+   "Evita: no colocar el pie justo al lado de la mano; no apoyar el pie entero en la fase de subida."
+  ]
+ },
+ "gf-heel-toe-raises": {
+  "n": "elevaciones de talones y puntas",
+  "st": [
+   "Ponte de pie, erguido, con las manos en las caderas y los pies separados a la anchura de las caderas.",
+   "Primero sube sobre la parte delantera de los pies y luego levanta las puntas para quedar sobre los talones.",
+   "Repite este movimiento.",
+   "Evita: sacar las caderas hacia atrás al levantar las puntas."
+  ]
+ },
+ "gf-highland-flings": {
+  "n": "highland flings",
+  "st": [
+   "Ponte de pie, erguido, con los pies separados a la anchura de las caderas y los brazos extendidos hacia los lados.",
+   "Cruza el brazo izquierdo y la pierna izquierda por delante del brazo derecho y la pierna derecha.",
+   "Alterna el movimiento, cruzando el brazo derecho y la pierna derecha por delante del brazo izquierdo y la pierna izquierda.",
+   "Evita: no abrir lo suficiente los brazos y las piernas."
+  ]
+ },
+ "gf-lateral-lunge": {
+  "n": "zancada lateral",
+  "st": [
+   "Ponte de pie con los pies juntos y las manos a la altura del pecho.",
+   "Da un paso grande hacia un lado, llevando las caderas hacia atrás sobre la pierna que da el paso mientras la otra pierna permanece estirada.",
+   "Mantén el pecho arriba y ambos pies apuntando al frente.",
+   "Empuja para volver y repite hacia el otro lado."
+  ]
+ },
+ "gf-lateral-shuffle": {
+  "n": "desplazamiento lateral",
+  "st": [
+   "Empieza en posición atlética, con las caderas bajas y el pecho arriba.",
+   "Mantén la posición atlética mientras te desplazas lateralmente, empujando con el pie de atrás e intentando mantener los pies a la misma distancia en todo momento.",
+   "Evita: girar hacia fuera el pie de la pierna que lidera; juntar los talones."
+  ]
+ },
+ "gf-standing-side-bend": {
+  "n": "inclinación lateral de pie",
+  "st": [
+   "Ponte de pie, erguido, con las manos en las caderas y los pies separados a la anchura de las caderas.",
+   "Mantén los pies, las caderas y la cabeza mirando al frente mientras te inclinas hacia un lado.",
+   "Vuelve a la posición inicial antes de inclinarte hacia el lado contrario.",
+   "Evita: inclinarte hacia delante."
+  ]
+ },
+ "gf-lateral-squat-wave": {
+  "n": "sentadilla lateral en ola",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de los hombros.",
+   "Haz una sentadilla y luego da un paso lateral, manteniendo el peso del cuerpo sobre la pierna que queda atrás.",
+   "A medida que la pierna que lidera se extiende, transfiere el peso del cuerpo de la pierna que queda atrás a la que lidera.",
+   "Los hombros y las puntas de los pies miran al frente durante todo el movimiento.",
+   "Una vez ahí, lleva la otra pierna de vuelta a la posición de sentadilla y repite el movimiento.",
+   "Evita: dejar caer el pecho; no transferir la carga de una pierna a la que lidera."
+  ]
+ },
+ "gf-lateral-step-squat": {
+  "n": "sentadilla con paso lateral",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Da un paso lateral y baja a una posición de sentadilla, manteniendo los pies apoyados y el pecho arriba.",
+   "Vuelve a subir, junta los pies y repite el movimiento.",
+   "Evita: no juntar los pies antes de volver a dar el paso."
+  ]
+ },
+ "gf-long-strider": {
+  "n": "zancada larga en el sitio",
+  "st": [
+   "Empieza de pie, erguido, con los pies separados a la anchura de las caderas.",
+   "Extiende hacia delante el brazo y la pierna contrarios.",
+   "Alterna brazos y piernas sin desplazarte.",
+   "Evita: usar el brazo y la pierna del mismo lado."
+  ]
+ },
+ "gf-lunge-power-skip": {
+  "n": "zancada con salto de potencia",
+  "st": [
+   "Empieza de pie, erguido.",
+   "Da un paso adelante hasta quedar en zancada, manteniendo el pecho arriba.",
+   "Impúlsate con la pierna delantera mientras elevas la pierna trasera.",
+   "Aterriza y vuelve a la posición de zancada, con la pierna elevada ahora como pierna delantera.",
+   "Evita: dejar caer el pecho; impulsarte hacia delante en lugar de hacia arriba."
+  ]
+ },
+ "gf-plank-leg-extension": {
+  "n": "plancha con extensión de pierna",
+  "st": [
+   "Empieza en posición de flexión con las manos debajo de los hombros y los pies separados a la anchura de las caderas.",
+   "Lleva una pierna estirada hacia la mano del mismo lado, o lo más alto que puedas manteniéndola estirada, y toca el suelo con el talón.",
+   "Devuelve la pierna a la posición inicial y repite con el lado contrario.",
+   "Evita: flexionar la rodilla de la pierna que se mueve; no mantener una plancha activa."
+  ]
+ },
+ "gf-plank-hand-raise": {
+  "n": "plancha con elevación de brazo",
+  "st": [
+   "Empieza en plancha alta con las manos debajo de los hombros y los pies algo separados.",
+   "Activa el core y eleva un brazo estirado al frente.",
+   "Mantén las caderas niveladas y quietas; luego apoya la mano.",
+   "Alterna los brazos."
+  ]
+ },
+ "gf-prone-leg-over": {
+  "n": "cruce de pierna boca abajo",
+  "st": [
+   "Túmbate boca abajo con los brazos abiertos hacia los lados.",
+   "Eleva una pierna y llévala cruzando el cuerpo hacia la mano contraria, dejando que la cadera rote.",
+   "Vuelve y repite con la otra pierna.",
+   "Mantén el pecho lo más bajo que puedas."
+  ]
+ },
+ "gf-scorpion": {
+  "n": "escorpión",
+  "st": [
+   "Empieza a cuatro patas con las manos, las rodillas y las puntas de los pies en contacto con el suelo.",
+   "Manteniendo los hombros paralelos al suelo, eleva una pierna lo más alto que puedas mientras mantienes la rodilla flexionada a 90 grados y el pie en flexión dorsal.",
+   "Evita: girar los hombros o las caderas; relajar el pie; no mantener la rodilla flexionada a 90 grados."
+  ]
+ },
+ "gf-side-slide-arm-swing": {
+  "n": "desplazamiento lateral con balanceo de brazos",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Desplázate lateralmente, dejando que los brazos se balanceen libremente y se crucen por delante de ti y por encima de la cabeza.",
+   "Mantén los brazos sueltos durante todo el movimiento.",
+   "Evita: girar las caderas."
+  ]
+ },
+ "gf-single-leg-balance-reach": {
+  "n": "alcance en equilibrio a una pierna",
+  "st": [
+   "Empieza de pie, erguido, con las manos a los lados.",
+   "Inclínate hacia delante desde la cadera, manteniendo un pie en el suelo y dejando que la otra pierna se eleve recta hacia atrás.",
+   "La pierna extendida debe quedar alineada con las caderas y los hombros paralelos al suelo.",
+   "Baja la pierna, da un paso adelante y repite con el otro lado.",
+   "Evita: girar las caderas o los hombros."
+  ]
+ },
+ "gf-spiderman-crawl": {
+  "n": "gateo spiderman",
+  "st": [
+   "Empieza en posición de flexión.",
+   "Lleva el brazo izquierdo hacia delante mientras acercas la rodilla derecha al codo derecho.",
+   "Lleva el brazo derecho hacia delante y acerca la rodilla izquierda al codo izquierdo.",
+   "Sigue alternando el movimiento hasta completar la distancia indicada.",
+   "Evita: adelantar el brazo y la pierna del mismo lado a la vez."
+  ]
+ },
+ "gf-split-jack": {
+  "n": "jack en tijera hacia delante",
+  "st": [
+   "Empieza con los pies juntos y las manos a los lados.",
+   "Lleva un pie hacia atrás y el otro hacia delante mientras cruzas los brazos por encima de la cabeza, como en un jumping jack.",
+   "Evita: flexionar los codos; no alternar la mano que cruza por delante."
+  ]
+ },
+ "gf-split-squat-drops": {
+  "n": "caída a sentadilla dividida",
+  "st": [
+   "Empieza de pie con los pies juntos.",
+   "Déjate caer en zancada, manteniendo la rodilla sobre el tobillo, el pie delantero apoyado y la rodilla trasera sin tocar el suelo.",
+   "En un solo movimiento, salta de vuelta a la posición inicial y repite el movimiento con el otro lado.",
+   "Evita: dejar que la rodilla trasera golpee el suelo."
+  ]
+ },
+ "gf-squat-to-stand": {
+  "n": "sentadilla a de pie",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Baja en sentadilla y apoya ambas manos en el suelo entre los pies.",
+   "Manteniendo las manos apoyadas, estira las piernas y eleva las caderas todo lo que puedas; arriba mantén durante 2 tiempos y vuelve a la posición inicial.",
+   "Evita: que las manos se despeguen del suelo."
+  ]
+ },
+ "gf-walking-knee-hug": {
+  "n": "abrazo de rodilla caminando",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Sube una rodilla y agárrala con ambas manos, llevándola hacia el pecho mientras mantienes el pie de la pierna de apoyo en el suelo.",
+   "Baja la pierna elevada y da un paso sobre ella.",
+   "Después sube la rodilla contraria hacia el pecho.",
+   "Evita: dejar caer el pecho; no hacer flexión dorsal del pie; dejar que la pelvis bascule hacia dentro."
+  ]
+ },
+ "gf-walking-leg-cradle": {
+  "n": "cuna de pierna caminando",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Sube una pierna, sujetando el tobillo con una mano y colocando la otra sobre la rodilla.",
+   "Tira ligeramente del tobillo hacia arriba y empuja la rodilla hacia abajo, manteniendo a la vez el pie de la pierna de apoyo en el suelo.",
+   "Baja la pierna elevada y da un paso sobre ella.",
+   "Sube la otra pierna y repite el ejercicio.",
+   "Evita: dejar caer el pecho."
+  ]
+ },
+ "gf-walking-lunge-elbow-to-instep": {
+  "n": "zancada caminando con codo al empeine",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Da un paso con una pierna y baja las caderas hacia el suelo, manteniendo la pierna trasera estirada, la rodilla delantera por detrás de la punta del pie y el pie delantero apoyado.",
+   "Apoya en el suelo la mano contraria a la pierna que avanza.",
+   "Lleva el otro codo por dentro de la rodilla adelantada.",
+   "Vuelve a la posición inicial y repite con la pierna contraria.",
+   "Evita: girar la parte superior de la espalda; no mantener la pierna trasera alargada."
+  ]
+ },
+ "gf-walking-lunge-side-reach": {
+  "n": "zancada caminando con alcance lateral",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Da un paso con una pierna y baja las caderas hacia el suelo, manteniendo la pierna trasera estirada, la rodilla delantera por detrás de la punta del pie, el pie delantero apoyado y el pecho arriba.",
+   "En la parte baja de la zancada, estira hacia arriba la mano contraria a la pierna adelantada lo más alto que puedas y luego inclínala hacia el lado.",
+   "Sube sobre la pierna adelantada y repite con el otro lado.",
+   "Evita: no mantener el pie delantero apoyado; no estirar hacia arriba antes de inclinarte hacia el lado."
+  ]
+ },
+ "gf-walking-quad-stretch": {
+  "n": "estiramiento de cuádriceps caminando",
+  "st": [
+   "Empieza de pie con los pies juntos.",
+   "Sube una pierna por delante, agarra el tobillo y lleva el pie hacia atrás, por detrás de ti.",
+   "Mantén el pecho arriba y las rodillas juntas, y sostén durante 1 tiempo.",
+   "Baja el pie, da un paso adelante y repite con el lado contrario.",
+   "Evita: abrir hacia fuera la rodilla de la pierna elevada; dejar caer el pecho hacia delante."
+  ]
+ },
+ "gf-box-depth-jump": {
+  "n": "salto en profundidad",
+  "st": [
+   "Empieza de pie sobre el cajón con las puntas de los pies en el borde.",
+   "Baja del cajón con una pierna como si «salieras caminando de una tabla».",
+   "Aterriza en el suelo cediendo con las caderas y las rodillas para absorber el impacto.",
+   "Desde la posición baja, salta en vertical lo más alto que puedas.",
+   "Evita: no aterrizar con ambos pies a la vez; quedarte demasiado tiempo abajo tras el aterrizaje."
+  ]
+ },
+ "gf-box-jump": {
+  "n": "salto al cajón",
+  "st": [
+   "Ponte de pie frente a un cajón con los pies separados a la anchura de las caderas y las puntas a unos 10-15 centímetros del borde delantero.",
+   "Inclínate desde la cadera y, en un solo movimiento potente desde abajo, impulsa los brazos y extiende las caderas hacia arriba.",
+   "Aterriza sobre el cajón con todo el pie y vuelve a flexionar caderas y rodillas para absorber la fuerza del aterrizaje.",
+   "Baja del cajón con un paso y repite el número de repeticiones indicado.",
+   "Evita: no apoyar los pies completamente sobre el cajón; no absorber la fuerza al aterrizar; quedarte de puntillas."
+  ]
+ },
+ "gf-single-leg-box-tuck-jump": {
+  "n": "salto agrupado al cajón a una pierna",
+  "st": [
+   "Ponte de pie frente a un cajón o superficie estable con un pie apoyado encima.",
+   "El pie debe quedar sobre el cajón de forma que el talón esté completamente apoyado y la rodilla y la cadera queden a 90 grados o ligeramente por debajo.",
+   "Impúlsate con la pierna que está sobre el cajón, intentando saltar lo más alto posible mientras subes la pierna del suelo hasta la altura de la cadera.",
+   "Baja colocando el mismo pie sobre el cajón y aterriza suavemente en la posición inicial.",
+   "Evita: un cajón demasiado alto; no apoyar el pie delantero completamente sobre el cajón; balancear el cuerpo adelante y atrás."
+  ]
+ },
+ "gf-lateral-box-jump": {
+  "n": "salto lateral al cajón",
+  "st": [
+   "Ponte de pie junto a un cajón bajo con los pies separados a la anchura de las caderas.",
+   "Baja a un cuarto de sentadilla y salta de lado sobre el cajón, aterrizando suavemente con ambos pies.",
+   "Baja con un paso o de un salto y repite.",
+   "Aterriza con las rodillas flexionadas y cambia de lado en cada serie."
+  ]
+ },
+ "gf-lateral-squat-jump": {
+  "n": "salto lateral en sentadilla",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Salta lo más lejos que puedas hacia la derecha o la izquierda, manteniendo las caderas y los hombros orientados al frente.",
+   "Al aterrizar, absorbe la fuerza flexionando caderas y rodillas mientras mantienes el pecho arriba.",
+   "En cuanto aterrices, intenta saltar de vuelta a la posición inicial.",
+   "Evita: aterrizar con la rodilla bloqueada; no absorber la fuerza del aterrizaje; quedarte de puntillas."
+  ]
+ },
+ "gf-pike-jump": {
+  "n": "salto en carpa",
+  "st": [
+   "Ponte de pie con los pies juntos y los brazos a los lados.",
+   "Salta en vertical y eleva las piernas estiradas por delante, llevando las manos hacia los pies.",
+   "Vuelve a colocar las piernas debajo de ti y aterriza suavemente.",
+   "Recolócate y repite."
+  ]
+ },
+ "gf-split-squat-jump-combo": {
+  "n": "combinación de saltos en sentadilla dividida",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Salta lo más alto que puedas y aterriza en posición de sentadilla dividida, bajando las caderas hacia el suelo y manteniendo el pecho arriba.",
+   "Desde la posición baja, salta alternando el pie que va delante.",
+   "Al aterrizar, baja las caderas hacia el suelo y mantén el pecho arriba.",
+   "Desde la posición baja, salta y aterriza en posición de sentadilla con los pies separados a la anchura de las caderas, bajando las caderas hacia el suelo y manteniendo el pecho arriba.",
+   "Evita: aterrizar con la rodilla bloqueada; no absorber la fuerza del aterrizaje; quedarte de puntillas; dejar caer el pecho."
+  ]
+ },
+ "gf-triple-extension-jump": {
+  "n": "salto de triple extensión",
+  "st": [
+   "Sujeta la barra a media altura del muslo con agarre prono y las manos algo más separadas que la anchura de los hombros.",
+   "Los pies separados a la anchura de las caderas.",
+   "Inclínate desde la cadera hasta que la barra quede justo por encima de la rótula.",
+   "En un solo movimiento, extiende con fuerza caderas, rodillas y tobillos.",
+   "En la parte más alta del movimiento, encoge los hombros lo más alto que puedas.",
+   "Visto de lado, caderas, rodillas y tobillos deben quedar totalmente extendidos y en línea recta.",
+   "Por la naturaleza explosiva del movimiento, el torso puede quedar ligeramente por detrás de las caderas.",
+   "Evita: tirar con los brazos; moverte demasiado despacio; no completar la triple extensión."
+  ]
+ },
+ "gf-traveling-push-up": {
+  "n": "flexiones con desplazamiento",
+  "st": [
+   "Empieza en posición de flexión.",
+   "Haz una flexión y luego desplaza manos y pies un paso hacia un lado.",
+   "Haz otra flexión y sigue desplazándote.",
+   "Mantén el cuerpo recto mientras te mueves."
+  ]
+ },
+ "gf-depth-push-up": {
+  "n": "flexiones en profundidad",
+  "st": [
+   "Coloca dos bloques bajos o discos separados a la anchura de los hombros y empieza en posición de flexión con las manos sobre ellos.",
+   "Baja el pecho entre los bloques por debajo del nivel de las manos.",
+   "Empuja con fuerza, salta con las manos al suelo y vuelve a subirlas a los bloques.",
+   "Mantén el cuerpo recto y aterriza con los codos relajados."
+  ]
+ },
+ "gf-clap-to-chest-push-up": {
+  "n": "flexiones con palmada al pecho",
+  "st": [
+   "Empieza en posición de flexión.",
+   "Baja y empuja de forma explosiva para que las manos se despeguen del suelo.",
+   "Da una palmada en el pecho y vuelve a apoyar las manos antes de aterrizar.",
+   "Aterriza con los codos relajados y pasa directamente a la siguiente repetición."
+  ]
+ },
+ "gf-single-arm-plyo-push-up": {
+  "n": "flexiones pliométricas alternas sobre balón",
+  "st": [
+   "Empieza en posición de flexión con una mano sobre un balón medicinal y la otra en el suelo.",
+   "Baja y luego empuja de forma explosiva y pasa por encima del balón para que la otra mano caiga sobre él.",
+   "Vuelve a bajar en el nuevo lado.",
+   "Mantén las caderas niveladas y muévete rápido de un lado a otro."
+  ]
+ },
+ "gf-band-bent-over-row": {
+  "n": "remo inclinado con banda elástica",
+  "st": [
+   "Pisa el centro de una banda con los pies separados a la anchura de las caderas, sujetando un extremo con cada mano.",
+   "Inclínate hacia delante desde la cadera con la espalda recta y deja colgar los brazos.",
+   "Lleva los codos hacia atrás junto a los costados, juntando los omóplatos.",
+   "Baja de forma controlada."
+  ]
+ },
+ "gf-band-bent-over-lateral-raise": {
+  "n": "elevación lateral inclinado con banda elástica",
+  "st": [
+   "Pisa el centro de una banda, sujetando un extremo con cada mano, e inclínate hacia delante desde la cadera con la espalda recta.",
+   "Con los codos ligeramente flexionados, eleva los brazos hacia los lados hasta que queden a la altura de la espalda.",
+   "Junta los omóplatos y luego baja lentamente.",
+   "Mantén el cuello alargado y evita balancearte."
+  ]
+ },
+ "gf-band-deadlift": {
+  "n": "peso muerto con banda elástica",
+  "st": [
+   "Empieza de pie sobre la banda con los pies separados a la anchura de los hombros.",
+   "Inclínate desde la cadera todo lo que puedas y luego flexiona las rodillas lo necesario para agarrar el centro de la banda.",
+   "Las caderas deben quedar más bajas que los hombros.",
+   "Ponte de pie sujetando la banda con ambas manos, apretando los glúteos y manteniendo la espalda recta hasta bloquear completamente las caderas.",
+   "En la parte más alta del movimiento, hombros, caderas, rodillas y tobillos quedan en línea recta vistos de lado.",
+   "Inicia el movimiento desde las caderas e inviértelo para volver a la posición inicial.",
+   "Evita: redondear la espalda; subir primero las caderas; flexionar demasiado las rodillas sin inclinarte desde la cadera."
+  ]
+ },
+ "gf-band-good-morning": {
+  "n": "good morning con banda elástica",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Coloca la banda bajo los pies y el otro extremo sobre la parte posterior de los hombros, no sobre el cuello.",
+   "Desbloquea las rodillas e inclínate desde la cadera.",
+   "Mantén la espalda recta y el core activado.",
+   "Cuando las caderas dejen de ir hacia atrás y notes la máxima tensión en isquiotibiales y glúteos, vuelve a la posición inicial.",
+   "Evita: redondear la espalda; flexionar demasiado las rodillas; seguir inclinándote cuando las caderas ya no se mueven."
+  ]
+ },
+ "gf-band-lat-pulldown": {
+  "n": "jalón con banda elástica",
+  "st": [
+   "Ancla una banda en alto y arrodíllate de cara a ella, sujetándola con los brazos estirados por encima de la cabeza.",
+   "Lleva los codos hacia abajo junto a los costados, apretando los dorsales y los omóplatos.",
+   "Mantén el pecho arriba y el torso quieto.",
+   "Vuelve de forma controlada."
+  ]
+ },
+ "gf-band-overhead-squat": {
+  "n": "sentadilla por encima de la cabeza con banda elástica",
+  "st": [
+   "Agarra la banda y llévala por encima de la cabeza con los brazos completamente extendidos.",
+   "Separa las manos hasta que los brazos formen una «Y» por encima de la cabeza.",
+   "Manteniendo la tensión en la banda justo encima de la cabeza, inicia el movimiento desde las caderas y baja a una sentadilla.",
+   "Mantén el pecho arriba y los pies apoyados en el suelo.",
+   "Desde abajo, vuelve a subir a la posición inicial.",
+   "Evita: dejar caer el pecho; dejar que los brazos caigan hacia delante; no mantener la tensión en la banda."
+  ]
+ },
+ "gf-band-lateral-raise": {
+  "n": "elevación lateral con banda elástica",
+  "st": [
+   "Pisa el centro de una banda, sujetando un extremo con cada mano a los costados.",
+   "Con los codos ligeramente flexionados, eleva los brazos hacia los lados hasta la altura de los hombros.",
+   "Haz una pausa y luego baja lentamente.",
+   "Mantén los hombros abajo y evita balancearte."
+  ]
+ },
+ "gf-band-standing-chest-press": {
+  "n": "press de pecho de pie con banda elástica",
+  "st": [
+   "Ancla una banda detrás de ti a la altura del pecho y colócate de espaldas a ella en posición de zancada, con las manos en el pecho.",
+   "Empuja ambas manos hacia delante hasta extender los brazos.",
+   "Vuelve lentamente hasta que las manos regresen al pecho.",
+   "Mantén el core firme y no te inclines hacia delante."
+  ]
+ },
+ "gf-band-biceps-curl": {
+  "n": "curl de bíceps con banda elástica",
+  "st": [
+   "Pisa el centro de una banda, sujetando un extremo con cada mano con las palmas hacia delante.",
+   "Mantén los codos pegados a los costados y lleva las manos hacia los hombros.",
+   "Aprieta arriba y luego baja lentamente.",
+   "No balancees el cuerpo."
+  ]
+ },
+ "gf-band-standing-twist": {
+  "n": "giro de pie con banda elástica",
+  "st": [
+   "Ancla una banda a la altura del pecho y colócate de lado a ella, sujetándola con ambas manos a la altura del pecho.",
+   "Estira los brazos al frente y gira el torso alejándolo del anclaje.",
+   "Vuelve lentamente de forma controlada.",
+   "Termina la serie y luego colócate mirando hacia el otro lado."
+  ]
+ },
+ "gf-band-triceps-kickback": {
+  "n": "patada de tríceps con banda elástica",
+  "st": [
+   "Pisa una banda e inclínate hacia delante desde la cadera con la espalda recta, los codos flexionados y pegados a los costados.",
+   "Estira los brazos hacia atrás.",
+   "Aprieta los tríceps y luego vuelve lentamente.",
+   "Mantén los brazos quietos desde el hombro hasta el codo."
+  ]
+ },
+ "gf-band-triceps-pushdown": {
+  "n": "extensión de tríceps hacia abajo con banda elástica",
+  "st": [
+   "Ancla una banda en alto y sujétala con ambas manos, con los codos flexionados y pegados a los costados.",
+   "Empuja las manos hacia abajo hasta estirar los brazos.",
+   "Aprieta y luego deja que las manos vuelvan a subir lentamente.",
+   "Mantén los codos pegados al cuerpo."
+  ]
+ },
+ "gf-band-wood-chop-high-to-low": {
+  "n": "leñador de arriba abajo con banda elástica",
+  "st": [
+   "Ancla una banda en alto y colócate de lado a ella, sujetándola con ambas manos por encima del hombro más cercano.",
+   "Tira de la banda hacia abajo cruzando el cuerpo hacia la cadera contraria, girando el torso y pivotando sobre el pie de atrás.",
+   "Vuelve lentamente.",
+   "Termina la serie y luego cambia de lado."
+  ]
+ },
+ "gf-band-upright-row": {
+  "n": "remo al mentón con banda elástica",
+  "st": [
+   "Pisa el centro de una banda, sujetando los extremos delante de los muslos.",
+   "Sube las manos en vertical hasta la altura del pecho, guiando con los codos.",
+   "Baja lentamente.",
+   "Mantén la banda cerca del cuerpo."
+  ]
+ },
+ "gf-dumbbell-3-way-shoulder-raise": {
+  "n": "elevación de hombros en 3 direcciones con mancuernas",
+  "st": [
+   "Ponte de pie con una mancuerna ligera en cada mano.",
+   "Eleva las mancuernas al frente y bájalas; elévalas hacia los lados y bájalas.",
+   "Inclínate hacia delante desde la cadera y elévalas hacia los lados para trabajar el deltoide posterior.",
+   "Eso es una repetición; usa pesos ligeros y controla el movimiento."
+  ]
+ },
+ "gf-dumbbell-curtsy-lunge": {
+  "n": "zancada cruzada hacia atrás con mancuernas",
+  "st": [
+   "Sujeta una mancuerna en cada mano con los brazos estirados.",
+   "Ponte de pie, erguido, con hombros, caderas y rodillas en línea recta y los pies separados a la anchura de las caderas.",
+   "Da un paso por detrás de la pierna derecha, manteniendo los hombros y las caderas orientados al frente y el talón del pie trasero despegado del suelo.",
+   "Mantén el pecho arriba y el pie delantero apoyado en el suelo con la punta mirando al frente.",
+   "Desde abajo, empuja para volver a la posición inicial.",
+   "Evita: dejar caer el pecho; no mantener el pie delantero apoyado; tocar el suelo con la rodilla trasera."
+  ]
+ },
+ "gf-dumbbell-lateral-lunge": {
+  "n": "zancada lateral con mancuernas",
+  "st": [
+   "Sujeta una mancuerna en cada mano con los brazos estirados.",
+   "Ponte de pie, erguido, con hombros, caderas y rodillas en línea recta y los pies separados a la anchura de las caderas.",
+   "Da un paso hacia un lado y baja las caderas sobre el pie del lado hacia el que te mueves.",
+   "Mantén ambos pies apoyados y el pecho arriba.",
+   "La pierna del lado contrario queda completamente extendida, con el pie apoyado en el suelo y la punta mirando al frente.",
+   "Desde abajo, empuja para volver a la posición inicial.",
+   "Evita: dejar caer el pecho; no mantener ambos pies apoyados; no mantener estirada la pierna contraria al paso."
+  ]
+ },
+ "gf-dumbbell-lateral-squat": {
+  "n": "sentadilla lateral con mancuernas",
+  "st": [
+   "Agarra una mancuerna con cada mano y súbelas en curl hasta que descansen sobre la parte delantera de los hombros.",
+   "Separa los pies más que la anchura de los hombros con las puntas mirando al frente.",
+   "Pasa el peso a una pierna y baja las caderas hacia el suelo mientras mantienes la pierna contraria estirada.",
+   "Desde abajo, empuja las caderas de vuelta a la posición inicial.",
+   "Evita: dejar que las puntas de los pies se abran; dejar caer el pecho; no mantener ambos pies apoyados en el suelo."
+  ]
+ },
+ "gf-dumbbell-lunge-to-press": {
+  "n": "zancada con press sobre la cabeza con mancuernas",
+  "st": [
+   "Sujeta una mancuerna en cada mano con los brazos estirados.",
+   "Ponte de pie, erguido, con hombros, caderas y rodillas alineados y los pies separados a la anchura de las caderas.",
+   "Da un paso largo hacia atrás, manteniendo el pie delantero apoyado en el suelo con la punta mirando al frente.",
+   "Cuando la parte delantera del pie que retrocede toque el suelo, baja las caderas manteniendo la rodilla delantera sobre el tobillo.",
+   "La rodilla de la pierna trasera se flexiona a 90 grados y se detiene antes de tocar el suelo.",
+   "Desde la posición baja, haz un curl con las mancuernas y empújalas por encima de la cabeza.",
+   "Baja las mancuernas hasta los hombros y vuelve a estirar los brazos hacia abajo.",
+   "Empuja desde abajo para volver a la posición inicial.",
+   "Evita: dejar caer el pecho; tocar el suelo con la rodilla trasera."
+  ]
+ },
+ "gf-dumbbell-push-up": {
+  "n": "flexiones con mancuernas",
+  "st": [
+   "Coloca dos mancuernas separadas a la anchura de los hombros y agárralas en posición de flexión.",
+   "Baja el pecho entre las empuñaduras.",
+   "Vuelve a subir hasta estirar los brazos.",
+   "Mantén las muñecas rectas y el cuerpo en una sola línea."
+  ]
+ },
+ "gf-dumbbell-push-up-row": {
+  "n": "flexión con remo y mancuernas",
+  "st": [
+   "Empieza en posición de flexión agarrando dos mancuernas, con los pies algo más separados de lo habitual.",
+   "Haz una flexión.",
+   "Arriba, lleva una mancuerna hacia la cadera, bájala y luego haz el remo con la otra.",
+   "Mantén las caderas niveladas en todo momento."
+  ]
+ },
+ "gf-dumbbell-rotational-lunge": {
+  "n": "zancada con rotación y mancuerna",
+  "st": [
+   "Ponte de pie sujetando una mancuerna con ambas manos a la altura del pecho.",
+   "Da un paso atrás hasta quedar en zancada y gira el torso sobre la pierna delantera.",
+   "Vuelve al centro y sube.",
+   "Alterna las piernas."
+  ]
+ },
+ "gf-dumbbell-step-down": {
+  "n": "bajada de cajón a una pierna con mancuernas",
+  "st": [
+   "Ponte de pie sobre un cajón de 45 a 60 centímetros con una mancuerna en cada mano y los brazos estirados a los costados.",
+   "Baja del cajón hacia atrás con la pierna izquierda e inclínate desde la cadera intentando mantener el pecho arriba.",
+   "Baja el pie izquierdo hacia el suelo y toca ligeramente el suelo con la parte delantera de ese pie.",
+   "Sin relajarte ni apoyar todo el pie en el suelo, empuja con la pierna derecha para volver a la posición inicial.",
+   "Evita: dejar caer el pecho; relajarte en la parte baja del movimiento."
+  ]
+ },
+ "gf-kettlebell-windmill-curl-press": {
+  "n": "molino doble con curl y press con kettlebell",
+  "st": [
+   "Sujeta una kettlebell por encima de la cabeza con una mano y otra colgando en la otra mano.",
+   "Desplaza las caderas hacia el lado de la kettlebell elevada e inclínate hacia abajo, con la mirada en la kettlebell de arriba.",
+   "Abajo, haz un curl con la kettlebell baja y luego empújala hacia arriba mientras vuelves a subir.",
+   "Termina la serie y luego cambia de lado."
+  ]
+ },
+ "gf-kettlebell-lateral-lunge": {
+  "n": "zancada lateral con kettlebell",
+  "st": [
+   "Baja en sentadilla en vertical con los pies separados a la anchura de las caderas.",
+   "Manteniendo la espalda recta, agarra la kettlebell por los laterales del asa con agarre prono y ponte de pie.",
+   "El asa queda bajo la barbilla, con la kettlebell en el centro del pecho.",
+   "Con la kettlebell en posición, junta los pies.",
+   "Da un paso largo hacia un lado.",
+   "Cuando el pie toque el suelo, inclínate desde la cadera manteniendo la pierna contraria estirada.",
+   "Baja las caderas hasta que la rodilla quede flexionada a 90 grados mientras mantienes el torso erguido.",
+   "Las puntas de ambos pies deben mirar al frente y ambos pies deben estar apoyados en el suelo.",
+   "Desde la posición baja, empuja en un solo movimiento para volver a la posición inicial.",
+   "Evita: abrir las puntas de los pies; no mantener ambos pies apoyados; dejar caer el pecho."
+  ]
+ },
+ "gf-kettlebell-overhead-lunge": {
+  "n": "zancada con kettlebells por encima de la cabeza",
+  "st": [
+   "Baja en sentadilla en vertical con los pies separados a la anchura de las caderas.",
+   "Manteniendo la espalda recta, agarra una kettlebell con cada mano y ponte de pie.",
+   "Empuja ambas kettlebells por encima de la cabeza hasta bloquear los brazos.",
+   "Da un paso largo hacia atrás, manteniendo el pie delantero apoyado en el suelo con la punta mirando al frente.",
+   "Cuando la parte delantera del pie que retrocede toque el suelo, baja las caderas manteniendo la rodilla delantera sobre el tobillo.",
+   "La rodilla de la pierna trasera se flexiona a 90 grados y se detiene antes de tocar el suelo.",
+   "Los brazos deben permanecer bloqueados, sosteniendo las kettlebells por encima de la cabeza durante todo el movimiento.",
+   "En un solo movimiento, empuja desde la posición baja para volver a la posición inicial.",
+   "Evita: dejar caer el pecho; dejar que la rodilla trasera toque el suelo; no mantener el pie delantero apoyado."
+  ]
+ },
+ "gf-kettlebell-overhead-split-squat": {
+  "n": "sentadilla dividida con kettlebells por encima de la cabeza",
+  "st": [
+   "Empuja dos kettlebells por encima de la cabeza hasta bloquear los codos, con los bíceps alineados con las orejas.",
+   "Coloca los pies en una posición escalonada amplia, con el pie delantero apoyado y el talón del pie trasero despegado del suelo.",
+   "Lleva los omóplatos hacia abajo y hacia atrás para fijar la posición del cuerpo.",
+   "Baja las caderas en vertical entre los pies, manteniendo el pie delantero apoyado y la rodilla de la pierna delantera por detrás de la punta del pie.",
+   "Desde la posición baja, empuja las caderas en vertical hasta la posición inicial.",
+   "Evita: flexionar los codos; no mantener el pie delantero apoyado; no bajar las caderas en vertical."
+  ]
+ },
+ "gf-kettlebell-romanian-deadlift": {
+  "n": "peso muerto rumano con kettlebell",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas, sujetando el asa de la kettlebell con ambas manos.",
+   "Ponte erguido con los omóplatos hacia abajo y hacia atrás, manteniendo la cabeza y la columna en posición neutra.",
+   "La kettlebell queda a media altura del muslo.",
+   "Desbloquea ligeramente las rodillas e inclínate desde la cadera, manteniendo la espalda recta.",
+   "La kettlebell debe mantenerse cerca del cuerpo durante la bajada.",
+   "Cuando las caderas ya no puedan ir más atrás, aprieta los glúteos y vuelve a la posición inicial.",
+   "Evita: redondear la espalda; no dejar que las caderas vayan hacia atrás; mantener las rodillas bloqueadas durante el movimiento."
+  ]
+ },
+ "gf-kettlebell-one-arm-swing": {
+  "n": "swing a un brazo con kettlebell",
+  "st": [
+   "Ponte de pie con la kettlebell unos 30 centímetros por delante de ti y los pies algo más separados que las caderas.",
+   "Inclínate desde la cadera, agárrala con una mano y llévala hacia atrás entre las piernas.",
+   "Lleva las caderas hacia delante con fuerza para balancearla hasta la altura del pecho, con el brazo estirado.",
+   "Déjala caer hacia la siguiente bisagra de cadera; termina la serie y cambia de mano."
+  ]
+ },
+ "gf-kettlebell-upright-row": {
+  "n": "remo al mentón con kettlebell",
+  "st": [
+   "Sujeta una kettlebell por los laterales del asa delante de los muslos.",
+   "Súbela en vertical hasta la altura del pecho, guiando con los codos.",
+   "Baja lentamente.",
+   "Mantén la kettlebell cerca del cuerpo."
+  ]
+ },
+ "gf-landmine-rotation": {
+  "n": "rotación con landmine",
+  "st": [
+   "Encaja un extremo de una barra en una esquina o en un landmine y sujeta el otro extremo por encima de la cabeza con los brazos estirados.",
+   "Gira la barra hacia abajo hasta una cadera, pivotando sobre los pies y girando el torso.",
+   "Vuelve a llevarla por encima de la cabeza y bájala hacia el otro lado.",
+   "Mantén los brazos alargados y muévete de forma controlada."
+  ]
+ },
+ "gf-overhead-plate-lunge": {
+  "n": "zancada con disco por encima de la cabeza",
+  "st": [
+   "Haz una sentadilla correcta, agarra el disco por los bordes exteriores y ponte erguido con los pies, las caderas y los hombros en línea recta.",
+   "Con los pies separados a la anchura de las caderas, empuja el disco por encima de la cabeza.",
+   "Intenta separar el disco con las manos para crear tensión en la parte superior de la espalda y los hombros y ganar estabilidad.",
+   "Da un paso largo hacia delante, apoyando el pie delantero en el suelo con la punta mirando al frente.",
+   "Con el pie apoyado, baja las caderas hacia el suelo manteniendo la rodilla delantera sobre el tobillo.",
+   "La rodilla de la pierna trasera se flexiona a 90 grados y se detiene antes de tocar el suelo.",
+   "El talón del pie trasero se eleva.",
+   "En un solo movimiento desde la posición baja, empuja para volver a ponerte de pie con los pies juntos.",
+   "Evita: no mantener el disco por encima de la cabeza; dejar que la rodilla trasera toque el suelo; no mantener el pie delantero apoyado."
+  ]
+ },
+ "gf-barbell-diagonal-lunge": {
+  "n": "zancada diagonal con barra",
+  "st": [
+   "Saca la barra del soporte, apoyada sobre la parte posterior de los hombros, con los pies separados a la anchura de las caderas.",
+   "Da un paso adelante en un ángulo de 45 grados, manteniendo la parte delantera del pie trasero fija y los hombros orientados al frente.",
+   "Baja las caderas hacia el suelo, manteniendo el pie delantero apoyado y la rodilla sobre el tobillo.",
+   "La punta del pie delantero apunta a 45 grados mientras los hombros y las caderas miran al frente.",
+   "Evita: no mantener el pie delantero apoyado; girar los hombros en lugar de mantenerlos al frente; pivotar sobre el pie trasero."
+  ]
+ },
+ "gf-barbell-lateral-squat": {
+  "n": "sentadilla lateral con barra",
+  "st": [
+   "Colócate bajo la barra de modo que quede sobre la parte posterior de los hombros, con las rodillas ligeramente flexionadas y los pies separados a la anchura de las caderas.",
+   "Extiende las piernas, saca la barra del soporte, da un pequeño paso atrás para separarte del soporte y junta los pies.",
+   "Vistos de lado, hombros, caderas, rodillas y tobillos forman una línea recta.",
+   "Da un paso hacia un lado dejando los pies separados a la anchura de las caderas mientras bajas a la vez las caderas hacia el suelo.",
+   "Baja hasta el fondo de tu sentadilla y, en un solo movimiento, empuja para volver a la posición inicial.",
+   "Evita: dar un paso demasiado largo; no tener las puntas de ambos pies mirando al frente; dejar caer el pecho hacia delante; no hacer la bajada y la subida en un solo movimiento."
+  ]
+ },
+ "gf-barbell-push-press": {
+  "n": "push press con barra",
+  "st": [
+   "Sujeta una barra en posición de rack frontal sobre los hombros, con las manos algo más separadas que la anchura de los hombros.",
+   "Baja unos centímetros flexionando las rodillas, con el pecho arriba.",
+   "Impúlsate con las piernas y empuja la barra por encima de la cabeza hasta bloquear los brazos.",
+   "Bájala de nuevo a los hombros de forma controlada."
+  ]
+ },
+ "gf-barbell-shrug-upright-row": {
+  "n": "encogimiento y remo al mentón con barra",
+  "st": [
+   "Sujeta una barra delante de los muslos con agarre prono.",
+   "Encoge los hombros en vertical y luego bájalos.",
+   "Sube la barra hasta la altura del pecho guiando con los codos y luego bájala.",
+   "Eso es una repetición."
+  ]
+ },
+ "gf-barbell-clean-hang-pull": {
+  "n": "tirón de cargada colgante con barra",
+  "st": [
+   "Sujeta la barra a media altura del muslo con agarre prono y las manos algo más separadas que la anchura de los hombros.",
+   "Los pies separados a la anchura de las caderas.",
+   "Inclínate desde la cadera hasta que la barra quede justo por encima de las rótulas.",
+   "En un solo movimiento, extiende con fuerza caderas, rodillas y tobillos.",
+   "En la parte más alta del movimiento, encoge los hombros y después flexiona los codos para que la barra siga subiendo cerca del cuerpo.",
+   "Evita: mover las caderas demasiado despacio; no completar la triple extensión; tirar demasiado con los brazos."
+  ]
+ },
+ "gf-barbell-clean-high-pull": {
+  "n": "tirón alto de cargada con barra",
+  "st": [
+   "Acércate a la barra de modo que las puntas de los pies queden debajo de ella y los pies separados a la anchura de las caderas.",
+   "Baja en sentadilla de modo que las caderas queden más bajas que los hombros y la espalda recta.",
+   "Agarra la barra con agarre prono, algo más abierto que la anchura de los hombros y por fuera de las rodillas.",
+   "Levanta la barra del suelo extendiendo con fuerza caderas y rodillas, sin dejar que las caderas suban más rápido que los hombros.",
+   "Cuando la barra pase justo por encima de la rodilla, adelanta ligeramente las caderas y flexiona las rodillas para llevar los muslos contra la barra y las rodillas debajo de ella, lo que se conoce como «scoop».",
+   "Desde esta posición, sigue extendiendo con fuerza caderas, rodillas y tobillos.",
+   "En la parte más alta del movimiento, encoge los hombros y después flexiona los codos para que la barra siga subiendo cerca del cuerpo.",
+   "Evita: subir primero las caderas; redondear la espalda; tirar con los brazos antes de tiempo."
+  ]
+ },
+ "gf-barbell-hang-clean": {
+  "n": "cargada colgante con barra",
+  "st": [
+   "Ponte de pie sujetando una barra a la altura de los muslos, con las manos justo por fuera de las piernas.",
+   "Inclínate desde la cadera hasta que la barra quede por encima de las rodillas.",
+   "Lleva las caderas hacia delante de forma explosiva, encoge los hombros y métete bajo la barra, recibiéndola sobre los hombros con los codos altos.",
+   "Ponte de pie y luego baja la barra a los muslos."
+  ]
+ },
+ "gf-barbell-hang-snatch": {
+  "n": "arrancada colgante con barra",
+  "st": [
+   "Sujeta una barra con agarre ancho a la altura de los muslos.",
+   "Inclínate desde la cadera hasta que la barra quede por encima de las rodillas.",
+   "Extiende las caderas con fuerza y métete bajo la barra, recibiéndola por encima de la cabeza con los brazos bloqueados en una sentadilla parcial.",
+   "Ponte de pie y luego baja la barra."
+  ]
+ },
+ "gf-barbell-power-snatch": {
+  "n": "arrancada de potencia con barra",
+  "st": [
+   "Colócate sobre la barra con agarre ancho, las caderas más bajas que los hombros y la espalda recta.",
+   "Empuja el suelo para subir la barra por encima de las rodillas y luego extiende las caderas de forma explosiva.",
+   "Métete bajo la barra y recíbela por encima de la cabeza con los brazos bloqueados en una sentadilla parcial.",
+   "Ponte de pie y baja la barra."
+  ]
+ },
+ "gf-barbell-split-jerk": {
+  "n": "envión en tijera con barra",
+  "st": [
+   "Sujeta la barra en posición de rack frontal sobre los hombros.",
+   "Flexiona ligeramente las piernas e impulsa la barra hacia arriba, abriendo los pies en zancada mientras te metes debajo de ella.",
+   "Recíbela por encima de la cabeza con los brazos bloqueados.",
+   "Lleva el pie delantero hacia atrás, luego el trasero hacia delante, y baja la barra."
+  ]
+ },
+ "gf-snatch-press-under": {
+  "n": "press bajo la barra de arrancada",
+  "st": [
+   "Ponte de pie con una barra ligera o un palo de PVC sobre la espalda, con agarre ancho de arrancada y los pies en posición de sentadilla.",
+   "Empújate hacia abajo, bajo la barra, hasta una sentadilla por encima de la cabeza mientras presionas la barra hacia arriba.",
+   "Ponte de pie con la barra por encima de la cabeza.",
+   "Usa este ejercicio para practicar la recepción de la arrancada."
+  ]
+ },
+ "gf-snatch-quick-drop": {
+  "n": "caída rápida de arrancada",
+  "st": [
+   "Ponte de pie con una barra ligera o un palo de PVC sobre la espalda, con agarre ancho de arrancada.",
+   "Déjate caer rápido a una sentadilla por encima de la cabeza, empujando la barra hasta bloquear los brazos.",
+   "Mantén un instante abajo y luego ponte de pie.",
+   "Practica la velocidad para meterte bajo la barra."
+  ]
+ },
+ "gf-scarecrow": {
+  "n": "espantapájaros",
+  "st": [
+   "Sujeta un palo de escoba o de PVC con los codos abiertos a la altura de los hombros y flexionados a 90 grados, con los antebrazos colgando.",
+   "Gira los antebrazos hacia arriba hasta que apunten al techo.",
+   "Vuelve a girarlos hacia abajo lentamente.",
+   "Mantén los codos a la altura de los hombros."
+  ]
+ },
+ "gf-hanging-flutter-kicks": {
+  "n": "patadas alternas colgado",
+  "st": [
+   "Cuélgate de una barra de dominadas con los brazos estirados.",
+   "Eleva las piernas estiradas un poco por delante de ti.",
+   "Muévelas arriba y abajo con patadas alternas pequeñas y rápidas.",
+   "Evita que el cuerpo se balancee."
+  ]
+ },
+ "gf-hanging-leg-lowers": {
+  "n": "bajada de piernas colgado",
+  "st": [
+   "Cuélgate de una barra de dominadas y eleva las piernas hasta la altura de las caderas o más arriba.",
+   "Bájalas lentamente hasta abajo.",
+   "Vuelve a elevarlas sin balancearte.",
+   "Controla la fase de bajada."
+  ]
+ },
+ "gf-hanging-windmill": {
+  "n": "limpiaparabrisas colgado",
+  "st": [
+   "Cuélgate de una barra de dominadas y eleva las piernas.",
+   "Gíralas hacia abajo hacia un lado y vuelve a subirlas.",
+   "Después gíralas hacia el otro lado.",
+   "Mantén los hombros estables."
+  ]
+ },
+ "gf-med-ball-arch-chop": {
+  "n": "leñador en arco con balón medicinal",
+  "st": [
+   "Sujeta un balón medicinal por encima de la cabeza con los brazos estirados.",
+   "Bájalo en diagonal hacia el exterior de un pie, flexionando las rodillas.",
+   "Vuelve a subirlo en arco por encima del hombro contrario.",
+   "Alterna los lados."
+  ]
+ },
+ "gf-med-ball-crunch": {
+  "n": "abdominal con balón medicinal",
+  "st": [
+   "Túmbate boca arriba con las rodillas flexionadas, sujetando un balón medicinal en vertical sobre el pecho.",
+   "Haz un abdominal, llevando el balón hacia el techo.",
+   "Baja lentamente.",
+   "Mantén el cuello relajado."
+  ]
+ },
+ "gf-med-ball-figure-8": {
+  "n": "figura de 8 con balón medicinal",
+  "st": [
+   "Siéntate inclinado hacia atrás con los pies despegados del suelo, sujetando un balón medicinal.",
+   "Pasa el balón por debajo de una pierna y por encima de la otra trazando un 8.",
+   "Mantén las piernas en movimiento y el pecho arriba.",
+   "Invierte el sentido a mitad de la serie."
+  ]
+ },
+ "gf-med-ball-single-leg-v-up": {
+  "n": "V-up a una pierna con balón medicinal",
+  "st": [
+   "Túmbate boca arriba sujetando un balón medicinal por encima de la cabeza.",
+   "Eleva una pierna estirada y el tronco, llevando el balón hacia el pie.",
+   "Vuelve a bajar.",
+   "Alterna las piernas."
+  ]
+ },
+ "gf-med-ball-toe-touches": {
+  "n": "toques de pies con balón medicinal",
+  "st": [
+   "Túmbate boca arriba con las piernas estiradas hacia el techo.",
+   "Sujeta un balón medicinal con los brazos estirados sobre el pecho.",
+   "Haz un abdominal y toca los pies con el balón.",
+   "Baja lentamente."
+  ]
+ },
+ "gf-med-ball-v-up": {
+  "n": "V-up con balón medicinal",
+  "st": [
+   "Túmbate estirado sujetando un balón medicinal por encima de la cabeza.",
+   "Eleva a la vez las piernas y el tronco y pasa el balón a los pies.",
+   "Baja y luego vuelve a subir para recoger el balón con las manos.",
+   "Muévete de forma controlada."
+  ]
+ },
+ "gf-med-ball-wood-chop": {
+  "n": "leñador con balón medicinal",
+  "st": [
+   "Sujeta un balón medicinal por encima de un hombro.",
+   "Baja en sentadilla y llévalo cruzando el cuerpo hacia el exterior de la rodilla contraria.",
+   "Empuja para volver a la posición inicial.",
+   "Termina la serie y luego cambia de lado."
+  ]
+ },
+ "gf-split-squat-med-ball-slam": {
+  "n": "sentadilla dividida con lanzamiento de balón medicinal al suelo",
+  "st": [
+   "Empieza de pie con los pies en posición escalonada y un balón medicinal sujeto con ambas manos en el centro del pecho.",
+   "Flexiona las caderas, mantén el pecho arriba y salta lo más alto posible.",
+   "En el aire, cambia el pie que va delante.",
+   "Al aterrizar, flexiona caderas y rodillas y lanza el balón medicinal contra el suelo por fuera de la pierna delantera.",
+   "Atrapa el balón en el rebote, salta a la vez y en el aire vuelve a cambiar la pierna que va delante.",
+   "Flexiona caderas y rodillas y lanza el balón contra el suelo por fuera de esa pierna.",
+   "Evita: no flexionar las caderas; dejar caer el pecho durante el lanzamiento."
+  ]
+ },
+ "gf-rope-wave-lateral-lunge": {
+  "n": "ondas con cuerda de batalla y zancada lateral",
+  "st": [
+   "Empieza de pie, de cara al punto de anclaje de la cuerda.",
+   "Da un paso adelante con las manos a los costados para que la cuerda pase por fuera de las piernas.",
+   "Crea pequeñas ondas alternas en la cuerda que lleguen hasta su punto de anclaje.",
+   "Para ello, sube un brazo a la altura del hombro y bájalo con fuerza hacia el suelo mientras el brazo contrario sube a la altura del hombro.",
+   "Da un paso largo hacia un lado.",
+   "Cuando el pie toque el suelo, inclínate desde la cadera manteniendo la pierna contraria estirada.",
+   "Baja las caderas hasta que la rodilla quede flexionada a 90 grados mientras mantienes el torso erguido.",
+   "Las puntas de ambos pies deben mirar al frente y ambos pies deben estar apoyados en el suelo.",
+   "Desde la posición baja, empuja en un solo movimiento para volver a la posición inicial.",
+   "Error común: - No mantener las ondas mientras haces la zancada - Dejar caer el pecho durante la zancada."
+  ]
+ },
+ "gf-rope-wave-lunge": {
+  "n": "ondas con cuerda de batalla y zancada",
+  "st": [
+   "Empieza de pie, de cara al punto de anclaje de la cuerda.",
+   "Da un paso adelante con las manos a los costados para que la cuerda pase por fuera de las piernas.",
+   "Crea pequeñas ondas alternas en la cuerda que lleguen hasta su punto de anclaje.",
+   "Para ello, sube un brazo a la altura del hombro y bájalo con fuerza hacia el suelo mientras el brazo contrario sube a la altura del hombro.",
+   "Una vez marcado el ritmo de las ondas, da un paso atrás y baja a una zancada manteniendo el pecho arriba.",
+   "Ponte completamente de pie y repite con la pierna contraria.",
+   "Error común: - No mantener las ondas mientras haces la zancada.",
+   "- Dejar caer el pecho durante la zancada."
+  ]
+ },
+ "gf-rope-wave-split-squat": {
+  "n": "ondas con cuerda de batalla y sentadilla dividida",
+  "st": [
+   "Empieza de pie, de cara al punto de anclaje de la cuerda.",
+   "Da un paso adelante con las manos a los costados para que la cuerda pase por fuera de las piernas.",
+   "Colócate en una posición escalonada amplia.",
+   "Crea pequeñas ondas alternas en la cuerda que lleguen hasta su punto de anclaje.",
+   "Para ello, sube un brazo a la altura del hombro y bájalo con fuerza hacia el suelo mientras el brazo contrario sube a la altura del hombro.",
+   "Una vez marcado el ritmo de las ondas, baja las caderas hacia el suelo hasta que las caderas y la rodilla delantera queden flexionadas a 90 grados.",
+   "Desde abajo, empuja las caderas de vuelta a la posición inicial manteniendo el mismo ritmo de las ondas en la cuerda.",
+   "Error común: - No mantener las ondas mientras haces la sentadilla.",
+   "- Dejar caer el pecho durante la zancada."
+  ]
+ },
+ "gf-rope-side-plank-spiral": {
+  "n": "espirales con cuerda de batalla en plancha lateral",
+  "st": [
+   "Sujeta un extremo de una cuerda de batalla y colócate en plancha lateral sobre el otro antebrazo.",
+   "Dibuja círculos con la cuerda, manteniendo las caderas elevadas.",
+   "Mantén el cuerpo en una sola línea recta.",
+   "Termina la serie y luego cambia de lado."
+  ]
+ },
+ "gf-rope-side-plank-waves": {
+  "n": "ondas con cuerda de batalla en plancha lateral",
+  "st": [
+   "Sujeta un extremo de una cuerda de batalla y colócate en plancha lateral sobre el otro antebrazo.",
+   "Haz ondas rápidas arriba y abajo con la cuerda.",
+   "Mantén las caderas elevadas y quietas.",
+   "Termina la serie y luego cambia de lado."
+  ]
+ },
+ "gf-rope-kneeling-slam": {
+  "n": "golpes con cuerda de batalla de rodillas",
+  "st": [
+   "Arrodíllate de cara al anclaje de la cuerda, sujetando un extremo con cada mano.",
+   "Eleva ambos extremos por encima de la cabeza.",
+   "Golpéalos contra el suelo con toda la fuerza que puedas.",
+   "Repite rápidamente sin inclinarte hacia atrás."
+  ]
+ },
+ "gf-rope-standing-slam": {
+  "n": "golpes con cuerda de batalla",
+  "st": [
+   "Ponte de pie de cara al anclaje, sujetando un extremo de la cuerda con cada mano y con las rodillas ligeramente flexionadas.",
+   "Eleva ambos extremos por encima de la cabeza.",
+   "Golpéalos con fuerza contra el suelo, bajando a un cuarto de sentadilla.",
+   "Repite rápidamente."
+  ]
+ },
+ "gf-sandbag-bent-over-row": {
+  "n": "remo inclinado con saco de arena",
+  "st": [
+   "Sujeta un saco de arena por las asas e inclínate hacia delante desde la cadera con la espalda recta.",
+   "Lleva el saco hacia el abdomen, juntando los omóplatos.",
+   "Baja de forma controlada.",
+   "Mantén la espalda recta en todo momento."
+  ]
+ },
+ "gf-sandbag-balance-step-lunge": {
+  "n": "zancada con equilibrio y saco de arena",
+  "st": [
+   "Coloca el saco de arena sobre el hombro derecho o izquierdo, con los pies separados a la anchura de las caderas.",
+   "Da un paso adelante en zancada con la pierna del mismo lado que el saco, con el pie delantero apoyado en el suelo y la rodilla trasera sin tocarlo.",
+   "Desde la parte baja de la zancada, empuja con el pie delantero para volver a la posición inicial, pero al hacerlo sube la rodilla delantera hasta la altura de la cadera y mantén durante dos tiempos arriba.",
+   "Empieza la siguiente zancada desde esta posición.",
+   "Evita: no mantener los hombros al frente; no mantener el equilibrio con la rodilla arriba; dejar que la rodilla trasera toque el suelo."
+  ]
+ },
+ "gf-sandbag-bear-hug-squat": {
+  "n": "sentadilla con abrazo de oso y saco de arena",
+  "st": [
+   "Levanta el saco de arena de modo que quede en vertical.",
+   "Rodea el centro del saco con los brazos para que la mitad de la arena quede atrapada en la mitad superior y la otra mitad en la inferior.",
+   "Lleva los hombros hacia abajo y hacia atrás mientras pegas los codos a las costillas.",
+   "Baja las caderas hacia el suelo mientras intentas rotar los pies hacia fuera, lo que se conoce como «rasgar el periódico», durante la bajada.",
+   "Mantén el pecho arriba y los pies apoyados en el suelo.",
+   "Debes mantener la tensión en la parte superior de la espalda y los brazos para que la arena no se desplace de la mitad superior a la inferior.",
+   "Al llegar al fondo de la sentadilla, empuja el suelo y lleva las caderas de vuelta a la posición inicial.",
+   "Evita: dejar que la arena se desplace de arriba abajo; dejar caer el pecho; no mantener los pies apoyados; que las rodillas se vayan hacia dentro."
+  ]
+ },
+ "gf-sandbag-biceps-curl": {
+  "n": "curl de bíceps con saco de arena",
+  "st": [
+   "Sujeta un saco de arena por las asas con las palmas hacia delante y los brazos estirados.",
+   "Súbelo hasta el pecho manteniendo los codos pegados a los costados.",
+   "Baja lentamente.",
+   "No te balancees."
+  ]
+ },
+ "gf-sandbag-clean": {
+  "n": "cargada con saco de arena",
+  "st": [
+   "Empieza de pie con los pies separados a la anchura de las caderas.",
+   "Baja en sentadilla, agarra el saco de arena por las asas interiores y ponte de pie para que el saco quede a media altura del muslo.",
+   "Inclínate hacia delante desde la cadera, manteniendo el saco cerca del cuerpo, hasta notar la máxima tensión en glúteos e isquiotibiales.",
+   "Desde la parte baja de la bisagra, extiende las caderas de forma explosiva y encoge los hombros.",
+   "Cuando el saco pierda peso, baja los codos y gira los antebrazos por debajo del saco para que quede bajo la barbilla.",
+   "Evita: no usar las caderas; tirar solo con los brazos."
+  ]
+ },
+ "gf-sandbag-cyclone": {
+  "n": "ciclón con saco de arena",
+  "st": [
+   "Ponte de pie con los pies bien separados y un saco de arena en el suelo entre ellos.",
+   "Agárralo, levántalo y hazlo girar en círculo alrededor de la cabeza.",
+   "Bájalo por el otro lado.",
+   "Alterna el sentido."
+  ]
+ },
+ "gf-sandbag-front-lunge": {
+  "n": "zancada frontal con saco de arena",
+  "st": [
+   "Haz una cargada del saco de arena a la posición de rack frontal, de modo que descanse sobre la parte delantera de los hombros.",
+   "Los brazos quedan paralelos al suelo desde el hombro hasta el codo.",
+   "Ponte erguido con hombros, caderas, rodillas y tobillos en línea recta.",
+   "Da un paso largo hacia delante, apoyando el pie delantero en el suelo con la punta mirando al frente.",
+   "Con el pie apoyado, baja las caderas hacia el suelo manteniendo la rodilla delantera sobre el tobillo.",
+   "La rodilla de la pierna trasera se flexiona a 90 grados y se detiene antes de tocar el suelo.",
+   "El talón del pie trasero se eleva.",
+   "En un solo movimiento desde la posición baja, empuja para volver a ponerte de pie con los pies juntos.",
+   "Evita: no mantener el pie delantero apoyado; dejar caer el pecho; pisar sobre una misma línea recta."
+  ]
+ },
+ "gf-sandbag-front-squat": {
+  "n": "sentadilla frontal con saco de arena",
+  "st": [
+   "Haz una cargada del saco de arena a la posición de rack frontal, de modo que descanse sobre la parte delantera de los hombros.",
+   "Los brazos quedan paralelos al suelo desde el hombro hasta el codo.",
+   "Ponte erguido con hombros, caderas, rodillas y tobillos en línea recta.",
+   "Baja las caderas hacia el suelo mientras intentas rotar los pies hacia fuera, lo que se conoce como «rasgar el periódico», durante la bajada.",
+   "Mantén los codos paralelos al suelo, el pecho arriba y los pies apoyados en el suelo.",
+   "El peso debe repartirse de forma uniforme por todo el pie.",
+   "Al llegar al fondo de la sentadilla, empuja el suelo y lleva las caderas de vuelta a la posición inicial, asegurándote de que los pies sigan apoyados y las rodillas no se vayan hacia dentro.",
+   "Evita: dejar caer el pecho; bajar los codos; no mantener los pies apoyados en el suelo; que las rodillas se vayan hacia dentro."
+  ]
+ },
+ "gf-sandbag-good-morning": {
+  "n": "good morning con saco de arena",
+  "st": [
+   "Haz una sentadilla correcta, agarra el saco de arena con agarre neutro (palmas enfrentadas) y ponte erguido con los pies, las caderas y los hombros en línea recta.",
+   "Haz una cargada del saco y un press de hombros, colocándolo sobre los trapecios y los hombros por detrás de la cabeza.",
+   "Los codos apuntan en vertical hacia el suelo, con los hombros ligeramente hacia atrás y hacia abajo.",
+   "Empieza llevando las caderas hacia atrás, manteniendo la cabeza y la columna en posición neutra.",
+   "El saco debe quedar bien ajustado contra los trapecios, no contra el cuello.",
+   "Cuando las caderas lleguen a su tope natural, llévalas hacia delante para volver a la posición inicial.",
+   "Evita: redondear la espalda; flexionar demasiado las rodillas; seguir inclinándote cuando las caderas ya no van hacia atrás."
+  ]
+ },
+ "gf-sandbag-kneeling-around-world": {
+  "n": "vuelta al mundo de rodillas con saco de arena",
+  "st": [
+   "Arrodíllate erguido sujetando un saco de arena delante del pecho.",
+   "Hazlo girar alrededor de la cabeza, manteniendo las caderas quietas.",
+   "Vuelve a llevarlo al frente.",
+   "Alterna el sentido."
+  ]
+ },
+ "gf-sandbag-lateral-drag": {
+  "n": "arrastre lateral de saco de arena",
+  "st": [
+   "Colócate en plancha alta con un saco de arena junto a una mano.",
+   "Pasa la otra mano por debajo del cuerpo y arrastra el saco hasta el lado contrario.",
+   "Repite con la otra mano.",
+   "Mantén las caderas quietas y niveladas."
+  ]
+ },
+ "gf-sandbag-lateral-lunge": {
+  "n": "zancada lateral con saco de arena",
+  "st": [
+   "Haz una cargada del saco de arena a la posición de rack frontal, de modo que descanse sobre la parte delantera de los hombros.",
+   "Los brazos quedan paralelos al suelo desde el hombro hasta el codo.",
+   "Ponte erguido con hombros, caderas, rodillas y tobillos en línea recta.",
+   "Da un paso largo hacia un lado.",
+   "Cuando el pie toque el suelo, inclínate desde la cadera manteniendo la pierna contraria estirada.",
+   "Baja las caderas hasta que la rodilla quede flexionada a 90 grados mientras mantienes el torso erguido.",
+   "Las puntas de ambos pies deben mirar al frente y ambos pies deben estar apoyados en el suelo.",
+   "Desde la posición baja, empuja en un solo movimiento para volver a la posición inicial.",
+   "Evita: abrir las puntas de los pies; no mantener ambos pies apoyados; dejar caer el pecho."
+  ]
+ },
+ "gf-sandbag-overhead-lateral-lunge": {
+  "n": "zancada lateral con saco de arena por encima de la cabeza",
+  "st": [
+   "Haz una sentadilla correcta, agarra el saco de arena por las asas de los extremos y ponte erguido con los pies, las caderas y los hombros en línea recta.",
+   "Con los pies separados a la anchura de las caderas, empuja el saco por encima de la cabeza.",
+   "Intenta separar las asas para crear tensión en el saco y limitar cuánto se comba.",
+   "Da un paso largo hacia un lado.",
+   "Cuando el pie toque el suelo, inclínate desde la cadera manteniendo la pierna contraria estirada.",
+   "Baja las caderas hasta que la rodilla quede flexionada a 90 grados mientras mantienes el torso erguido.",
+   "Las puntas de ambos pies deben mirar al frente y ambos pies deben estar apoyados en el suelo.",
+   "Desde la posición baja, empuja en un solo movimiento para volver a la posición inicial.",
+   "Evita: dejar que el saco se combe por el centro; no mantener ambos pies apoyados; dejar caer el pecho."
+  ]
+ },
+ "gf-sandbag-overhead-squat": {
+  "n": "sentadilla con saco de arena por encima de la cabeza",
+  "st": [
+   "Haz una cargada del saco de arena de modo que descanse sobre los nudillos.",
+   "Empuja el saco por encima de la cabeza hasta bloquear los codos, con los bíceps a la altura de las orejas.",
+   "Baja las caderas hacia el suelo mientras intentas rotar los pies hacia fuera, lo que se conoce como «rasgar el periódico», durante la bajada.",
+   "Mantén el pecho arriba, los pies apoyados en el suelo y el saco justo encima de la cabeza.",
+   "Al llegar al fondo de la sentadilla, empuja el suelo y lleva las caderas de vuelta a la posición inicial.",
+   "Evita: no mantener los codos bloqueados; dejar caer el pecho; no mantener los pies apoyados en el suelo; que las rodillas se vayan hacia dentro; que los pies se hundan hacia dentro."
+  ]
+ },
+ "gf-sandbag-romanian-deadlift": {
+  "n": "peso muerto rumano con saco de arena",
+  "st": [
+   "Haz una sentadilla correcta, agarra el saco de arena con agarre neutro (palmas enfrentadas) y ponte erguido con los pies, las caderas y los hombros en línea recta.",
+   "Los pies separados a la anchura de las caderas y el saco a media altura del muslo.",
+   "Lleva lentamente las caderas hacia atrás mientras bajas el saco hacia el suelo.",
+   "Los hombros quedan ligeramente por encima del saco, con la cabeza y la columna en posición neutra.",
+   "Sigue inclinándote hasta que las caderas lleguen a su tope natural.",
+   "Lleva las caderas hacia delante con fuerza para volver a la posición inicial.",
+   "Evita: redondear la espalda; girar los hombros o las caderas; subir las caderas antes que el saco en lugar de moverte como un bloque."
+  ]
+ },
+ "gf-sandbag-rotational-lunge": {
+  "n": "zancada con rotación y saco de arena",
+  "st": [
+   "Haz una sentadilla correcta, agarra el saco de arena con agarre neutro (palmas enfrentadas) y ponte erguido con los pies, las caderas y los hombros en línea recta.",
+   "Los pies separados a la anchura de las caderas y el saco a media altura del muslo.",
+   "Da un paso atrás hasta quedar en zancada, manteniendo el pie delantero apoyado y sin dejar que la rodilla trasera toque el suelo.",
+   "Al dar el paso atrás, balancea el saco hacia el exterior de la pierna delantera.",
+   "En un solo movimiento, empuja para volver a la posición inicial y balancea el saco hasta la altura del pecho, guiándolo hacia la siguiente zancada con la pierna contraria.",
+   "Evita: no usar las caderas para impulsar el saco; no controlar el saco."
+  ]
+ },
+ "gf-sandbag-shoulder-lunge": {
+  "n": "zancada con saco de arena al hombro",
+  "st": [
+   "Coloca el saco de arena sobre el hombro derecho o izquierdo, con los pies separados a la anchura de las caderas.",
+   "Da un paso largo hacia delante, apoyando el pie delantero en el suelo con la punta mirando al frente.",
+   "Con el pie apoyado, baja las caderas hacia el suelo manteniendo la rodilla delantera sobre el tobillo.",
+   "La rodilla de la pierna trasera se flexiona a 90 grados y se detiene antes de tocar el suelo.",
+   "El talón del pie trasero se eleva.",
+   "En un solo movimiento desde la posición baja, empuja para volver a ponerte de pie con los pies juntos.",
+   "Evita: no mantener los hombros al frente; no apoyar el pie delantero entero; dejar que la rodilla trasera toque el suelo."
+  ]
+ },
+ "gf-sandbag-shoulder-squat": {
+  "n": "sentadilla con saco de arena al hombro",
+  "st": [
+   "Coloca el saco de arena sobre el hombro derecho o izquierdo, con los pies separados a la anchura de las caderas.",
+   "Baja las caderas hacia el suelo mientras intentas rotar los pies hacia fuera, lo que se conoce como «rasgar el periódico», durante la bajada.",
+   "Mantén el pecho arriba y los pies apoyados en el suelo.",
+   "Al llegar al fondo de la sentadilla, empuja el suelo y lleva las caderas de vuelta a la posición inicial.",
+   "Evita: no mantener los hombros al frente; dejar caer el pecho; no mantener los pies apoyados en el suelo; que las rodillas se vayan hacia dentro."
+  ]
+ },
+ "gf-sandbag-single-grip-row": {
+  "n": "remo inclinado con saco de arena a una mano",
+  "st": [
+   "Sujeta un saco de arena por un asa e inclínate hacia delante desde la cadera con la espalda recta.",
+   "Lleva el saco hacia la cadera.",
+   "Baja de forma controlada y resiste la tendencia a girar.",
+   "Termina la serie y luego cambia de mano."
+  ]
+ },
+ "gf-sandbag-single-leg-deadlift": {
+  "n": "peso muerto a una pierna con saco de arena",
+  "st": [
+   "Haz una sentadilla correcta, agarra el saco de arena con agarre neutro (palmas enfrentadas) y ponte erguido con los pies, las caderas y los hombros en línea recta.",
+   "Activa los hombros llevándolos hacia abajo y hacia atrás, con el saco a media altura del muslo.",
+   "Pasa el peso a la pierna derecha o izquierda.",
+   "Desbloquea la rodilla e inclínate desde la cadera mientras elevas la pierna contraria hasta que quede paralela al suelo.",
+   "Mantén la espalda recta, con los hombros y las caderas paralelos al suelo.",
+   "Cuando las caderas dejen de ir hacia atrás, aprieta el glúteo y vuelve a la posición inicial.",
+   "Evita: redondear la espalda; girar los hombros o las caderas; flexionar demasiado la rodilla de la pierna de apoyo."
+  ]
+ },
+ "gf-sandbag-standing-around-world": {
+  "n": "vuelta al mundo de pie con saco de arena",
+  "st": [
+   "Ponte de pie, erguido, sujetando un saco de arena delante del pecho.",
+   "Hazlo girar alrededor de la cabeza, manteniendo las caderas quietas.",
+   "Vuelve a llevarlo al frente.",
+   "Alterna el sentido."
+  ]
+ },
+ "gf-sandbag-suitcase-lunge": {
+  "n": "zancada maleta con saco de arena",
+  "st": [
+   "Agarra el saco de arena con una mano en agarre prono.",
+   "Según la marca del saco, puede que tengas que juntar ambas asas hacia el centro, doblando el saco por la mitad.",
+   "Da un paso largo hacia delante, apoyando el pie delantero en el suelo con la punta mirando al frente.",
+   "Con el pie apoyado, baja las caderas hacia el suelo manteniendo la rodilla delantera sobre el tobillo.",
+   "La rodilla de la pierna trasera se flexiona a 90 grados y se detiene antes de tocar el suelo.",
+   "El talón del pie trasero se eleva.",
+   "En un solo movimiento desde la posición baja, empuja para volver a ponerte de pie con los pies juntos.",
+   "Evita: no mantener los hombros al frente; no apoyar el pie delantero entero; dejar que la rodilla trasera toque el suelo."
+  ]
+ },
+ "gf-roll-calf": {
+  "n": "rodillo de espuma para gemelos",
+  "st": [
+   "Coloca un rodillo de espuma bajo los gemelos.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-roll-forearm": {
+  "n": "rodillo para antebrazos",
+  "st": [
+   "Coloca un rodillo doble (tipo cacahuete) o dos pelotas unidas con cinta bajo el antebrazo.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-roll-glute": {
+  "n": "rodillo de espuma para glúteos",
+  "st": [
+   "Coloca un rodillo de espuma bajo un glúteo, cruzando el tobillo de ese lado sobre la otra rodilla.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-roll-hamstring": {
+  "n": "rodillo de espuma para isquiotibiales",
+  "st": [
+   "Coloca un rodillo de espuma bajo los isquiotibiales.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-roll-it-band": {
+  "n": "rodillo de espuma para la cara externa del muslo",
+  "st": [
+   "Túmbate de lado y coloca un rodillo de espuma bajo la cara externa del muslo.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-roll-lower-back": {
+  "n": "rodillo de espuma para la zona lumbar",
+  "st": [
+   "Coloca un rodillo de espuma bajo la zona lumbar, abrazándote las rodillas.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-roll-quad": {
+  "n": "rodillo de espuma para cuádriceps",
+  "st": [
+   "Túmbate boca abajo y coloca un rodillo de espuma bajo los muslos.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-roll-t-spine": {
+  "n": "rodillo de espuma para la parte superior de la espalda",
+  "st": [
+   "Coloca un rodillo de espuma bajo la parte superior de la espalda, con las manos detrás de la cabeza.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-roll-triceps": {
+  "n": "rodillo de espuma para tríceps",
+  "st": [
+   "Túmbate de lado y coloca un rodillo de espuma bajo la parte posterior del brazo.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-roll-hip-flexor": {
+  "n": "rodillo para flexores de cadera",
+  "st": [
+   "Túmbate boca abajo y coloca un rodillo de espuma bajo la parte delantera de la cadera.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-ball-roll-lats": {
+  "n": "masaje con pelota para dorsales",
+  "st": [
+   "Túmbate de lado y coloca una pelota de lacrosse bajo el costado de la espalda, por debajo de la axila.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-ball-roll-glute": {
+  "n": "masaje con pelota para glúteos",
+  "st": [
+   "Siéntate con una pelota de lacrosse bajo un glúteo y luego inclínate hacia delante.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-ball-roll-foot": {
+  "n": "masaje con pelota para isquiotibiales",
+  "st": [
+   "Siéntate con una pelota de lacrosse bajo la parte posterior del muslo.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-stick-quad": {
+  "n": "masaje con barra de masaje para cuádriceps",
+  "st": [
+   "Sentado, coloca una barra de masaje sobre el muslo y presiónala.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-stick-shin": {
+  "n": "masaje con barra de masaje para espinillas",
+  "st": [
+   "Sentado, coloca una barra de masaje sobre la espinilla y presiónala.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-stick-hamstring": {
+  "n": "masaje con barra de masaje para isquiotibiales",
+  "st": [
+   "De rodillas, coloca una barra de masaje sobre la parte posterior del muslo y presiónala.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-stick-lower-back": {
+  "n": "masaje con barra de masaje para la zona lumbar",
+  "st": [
+   "Sentado, coloca una barra de masaje sobre la zona lumbar y presiónala.",
+   "Apóyate con las manos y los pies y rueda lentamente arriba y abajo por la zona.",
+   "Detente en los puntos tensos y respira durante unos segundos.",
+   "Rueda durante 30 a 60 segundos; evita articulaciones y huesos."
+  ]
+ },
+ "gf-suspension-assisted-squat": {
+  "n": "sentadilla asistida en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje e inclínate ligeramente hacia atrás con los brazos estirados y los pies separados a la anchura de las caderas.",
+   "Baja a una sentadilla profunda, usando las correas para mantener el equilibrio y el torso erguido.",
+   "Empuja con los talones para ponerte de pie.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-squat-to-press": {
+  "n": "sentadilla asistida con press en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje sujetando las asas a la altura del pecho.",
+   "Baja en sentadilla y luego ponte de pie empujando las asas por encima de la cabeza mientras subes.",
+   "Baja las manos al entrar en la siguiente sentadilla.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-balance-lunge": {
+  "n": "zancada con equilibrio en suspensión",
+  "st": [
+   "Ponte de pie de cara al punto de anclaje con el entrenador de suspensión a media longitud y los brazos flexionados a los costados.",
+   "Tensa el entrenador de suspensión inclinándote ligeramente hacia atrás.",
+   "Da un paso atrás con una pierna y baja las caderas hacia el suelo.",
+   "Baja todo lo que puedas, pero sin pasar de tener el muslo paralelo al suelo.",
+   "El pie trasero no se apoya en el suelo, sino que queda suspendido a unos 2-5 centímetros de él.",
+   "Empuja desde abajo para volver a la posición inicial.",
+   "Evita: dejar caer el pecho; dejar que la punta del pie trasero toque el suelo; no bajar las caderas."
+  ]
+ },
+ "gf-suspension-crossing-balance-lunge": {
+  "n": "zancada cruzada con equilibrio en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje con los brazos estirados.",
+   "Lleva una pierna hacia atrás cruzándola por detrás de la otra en una zancada cruzada, bajando bien.",
+   "Empuja con el pie delantero para ponerte de pie y repite con el otro lado.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-biceps-curl": {
+  "n": "curl de bíceps en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje e inclínate hacia atrás con los brazos estirados al frente y las palmas hacia arriba.",
+   "Lleva las manos hacia la frente, manteniendo los codos altos y quietos.",
+   "Vuelve a estirar los brazos de forma controlada.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-burpee": {
+  "n": "burpee en suspensión",
+  "st": [
+   "Engancha un pie en el estribo de un entrenador de suspensión, de espaldas al anclaje.",
+   "Baja en sentadilla, apoya las manos en el suelo y lleva la pierna libre hacia atrás de un salto hasta quedar en plancha.",
+   "Haz una flexión, recoge la pierna de un salto y salta hacia arriba sobre la pierna de apoyo.",
+   "Termina la serie y luego cambia de pierna."
+  ]
+ },
+ "gf-suspension-chest-press": {
+  "n": "press de pecho en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de espaldas al anclaje e inclínate hacia delante con los brazos estirados y el cuerpo en una sola línea.",
+   "Baja el pecho entre las asas flexionando los codos.",
+   "Empuja de nuevo hasta estirar los brazos.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-clock-press": {
+  "n": "press en reloj en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de espaldas al anclaje e inclínate hacia delante con los brazos estirados.",
+   "Abre un brazo hacia el lado como la aguja de un reloj mientras bajas el cuerpo, manteniendo el otro brazo estirado.",
+   "Empuja de vuelta al centro y repite hacia el otro lado.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-cossack-squat": {
+  "n": "sentadilla cosaca en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje con los pies bien separados.",
+   "Pasa el peso hacia un lado y baja profundamente sobre esa pierna, manteniendo la otra estirada con la punta del pie hacia arriba.",
+   "Empuja de vuelta pasando por el centro hacia el otro lado.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-curtsy-lunge": {
+  "n": "zancada cruzada hacia atrás en suspensión",
+  "st": [
+   "Ponte de pie de cara al punto de anclaje con el entrenador de suspensión a media longitud y los brazos flexionados a los costados.",
+   "Tensa el entrenador de suspensión inclinándote ligeramente hacia atrás.",
+   "Da un paso atrás con una pierna y crúzala por detrás de la pierna de apoyo.",
+   "Baja las caderas hacia el suelo, manteniendo el pecho arriba.",
+   "Baja todo lo que puedas, pero sin pasar de tener el muslo paralelo al suelo.",
+   "El pie trasero queda suspendido a unos 2-5 centímetros del suelo.",
+   "Empuja desde abajo para volver a la posición inicial.",
+   "Evita: dejar que la rodilla de la pierna de apoyo sobrepase la punta del pie; dejar caer el pecho; dejar que la punta del pie trasero toque el suelo."
+  ]
+ },
+ "gf-suspension-forward-lunge-hip-flexor": {
+  "n": "zancada hacia delante con estiramiento de flexor de cadera en suspensión",
+  "st": [
+   "Ponte de pie de espaldas al punto de anclaje del entrenador de suspensión.",
+   "Sujeta un asa con cada mano, con las palmas hacia delante.",
+   "Da un paso adelante con la pierna derecha y baja a una zancada, manteniendo la rodilla delantera sobre el tobillo.",
+   "Al dar el paso, estira la mano izquierda hacia arriba empujando contra el entrenador de suspensión.",
+   "Activa el glúteo de la pierna izquierda para lograr un mejor estiramiento.",
+   "Evita: dejar holgura en el entrenador de suspensión; no mantener el pie delantero apoyado en el suelo."
+  ]
+ },
+ "gf-suspension-half-kneeling-rollout": {
+  "n": "rollout con media rodilla en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Arrodíllate sobre una rodilla de espaldas al anclaje, con los brazos estirados al frente sujetando las asas.",
+   "Inclínate hacia delante y deja que los brazos suban por encima de la cabeza, manteniendo el cuerpo en una sola línea de la rodilla a la cabeza.",
+   "Vuelve a la posición inicial usando el abdomen y los dorsales.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-half-kneeling-y-fly": {
+  "n": "apertura en Y con media rodilla en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Arrodíllate sobre una rodilla de cara al anclaje e inclínate hacia atrás con los brazos estirados al frente.",
+   "Eleva los brazos hacia arriba y hacia fuera formando una Y, llevando el pecho hacia el anclaje.",
+   "Vuelve atrás de forma controlada.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-half-kneeling-split-squat": {
+  "n": "sentadilla dividida en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje en posición de zancada con los brazos estirados.",
+   "Baja la rodilla trasera hacia el suelo, manteniendo el pecho arriba.",
+   "Empuja con el pie delantero para ponerte de pie; termina la serie y cambia de pierna.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-high-row": {
+  "n": "remo alto en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje e inclínate hacia atrás con los brazos estirados al frente a la altura de los hombros y las palmas hacia abajo.",
+   "Tira de las asas hacia la cara con los codos altos y abiertos.",
+   "Vuelve a estirar los brazos.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-hip-abduction": {
+  "n": "abducción de cadera en suspensión",
+  "st": [
+   "Túmbate boca arriba con los talones en los estribos de un entrenador de suspensión.",
+   "Eleva las caderas del suelo hasta formar una línea recta.",
+   "Abre bien las piernas y luego vuelve a juntarlas.",
+   "Mantén las caderas arriba en todo momento."
+  ]
+ },
+ "gf-suspension-hip-drop": {
+  "n": "caída de cadera en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de lado al anclaje sujetando las asas por encima de la cabeza.",
+   "Deja caer las caderas hacia fuera, alejándolas del anclaje, para estirar el costado.",
+   "Lleva las caderas de vuelta debajo de ti para quedar erguido.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-hip-hinge": {
+  "n": "bisagra de cadera en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje con los brazos estirados y ligeramente elevados.",
+   "Lleva las caderas hacia atrás con la espalda recta, dejando que los brazos suban por encima de la cabeza.",
+   "Lleva las caderas hacia delante para quedar erguido.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-single-leg-hip-hinge": {
+  "n": "bisagra de cadera a una pierna en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje y apóyate sobre una pierna con los brazos estirados.",
+   "Inclínate hacia delante desde la cadera, llevando la otra pierna hacia atrás, hasta que el cuerpo quede casi horizontal.",
+   "Vuelve a ponerte de pie; termina la serie y cambia de pierna.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-hip-press": {
+  "n": "elevación de cadera en suspensión",
+  "st": [
+   "Túmbate boca arriba con los talones en los estribos y las rodillas flexionadas.",
+   "Presiona con los talones hacia abajo y eleva las caderas hasta que el cuerpo quede recto de las rodillas a los hombros.",
+   "Baja lentamente.",
+   "Mantén los brazos en el suelo para equilibrarte."
+  ]
+ },
+ "gf-suspension-hamstring-curl": {
+  "n": "curl femoral en suspensión",
+  "st": [
+   "Túmbate boca arriba con los talones en los estribos y las piernas estiradas.",
+   "Eleva las caderas y luego lleva los talones hacia los glúteos.",
+   "Vuelve a estirar las piernas con las caderas arriba.",
+   "Muévete de forma controlada."
+  ]
+ },
+ "gf-suspension-incline-press": {
+  "n": "press inclinado en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de espaldas al anclaje e inclínate hacia delante con las asas sujetas en alto.",
+   "Baja flexionando los codos, empujando en un ángulo ascendente.",
+   "Empuja de nuevo hasta estirar los brazos.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-jump-squat": {
+  "n": "sentadilla con salto en suspensión",
+  "st": [
+   "Ponte de pie de cara al punto de anclaje con los pies separados a la anchura de las caderas y el entrenador de suspensión a media longitud.",
+   "Sujeta las asas con las palmas enfrentadas y los codos flexionados a los costados.",
+   "Tensa el entrenador de suspensión inclinándote ligeramente hacia atrás.",
+   "Baja las caderas hacia el suelo mientras intentas rotar los pies hacia fuera, lo que se conoce como «rasgar el periódico», durante la bajada.",
+   "Mantén el pecho arriba y los pies apoyados en el suelo.",
+   "Al bajar, los brazos suben manteniendo los codos flexionados.",
+   "Al llegar al fondo de la sentadilla, empuja el suelo y salta lo más alto que puedas.",
+   "Flexiona la cadera para absorber la fuerza del aterrizaje e intenta que el tiempo de contacto con el suelo sea mínimo.",
+   "Evita: dejar caer el pecho; no flexionar las caderas para absorber la fuerza del aterrizaje."
+  ]
+ },
+ "gf-suspension-long-torso-stretch": {
+  "n": "estiramiento largo de tronco en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de lado al anclaje sujetando ambas asas por encima de la cabeza.",
+   "Cruza la pierna exterior por detrás y aleja las caderas, formando una curva larga a lo largo del costado.",
+   "Mantén la posición y luego cambia de lado.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-lunge": {
+  "n": "zancada en suspensión",
+  "st": [
+   "Coloca el entrenador de suspensión a media longitud y en modo de asa única.",
+   "Ponte de espaldas al entrenador de suspensión, mirando en dirección contraria al punto de anclaje.",
+   "Mete un pie en el estribo de modo que solo un pie quede en el suelo.",
+   "Ponte erguido con los pies, las caderas y los hombros en línea recta.",
+   "Baja el cuerpo a una posición de zancada mientras llevas la pierna suspendida hacia atrás.",
+   "Asegúrate de que la rodilla de la pierna de apoyo no sobrepase la punta del pie.",
+   "Alterna el balanceo de los brazos imitando la técnica de sprint.",
+   "Evita: no mantener el pie de apoyo bien apoyado; dejar caer el pecho; no dejar que la pierna suspendida vaya hacia atrás."
+  ]
+ },
+ "gf-suspension-lunge-hop": {
+  "n": "zancada con salto en suspensión",
+  "st": [
+   "Coloca el entrenador de suspensión a media longitud y en modo de asa única.",
+   "Ponte de espaldas al entrenador de suspensión, mirando en dirección contraria al punto de anclaje.",
+   "Mete un pie en el estribo de modo que solo un pie quede en el suelo.",
+   "Ponte erguido con los pies, las caderas y los hombros en línea recta.",
+   "Baja el cuerpo a una posición de zancada mientras llevas la pierna suspendida hacia atrás.",
+   "Asegúrate de que la rodilla de la pierna de apoyo no sobrepase la punta del pie.",
+   "Alterna el balanceo de los brazos imitando la técnica de sprint.",
+   "Desde abajo, impúlsate con la pierna delantera intentando saltar lo más alto posible.",
+   "Evita: dejar caer el pecho; no flexionar la cadera y la rodilla al aterrizar."
+  ]
+ },
+ "gf-suspension-mid-row": {
+  "n": "remo medio en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje e inclínate hacia atrás con los brazos estirados y las palmas enfrentadas.",
+   "Lleva el pecho hacia las asas, juntando los omóplatos.",
+   "Vuelve a estirar los brazos.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-overhead-back-extension": {
+  "n": "extensión de espalda por encima de la cabeza en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje e inclínate hacia atrás con los brazos estirados.",
+   "Lleva los brazos por encima de la cabeza, manteniéndolos estirados, y endereza el cuerpo.",
+   "Vuelve atrás lentamente.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-pendulum": {
+  "n": "péndulo en suspensión",
+  "st": [
+   "Mete los pies en los estribos y mantén una plancha alta con las manos debajo de los hombros.",
+   "Balancea las piernas hacia un lado y vuelve; luego hacia el otro lado.",
+   "Mantén las caderas niveladas y los brazos estirados.",
+   "Muévete de forma controlada."
+  ]
+ },
+ "gf-suspension-power-pull": {
+  "n": "tirón de potencia en suspensión",
+  "st": [
+   "Colócate de cara al anclaje sujetando un asa con una mano e inclínate hacia atrás.",
+   "Lleva el brazo libre hacia atrás y gira el cuerpo abriéndolo hacia el suelo.",
+   "Tira de ti hacia arriba y gira de nuevo hasta quedar de cara al anclaje, estirando la mano libre hacia delante.",
+   "Termina la serie y luego cambia de mano."
+  ]
+ },
+ "gf-suspension-assisted-pull-up": {
+  "n": "dominada asistida en suspensión",
+  "st": [
+   "Coloca las correas bajas y siéntate debajo de ellas, sujetando las asas con los brazos estirados.",
+   "Sube el pecho entre las asas, ayudándote con las piernas lo menos posible.",
+   "Baja lentamente hasta estirar los brazos.",
+   "Mantén los hombros abajo."
+  ]
+ },
+ "gf-suspension-resisted-torso-rotation": {
+  "n": "rotación de tronco con resistencia en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de lado al anclaje sujetando ambas asas con los brazos estirados delante del pecho.",
+   "Gira el torso alejándolo del anclaje y luego vuelve al centro.",
+   "Termina la serie y luego cambia de lado.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-reverse-lunge": {
+  "n": "zancada inversa en suspensión",
+  "st": [
+   "Ponte de pie de cara al punto de anclaje con el entrenador de suspensión a media longitud y los brazos flexionados a los costados.",
+   "Tensa el entrenador de suspensión inclinándote ligeramente hacia atrás.",
+   "Da un paso largo hacia atrás, manteniendo el pie delantero apoyado en el suelo con la punta mirando al frente.",
+   "Cuando la parte delantera del pie que retrocede toque el suelo, baja las caderas manteniendo la rodilla delantera sobre el tobillo.",
+   "La rodilla de la pierna trasera se flexiona a 90 grados y se detiene antes de tocar el suelo.",
+   "En un solo movimiento desde la posición baja, empuja para volver a la posición inicial.",
+   "Evita: tirar demasiado del entrenador de suspensión desde abajo; no mantener el pie delantero apoyado."
+  ]
+ },
+ "gf-suspension-single-arm-row": {
+  "n": "remo a un brazo en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje sujetando un asa e inclínate hacia atrás con el brazo estirado.",
+   "Sube el cuerpo con un remo, manteniendo las caderas y los hombros nivelados.",
+   "Vuelve atrás lentamente; termina la serie y cambia de mano.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-single-leg-jump-squat": {
+  "n": "sentadilla con salto a una pierna en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje y apóyate sobre una pierna.",
+   "Baja en sentadilla sobre la pierna de apoyo y salta hacia arriba de forma explosiva.",
+   "Aterriza suavemente sobre la misma pierna; termina la serie y cambia de pierna.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-single-leg-squat": {
+  "n": "sentadilla a una pierna en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje y apóyate sobre una pierna con la otra extendida al frente.",
+   "Baja lentamente todo lo que puedas sobre la pierna de apoyo.",
+   "Empuja para ponerte de pie; termina la serie y cambia de pierna.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-speed-skater": {
+  "n": "patinador en suspensión",
+  "st": [
+   "Ponte de pie de cara al punto de anclaje con el entrenador de suspensión a media longitud y los brazos flexionados a los costados.",
+   "Tensa el entrenador de suspensión inclinándote ligeramente hacia atrás.",
+   "Equilíbrate sobre una pierna y salta lateralmente lo más lejos que puedas, cruzando la pierna contraria por detrás de la pierna que aterriza y flexionando caderas y rodillas para absorber el impacto.",
+   "Mantén el pecho arriba y, en cuanto aterrices, salta en la dirección contraria.",
+   "Evita: dejar caer el pecho; pasar demasiado tiempo en el suelo; no flexionar caderas y rodillas en el impacto."
+  ]
+ },
+ "gf-suspension-spiderman-push-up": {
+  "n": "flexiones spiderman en suspensión",
+  "st": [
+   "Mete los pies en los estribos y empieza en posición de flexión.",
+   "Mientras bajas en la flexión, lleva una rodilla hacia el codo del mismo lado.",
+   "Sube y devuelve la pierna; luego repite con el otro lado.",
+   "Mantén las caderas niveladas."
+  ]
+ },
+ "gf-suspension-split-fly": {
+  "n": "apertura alterna en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de espaldas al anclaje e inclínate hacia delante con los brazos estirados.",
+   "Abre un brazo hacia el lado mientras el otro se queda al frente, bajando el pecho.",
+   "Vuelve a traer el brazo y repite hacia el otro lado.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-split-squat-m-fly": {
+  "n": "sentadilla dividida con apertura en M en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje en posición de zancada, inclinándote hacia atrás con los brazos estirados.",
+   "Baja a una sentadilla dividida mientras llevas los codos hacia abajo y hacia atrás formando una M.",
+   "Ponte de pie y estira los brazos; termina la serie y cambia de pierna.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-split-squat-t-fly": {
+  "n": "sentadilla dividida con apertura en T en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje en posición de zancada, inclinándote hacia atrás con los brazos estirados.",
+   "Baja a una sentadilla dividida mientras abres los brazos estirados hacia los lados formando una T.",
+   "Ponte de pie y vuelve a juntar los brazos; termina la serie y cambia de pierna.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-split-squat-y-fly": {
+  "n": "sentadilla dividida con apertura en Y en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje en posición de zancada, inclinándote hacia atrás con los brazos estirados.",
+   "Baja a una sentadilla dividida mientras elevas los brazos estirados por encima de la cabeza formando una Y.",
+   "Ponte de pie y baja los brazos; termina la serie y cambia de pierna.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-squat": {
+  "n": "sentadilla en suspensión",
+  "st": [
+   "Ponte de pie de cara al punto de anclaje con los pies separados a la anchura de las caderas y el entrenador de suspensión a media longitud.",
+   "Sujeta las asas con las palmas enfrentadas y los codos flexionados a los costados.",
+   "Tensa el entrenador de suspensión inclinándote ligeramente hacia atrás.",
+   "Baja las caderas hacia el suelo mientras intentas rotar los pies hacia fuera, lo que se conoce como «rasgar el periódico», durante la bajada.",
+   "Mantén el pecho arriba y los pies apoyados en el suelo.",
+   "Al bajar, los brazos suben manteniendo los codos flexionados.",
+   "Al llegar al fondo de la sentadilla, empuja el suelo y lleva las caderas de vuelta a la posición inicial.",
+   "Evita: dejar caer el pecho; no mantener los pies apoyados; dejar holgura en el entrenador de suspensión."
+  ]
+ },
+ "gf-suspension-step-back-lunge": {
+  "n": "zancada hacia atrás en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de cara al anclaje con los brazos estirados.",
+   "Lleva un pie hacia atrás y baja a una zancada.",
+   "Empuja con el pie delantero para volver a subir; alterna las piernas.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-supine-plank": {
+  "n": "plancha boca arriba en suspensión",
+  "st": [
+   "Túmbate boca arriba con los talones en los estribos y los brazos en el suelo.",
+   "Eleva las caderas hasta que el cuerpo quede recto de los talones a los hombros.",
+   "Mantén la posición sin dejar que las caderas se hundan.",
+   "Baja lentamente."
+  ]
+ },
+ "gf-suspension-t-spine-rotation": {
+  "n": "rotación torácica en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de lado al anclaje sujetando un asa con la mano más cercana, inclinándote hacia atrás.",
+   "Pasa el otro brazo por debajo y cruzando el cuerpo; luego gira abriéndote y llévalo hacia arriba y hacia atrás.",
+   "Sigue la mano con la mirada; termina la serie y cambia de lado.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-triceps-press": {
+  "n": "press de tríceps en suspensión",
+  "st": [
+   "Ajusta las correas del entrenador de suspensión a la longitud adecuada y sujeta ambas asas.",
+   "Colócate de espaldas al anclaje e inclínate hacia delante con los brazos estirados a la altura de los hombros.",
+   "Flexiona solo los codos, llevando las manos hacia la frente.",
+   "Estira los brazos para volver a subir.",
+   "Mantén las correas tensas en todo momento; acerca o aleja los pies para cambiar la dificultad."
+  ]
+ },
+ "gf-suspension-v-sit": {
+  "n": "V-sit en suspensión",
+  "st": [
+   "Túmbate boca arriba con los talones en los estribos.",
+   "Eleva el tronco y lleva las manos hacia los pies formando una V.",
+   "Vuelve a bajar lentamente.",
+   "Mantén las piernas estiradas."
+  ]
+ },
+ "gf-suspension-abducted-lunge": {
+  "n": "zancada en abducción en suspensión",
+  "st": [
+   "Coloca el entrenador de suspensión a media longitud y en modo de asa única.",
+   "Ponte de pie con el hombro derecho o izquierdo hacia el punto de anclaje.",
+   "Mete el pie interior en el estribo.",
+   "Estabiliza el torso extendiendo los brazos al frente y juntando las palmas en una contracción isométrica.",
+   "Lleva la pierna suspendida hacia el lado y baja las caderas hacia el suelo hasta que la rodilla de apoyo quede flexionada a 90 grados.",
+   "Desde abajo, empuja las caderas de vuelta a la posición inicial y devuelve la pierna suspendida a la posición neutra.",
+   "Evita: no mantener el pie de apoyo bien apoyado; dejar caer el pecho."
+  ]
+ },
+ "gf-suspension-active-straight-leg-raise": {
+  "n": "elevación activa de pierna recta en suspensión",
+  "st": [
+   "Coloca el entrenador de suspensión en modo de asa única.",
+   "Túmbate en el suelo y mete el pie derecho en el estribo del entrenador de suspensión.",
+   "Desliza el cuerpo hacia abajo hasta que la pierna que está en el entrenador quede estirada y notes un estiramiento en los isquiotibiales.",
+   "Presiona las manos contra el suelo y activa el abdomen.",
+   "Eleva la pierna que no está en el entrenador lo más alto que puedas, manteniendo ambas piernas completamente extendidas y las caderas en contacto con el suelo.",
+   "Mantén durante 2 tiempos y vuelve a la posición inicial.",
+   "Evita: despegar las caderas del suelo; dejar que la pierna libre rote hacia fuera."
+  ]
+ },
+ "gf-walking-plank": {
+  "n": "caminata de manos a plancha",
+  "st": [
+   "Ponte de pie, erguido, luego inclínate hacia delante y apoya las manos en el suelo.",
+   "Avanza con las manos hasta quedar en plancha alta.",
+   "Vuelve con las manos hacia los pies y ponte de pie.",
+   "Mantén las piernas lo más estiradas que puedas."
+  ]
+ },
+ "gf-wall-ball": {
+  "n": "wall ball",
+  "st": [
+   "Ponte de pie frente a una pared sujetando un balón medicinal a la altura del pecho.",
+   "Baja en sentadilla, luego ponte de pie de forma explosiva y lanza el balón hacia un objetivo en la pared.",
+   "Atrápalo y baja directamente a la siguiente sentadilla.",
+   "Mantén el pecho arriba."
+  ]
+ },
+ "gf-warrior-stretch": {
+  "n": "el mejor estiramiento del mundo",
+  "st": [
+   "Da un paso adelante hasta una zancada profunda y apoya ambas manos en el suelo por dentro del pie delantero.",
+   "Baja el codo del mismo lado hacia el empeine delantero.",
+   "Gira y estira ese brazo hacia el techo, siguiéndolo con la mirada.",
+   "Vuelve y pasa al otro lado."
+  ]
+ },
+ "gf-wide-outs": {
+  "n": "saltos de apertura en sentadilla",
+  "st": [
+   "Empieza en un cuarto de sentadilla con los pies juntos y las manos a la altura del pecho.",
+   "Salta abriendo bien los pies y aterriza en una sentadilla más profunda.",
+   "Salta para volver a juntarlos y repite rápidamente.",
+   "Mantente bajo en todo momento."
+  ]
+ }
+}

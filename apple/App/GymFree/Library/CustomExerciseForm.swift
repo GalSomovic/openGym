@@ -32,11 +32,11 @@ struct CustomExerciseForm: View {
                     TextField("Exercise name", text: $name).accessibilityIdentifier("custom.name")
                     Picker("Body part", selection: $bodyPart) {
                         Text("Choose").tag("")
-                        ForEach(o.bodyParts, id: \.self) { Text($0.capitalized).tag($0) }
+                        ForEach(o.bodyParts, id: \.self) { Text(Terms.label($0)).tag($0) }
                     }
                     Picker("Equipment", selection: $equipment) {
                         Text("Choose").tag("")
-                        ForEach(o.equipment, id: \.self) { Text($0.capitalized).tag($0) }
+                        ForEach(o.equipment, id: \.self) { Text(Terms.label($0)).tag($0) }
                     }
                 } footer: { Text("Name it and pick a body part; it behaves like any other exercise.") }
                 if bodyPart != "cardio" {

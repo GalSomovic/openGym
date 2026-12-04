@@ -1,0 +1,2611 @@
+{
+ "gf-squat": {
+  "n": "testsúlyos guggolás",
+  "st": [
+   "Állj úgy, hogy a lábaid nagyjából vállszélességben legyenek, a lábujjaid kissé kifelé nézzenek.",
+   "Told hátra a csípődet és hajlítsd be a térdeidet, közben tartsd emelt helyzetben a mellkasodat és a sarkadat a talajon; az egyensúly kedvéért nyújtsd előre a karjaidat.",
+   "Ereszkedj addig, amíg a combjaid legalább párhuzamosak nem lesznek a talajjal, a térdeid pedig a lábujjaid vonalát követik.",
+   "Az egész talpadon átnyomva állj vissza, a mozdulat tetején feszítsd meg a farizmodat."
+  ]
+ },
+ "gf-plank": {
+  "n": "plank",
+  "st": [
+   "Támaszkodj az alkarodra úgy, hogy a könyököd közvetlenül a vállad alatt legyen.",
+   "Lépj hátra a lábaiddal, hogy a tested egyenes vonalat alkosson a fejedtől a sarkadig.",
+   "Feszítsd meg a hasizmodat és a farizmodat; ne hagyd, hogy a csípőd lesüllyedjen vagy felemelkedjen.",
+   "Lélegezz egyenletesen, és tartsd ki a megadott ideig."
+  ]
+ },
+ "gf-bulgarian-split-squat": {
+  "n": "bolgár guggolás",
+  "st": [
+   "Állj egy lépésnyire egy pad előtt, és helyezd rá a hátsó lábfejed felső részét.",
+   "Tartsd emelt helyzetben a mellkasodat, és ereszkedj egyenesen lefelé, amíg az elülső combod nagyjából párhuzamos nem lesz a talajjal.",
+   "Az elülső térded maradjon a lábfejed fölött, a testsúlyod nagy része pedig az elülső lábadon legyen.",
+   "Az elülső sarkadon átnyomva állj vissza. Végezd el az összes ismétlést, majd válts lábat."
+  ]
+ },
+ "gf-reverse-lunge": {
+  "n": "hátralépéses kitörés",
+  "st": [
+   "Állj egyenesen, a lábaid csípőszélességben legyenek.",
+   "Lépj hátra az egyik lábaddal, és ereszkedj addig, amíg mindkét térded nagyjából 90 fokban be nem hajlik, a hátsó térded épp a talaj fölött legyen.",
+   "Tartsd egyenesen a törzsedet, az elülső térded pedig a bokád fölött.",
+   "Az elülső sarkadon átnyomva hozd előre a hátsó lábadat, és állj fel. Váltogasd a lábaidat."
+  ]
+ },
+ "gf-wall-sit": {
+  "n": "falnál ülés",
+  "st": [
+   "Állj háttal a falnak, a lábfejeid körülbelül két lábnyira (kb. 60 cm-re) legyenek előtted.",
+   "Csússz lefelé a falon, amíg a combjaid párhuzamosak nem lesznek a talajjal, és a térdeid a bokád fölé kerülnek.",
+   "A hátad simuljon végig a falhoz, a testsúlyod pedig a sarkadon legyen.",
+   "Tartsd ki a megadott ideig egyenletesen lélegezve, majd csússz vissza felfelé."
+  ]
+ },
+ "gf-step-up": {
+  "n": "fellépés",
+  "st": [
+   "Állj szemben egy stabil, nagyjából térdmagasságú dobozzal vagy lépcsővel.",
+   "Helyezd az egyik teljes talpadat a dobozra, és a sarkadon átnyomva lépj fel rá.",
+   "Hozd fel a másik lábadat is, és állj egyenesen a tetején.",
+   "Lépj le először a hátsó lábaddal, majd a vezető lábaddal. Ismételd, majd cserélj vezető lábat."
+  ]
+ },
+ "gf-dead-hang": {
+  "n": "passzív függés",
+  "st": [
+   "Fogd meg felső fogással a húzódzkodó rudat, a kezeid nagyjából vállszélességben legyenek.",
+   "Függeszkedj nyújtott karral úgy, hogy a lábaid ne érjenek a talajhoz.",
+   "Tartsd aktívan a vállaidat, ne húzd fel őket a füledig, és a tested maradjon mozdulatlan.",
+   "Tartsd ki a megadott ideig, majd lépj le."
+  ]
+ },
+ "gf-negative-pull-up": {
+  "n": "negatív húzódzkodás",
+  "st": [
+   "Ugorj vagy lépj fel úgy, hogy az állad a rúd fölött legyen, és felső fogással tartsd a rudat.",
+   "Tartsd meg egy pillanatig a felső helyzetet emelt mellkassal.",
+   "Engedd le magad olyan lassan, amennyire csak tudod, három-öt másodperc alatt, amíg a karjaid ki nem nyúlnak.",
+   "Lépj le, helyezkedj el újra, és ismételd."
+  ]
+ },
+ "gf-toes-to-bar": {
+  "n": "toes to bar",
+  "st": [
+   "Függeszkedj egy húzódzkodó rúdon nyújtott karral.",
+   "Feszítsd meg a hasizmodat, és emeld fel a nyújtott lábaidat, közben nyújtott karral nyomd lefelé a rudat.",
+   "Hozd fel a lábujjaidat, hogy a kezeid között megérintsék a rudat.",
+   "Engedd le a lábaidat kontrolláltan, lendítés nélkül."
+  ]
+ },
+ "gf-jumping-jack": {
+  "n": "terpeszugrás",
+  "st": [
+   "Állj egyenesen, zárt lábbal, a karjaid a tested mellett legyenek.",
+   "Ugorj terpeszbe a vállaidnál szélesebbre, közben lendítsd a karjaidat oldalra és fel a fejed fölé.",
+   "Ugorj vissza a kiindulási helyzetbe, zárt lábbal és leengedett karral.",
+   "Tarts egyenletes ritmust, és érkezz puhán a lábujjaid párnájára."
+  ]
+ },
+ "gf-high-knees": {
+  "n": "magas térdemelés",
+  "st": [
+   "Állj egyenesen, a lábaid csípőszélességben legyenek.",
+   "Fuss helyben, minden térdedet csípőmagasságig emelve.",
+   "Mozgasd a karjaidat a lábaiddal összhangban, és maradj a lábujjaid párnáján.",
+   "Tartsd emelt helyzetben a mellkasodat és feszesen a törzsedet a megadott ideig."
+  ]
+ },
+ "gf-pike-push-up": {
+  "n": "pike fekvőtámasz",
+  "st": [
+   "Kezdj fekvőtámasz helyzetben, majd lépkedj a lábaiddal a kezeid felé, és emeld magasra a csípődet, hogy a tested fordított V alakot formáljon.",
+   "Tartsd a lábaidat annyira nyújtva, amennyire tudod, a fejed pedig a karjaid között legyen.",
+   "Hajlítsd be a könyöködet, és engedd a fejed tetejét a talaj felé, kicsivel a kezeid elé.",
+   "Nyomd vissza magad nyújtott karig. A csípőd végig maradjon magasan."
+  ]
+ },
+ "gf-lying-leg-raise": {
+  "n": "fekvő lábemelés",
+  "st": [
+   "Feküdj a hátadra nyújtott lábakkal, a kezeidet tedd a tested mellé vagy a csípőd alá.",
+   "Nyomd a derekadat a talajhoz, és emeld fel a nyújtott lábaidat, amíg a mennyezet felé nem mutatnak.",
+   "Lassan engedd le őket, amíg épp a talaj fölött nem lebegnek, a hátad homorítása nélkül.",
+   "Ismételd a megadott ismétlésszámban."
+  ]
+ },
+ "gf-hollow-hold": {
+  "n": "hollow body tartás",
+  "st": [
+   "Feküdj a hátadra, a karjaidat nyújtsd a fejed fölé, a lábaidat zárd össze.",
+   "Nyomd a derekadat a talajhoz, és emeld fel a vállaidat, a karjaidat és a lábaidat néhány centire a talajtól.",
+   "A tested enyhe ívet formál, mint egy banán; a derekad végig maradjon lent.",
+   "Tartsd ki a megadott ideig, egyenletesen lélegezve."
+  ]
+ },
+ "gf-bird-dog": {
+  "n": "madár-kutya",
+  "st": [
+   "Helyezkedj négykézlábra, a kezeid a vállad alatt, a térdeid a csípőd alatt legyenek.",
+   "Feszítsd meg a törzsedet, és nyújtsd előre az egyik karodat, miközben az ellentétes lábadat egyenesen hátranyújtod.",
+   "Tartsd ki egy pillanatig egyenes háttal és vízszintes csípővel.",
+   "Térj vissza négykézlábra, és válts oldalt."
+  ]
+ },
+ "gf-hand-release-push-up": {
+  "n": "kézemelős fekvőtámasz",
+  "st": [
+   "Kezdj magas plank helyzetben, a kezeid a vállad alatt, a tested egyenes vonalban legyen.",
+   "Ereszkedj le teljesen, amíg a mellkasod, a csípőd és a combjaid hozzá nem érnek a talajhoz.",
+   "Emeld fel a kezeidet a talajról, nyújtsd ki a karjaidat oldalra T alakba, majd hozd vissza őket a vállad alá.",
+   "Nyomd vissza magad plank helyzetbe egyetlen egyenes vonalként. Ez egy ismétlés."
+  ]
+ },
+ "gf-side-plank": {
+  "n": "oldalplank",
+  "st": [
+   "Feküdj az oldaladra nyújtott, egymáson lévő lábakkal, támaszkodj az alkarodra úgy, hogy a könyököd a vállad alatt legyen.",
+   "Emeld fel a csípődet, hogy a tested egyenes vonalat alkosson a fejedtől a lábfejedig.",
+   "Tartsd magasan a csípődet, a felső kezedet tedd a csípődre vagy nyújtsd felfelé.",
+   "Tartsd ki a megadott ideig, majd válts oldalt."
+  ]
+ },
+ "gf-v-up": {
+  "n": "v-felülés",
+  "st": [
+   "Feküdj a hátadra, a karjaidat nyújtsd a fejed fölé, a lábaid legyenek nyújtva.",
+   "Egyetlen mozdulattal emeld fel a lábaidat és a felsőtestedet, és nyúlj a kezeiddel a lábujjaid felé, a fenekeden egyensúlyozva.",
+   "Ereszkedj vissza kontrolláltan úgy, hogy a lábad és a vállad ne pihenjen meg a talajon.",
+   "Ismételd a megadott ismétlésszámban."
+  ]
+ },
+ "gf-bicycle-crunch": {
+  "n": "biciklis hasprés",
+  "st": [
+   "Feküdj a hátadra, a kezeidet tedd lazán a tarkódra, a vállaidat emeld fel.",
+   "Húzd az egyik térdedet a mellkasod felé, miközben a másik lábadat alacsonyan kinyújtod.",
+   "Fordítsd el a törzsedet, hogy az ellentétes könyöködet a behajlított térded felé vidd.",
+   "Válts oldalt folyamatos, pedálozó mozdulattal."
+  ]
+ },
+ "gf-superman": {
+  "n": "superman",
+  "st": [
+   "Feküdj hasra, a karjaidat nyújtsd a fejed fölé, a lábaid legyenek nyújtva.",
+   "Feszítsd meg a farizmodat, és emeld fel az egyik nyújtott lábadat és az ellentétes karodat néhány centire a talajtól.",
+   "Tartsd ki egy pillanatig, engedd le kontrolláltan, majd emeld a másik lábadat és karodat; folyamatosan váltogasd.",
+   "A csípőd maradjon a talajon, a nyakad legyen hosszan nyújtva. Könnyebb változat: pihentesd a homlokodat a kezeiden, és egyszerre csak egy lábat emelj. Nehezebb változat: emeld fel egyszerre mindkét karodat és mindkét lábadat."
+  ]
+ },
+ "gf-sit-to-stand": {
+  "n": "felállás székből",
+  "st": [
+   "Ülj egy stabil szék elülső részére, a talpaid laposan és csípőszélességben legyenek, a karjaidat tedd keresztbe vagy nyújtsd előre.",
+   "Döntsd előre a mellkasodat, és állj fel az egész talpadon átnyomva, lehetőleg a kezeid használata nélkül.",
+   "Állj fel teljesen egyenesen, majd ülj vissza lassan és kontrolláltan.",
+   "Kezdetben nyugodtan támaszkodj a karfára, ha szükséges; a hetek során törekedj arra, hogy egyre kevésbé legyen rá szükséged."
+  ]
+ },
+ "gf-tandem-stance": {
+  "n": "tandem állás",
+  "st": [
+   "Állj egy pult vagy fal mellé, amelybe szükség esetén megkapaszkodhatsz.",
+   "Helyezd az egyik lábadat közvetlenül a másik elé úgy, hogy a sarkad a lábujjaidhoz érjen, mintha kötélen állnál.",
+   "Tartsd meg stabilan a helyzetet a megadott ideig előre nézve, és csak akkor érj a támaszhoz, ha szükséges.",
+   "Cseréld meg, melyik lábad van elöl, és ismételd."
+  ]
+ },
+ "gf-single-leg-stance": {
+  "n": "egylábas állás",
+  "st": [
+   "Állj egy pult vagy fal mellé, amelybe szükség esetén megkapaszkodhatsz.",
+   "Helyezd át a testsúlyodat az egyik lábadra, a másikat emeld fel kicsit a talajról.",
+   "Tartsd meg stabilan a megadott ideig; ha megbillensz, egy ujjbegyeddel érintsd a támaszt.",
+   "Válts lábat. Nehezebb változat: engedd el a támaszt, vagy lassan fordítsd a fejedet egyik oldalról a másikra."
+  ]
+ },
+ "gf-heel-to-toe-walk": {
+  "n": "sarok-lábujj járás",
+  "st": [
+   "Állj egy folyosó egyik végén vagy egy pult mellett, hogy elérj egy támaszt.",
+   "Sétálj előre úgy, hogy minden lépésnél a sarkadat közvetlenül a másik lábad lábujjai elé teszed.",
+   "Előre nézz, ne a lábadra, és tarts egyenletes, lassú tempót.",
+   "Tegyél meg 10-20 lépést, óvatosan fordulj meg, és sétálj vissza."
+  ]
+ },
+ "gf-walk": {
+  "n": "gyaloglás",
+  "st": [
+   "Járj egyenes testtartással, felemelt fejjel, laza vállakkal és természetesen lendülő karokkal.",
+   "Érkezz a sarkadra, és gördülj át a talpadon, hogy a lábujjaiddal rugaszkodj el.",
+   "Tempós sétához válassz olyan iramot, amelyben még tudsz beszélni, de énekelni már nem."
+  ]
+ },
+ "gf-cycling": {
+  "n": "kerékpározás",
+  "st": [
+   "Állítsd be a nyerget úgy, hogy a térded csak kissé legyen hajlított minden pedálfordulat alsó pontján.",
+   "Fogd lazán a kormányt, a könyököd legyen enyhén hajlított, a hátad hosszan nyújtott.",
+   "Pedálozz egyenletes körökben, és emelkedőkön válts sebességet, hogy állandó maradjon a pedálfordulatod.",
+   "Viselj bukósisakot, és tartsd be a közlekedési szabályokat."
+  ]
+ },
+ "gf-half-kneeling-wall-rotation": {
+  "n": "féltérdelő törzsforgatás falnál",
+  "st": [
+   "Térdelj le az egyik térdedre oldalt a falnak, a karjaidat nyújtsd magad elé vállmagasságban.",
+   "Tartsd egyenesen előre a csípődet, és nyisd ki a felső karodat a tested előtt át a mögötted lévő fal felé, a szemeddel kövesd a kezedet.",
+   "Csak a hátad felső részéből forgass; a derekad és a csípőd maradjon mozdulatlan.",
+   "Térj vissza kontrolláltan és ismételd, majd válts oldalt."
+  ]
+ },
+ "gf-knee-to-wall-ankle-mobilization": {
+  "n": "3 irányú térdérintés a falhoz",
+  "st": [
+   "Állj rövid terpeszállásban szemben egy fallal, az elülső lábujjaid néhány centire legyenek tőle.",
+   "Az elülső sarkadat lent tartva told előre az elülső térdedet, hogy egyenesen a lábujjaid fölött megérintse a falat.",
+   "Ismételd a lábfejed külső oldala, majd a belső oldala felé is.",
+   "Ahogy a bokád lazul, vidd hátrébb a lábfejedet; válts lábat."
+  ]
+ },
+ "gf-90-90-active-hamstring": {
+  "n": "90/90 aktív combhajlító-nyújtás",
+  "st": [
+   "Feküdj a hátadra a talajon.",
+   "Emeld fel a jobb vagy a bal lábadat úgy, hogy a csípőd 90 fokban legyen behajlítva, és a térded is 90 fokban legyen hajlítva.",
+   "Fogd meg mindkét kezeddel a lábad hátsó részét, közben a vállaid maradjanak laposan a talajon.",
+   "Húzd a lábfejedet a sípcsontod felé (dorziflexió), és nyújtsd ki a felemelt lábad térdét, amennyire csak tudod.",
+   "Tartsd ki 2 számolásig, majd hajlítsd vissza a térdedet 90 fokba.",
+   "Kerüld: az ellentétes térd behajlítását; a csípő 90 fok alá vagy fölé mozdítását."
+  ]
+ },
+ "gf-arm-circles": {
+  "n": "karkörzés",
+  "st": [
+   "Állj úgy, hogy a karjaidat oldalra nyújtod, a tenyereid felfelé néznek.",
+   "Körözz a karjaiddal az óramutató járásával megegyező irányban, fokozatosan növelve a kör méretét.",
+   "Kerüld: hogy a tenyereid ne felfelé nézzenek."
+  ]
+ },
+ "gf-cat-camel": {
+  "n": "macska-teve",
+  "st": [
+   "Kezdj négykézláb, a kezeid a vállad alatt, a térdeid a csípőd alatt legyenek.",
+   "Domborítsd a hátadat a mennyezet felé, húzd be az álladat és billentsd be a medencédet.",
+   "Ezután engedd le a hasadat, emeld fel a mellkasodat és a farkcsontodat, homorítva a hátadat.",
+   "Mozogj lassan a két helyzet között, a légzésed ritmusára."
+  ]
+ },
+ "gf-childs-pose": {
+  "n": "gyermekpóz",
+  "st": [
+   "Térdelj le úgy, hogy a nagylábujjaid összeérjenek, a térdeid pedig szét legyenek nyitva.",
+   "Ülj hátra a csípőddel a sarkad felé, és lépkedj előre a kezeiddel, amíg a mellkasod a talaj felé nem süllyed.",
+   "Tedd le a homlokodat, és nyújtózz hosszan a karjaiddal.",
+   "Lélegezz lassan, és tartsd ki."
+  ]
+ },
+ "gf-90-90-hip-switch": {
+  "n": "90/90 csípőváltás",
+  "st": [
+   "Ülj egyenesen behajlított térdekkel, a lábfejeid a csípődnél szélesebben legyenek, szükség esetén támaszkodj hátra a kezeiddel.",
+   "Döntsd mindkét térdedet az egyik oldalra úgy, hogy az elülső és a hátsó lábad is 90 fokos szöget zárjon be.",
+   "Emeld fel a térdeidet, és fordítsd át őket a másik oldalra.",
+   "Tartsd emelt helyzetben a mellkasodat, és mozogj folyamatosan egyik oldalról a másikra."
+  ]
+ },
+ "gf-couch-stretch": {
+  "n": "kanapés nyújtás",
+  "st": [
+   "Térdelj le háttal egy falnak, padnak vagy kanapénak, és helyezd az egyik sípcsontodat nekitámasztva, a térdedet egy párnára.",
+   "Lépj előre a másik lábaddal kitörés helyzetbe.",
+   "Feszítsd meg a hátsó lábad farizmát, és emeld magasra a mellkasodat, amíg nyújtást nem érzel a csípőd és a combod elülső részén.",
+   "Tartsd ki, majd válts lábat."
+  ]
+ },
+ "gf-cross-body-shoulder-stretch": {
+  "n": "keresztirányú vállnyújtás",
+  "st": [
+   "Vidd az egyik karodat nyújtva keresztbe a mellkasod előtt.",
+   "Fogd meg a könyököd fölött a másik kezeddel, és húzd finoman magad felé.",
+   "Tartsd lent a vállad, távol a füledtől.",
+   "Tartsd ki, majd válts kart."
+  ]
+ },
+ "gf-figure-4-stretch": {
+  "n": "4-es nyújtás",
+  "st": [
+   "Feküdj a hátadra behajlított térdekkel.",
+   "Tedd az egyik bokádat keresztbe az ellentétes térdedre.",
+   "Nyúlj át, és fogd meg a combod alsó részét hátulról, majd húzd a mellkasod felé, amíg nyújtást nem érzel a csípődben.",
+   "Tartsd ki, majd válts oldalt."
+  ]
+ },
+ "gf-half-kneeling-ankle-mobilization": {
+  "n": "féltérdelő bokamobilizálás",
+  "st": [
+   "Helyezkedj féltérdelő helyzetbe.",
+   "Tartsd egyenesen a hátadat, mindkét térded 90°-ban legyen hajlítva.",
+   "Helyezz egy PVC-botot az elülső lábfejed külső oldalára, a kisujjad közelébe.",
+   "Nyomd a PVC-csövet a talajba, és feszítsd meg a hasizmaidat.",
+   "Az elülső lábad sarka maradjon laposan a talajon.",
+   "Told a térdedet a PVC-cső külső oldala felé.",
+   "Kerüld: a sarkak felemelkedését a talajról."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-rotation": {
+  "n": "féltérdelő csípőhajlító-nyújtás törzsfordítással",
+  "st": [
+   "Helyezkedj térdelő helyzetbe úgy, hogy a jobb talpad laposan a talajon, a bal térded pedig a talajon legyen.",
+   "Helyezz egy PVC-csövet vízszintesen a vállaid hátsó részére, és mind az elülső, mind a hátsó lábad 90 fokban legyen hajlítva.",
+   "Feszítsd meg a törzsedet, húzd kissé lefelé a PVC-csövet, és fordulj az elülső lábad felé.",
+   "Aktiváld a nyújtott oldal farizmát, és tartsd az elülső lábad térdét a bokád fölött.",
+   "Kerüld: az előredőlést a farizom megfeszítése helyett."
+  ]
+ },
+ "gf-seated-hip-cross-stretch": {
+  "n": "ülő keresztezett csípőnyújtás",
+  "st": [
+   "Ülj le mindkét lábadat kinyújtva.",
+   "Tedd az egyik lábfejedet keresztbe a másik térded fölött, és helyezd le a talajra.",
+   "Öleld a behajlított térdedet a mellkasod felé, ülj egyenesen, és fordítsd a mellkasodat a behajlított térd felé.",
+   "Tartsd ki, majd válts oldalt."
+  ]
+ },
+ "gf-supine-knee-crossover": {
+  "n": "hanyatt fekvő térdátfordítás",
+  "st": [
+   "Feküdj a hátadra, a karjaidat nyújtsd oldalra.",
+   "Hajlítsd be az egyik térdedet, és engedd, hogy a tested előtt átbillenjen a talaj felé.",
+   "Tartsd lent mindkét vállad, és fordítsd a fejedet a térddel ellentétes irányba.",
+   "Tartsd ki, térj vissza, és válts oldalt."
+  ]
+ },
+ "gf-seated-hip-internal-rotation": {
+  "n": "ülő csípő befelé forgatás",
+  "st": [
+   "Ülj le hátradőlve a kezeidre támaszkodva, behajlított térdekkel, a lábfejeid a csípődnél szélesebben legyenek.",
+   "Engedd az egyik térdedet befelé a talaj felé, befelé forgatva azt a csípőt.",
+   "Hozd vissza, és ismételd a másik térdeddel.",
+   "A lábfejeid maradjanak a helyükön, és mozogj lassan."
+  ]
+ },
+ "gf-passive-strap-hamstring-stretch": {
+  "n": "fekvő combhajlító-nyújtás hevederrel",
+  "st": [
+   "Feküdj a hátadra, és vess egy hevedert vagy törölközőt az egyik lábfejed köré.",
+   "Nyújtsd ki ezt a lábadat a mennyezet felé, a másik lábad maradjon laposan a talajon.",
+   "A heveder segítségével húzd finoman magad felé a lábadat, amíg nyújtást nem érzel a combod hátsó részén.",
+   "Tartsd ki, majd válts lábat."
+  ]
+ },
+ "gf-seated-tibialis-stretch": {
+  "n": "ülő sípcsontizom-nyújtás",
+  "st": [
+   "Ülj le úgy, hogy az egyik lábad nyújtva legyen, a másik bokádat pedig tedd keresztbe ennek a térdén.",
+   "Fogd meg a keresztbe tett lábfejed felső részét, és húzd a lábujjaidat lefelé és befelé.",
+   "Érezd a nyújtást a sípcsontod elülső része mentén.",
+   "Tartsd ki, majd válts oldalt."
+  ]
+ },
+ "gf-kneeling-wrist-stretch": {
+  "n": "térdelő csuklónyújtás",
+  "st": [
+   "Helyezkedj négykézlábra, és fordítsd el a kezeidet úgy, hogy az ujjaid hátrafelé, a térdeid felé mutassanak.",
+   "A tenyereidet laposan tartva ülj finoman hátra a csípőddel, amíg nyújtást nem érzel az alkarodban.",
+   "Hintázz lassan előre és hátra, majd próbáld ki kézháttal lefelé is.",
+   "Maradj fájdalommentes tartományban."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-stretch": {
+  "n": "féltérdelő csípőhajlító-nyújtás",
+  "st": [
+   "Térdelj le az egyik térdedre, és az egyensúly kedvéért tarts egy seprűnyelet vagy PVC-csövet függőlegesen magad mellett.",
+   "Billentsd be a medencédet, és feszítsd meg a térdelő lábad farizmát.",
+   "Told előre a csípődet, amíg nyújtást nem érzel a csípőd elülső részén; a nyújtás fokozásához nyújtsd a fejed fölé az azonos oldali karodat.",
+   "Tartsd ki, majd válts oldalt."
+  ]
+ },
+ "gf-dowel-hip-hinge": {
+  "n": "csípőhajlítás bottal",
+  "st": [
+   "Állj egyenesen, és tarts felső fogással egy seprűnyelet vagy PVC-csövet a combjaid előtt.",
+   "Lazítsd a térdeidet, és told hátra a csípődet, egyenes háttal csúsztatva lefelé a botot a combjaidon.",
+   "Haladj addig, amíg nyújtást nem érzel a combhajlítóidban, majd told előre a csípődet, és állj fel.",
+   "A hátad végig maradjon egyenes."
+  ]
+ },
+ "gf-standing-quad-stretch": {
+  "n": "álló combfeszítő-nyújtás",
+  "st": [
+   "Állj egyenesen, és hajlítsd be az egyik térdedet, a sarkadat a farizmod felé húzva.",
+   "Fogd meg a bokádat az azonos oldali kezeddel.",
+   "Tartsd együtt a térdeidet, és told kissé előre a csípődet, amíg nyújtást nem érzel a combod elülső részén.",
+   "Tartsd ki, majd válts lábat."
+  ]
+ },
+ "gf-side-sitting-forward-lean": {
+  "n": "oldalülésből előredőlés",
+  "st": [
+   "Ülj le úgy, hogy az egyik lábad előtted, a másik mögötted legyen behajlítva, mindkettő nagyjából 90 fokban.",
+   "Ülj egyenesen az elülső sípcsontod fölött.",
+   "Dőlj előre csípőből az elülső lábad fölé hosszú, egyenes háttal, amíg nyújtást nem érzel a csípődben.",
+   "Tartsd ki, majd válts oldalt."
+  ]
+ },
+ "gf-slant-board-calf-stretch": {
+  "n": "vádlinyújtás ferde deszkán",
+  "st": [
+   "Állj egy ferde deszkára vagy lépcsőre úgy, hogy a sarkad alacsonyabban legyen a lábujjaidnál.",
+   "Tartsd nyújtva a lábaidat, a tested legyen egyenes.",
+   "Told kissé előre a csípődet, amíg nyújtást nem érzel a vádlidban.",
+   "Tartsd ki, majd hajlítsd be kicsit a térdeidet, hogy a vádli alsó részét is nyújtsd."
+  ]
+ },
+ "gf-star-stretch": {
+  "n": "csillagnyújtás",
+  "st": [
+   "Állj széles terpeszben, a karjaidat nyújtsd oldalra.",
+   "Nyúlj le az egyik kezeddel az ellentétes lábfejed felé, miközben a másik karod felfelé nyúlik.",
+   "Térj vissza a csillag helyzetbe, és ismételd a másik oldalra.",
+   "Tartsd nyújtva a lábaidat, de ne feszítsd túl a térdeidet."
+  ]
+ },
+ "gf-overhead-strap-triceps-stretch": {
+  "n": "fej fölötti tricepsznyújtás hevederrel",
+  "st": [
+   "Tarts egy hevedert vagy törölközőt az egyik kezedben, és engedd le a fejed mögé úgy, hogy a könyököd felfelé mutasson.",
+   "Nyúlj a másik kezeddel a hátad mögé, és fogd meg a hevedert.",
+   "Az alsó kezeddel húzd finoman lefelé, hogy nyújtsd a felső karodat.",
+   "Tartsd ki, majd válts oldalt."
+  ]
+ },
+ "gf-sumo-squat-stretch": {
+  "n": "szumóguggolásos nyújtás",
+  "st": [
+   "Állj a vállaidnál szélesebb terpeszben, a lábujjaid kifelé nézzenek.",
+   "Ereszkedj mély guggolásba emelt mellkassal.",
+   "Nyomd a könyöködet a térdeid belső oldalához, hogy kifelé told őket.",
+   "Tartsd ki, lassan lélegezve."
+  ]
+ },
+ "gf-supine-knee-to-chest": {
+  "n": "hanyatt fekvő térd-mellkashoz húzás",
+  "st": [
+   "Feküdj a hátadra, mindkét lábadat nyújtsd ki.",
+   "Húzd az egyik térdedet mindkét kezeddel a mellkasodhoz.",
+   "A másik lábad maradjon laposan a talajon.",
+   "Tartsd ki, majd válts lábat."
+  ]
+ },
+ "gf-supine-leg-over": {
+  "n": "hanyatt fekvő lábátvezetés",
+  "st": [
+   "Kezdj a hátadon fekve, a fejed a talajon legyen.",
+   "A lábaid legyenek zárva, a karjaidat nyújtsd oldalra, tenyérrel lefelé.",
+   "Próbáld meg a lábfejeddel megérinteni az ellentétes kezedet, miközben a vállaid laposan a talajon maradnak.",
+   "Váltogasd a lábaidat.",
+   "Kerüld: a vállak felemelkedését a talajról; a térd behajlítását."
+  ]
+ },
+ "gf-supine-straight-leg-raise": {
+  "n": "hanyatt fekvő nyújtott lábemelés",
+  "st": [
+   "Kezdj a hátadon fekve a talajon.",
+   "Az egyik talpad legyen laposan a talajon, a másik lábad nyújtva.",
+   "A karjaidat nyújtsd oldalra, tenyérrel lefelé, a fejed legyen a talajon.",
+   "Emeld a lábadat olyan magasra, amennyire csak tudod, közben a feneked maradjon a talajon, a lábad nyújtva, a lábfejed pedig a sípcsontod felé húzva.",
+   "Engedd a lábadat gyorsan a talaj felé, és állítsd meg körülbelül 2 hüvelykkel (kb. 5 cm-rel) azelőtt, hogy a sarkad a talajhoz érne.",
+   "Kerüld: hogy a lábfejed ne legyen felhúzva; a sarok talajhoz ütését; a csípő felemelkedését a talajról."
+  ]
+ },
+ "gf-t-spine-heel-sit-reach": {
+  "n": "háti gerinc forgatás sarokülésben, nyúlással",
+  "st": [
+   "Térdelj le, és ülj hátra a csípőddel a sarkadra, majd helyezd az egyik kezedet a talajra magad elé.",
+   "A másik kezedet tedd a tarkódra.",
+   "Fordítsd ezt a könyöködet a mennyezet felé, a szemeddel kövesd, majd hozd le a talajon lévő karod felé.",
+   "Ismételd, majd válts oldalt."
+  ]
+ },
+ "gf-t-spine-rib-grab": {
+  "n": "háti gerinc forgatás bordafogással",
+  "st": [
+   "Feküdj az oldaladra, a térdeidet húzd fel csípőmagasságig, a karjaidat nyújtsd magad elé.",
+   "A felső kezedet tartsd az alsó bordáidon.",
+   "Fordítsd a felső vállad hátra a mögötted lévő talaj felé, a térdeidet összezárva tartva.",
+   "Térj vissza és ismételd, majd válts oldalt."
+  ]
+ },
+ "gf-trunk-circles": {
+  "n": "törzskörzés",
+  "st": [
+   "Kezdj egyenesen állva, a kezeid a csípődön, a lábaid csípőszélességben legyenek.",
+   "Dőlj előre csípőből, amíg a mellkasod párhuzamos nem lesz a talajjal.",
+   "Körözz a törzseddel, a lábaidat nyújtva tartva.",
+   "Amikor elérted a megadott ismétlésszámot, fordítsd meg a körzés irányát.",
+   "Kerüld: a hát görbítését."
+  ]
+ },
+ "gf-trunk-flexion-extension": {
+  "n": "törzshajlítás és -feszítés",
+  "st": [
+   "Állj egyenesen, a kezeidet tedd a csípődre.",
+   "A lábaidat nyújtva tartva hajolj előre csípőből, amennyire csak tudsz anélkül, hogy a hátad begörbülne.",
+   "Hajolj hátra csípőből.",
+   "Kerüld: a hát felső részének görbítését."
+  ]
+ },
+ "gf-trunk-twists": {
+  "n": "törzscsavarás",
+  "st": [
+   "Állj egyenesen, a lábaid csípőszélességben legyenek, a karjaidat nyújtsd oldalra.",
+   "A vállaidat a csípőd fölött tartva fordítsd el a törzsedet, és fordulj el azon a lábadon, amelytől elfordulsz.",
+   "Fordulj az ellenkező irányba, az ellentétes lábadon elfordulva.",
+   "Kerüld: hogy a vállaid ne maradjanak a csípőd fölött; hogy a sarkad ne forduljon ki."
+  ]
+ },
+ "gf-long-arm-chest-stretch": {
+  "n": "nyújtott karú mellnyújtás",
+  "st": [
+   "Állj egy oszlop vagy ajtókeret mellé, és helyezd rá a kezedet vállmagasságban magad mögött, nyújtott karral.",
+   "Lépj előre a közelebbi lábaddal.",
+   "Lassan fordítsd el a mellkasodat a karodtól, amíg nyújtást nem érzel a mellkasodon és a karod elülső részén.",
+   "Tartsd ki, majd válts oldalt."
+  ]
+ },
+ "gf-4-way-bear-crawl": {
+  "n": "4 irányú medvejárás",
+  "st": [
+   "Helyezkedj kézre és lábfejre, a térdeid behajlítva, épp a talaj fölött lebegjenek.",
+   "Mássz előre néhány lépést, az ellentétes kezedet és lábadat egyszerre mozgatva.",
+   "Ezután mássz oldalra, hátra, majd a másik oldalra.",
+   "Tartsd egyenesen a hátadat és alacsonyan a térdeidet."
+  ]
+ },
+ "gf-butt-kicks": {
+  "n": "sarokfelrúgás",
+  "st": [
+   "Kezdj egyenesen állva.",
+   "Hajlítsd hátra az egyik lábadat térdből, és próbáld a sarkadat a lehető legközelebb vinni a fenekedhez, miközben egyidejűleg felemeled az ellentétes karodat.",
+   "Ismételd a másik oldalon, és váltogasd.",
+   "Kerüld: a túl lassú lábmunkát; hogy a derekad felé rúgj a csípőd alatti terület helyett."
+  ]
+ },
+ "gf-carioca": {
+  "n": "carioca",
+  "st": [
+   "Kezdj egyenesen állva, a karjaidat nyújtsd oldalra, tenyérrel felfelé.",
+   "Lépj gyorsan a bal lábaddal a jobb lábad mögé.",
+   "Hozd át a jobb lábadat a bal lábaddal párhuzamosan, majd keresztezd a bal lábadat a jobb előtt, és ismételd a megadott távolságon.",
+   "A mozgás a csípőből indul; a felsőtest ne forduljon el.",
+   "Kerüld: a felsőtest elfordítását."
+  ]
+ },
+ "gf-carioca-knee-drive": {
+  "n": "carioca térdemeléssel",
+  "st": [
+   "Kezdj egyenesen állva, a karjaidat nyújtsd oldalra, tenyérrel felfelé.",
+   "Lépj gyorsan a bal lábaddal a jobb lábad mögé.",
+   "Hozd át a jobb lábadat magas térdemeléssel a bal lábaddal párhuzamosan, majd keresztezd a bal lábadat a jobb előtt, és ismételd a megadott távolságon.",
+   "A mozgás a csípőből indul; a felsőtest ne forduljon el.",
+   "Kerüld: hogy a térdedet ne emeld csípőmagasságig."
+  ]
+ },
+ "gf-crab-walk": {
+  "n": "rákjárás",
+  "st": [
+   "Kezdj úgy, hogy a kezeid és a lábaid a talajon vannak, a hátad pedig a talaj felé néz.",
+   "Próbáld a csípődet az ég felé tolni.",
+   "Tartsd egyenesen a törzsedet, miközben a jobb karodat és a bal lábadat előre viszed, és váltogasd a mozdulatot, amíg el nem éred a megadott távolságot.",
+   "Kerüld: a csípő talajra ejtését; hogy a fejedet ne tartsd hátra."
+  ]
+ },
+ "gf-crossover-lunge": {
+  "n": "keresztlépéses kitörés",
+  "st": [
+   "Kezdj egyenesen állva, a lábaid vállszélességben, a kezeid a tested mellett legyenek.",
+   "Keresztezd a bal lábadat a jobb előtt.",
+   "Guggolj le úgy, hogy a jobb térded a bal sarkad mögé kerüljön.",
+   "A bal talpad legyen laposan a talajon, a bal térded pedig a bokád fölött.",
+   "Állj vissza a kiindulási helyzetbe.",
+   "Kerüld: hogy ne egy vonalba lépj vissza; hogy a keresztező lábaddal ne lépj elég messzire előre."
+  ]
+ },
+ "gf-crossover-walk": {
+  "n": "keresztlépéses járás",
+  "st": [
+   "Kezdj guggoló helyzetben.",
+   "Keresztezd az egyik lábadat a másik előtt, majd lépj ki oldalra.",
+   "A csípőd végig maradjon alacsonyan a mozdulat során.",
+   "Folytasd a mozdulatot, amíg meg nem tetted a megadott távolságot.",
+   "Kerüld: a csípő megemelkedését."
+  ]
+ },
+ "gf-diagonal-lunge": {
+  "n": "átlós kitörés",
+  "st": [
+   "Kezdj egyenesen állva, a lábaid csípőszélességben legyenek.",
+   "Lépj ki az egyik lábaddal 45 fokos szögben, a vállaidat közben tartsd egyenesen abba az irányba, amerre nézel.",
+   "Engedd a csípődet a talaj felé, közben az elülső talpad maradjon laposan a talajon, a mellkasod pedig emelt helyzetben.",
+   "A hátsó térded ne érjen a talajhoz.",
+   "Rugaszkodj el az elülső lábaddal, és térj vissza a kiindulási helyzetbe, majd ismételd a másik oldalon.",
+   "Kerüld: a mellkas elfordítását a haladás irányába."
+  ]
+ },
+ "gf-fire-hydrants": {
+  "n": "tűzcsap",
+  "st": [
+   "Kezdj négykézláb, a kezeid a vállad alatt, a térdeid a csípőd alatt legyenek.",
+   "A térdedet behajlítva tartva emeld ki az egyik lábadat oldalra, amíg a combod nagyjából csípőmagasságba nem ér.",
+   "Tartsd ki röviden a csípőd megbillentése nélkül, majd engedd le kontrolláltan.",
+   "Fejezd be a sorozatot, majd válts oldalt."
+  ]
+ },
+ "gf-frankenstein-walk": {
+  "n": "frankenstein-járás",
+  "st": [
+   "Kezdj egyenesen állva, a kezeid a tested mellett legyenek.",
+   "Lépj előre, és lendítsd a nem lépő lábadat nyújtva olyan magasra, amennyire csak tudod, miközben az ellentétes karoddal átnyúlsz, hogy megérintsd a lábujjadat.",
+   "Engedd vissza a lábadat a talajra, lépj előre vele, és lendítsd nyújtva fel az ellentétes lábadat, az ellentétes karoddal átnyúlva, hogy megérintsd a lábujjadat.",
+   "Kerüld: a hátsó lábad lábujjhegyre emelkedését; a lendítő láb térdének behajlítását."
+  ]
+ },
+ "gf-lateral-leg-swing": {
+  "n": "oldalirányú láblendítés",
+  "st": [
+   "Állj egyenesen, egy helyben.",
+   "Megtámaszkodhatsz egy falban.",
+   "Lendítsd a lábadat oldalra, el a testedtől.",
+   "Lendítsd a lábadat a tested előtt át, a lábadat nyújtva, a lábfejedet a sípcsontod felé húzva tartva.",
+   "Ismételd a mozdulatot.",
+   "Kerüld: a mellkas lesüllyesztését; a csípő túlzott elfordítását."
+  ]
+ },
+ "gf-front-leg-swing": {
+  "n": "előre-hátra láblendítés",
+  "st": [
+   "Állj egyenesen, az egyik kezedet tedd egy falra vagy stabil felületre.",
+   "Lendítsd előre az egyik lábadat olyan magasra, amennyire csak tudod anélkül, hogy a mellkasod hátrabillenne, majd egy mozdulattal lendítsd hátra magad mögé anélkül, hogy a mellkasod előrebillenne.",
+   "Kerüld: a mellkas megbillenését."
+  ]
+ },
+ "gf-groiners": {
+  "n": "groiner",
+  "st": [
+   "Kezdj fekvőtámasz helyzetben.",
+   "Hozd az egyik lábfejedet az azonos oldali kezed külső oldalához.",
+   "Rúgd vissza ezt a lábadat, majd hozd fel a másik lábfejedet az ellentétes kezed külső oldalához.",
+   "Kerüld: hogy a lábfejed ne kerüljön közvetlenül a kezed mellé; hogy elöl a talpad ne legyen laposan a talajon."
+  ]
+ },
+ "gf-heel-toe-raises": {
+  "n": "sarok- és lábujjemelés",
+  "st": [
+   "Állj egyenesen, a kezeidet tedd a csípődre, a lábaid csípőszélességben legyenek.",
+   "Először emelkedj fel a lábujjaid párnájára, majd húzd fel a lábujjaidat, hogy a sarkadon állj.",
+   "Ismételd a mozdulatot.",
+   "Kerüld: a csípő kitolását a lábujjak felhúzásakor."
+  ]
+ },
+ "gf-highland-flings": {
+  "n": "skót keresztezés",
+  "st": [
+   "Állj egyenesen, a lábaid csípőszélességben legyenek, a karjaidat nyújtsd oldalra.",
+   "Keresztezd a bal karodat és a bal lábadat a jobb karod és a jobb lábad előtt.",
+   "Váltogasd a mozdulatot, a jobb karodat és jobb lábadat keresztezve a bal karod és a bal lábad előtt.",
+   "Kerüld: hogy a karjaidat és a lábaidat nem nyitod elég szélesre."
+  ]
+ },
+ "gf-lateral-lunge": {
+  "n": "oldalkitörés",
+  "st": [
+   "Állj zárt lábbal, a kezeidet tartsd a mellkasodnál.",
+   "Lépj nagyot oldalra, és ülj hátra a csípőddel a lépő lábad fölé, miközben a másik lábad nyújtva marad.",
+   "Tartsd emelt helyzetben a mellkasodat, és mindkét lábfejed előre mutasson.",
+   "Rugaszkodj el, térj vissza, és ismételd a másik oldalra."
+  ]
+ },
+ "gf-lateral-shuffle": {
+  "n": "oldalazó szökdelés",
+  "st": [
+   "Kezdj sportos alapállásban, alacsony csípővel és emelt mellkassal.",
+   "Az alapállást megtartva haladj oldalirányban, a hátsó lábaddal elrugaszkodva, és próbáld végig ugyanakkora távolságban tartani a lábaidat.",
+   "Kerüld: a vezető láb lábfejének kifelé fordítását; a sarkak összeütését."
+  ]
+ },
+ "gf-standing-side-bend": {
+  "n": "álló oldalhajlítás",
+  "st": [
+   "Állj egyenesen, a kezeidet tedd a csípődre, a lábaid csípőszélességben legyenek.",
+   "A lábfejed, a csípőd és a fejed nézzen előre, miközben oldalra hajolsz.",
+   "Térj vissza a kiindulási helyzetbe, mielőtt az ellenkező oldalra hajolnál.",
+   "Kerüld: az előrehajlást."
+  ]
+ },
+ "gf-lateral-squat-wave": {
+  "n": "oldalirányú guggolóhullám",
+  "st": [
+   "Kezdj állva, a lábaid vállszélességben legyenek.",
+   "Guggolj le, majd lépj ki oldalra úgy, hogy a testsúlyod a hátsó lábad fölött maradjon.",
+   "Ahogy a vezető lábad kinyúlik, helyezd át a testsúlyodat a hátsó lábadról a vezető lábadra.",
+   "A vállaid és a lábujjaid végig előre nézzenek a mozdulat során.",
+   "Ezután hozd vissza a hátsó lábadat guggoló helyzetbe, és ismételd a mozdulatot.",
+   "Kerüld: a mellkas lesüllyesztését; hogy a terhelést nem viszed át a vezető lábra."
+  ]
+ },
+ "gf-lateral-step-squat": {
+  "n": "oldallépéses guggolás",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Lépj ki oldalra, és ereszkedj guggolásba, a talpaidat laposan, a mellkasodat emelt helyzetben tartva.",
+   "Állj fel, zárd össze a lábaidat, és ismételd a mozdulatot.",
+   "Kerüld: hogy nem zárod össze a lábaidat, mielőtt újra kilépnél."
+  ]
+ },
+ "gf-long-strider": {
+  "n": "hosszú lépéses karlendítés",
+  "st": [
+   "Kezdj egyenesen állva, a lábaid csípőszélességben legyenek.",
+   "Nyújtsd előre az ellentétes karodat és lábadat.",
+   "Váltogasd a karjaidat és a lábaidat egy helyben maradva.",
+   "Kerüld: az azonos oldali kar és láb használatát."
+  ]
+ },
+ "gf-lunge-power-skip": {
+  "n": "kitörés robbanékony szökdeléssel",
+  "st": [
+   "Kezdj egyenesen állva.",
+   "Lépj előre kitörésbe, a mellkasodat emelt helyzetben tartva.",
+   "Rugaszkodj el az elülső lábaddal, miközben a hátsó lábadat felemeled.",
+   "Érkezz, és térj vissza kitörés helyzetbe úgy, hogy a felemelt lábad legyen most a kitörés elülső lába.",
+   "Kerüld: a mellkas lesüllyesztését; az előre, nem pedig felfelé történő elrugaszkodást."
+  ]
+ },
+ "gf-plank-leg-extension": {
+  "n": "plank lábnyújtással",
+  "st": [
+   "Kezdj fekvőtámasz helyzetben, a kezeid a vállad alatt, a lábaid csípőszélességben legyenek.",
+   "Hozd fel az egyik nyújtott lábadat az azonos oldali kezedhez, vagy olyan magasra, amennyire nyújtva tartva tudod, és érintsd a sarkadat a talajhoz.",
+   "Vidd vissza a lábadat a kiindulási helyzetbe, és ismételd az ellenkező oldalon.",
+   "Kerüld: a mozgó láb térdének behajlítását; az aktív plank elvesztését."
+  ]
+ },
+ "gf-plank-hand-raise": {
+  "n": "plank karemeléssel",
+  "st": [
+   "Kezdj magas plank helyzetben, a kezeid a vállad alatt, a lábaid kissé terpeszben legyenek.",
+   "Feszítsd meg a törzsedet, és emeld fel az egyik karodat nyújtva magad elé.",
+   "Tartsd a csípődet vízszintesen és mozdulatlanul, majd tedd le a kezedet.",
+   "Váltogasd a karjaidat."
+  ]
+ },
+ "gf-prone-leg-over": {
+  "n": "hason fekvő lábátvezetés",
+  "st": [
+   "Feküdj hasra, a karjaidat nyújtsd oldalra.",
+   "Emeld fel az egyik lábadat, és lendítsd át a tested fölött az ellentétes kezed felé, hagyva, hogy a csípőd elforduljon.",
+   "Térj vissza, és ismételd a másik lábaddal.",
+   "Tartsd a mellkasodat a lehető legalacsonyabban."
+  ]
+ },
+ "gf-scorpion": {
+  "n": "skorpió",
+  "st": [
+   "Kezdj négykézláb úgy, hogy a kezeid, a térdeid és a lábujjaid a talajon legyenek.",
+   "A vállaidat a talajjal párhuzamosan tartva emeld az egyik lábadat olyan magasra, amennyire csak tudod, miközben a térded 90 fokos hajlítását és a lábfejed felhúzott helyzetét megtartod.",
+   "Kerüld: a vállak vagy a csípő elcsavarását; a lábfej ellazítását; a térd 90 fokos hajlításának elvesztését."
+  ]
+ },
+ "gf-side-slide-arm-swing": {
+  "n": "oldalazás karlendítéssel",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Oldalazz szökdelve, hagyd a karjaidat szabadon lendülni és keresztezni magad előtt és a fejed fölött.",
+   "Tartsd lazán a karjaidat a mozdulat során végig.",
+   "Kerüld: a csípő elfordítását."
+  ]
+ },
+ "gf-single-leg-balance-reach": {
+  "n": "egylábas egyensúlyozó előrenyúlás",
+  "st": [
+   "Kezdj egyenesen állva, a kezeid a tested mellett legyenek.",
+   "Dőlj előre csípőből, az egyik lábadat a talajon tartva, a másikat engedd egyenesen hátrafelé emelkedni.",
+   "A kinyújtott lábad legyen egy vonalban a csípőddel, a vállaid pedig párhuzamosak a talajjal.",
+   "Engedd le a lábadat, lépj előre, és ismételd a másik oldalon.",
+   "Kerüld: a csípő és/vagy a vállak elcsavarását."
+  ]
+ },
+ "gf-spiderman-crawl": {
+  "n": "pókember-mászás",
+  "st": [
+   "Kezdj fekvőtámasz helyzetben.",
+   "Nyújtsd előre a bal karodat, miközben a jobb térdedet a jobb könyöködhöz húzod.",
+   "Nyúlj előre a jobb karoddal, és húzd a bal térdedet a bal könyöködhöz.",
+   "Folytasd a mozdulat váltogatását, amíg meg nem tetted a megadott távolságot.",
+   "Kerüld: az azonos oldali kar és láb egyidejű előrevitelét."
+  ]
+ },
+ "gf-split-jack": {
+  "n": "előre-hátra terpeszugrás",
+  "st": [
+   "Kezdj zárt lábbal, a kezeid a tested mellett legyenek.",
+   "Ugorj úgy, hogy az egyik lábad hátra, a másik előre kerüljön, miközben a karjaidat keresztezed a fejed fölött, mint a terpeszugrásnál.",
+   "Kerüld: a könyökök behajlítását; hogy nem váltogatod, melyik kezed kerül elöl keresztezéskor."
+  ]
+ },
+ "gf-split-squat-drops": {
+  "n": "ejtett terpeszguggolás",
+  "st": [
+   "Kezdj állva, zárt lábbal.",
+   "Ugorj le kitörésbe úgy, hogy a térded a bokád fölött, az elülső talpad laposan a talajon, a hátsó térded pedig a talaj fölött legyen.",
+   "Egy mozdulattal ugorj vissza a kiindulási helyzetbe, és ismételd a mozdulatot a másik oldalon.",
+   "Kerüld: hogy a hátsó térded a talajhoz ütődjön."
+  ]
+ },
+ "gf-squat-to-stand": {
+  "n": "guggolásból felállás",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Guggolj le, és helyezd mindkét tenyeredet laposan a talajra a lábaid között.",
+   "A tenyereidet laposan tartva állj fel, és told a csípődet olyan magasra, amennyire csak tudod; a felső helyzetben tartsd ki 2 számolásig, majd térj vissza a kiindulási helyzetbe.",
+   "Kerüld: hogy a kezeid elhagyják a talajt."
+  ]
+ },
+ "gf-walking-knee-hug": {
+  "n": "sétáló térdölelés",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Emeld fel az egyik térdedet, fogd meg mindkét kezeddel, és húzd a mellkasodhoz, miközben az álló lábad talpa laposan a talajon marad.",
+   "Engedd le a felemelt lábadat, és lépj rá.",
+   "Ezután húzd fel az ellentétes térdedet a mellkasodhoz.",
+   "Kerüld: a mellkas lesüllyesztését; hogy nem húzod fel a lábfejedet; hogy a csípőd bebillenjen."
+  ]
+ },
+ "gf-walking-leg-cradle": {
+  "n": "sétáló lábringatás",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Emeld fel az egyik lábadat, az egyik kezeddel fogd meg a bokádat, a másikat helyezd a térdedre.",
+   "Húzd kissé felfelé a bokádat és nyomd lefelé a térdedet, miközben az álló lábad talpa laposan a talajon marad.",
+   "Engedd le a felemelt lábadat, és lépj rá.",
+   "Emeld fel a másik lábadat, és ismételd a gyakorlatot.",
+   "Kerüld: a mellkas lesüllyesztését."
+  ]
+ },
+ "gf-walking-lunge-elbow-to-instep": {
+  "n": "sétáló kitörés könyök-lábfej érintéssel",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Lépj ki az egyik lábaddal, és engedd a csípődet a talaj felé úgy, hogy a hátsó lábad nyújtva, az elülső térded a lábujjaid mögött, az elülső talpad pedig laposan a talajon legyen.",
+   "Az előre lépő lábaddal ellentétes kezedet tedd laposan a talajra.",
+   "A másik könyöködet vidd a kitörésben lévő térded belső oldalához.",
+   "Térj vissza a kiindulási helyzetbe, majd ismételd az ellentétes lábaddal.",
+   "Kerüld: a hát felső részének elfordítását; hogy a hátsó lábadat nem tartod hosszan nyújtva."
+  ]
+ },
+ "gf-walking-lunge-side-reach": {
+  "n": "sétáló kitörés oldalra nyúlással",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Lépj ki az egyik lábaddal, és engedd a csípődet a talaj felé úgy, hogy a hátsó lábad nyújtva, az elülső térded a lábujjaid mögött, az elülső talpad laposan a talajon, a mellkasod pedig emelt helyzetben legyen.",
+   "A kitörés alsó pontján nyúlj fel az elülső lábaddal ellentétes kezeddel olyan magasra, amennyire csak tudsz, majd oldalra át.",
+   "Lépj fel az elülső lábadra, és ismételd a másik oldalon.",
+   "Kerüld: hogy az elülső talpad nem marad laposan a talajon; hogy nem nyúlsz fel, mielőtt oldalra áthajolnál."
+  ]
+ },
+ "gf-walking-quad-stretch": {
+  "n": "sétáló combfeszítő-nyújtás",
+  "st": [
+   "Kezdj állva, zárt lábbal.",
+   "Emeld fel az egyik lábadat magad előtt, fogd meg a bokádat, és húzd a lábfejedet hátra magad mögé.",
+   "Tartsd emelt helyzetben a mellkasodat, a térdeidet együtt, és tartsd ki 1 számolásig.",
+   "Engedd le a lábfejedet, lépj előre, és ismételd az ellenkező oldalon.",
+   "Kerüld: a felemelt láb térdének oldalra kifordítását; a mellkas előreesését."
+  ]
+ },
+ "gf-box-depth-jump": {
+  "n": "mélybeugrás",
+  "st": [
+   "Kezdj a doboz tetején állva, a lábujjaid a doboz szélén legyenek.",
+   "Lépj le a dobozról az egyik lábaddal, mintha „lesétálnál egy pallóról”.",
+   "Érkezz a talajra, csípőben és térdben engedve, hogy elnyeld az érkezés erejét.",
+   "Az alsó helyzetből ugorj egyenesen felfelé olyan magasra, amennyire csak tudsz.",
+   "Kerüld: hogy nem egyszerre érkezel mindkét lábadra; hogy túl sok időt töltesz az érkezés alsó pontján."
+  ]
+ },
+ "gf-box-jump": {
+  "n": "dobozra ugrás",
+  "st": [
+   "Állj szemben egy dobozzal, a lábaid csípőszélességben legyenek, a lábujjaid 4-6 hüvelyknyire (kb. 10-15 cm-re) a doboz elülső szélétől.",
+   "Dőlj előre csípőből, és az alsó helyzetből egyetlen robbanékony mozdulattal lendítsd a karjaidat, és nyújtsd ki a csípődet felfelé.",
+   "Érkezz a doboz tetejére teljes talppal, és ismét engedj csípőben és térdben, hogy elnyeld az érkezés erejét.",
+   "Lépj le a dobozról, és ismételd az előírt ismétlésszámban.",
+   "Kerüld: hogy a lábad nem érkezik teljesen a dobozra; hogy nem nyeled el az érkezés erejét; hogy lábujjhegyen maradsz."
+  ]
+ },
+ "gf-single-leg-box-tuck-jump": {
+  "n": "egylábas dobozos térdfelhúzásos ugrás",
+  "st": [
+   "Állj szemben egy dobozzal vagy stabil felülettel, az egyik lábfejedet helyezd a tetejére.",
+   "A lábfejed úgy legyen a dobozon, hogy a sarkad teljesen rajta legyen, a térded és a csípőd pedig 90 fokos vagy annál kissé kisebb szögben legyen.",
+   "Rugaszkodj el a dobozon lévő lábaddal, próbálj a lehető legmagasabbra ugrani, miközben a talajon lévő lábadat csípőmagasságig felhúzod.",
+   "Érkezz vissza úgy, hogy ugyanazt a lábfejedet teszed vissza a doboz tetejére, amellyel kezdtél, és puhán érkezz vissza a kiindulási helyzetbe.",
+   "Kerüld: a túl magas dobozt; hogy az elülső lábfejed nem kerül teljesen a dobozra; a test előre-hátra hintáztatását."
+  ]
+ },
+ "gf-lateral-box-jump": {
+  "n": "oldalirányú dobozra ugrás",
+  "st": [
+   "Állj egy alacsony doboz mellé, a lábaid csípőszélességben legyenek.",
+   "Ereszkedj negyed guggolásba, és ugorj oldalra a dobozra, puhán érkezve mindkét lábadra.",
+   "Lépj vagy ugorj le, és ismételd.",
+   "Hajlított térddel érkezz, és sorozatonként válts oldalt."
+  ]
+ },
+ "gf-lateral-squat-jump": {
+  "n": "oldalirányú guggolóugrás",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Ugorj olyan messzire jobbra vagy balra, amennyire csak tudsz, a csípődet és a vállaidat egyenesen abba az irányba tartva, amerre nézel.",
+   "Érkezéskor nyeld el az erőt úgy, hogy csípőben és térdben engedsz, miközben a mellkasodat emelt helyzetben tartod.",
+   "Amint földet értél, próbálj visszaugrani a kiindulási helyzetbe.",
+   "Kerüld: a kinyújtott, merev térdre érkezést; hogy nem nyeled el az érkezés erejét; hogy lábujjhegyen maradsz."
+  ]
+ },
+ "gf-pike-jump": {
+  "n": "csukaugrás",
+  "st": [
+   "Állj zárt lábbal, a karjaid a tested mellett legyenek.",
+   "Ugorj egyenesen felfelé, és emeld fel magad elé a nyújtott lábaidat, a kezeiddel a lábujjaid felé nyúlva.",
+   "Hozd vissza a lábaidat magad alá, és érkezz puhán.",
+   "Helyezkedj el újra, és ismételd."
+  ]
+ },
+ "gf-split-squat-jump-combo": {
+  "n": "terpeszguggolásos ugráskombináció",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Ugorj olyan magasra, amennyire csak tudsz, és érkezz terpeszguggolásba, a csípődet a talaj felé engedve, a mellkasodat emelt helyzetben tartva.",
+   "Az alsó helyzetből ugorj fel, miközben megcseréled az elöl lévő lábadat.",
+   "Érkezéskor engedd a csípődet a talaj felé, és tartsd emelt helyzetben a mellkasodat.",
+   "Az alsó helyzetből ugorj fel, és érkezz guggolásba csípőszélességű lábtartással, a csípődet a talaj felé engedve, a mellkasodat emelt helyzetben tartva.",
+   "Kerüld: a kinyújtott, merev térdre érkezést; hogy nem nyeled el az érkezés erejét; hogy lábujjhegyen maradsz; a mellkas lesüllyesztését."
+  ]
+ },
+ "gf-triple-extension-jump": {
+  "n": "hármas nyújtásos ugrás",
+  "st": [
+   "Tartsd a rudat combközépmagasságban felső fogással, a kezeid kicsivel vállszélességen kívül legyenek.",
+   "A lábaid csípőszélességben legyenek.",
+   "Dőlj előre csípőből, amíg a rúd épp a térdkalácsod fölé nem ér.",
+   "Egyetlen mozdulattal nyújtsd ki erőteljesen a csípődet, a térdeidet és a bokáidat.",
+   "A mozdulat tetején húzd fel a vállaidat olyan magasra, amennyire csak tudod.",
+   "Oldalról nézve a csípőd, a térdeid és a bokáid legyenek teljesen kinyújtva, egy egyenes vonalban.",
+   "A mozdulat robbanékonysága miatt a törzsed kissé a csípőd mögött lehet.",
+   "Kerüld: a karokkal való húzást; a túl lassú mozgást; a hármas nyújtás hiányát."
+  ]
+ },
+ "gf-traveling-push-up": {
+  "n": "haladó fekvőtámasz",
+  "st": [
+   "Kezdj fekvőtámasz helyzetben.",
+   "Végezz egy fekvőtámaszt, majd lépkedj a kezeiddel és a lábaiddal egy lépést oldalra.",
+   "Végezz még egy fekvőtámaszt, és haladj tovább.",
+   "Mozgás közben tartsd egyenesen a testedet."
+  ]
+ },
+ "gf-depth-push-up": {
+  "n": "mélységi fekvőtámasz",
+  "st": [
+   "Helyezz két alacsony blokkot vagy súlytárcsát vállszélességben, és kezdj fekvőtámasz helyzetben úgy, hogy a kezeid rajtuk legyenek.",
+   "Engedd le a mellkasodat a blokkok közé, a kezeid szintje alá.",
+   "Nyomd fel magad erőteljesen, ugrass a kezeiddel a talajra, majd vissza a blokkokra.",
+   "Tartsd egyenesen a testedet, és rugalmas könyökkel érkezz."
+  ]
+ },
+ "gf-clap-to-chest-push-up": {
+  "n": "mellkasra tapsolós fekvőtámasz",
+  "st": [
+   "Kezdj fekvőtámasz helyzetben.",
+   "Ereszkedj le, és nyomd fel magad robbanékonyan, hogy a kezeid elhagyják a talajt.",
+   "Tapsolj a kezeiddel a mellkasodra, és tedd vissza őket, mielőtt földet érnél.",
+   "Rugalmas könyökkel érkezz, és azonnal kezdd a következő ismétlést."
+  ]
+ },
+ "gf-single-arm-plyo-push-up": {
+  "n": "egykaros plyometrikus fekvőtámasz",
+  "st": [
+   "Kezdj fekvőtámasz helyzetben úgy, hogy az egyik kezed egy medicinlabdán, a másik a talajon legyen.",
+   "Ereszkedj le, majd nyomd fel magad robbanékonyan, és haladj át a labda fölött úgy, hogy a másik kezed érkezzen rá.",
+   "Ereszkedj le újra az új oldalon.",
+   "Tartsd egyenesen a csípődet, és mozogj gyorsan egyik oldalról a másikra."
+  ]
+ },
+ "gf-band-bent-over-row": {
+  "n": "gumiszalagos döntött törzsű evezés",
+  "st": [
+   "Állj a gumiszalag közepére, a lábaid csípőszélességben legyenek, és fogd meg mindkét kezeddel a szalag egy-egy végét.",
+   "Dőlj előre csípőből egyenes háttal, és hagyd lelógni a karjaidat.",
+   "Húzd hátra a könyöködet a tested mellé, összezárva a lapockáidat.",
+   "Engedd le kontrolláltan."
+  ]
+ },
+ "gf-band-bent-over-lateral-raise": {
+  "n": "gumiszalagos döntött törzsű oldalemelés",
+  "st": [
+   "Állj a gumiszalag közepére, fogd meg mindkét kezeddel a szalag egy-egy végét, és dőlj előre csípőből egyenes háttal.",
+   "Enyhén hajlított könyökkel emeld oldalra a karjaidat, amíg a hátaddal egy szintbe nem kerülnek.",
+   "Zárd össze a lapockáidat, majd lassan engedd le.",
+   "Tartsd hosszan nyújtva a nyakadat, és kerüld a lendítést."
+  ]
+ },
+ "gf-band-deadlift": {
+  "n": "gumiszalagos felhúzás",
+  "st": [
+   "Kezdj úgy, hogy a gumiszalagra állsz, a lábaid vállszélességben legyenek.",
+   "Dőlj előre csípőből, amennyire tudsz, majd a hátralévő távolságot guggolással tedd meg, hogy megfoghasd a szalag közepét.",
+   "A csípőd legyen alacsonyabban a vállaidnál.",
+   "Állj fel mindkét kezeddel fogva a szalagot, feszítsd meg a farizmodat, és tartsd egyenesen a hátadat, amíg a csípőd teljesen ki nem nyúlik.",
+   "A mozdulat tetején oldalról nézve a vállad, a csípőd, a térded és a bokád egy egyenes vonalban legyen.",
+   "Először csípőből indulj, és fordított mozdulattal térj vissza a kiindulási helyzetbe.",
+   "Kerüld: a hát görbítését; hogy először a csípőd lőjön fel; a túlzott guggolást a csípőből hajlás helyett."
+  ]
+ },
+ "gf-band-good-morning": {
+  "n": "gumiszalagos jó reggelt",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "A gumiszalag legyen a talpad alatt, a másik vége pedig a vállad hátsó részén, nem a nyakadon.",
+   "Lazítsd a térdeidet, és dőlj előre csípőből.",
+   "Tartsd egyenesen a hátadat, és feszesen a törzsedet.",
+   "Amikor a csípőd már nem halad tovább hátra, és a legnagyobb terhelést érzed a combhajlítóidban és a farizmodban, térj vissza a kiindulási helyzetbe.",
+   "Kerüld: a hát görbítését; a térd túlzott behajlítását; hogy tovább hajolsz előre azután is, hogy a csípőd megállt."
+  ]
+ },
+ "gf-band-lat-pulldown": {
+  "n": "gumiszalagos lehúzás",
+  "st": [
+   "Rögzítsd a gumiszalagot magasan, és térdelj le vele szemben, a szalagot nyújtott karral a fejed fölött tartva.",
+   "Húzd le a könyöködet a tested mellé, megfeszítve a széles hátizmodat, és összezárva a lapockáidat.",
+   "Tartsd emelt helyzetben a mellkasodat, és mozdulatlanul a törzsedet.",
+   "Térj vissza kontrolláltan."
+  ]
+ },
+ "gf-band-overhead-squat": {
+  "n": "gumiszalagos fej fölötti guggolás",
+  "st": [
+   "Fogd meg a gumiszalagot, és emeld a fejed fölé úgy, hogy a karjaid teljesen ki legyenek nyújtva.",
+   "Húzd szét a kezeidet, amíg a karjaid „Y” alakot nem formálnak a fejed fölött.",
+   "A szalag feszességét megtartva, közvetlenül a fejed fölött tartva indítsd a mozdulatot csípőből, és ereszkedj guggolásba.",
+   "Tartsd emelt helyzetben a mellkasodat, a talpaidat pedig laposan a talajon.",
+   "Az alsó helyzetből állj vissza a kiindulási helyzetbe.",
+   "Kerüld: a mellkas lesüllyesztését; a karok előreesését; a szalag feszességének elvesztését."
+  ]
+ },
+ "gf-band-lateral-raise": {
+  "n": "gumiszalagos oldalemelés",
+  "st": [
+   "Állj a gumiszalag közepére, és tartsd a szalag egy-egy végét a kezeidben a tested mellett.",
+   "Enyhén hajlított könyökkel emeld oldalra a karjaidat vállmagasságig.",
+   "Tarts egy rövid szünetet, majd lassan engedd le.",
+   "Tartsd lent a vállaidat, és kerüld a lendítést."
+  ]
+ },
+ "gf-band-standing-chest-press": {
+  "n": "gumiszalagos álló mellnyomás",
+  "st": [
+   "Rögzítsd a gumiszalagot mögötted mellmagasságban, és állj háttal neki terpeszállásban, a kezeidet a mellkasodnál tartva.",
+   "Nyomd mindkét kezedet egyenesen előre, amíg a karjaid ki nem nyúlnak.",
+   "Lassan térj vissza, amíg a kezeid újra a mellkasodnál nem lesznek.",
+   "Tartsd feszesen a törzsedet, és ne dőlj előre."
+  ]
+ },
+ "gf-band-biceps-curl": {
+  "n": "gumiszalagos bicepszhajlítás",
+  "st": [
+   "Állj a gumiszalag közepére, és fogd meg a szalag egy-egy végét előre néző tenyérrel.",
+   "Tartsd a könyöködet a tested mellett, és hajlítsd a kezeidet a vállad felé.",
+   "A mozdulat tetején feszíts, majd lassan engedd le.",
+   "Ne lendítsd a testedet."
+  ]
+ },
+ "gf-band-standing-twist": {
+  "n": "gumiszalagos álló törzscsavarás",
+  "st": [
+   "Rögzítsd a gumiszalagot mellmagasságban, és állj oldalt hozzá, mindkét kezeddel a mellkasodnál tartva a szalagot.",
+   "Nyomd ki egyenesen a karjaidat, és fordítsd el a törzsedet a rögzítési ponttól.",
+   "Lassan, kontrolláltan térj vissza.",
+   "Fejezd be a sorozatot, majd fordulj a másik irányba."
+  ]
+ },
+ "gf-band-triceps-kickback": {
+  "n": "gumiszalagos tricepsz hátranyújtás",
+  "st": [
+   "Állj a gumiszalagra, és dőlj előre egyenes háttal, a könyöködet behajlítva a tested mellé szorítva.",
+   "Nyújtsd ki a karjaidat hátra magad mögé.",
+   "Feszítsd meg a tricepszedet, majd lassan térj vissza.",
+   "A felkarod maradjon mozdulatlan."
+  ]
+ },
+ "gf-band-triceps-pushdown": {
+  "n": "gumiszalagos tricepsz lenyomás",
+  "st": [
+   "Rögzítsd a gumiszalagot magasan, és fogd meg mindkét kezeddel, a könyököd a tested mellett és behajlítva legyen.",
+   "Nyomd le a kezeidet, amíg a karjaid ki nem nyúlnak.",
+   "Feszíts, majd engedd lassan vissza a kezeidet.",
+   "Tartsd a könyöködet a testedhez szorítva."
+  ]
+ },
+ "gf-band-wood-chop-high-to-low": {
+  "n": "gumiszalagos favágás fentről lefelé",
+  "st": [
+   "Rögzítsd a gumiszalagot magasan, és állj oldalt hozzá, mindkét kezeddel a közelebbi vállad fölött tartva a szalagot.",
+   "Húzd le a szalagot átlósan a tested előtt az ellentétes csípőd felé, a törzsedet elfordítva és a hátsó lábadon elfordulva.",
+   "Lassan térj vissza.",
+   "Fejezd be a sorozatot, majd válts oldalt."
+  ]
+ },
+ "gf-band-upright-row": {
+  "n": "gumiszalagos állig húzás",
+  "st": [
+   "Állj a gumiszalag közepére, és tartsd a végeit a combjaid előtt.",
+   "Húzd a kezeidet egyenesen fel mellmagasságig, a könyöködet vezetve.",
+   "Lassan engedd le.",
+   "Tartsd a szalagot a testedhez közel."
+  ]
+ },
+ "gf-dumbbell-3-way-shoulder-raise": {
+  "n": "súlyzós 3 irányú vállemelés",
+  "st": [
+   "Állj egy-egy könnyű súlyzóval a kezeidben.",
+   "Emeld a súlyzókat előre, majd engedd le; emeld oldalra, majd engedd le.",
+   "Dőlj előre csípőből, és emeld oldalra a súlyzókat a hátsó vállizmokhoz.",
+   "Ez egy ismétlés; a súlyok legyenek könnyűek, és a mozdulat kontrollált."
+  ]
+ },
+ "gf-dumbbell-curtsy-lunge": {
+  "n": "súlyzós keresztező kitörés",
+  "st": [
+   "Tarts egy-egy súlyzót a kezeidben nyújtott karral.",
+   "Állj egyenesen úgy, hogy a vállad, a csípőd és a térded egy egyenes vonalban legyen, a lábaid pedig csípőszélességben.",
+   "Lépj a jobb lábad mögé, a vállaidat és a csípődet egyenesen előre tartva, a hátsó lábad sarka pedig ne érjen a talajhoz.",
+   "Tartsd emelt helyzetben a mellkasodat, az elülső talpadat laposan a talajon, a lábujjaid előre mutassanak.",
+   "Az alsó helyzetből nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: a mellkas lesüllyesztését; hogy az elülső talpad nem marad laposan a talajon; hogy a hátsó térded a talajhoz érjen."
+  ]
+ },
+ "gf-dumbbell-lateral-lunge": {
+  "n": "súlyzós oldalkitörés",
+  "st": [
+   "Tarts egy-egy súlyzót a kezeidben nyújtott karral.",
+   "Állj egyenesen úgy, hogy a vállad, a csípőd és a térded egy egyenes vonalban legyen, a lábaid pedig csípőszélességben.",
+   "Lépj ki oldalra, és engedd le a csípődet annak az oldalnak a lábfeje fölé, amerre mozdulsz.",
+   "Mindkét talpad maradjon laposan a talajon, a mellkasod pedig emelt helyzetben.",
+   "Az ellentétes oldali lábad legyen teljesen kinyújtva, a talpa laposan a talajon, a lábujjai előre mutassanak.",
+   "Az alsó helyzetből nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: a mellkas lesüllyesztését; hogy nem marad mindkét talpad laposan a talajon; hogy nem tartod nyújtva azt a lábadat, amelytől elkitörsz."
+  ]
+ },
+ "gf-dumbbell-lateral-squat": {
+  "n": "súlyzós oldalguggolás",
+  "st": [
+   "Fogj egy-egy súlyzót a kezeidbe, és hajlítsd fel őket úgy, hogy a vállad elülső részén pihenjenek.",
+   "Állj a vállszélességnél szélesebb terpeszbe, a lábujjaid előre mutassanak.",
+   "Helyezd át a testsúlyodat az egyik lábadra, és engedd a csípődet a talaj felé, miközben az ellentétes lábadat nyújtva tartod.",
+   "Az alsó helyzetből nyomd vissza a csípődet a kiindulási helyzetbe.",
+   "Kerüld: a lábujjak kifelé fordítását; a mellkas lesüllyesztését; hogy nem marad mindkét talpad laposan a talajon."
+  ]
+ },
+ "gf-dumbbell-lunge-to-press": {
+  "n": "súlyzós kitörés fej fölötti nyomással",
+  "st": [
+   "Tarts egy-egy súlyzót a kezeidben nyújtott karral.",
+   "Állj egyenesen úgy, hogy a vállad, a csípőd és a térded egy vonalban legyen, a lábaid pedig csípőszélességben.",
+   "Lépj nagyot hátra, az elülső talpadat laposan a talajon tartva, a lábujjaid előre nézzenek.",
+   "Amint a hátralépő lábad talppárnája a talajra ér, engedd le a csípődet, az elülső térdedet a bokád fölött tartva.",
+   "A hátsó lábad térde 90 fokba hajlik, és megáll, mielőtt a talajhoz érne.",
+   "Az alsó helyzetből hajlítsd fel a súlyzókat, és nyomd ki őket a fejed fölé.",
+   "Engedd vissza a súlyzókat a vállaidhoz, majd nyújtsd ki a karjaidat teljesen lefelé.",
+   "Az alsó helyzetből nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: a mellkas lesüllyesztését; hogy a hátsó térded a talajhoz érjen."
+  ]
+ },
+ "gf-dumbbell-push-up": {
+  "n": "fekvőtámasz súlyzón",
+  "st": [
+   "Helyezz két súlyzót vállszélességben, és fogd meg őket fekvőtámasz helyzetben.",
+   "Engedd le a mellkasodat a fogantyúk közé.",
+   "Nyomd vissza magad nyújtott karig.",
+   "Tartsd egyenesen a csuklódat, és a testedet egy vonalban."
+  ]
+ },
+ "gf-dumbbell-push-up-row": {
+  "n": "súlyzós fekvőtámasz evezéssel",
+  "st": [
+   "Kezdj fekvőtámasz helyzetben két súlyzót fogva, a lábaid a szokásosnál kicsit szélesebben legyenek.",
+   "Végezz egy fekvőtámaszt.",
+   "A felső helyzetben húzd az egyik súlyzót a csípődhöz, engedd le, majd húzd fel a másikat.",
+   "Tartsd a csípődet végig egyenesen."
+  ]
+ },
+ "gf-dumbbell-rotational-lunge": {
+  "n": "súlyzós kitörés törzsfordítással",
+  "st": [
+   "Állj egyenesen, és tarts egy súlyzót mindkét kezeddel a mellkasodnál.",
+   "Lépj hátra kitörésbe, és fordítsd el a törzsedet az elülső lábad fölé.",
+   "Fordulj vissza középre, és állj fel.",
+   "Váltogasd a lábaidat."
+  ]
+ },
+ "gf-dumbbell-step-down": {
+  "n": "súlyzós egylábas lelépés",
+  "st": [
+   "Állj egy 18-24 hüvelykes (kb. 45-60 cm-es) doboz tetejére, mindkét kezedben egy-egy súlyzóval, a karjaidat a tested mellett nyújtva.",
+   "Lépj hátra a dobozról a bal lábaddal, és dőlj előre csípőből, miközben próbálod emelt helyzetben tartani a mellkasodat.",
+   "Engedd a bal lábfejedet a talaj felé, és érintsd meg finoman a talajt a talppárnáddal.",
+   "Anélkül, hogy ellazulnál és az egész talpadat letennéd, nyomd vissza magad a jobb lábaddal a kiindulási helyzetbe.",
+   "Kerüld: a mellkas lesüllyesztését; az ellazulást a mozdulat alsó pontján."
+  ]
+ },
+ "gf-kettlebell-windmill-curl-press": {
+  "n": "kettlebell dupla szélmalom hajlítással és nyomással",
+  "st": [
+   "Tarts egy kettlebellt az egyik kezedben a fejed fölött, egy másikat pedig lelógatva a másik kezedben.",
+   "Told ki a csípődet a fej fölött tartott kettlebell oldala felé, és hajolj le csípőből, a szemedet a felső kettlebellen tartva.",
+   "Az alsó helyzetben hajlítsd fel az alsó kettlebellt, majd nyomd ki, miközben visszaállsz.",
+   "Fejezd be a sorozatot, majd válts oldalt."
+  ]
+ },
+ "gf-kettlebell-lateral-lunge": {
+  "n": "kettlebell oldalkitörés",
+  "st": [
+   "Guggolj egyenesen le, a lábaid csípőszélességben legyenek.",
+   "Egyenes háttal fogd meg a kettlebellt felső fogással a fogantyú két oldalánál, és állj egyenesen fel.",
+   "A fogantyú legyen az állad alatt, a kettlebell pedig a mellkasod közepén.",
+   "Amint a kettlebell a helyén van, zárd össze a lábaidat.",
+   "Lépj nagyot oldalra.",
+   "Amint a lábfejed a talajra ér, indítsd a mozdulatot csípőből, az ellentétes lábadat nyújtva tartva.",
+   "Engedd le a csípődet, amíg a térded 90 fokban nem hajlik, miközben a törzsed egyenes marad.",
+   "Mindkét lábad lábujjai előre mutassanak, és mindkét talpad legyen laposan a talajon.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: a lábujjak kifelé fordítását; hogy nem marad mindkét talpad laposan a talajon; a mellkas lesüllyesztését."
+  ]
+ },
+ "gf-kettlebell-overhead-lunge": {
+  "n": "kettlebell fej fölötti kitörés",
+  "st": [
+   "Guggolj egyenesen le, a lábaid csípőszélességben legyenek.",
+   "Egyenes háttal fogj meg egy-egy kettlebellt a kezeidben, és állj egyenesen fel.",
+   "Nyomd ki mindkét kettlebellt a fejed fölé, amíg a karjaid teljesen ki nem nyúlnak.",
+   "Lépj nagyot hátra, az elülső talpadat laposan a talajon tartva, a lábujjaid előre nézzenek.",
+   "Amint a hátralépő lábad talppárnája a talajra ér, engedd le a csípődet, az elülső térdedet a bokád fölött tartva.",
+   "A hátsó lábad térde 90 fokba hajlik, és megáll, mielőtt a talajhoz érne.",
+   "A karjaid végig maradjanak kinyújtva, és tartsd a kettlebelleket a fejed fölött a teljes mozdulat alatt.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: a mellkas lesüllyesztését; hogy a hátsó térded a talajhoz érjen; hogy az elülső talpad nem marad laposan a talajon."
+  ]
+ },
+ "gf-kettlebell-overhead-split-squat": {
+  "n": "kettlebell fej fölötti terpeszguggolás",
+  "st": [
+   "Nyomj ki két kettlebellt a fejed fölé, amíg a könyököd teljesen ki nem nyúlik, és a bicepszed egy vonalba nem kerül a füleddel.",
+   "Állj hosszú, lépcsőzetes terpeszállásba, az elülső talpad legyen laposan a talajon, a hátsó lábad sarka pedig ne érjen a talajhoz.",
+   "Húzd a lapockáidat lefelé és hátra, hogy stabilan rögzítsd a törzsedet.",
+   "Engedd a csípődet egyenesen lefelé a lábaid közé, az elülső talpadat laposan, az elülső térdedet a lábujjaid mögött tartva.",
+   "Az alsó helyzetből told a csípődet egyenesen felfelé a kiindulási helyzetbe.",
+   "Kerüld: a könyökök behajlítását; hogy az elülső talpad nem marad laposan a talajon; hogy a csípődet nem egyenesen lefelé engeded."
+  ]
+ },
+ "gf-kettlebell-romanian-deadlift": {
+  "n": "kettlebell román felhúzás",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek, és fogd meg mindkét kezeddel a kettlebell fogantyúját.",
+   "Állj egyenesen, a lapockáidat húzd lefelé és hátra, a fejed és a gerinced maradjon semleges helyzetben.",
+   "A kettlebellt combközépmagasságban tartsd.",
+   "Lazítsd kissé a térdeidet, és dőlj előre csípőből, egyenes háttal.",
+   "A kettlebell lefelé haladva maradjon közel a testedhez.",
+   "Amikor a csípőd elérte azt a pontot, ahonnan már nem tud tovább hátrafelé mozdulni, feszítsd meg a farizmodat, és térj vissza a kiindulási helyzetbe.",
+   "Kerüld: a hát görbítését; hogy nem engeded hátrafelé mozdulni a csípődet; hogy a mozdulat során nyújtva, merevítve tartod a térdeidet."
+  ]
+ },
+ "gf-kettlebell-one-arm-swing": {
+  "n": "kettlebell egykaros lendítés",
+  "st": [
+   "Állj úgy, hogy a kettlebell egy lábnyira (kb. 30 cm-re) legyen előtted, a lábaid kicsivel csípőszélességen kívül legyenek.",
+   "Dőlj előre csípőből, fogd meg az egyik kezeddel, és lendítsd hátra a lábaid között.",
+   "Told előre robbanékonyan a csípődet, hogy nyújtott karral mellmagasságig lendítsd.",
+   "Hagyd visszaesni a következő csípőhajlításba; fejezd be a sorozatot, és válts kezet."
+  ]
+ },
+ "gf-kettlebell-upright-row": {
+  "n": "kettlebell állig húzás",
+  "st": [
+   "Tarts egy kettlebellt a fogantyú két oldalánál fogva a combjaid előtt.",
+   "Húzd egyenesen fel mellmagasságig, a könyöködet vezetve.",
+   "Lassan engedd le.",
+   "Tartsd a kettlebellt a testedhez közel."
+  ]
+ },
+ "gf-landmine-rotation": {
+  "n": "landmine törzsforgatás",
+  "st": [
+   "Rögzítsd a rúd egyik végét egy sarokba vagy landmine-tartóba, a másik végét pedig tartsd nyújtott karral a fejed fölött.",
+   "Forgasd le a rudat az egyik csípődhöz, a lábfejeiden elfordulva és a törzsedet elfordítva.",
+   "Hozd vissza a fejed fölé, majd le a másik oldalra.",
+   "Tartsd hosszan nyújtva a karjaidat, és mozogj kontrolláltan."
+  ]
+ },
+ "gf-overhead-plate-lunge": {
+  "n": "fej fölötti kitörés súlytárcsával",
+  "st": [
+   "Végezz egy szabályos guggolást, fogd meg a súlytárcsát a külső szélénél, és állj egyenesen úgy, hogy a lábad, a csípőd és a vállad egy egyenes vonalban legyen.",
+   "A lábaid csípőszélességben legyenek, és nyomd ki a súlytárcsát a fejed fölé.",
+   "Próbáld széthúzni a súlytárcsát, hogy feszességet hozz létre a hátad felső részében és a vállaidban a stabilitás érdekében.",
+   "Lépj nagyot előre, az elülső talpadat laposan a talajra helyezve, a lábujjaid előre nézzenek.",
+   "Amint a talpad laposan a talajon van, engedd a csípődet a talaj felé, az elülső térdedet a bokád fölött tartva.",
+   "A hátsó lábad térde 90 fokba hajlik, és megáll, mielőtt a talajhoz érne.",
+   "A hátsó lábad sarka felemelkedik.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad álló helyzetbe, zárt lábbal.",
+   "Kerüld: hogy nem tartod a súlytárcsát a fejed fölött; hogy a hátsó térded a talajhoz érjen; hogy az elülső talpad nem marad laposan a talajon."
+  ]
+ },
+ "gf-barbell-diagonal-lunge": {
+  "n": "átlós kitörés rúddal",
+  "st": [
+   "Vedd le a súlyt az állványról úgy, hogy a rúd a vállad hátsó részén legyen, a lábaid pedig csípőszélességben.",
+   "Lépj előre 45 fokos szögben, a hátsó lábad talppárnáját a talajon tartva, a vállaidat egyenesen előre fordítva.",
+   "Engedd a csípődet a talaj felé, az elülső talpadat laposan, a térdedet a bokád fölött tartva.",
+   "Az elülső lábad lábujjai 45 fokos szögben mutassanak, miközben a vállaid és a csípőd előre néz.",
+   "Kerüld: hogy az elülső talpad nem marad laposan a talajon; a vállak elfordítását; a hátsó lábfejen való elfordulást."
+  ]
+ },
+ "gf-barbell-lateral-squat": {
+  "n": "oldalguggolás rúddal",
+  "st": [
+   "Állj a rúd alá úgy, hogy az a vállad hátsó részén feküdjön, a térdeid enyhén hajlítva, a lábaid csípőszélességben legyenek.",
+   "Nyújtsd ki a lábaidat, emeld le a rudat az állványról, lépj egy kicsit hátra, hogy eltávolodj az állványtól, és zárd össze a lábaidat.",
+   "Oldalról nézve a vállad, a csípőd, a térded és a bokád egy egyenes vonalat alkot.",
+   "Lépj oldalra csípőszélességű terpeszbe, és ezzel egy időben engedd a csípődet a talaj felé.",
+   "Guggolj le a guggolásod alsó pontjáig, majd egyetlen mozdulattal nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: a túl nagy oldalra lépést; hogy nem mutat előre mindkét lábad lábujja; a mellkas előreesését; hogy a lefelé és felfelé haladás nem egyetlen folyamatos mozdulat."
+  ]
+ },
+ "gf-barbell-push-press": {
+  "n": "lendítéses nyomás rúddal",
+  "st": [
+   "Tarts egy rudat elülső tartásban a vállaidon, a kezeid kicsivel vállszélességen kívül legyenek.",
+   "Ereszkedj néhány centit a térdeid behajlításával, a mellkasodat emelt helyzetben tartva.",
+   "Lendülj fel a lábaid erejével, és nyomd ki a rudat a fejed fölé teljesen kinyújtott karig.",
+   "Engedd vissza kontrolláltan a vállaidra."
+  ]
+ },
+ "gf-barbell-shrug-upright-row": {
+  "n": "vállvonás és állig húzás rúddal",
+  "st": [
+   "Tarts egy rudat felső fogással a combjaid előtt.",
+   "Húzd fel egyenesen a vállaidat, majd engedd le.",
+   "Húzd fel a rudat mellmagasságig a könyöködet vezetve, majd engedd le.",
+   "Ez egy ismétlés."
+  ]
+ },
+ "gf-barbell-clean-hang-pull": {
+  "n": "felvételi húzás függő helyzetből rúddal",
+  "st": [
+   "Tartsd a rudat combközépmagasságban felső fogással, a kezeid kicsivel vállszélességen kívül legyenek.",
+   "A lábaid csípőszélességben legyenek.",
+   "Dőlj előre csípőből, amíg a rúd épp a térdkalácsaid fölé nem ér.",
+   "Egyetlen mozdulattal nyújtsd ki erőteljesen a csípődet, a térdeidet és a bokáidat.",
+   "A mozdulat tetején húzd fel a vállaidat, majd hajlítsd be a könyöködet, hogy a rúd tovább haladjon felfelé, közel a testedhez.",
+   "Kerüld: a túl lassú csípőmozgást; a hármas nyújtás hiányát; a karokkal való túlzott húzást."
+  ]
+ },
+ "gf-barbell-clean-high-pull": {
+  "n": "felvételi magas húzás rúddal",
+  "st": [
+   "Lépj a rúdhoz úgy, hogy a lábujjaid a rúd alatt legyenek, a lábaid pedig csípőszélességben.",
+   "Guggolj le úgy, hogy a csípőd alacsonyabban legyen a vállaidnál, a hátad pedig egyenes legyen.",
+   "Fogd meg a rudat felső fogással kicsivel vállszélességen kívül, a térdeiden kívül.",
+   "Emeld fel a rudat a talajról a csípőd és a térdeid erőteljes nyújtásával, úgy, hogy a csípőd ne emelkedjen gyorsabban a vállaidnál.",
+   "Amikor a rúd épp a térded fölé ér, told kissé előre a csípődet, és hajlítsd be a térdeidet, hogy a combod a rúdhoz, a térded pedig a rúd alá kerüljön; ezt nevezik „merítésnek” (scoop).",
+   "Ebből a helyzetből folytasd a csípő, a térdek és a bokák erőteljes nyújtását.",
+   "A mozdulat tetején húzd fel a vállaidat, majd hajlítsd be a könyöködet, hogy a rúd tovább haladjon felfelé, közel a testedhez.",
+   "Kerüld: hogy először a csípőd emelkedjen fel; a hát görbítését; a karokkal való korai húzást."
+  ]
+ },
+ "gf-barbell-hang-clean": {
+  "n": "felvétel függő helyzetből rúddal",
+  "st": [
+   "Állj úgy, hogy a rudat a combjaid előtt tartod, a kezeid épp a lábaidon kívül legyenek.",
+   "Dőlj előre csípőből, amíg a rúd a térdeid fölé nem ér.",
+   "Told előre robbanékonyan a csípődet, húzd fel a vállaidat, és húzd be magad a rúd alá, magas könyökkel a vállaidon elkapva azt.",
+   "Állj fel, majd engedd vissza a rudat a combjaidhoz."
+  ]
+ },
+ "gf-barbell-hang-snatch": {
+  "n": "szakítás függő helyzetből rúddal",
+  "st": [
+   "Tarts egy rudat széles fogással a combjaid előtt.",
+   "Dőlj előre csípőből, amíg a rúd a térdeid fölé nem ér.",
+   "Told előre a csípődet, és húzd be magad a rúd alá, részleges guggolásban, kinyújtott karral a fejed fölött elkapva azt.",
+   "Állj fel, majd engedd le a rudat."
+  ]
+ },
+ "gf-barbell-power-snatch": {
+  "n": "erőszakítás rúddal",
+  "st": [
+   "Állj a rúd fölé széles fogással, a csípőd alacsonyabban legyen a vállaidnál, a hátad egyenes.",
+   "Told el magadtól a talajt, hogy a rudat a térdeid fölé emeld, majd nyújtsd ki robbanékonyan a csípődet.",
+   "Húzd be magad a rúd alá, és kapd el a fejed fölött kinyújtott karral, részleges guggolásban.",
+   "Állj fel, és engedd le a rudat."
+  ]
+ },
+ "gf-barbell-split-jerk": {
+  "n": "ollós lökés rúddal",
+  "st": [
+   "Tartsd a rudat elülső tartásban a vállaidon.",
+   "Ereszkedj kissé, és lökd fel a rudat, miközben a lábaidat kitörésbe ollózod, ahogy a rúd alá nyomod magad.",
+   "Kapd el a fejed fölött kinyújtott karral.",
+   "Lépj hátra az elülső lábaddal, majd előre a hátsóval, és engedd le a rudat."
+  ]
+ },
+ "gf-snatch-press-under": {
+  "n": "szakítás alányomás",
+  "st": [
+   "Állj úgy, hogy egy könnyű rúd vagy PVC-cső a hátadon legyen széles, szakító fogással, a lábaid guggolóállásban legyenek.",
+   "Nyomd le magad a rúd alá fej fölötti guggolásba, miközben felfelé nyomod a rudat.",
+   "Állj fel a rúddal a fejed fölött.",
+   "Ezzel gyakorold a szakítás elkapási fázisát."
+  ]
+ },
+ "gf-snatch-quick-drop": {
+  "n": "szakítás gyors beugrás",
+  "st": [
+   "Állj úgy, hogy egy könnyű rúd vagy PVC-cső a hátadon legyen széles, szakító fogással.",
+   "Ereszkedj gyorsan fej fölötti guggolásba, a rudat felfelé lökve teljesen kinyújtott karig.",
+   "Tartsd ki röviden az alsó helyzetet, majd állj fel.",
+   "Gyakorold a rúd alá kerülés gyorsaságát."
+  ]
+ },
+ "gf-scarecrow": {
+  "n": "madárijesztő",
+  "st": [
+   "Tarts egy seprűnyelet vagy PVC-csövet úgy, hogy a könyököd vállmagasságban oldalra álljon és 90 fokban legyen hajlítva, az alkarod lefelé lógjon.",
+   "Forgasd felfelé az alkarodat, amíg a mennyezet felé nem mutat.",
+   "Forgasd vissza lassan lefelé.",
+   "Tartsd a könyöködet vállmagasságban."
+  ]
+ },
+ "gf-hanging-flutter-kicks": {
+  "n": "függő ollózó lábtempó",
+  "st": [
+   "Függeszkedj egy húzódzkodó rúdon nyújtott karral.",
+   "Emeld fel kissé magad elé a nyújtott lábaidat.",
+   "Mozgasd őket fel-le kicsi, gyors, váltakozó mozdulatokkal.",
+   "Ne hagyd, hogy a tested kilengjen."
+  ]
+ },
+ "gf-hanging-leg-lowers": {
+  "n": "függő lábleengedés",
+  "st": [
+   "Függeszkedj egy húzódzkodó rúdon, és emeld fel a lábaidat csípőmagasságig vagy magasabbra.",
+   "Lassan engedd le őket az alsó helyzetig.",
+   "Emeld fel őket újra lendítés nélkül.",
+   "Kontrolláld a leengedési fázist."
+  ]
+ },
+ "gf-hanging-windmill": {
+  "n": "függő ablaktörlő",
+  "st": [
+   "Függeszkedj egy húzódzkodó rúdon, és emeld fel a lábaidat.",
+   "Forgasd le őket az egyik oldalra, majd vissza felfelé.",
+   "Ezután forgasd a másik oldalra.",
+   "Tartsd stabilan a vállaidat."
+  ]
+ },
+ "gf-med-ball-arch-chop": {
+  "n": "medicinlabdás íves favágás",
+  "st": [
+   "Tarts egy medicinlabdát nyújtott karral a fejed fölött.",
+   "Vágd le átlósan az egyik lábfejed külső oldala felé, a térdeidet behajlítva.",
+   "Emeld vissza ívben az ellentétes vállad fölé.",
+   "Váltogasd az oldalakat."
+  ]
+ },
+ "gf-med-ball-crunch": {
+  "n": "medicinlabdás hasprés",
+  "st": [
+   "Feküdj a hátadra behajlított térdekkel, és tarts egy medicinlabdát egyenesen a mellkasod fölött.",
+   "Emelkedj fel hasprés mozdulattal, a labdát a mennyezet felé nyújtva.",
+   "Lassan ereszkedj vissza.",
+   "Tartsd lazán a nyakadat."
+  ]
+ },
+ "gf-med-ball-figure-8": {
+  "n": "medicinlabdás nyolcas",
+  "st": [
+   "Ülj hátradőlve, a lábaidat emeld el a talajtól, és tarts egy medicinlabdát.",
+   "Add át a labdát az egyik lábad alatt és a másik fölött, nyolcas alakban.",
+   "Tartsd mozgásban a lábaidat, és emelt helyzetben a mellkasodat.",
+   "Félidőben fordítsd meg az irányt."
+  ]
+ },
+ "gf-med-ball-single-leg-v-up": {
+  "n": "medicinlabdás egylábas v-felülés",
+  "st": [
+   "Feküdj a hátadra, és tarts egy medicinlabdát a fejed fölött.",
+   "Emeld fel az egyik nyújtott lábadat és a felsőtestedet, a labdát a lábfejedhez víve.",
+   "Ereszkedj vissza.",
+   "Váltogasd a lábaidat."
+  ]
+ },
+ "gf-med-ball-toe-touches": {
+  "n": "medicinlabdás lábujjérintés",
+  "st": [
+   "Feküdj a hátadra, a lábaidat nyújtsd egyenesen a mennyezet felé.",
+   "Tarts egy medicinlabdát nyújtott karral a mellkasod fölött.",
+   "Emelkedj fel hasprés mozdulattal, és érintsd a labdát a lábujjaidhoz.",
+   "Lassan ereszkedj vissza."
+  ]
+ },
+ "gf-med-ball-v-up": {
+  "n": "medicinlabdás v-felülés",
+  "st": [
+   "Feküdj hanyatt, és tarts egy medicinlabdát a fejed fölött.",
+   "Emeld fel egyszerre a lábaidat és a felsőtestedet, és add át a labdát a lábfejeidnek.",
+   "Ereszkedj le, majd emelkedj fel újra, hogy visszavedd a labdát a kezeidbe.",
+   "Mozogj kontrolláltan."
+  ]
+ },
+ "gf-med-ball-wood-chop": {
+  "n": "medicinlabdás favágás",
+  "st": [
+   "Tarts egy medicinlabdát az egyik vállad fölött.",
+   "Guggolj le, és vágd le a labdát átlósan a tested előtt az ellentétes térded külső oldalához.",
+   "Nyomd vissza magad a kiindulási helyzetbe.",
+   "Fejezd be a sorozatot, majd válts oldalt."
+  ]
+ },
+ "gf-split-squat-med-ball-slam": {
+  "n": "terpeszguggolás medicinlabda-csapással",
+  "st": [
+   "Kezdj állva, lépcsőzetes terpeszállásban, egy medicinlabdát mindkét kezeddel a mellkasod közepén tartva.",
+   "Engedj csípőben, a mellkasodat emelt helyzetben tartva, és ugorj olyan magasra, amennyire csak tudsz.",
+   "A levegőben cseréld meg, melyik lábad van elöl.",
+   "Érkezéskor engedj csípőben és térdben, és csapd a medicinlabdát az elülső lábad külső oldala mellé a talajra.",
+   "Kapd el a visszapattanó medicinlabdát, ezzel egy időben ugorj, és a levegőben ismét cseréld meg az elülső lábadat.",
+   "Engedj csípőben és térdben, és csapd a medicinlabdát ennek a lábadnak a külső oldala mellé.",
+   "Kerüld: hogy nem engedsz csípőben; a mellkas lesüllyesztését a csapás közben."
+  ]
+ },
+ "gf-rope-wave-lateral-lunge": {
+  "n": "battle rope hullám oldalkitöréssel",
+  "st": [
+   "Kezdj állva, szemben a kötél rögzítési pontjával.",
+   "Lépj előre, a kezeid a tested mellett legyenek, hogy a kötél a lábaid külső oldalán fusson.",
+   "Kelts kicsi, váltakozó hullámokat a kötélben, amelyek egészen a rögzítési pontig futnak.",
+   "Ezt úgy csináld, hogy az egyik karodat vállmagasságig emeled, majd lecsapod a talaj felé, miközben az ellentétes karod vállmagasságba ér.",
+   "Lépj nagyot oldalra.",
+   "Amint a lábfejed a talajra ér, indítsd a mozdulatot csípőből, az ellentétes lábadat nyújtva tartva.",
+   "Engedd le a csípődet, amíg a térded 90 fokban nem hajlik, miközben a törzsed egyenes marad.",
+   "Mindkét lábad lábujjai előre mutassanak, és mindkét talpad legyen laposan a talajon.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad a kiindulási helyzetbe.",
+   "Gyakori hiba: - A hullámok abbahagyása a kitörés közben - A mellkas lesüllyesztése a kitörés közben."
+  ]
+ },
+ "gf-rope-wave-lunge": {
+  "n": "battle rope hullám kitöréssel",
+  "st": [
+   "Kezdj állva, szemben a kötél rögzítési pontjával.",
+   "Lépj előre, a kezeid a tested mellett legyenek, hogy a kötél a lábaid külső oldalán fusson.",
+   "Kelts kicsi, váltakozó hullámokat a kötélben, amelyek egészen a rögzítési pontig futnak.",
+   "Ezt úgy csináld, hogy az egyik karodat vállmagasságig emeled, majd lecsapod a talaj felé, miközben az ellentétes karod vállmagasságba ér.",
+   "Amint beállt a hullámok tempója, lépj hátra, és ereszkedj kitörésbe, a mellkasodat emelt helyzetben tartva.",
+   "Állj fel teljesen, és ismételd az ellentétes lábaddal.",
+   "Gyakori hiba: - A hullámok abbahagyása a kitörés közben.",
+   "- A mellkas lesüllyesztése a kitörés közben."
+  ]
+ },
+ "gf-rope-wave-split-squat": {
+  "n": "battle rope hullám terpeszguggolással",
+  "st": [
+   "Kezdj állva, szemben a kötél rögzítési pontjával.",
+   "Lépj előre, a kezeid a tested mellett legyenek, hogy a kötél a lábaid külső oldalán fusson.",
+   "Állj széles, lépcsőzetes terpeszállásba.",
+   "Kelts kicsi, váltakozó hullámokat a kötélben, amelyek egészen a rögzítési pontig futnak.",
+   "Ezt úgy csináld, hogy az egyik karodat vállmagasságig emeled, majd lecsapod a talaj felé, miközben az ellentétes karod vállmagasságba ér.",
+   "Amint beállt a hullámok tempója, engedd a csípődet a talaj felé, amíg a csípőd és az elülső térded 90 fokban nem hajlik.",
+   "Az alsó helyzetből told vissza a csípődet a kiindulási helyzetbe, miközben a kötélhullámok tempóját változatlanul tartod.",
+   "Gyakori hiba: - A hullámok abbahagyása a guggolás közben.",
+   "- A mellkas lesüllyesztése a kitörés közben."
+  ]
+ },
+ "gf-rope-side-plank-spiral": {
+  "n": "battle rope oldalplank spirál",
+  "st": [
+   "Fogd meg a battle rope egyik végét, és helyezkedj oldalplankba a másik alkarodon.",
+   "Rajzolj köröket a kötéllel, a csípődet emelt helyzetben tartva.",
+   "Tartsd a testedet egy egyenes vonalban.",
+   "Fejezd be a sorozatot, majd válts oldalt."
+  ]
+ },
+ "gf-rope-side-plank-waves": {
+  "n": "battle rope oldalplank hullámok",
+  "st": [
+   "Fogd meg a battle rope egyik végét, és helyezkedj oldalplankba a másik alkarodon.",
+   "Kelts gyors, fel-le irányú hullámokat a kötéllel.",
+   "Tartsd a csípődet emelt helyzetben és mozdulatlanul.",
+   "Fejezd be a sorozatot, majd válts oldalt."
+  ]
+ },
+ "gf-rope-kneeling-slam": {
+  "n": "battle rope térdelő csapás",
+  "st": [
+   "Térdelj le szemben a kötél rögzítési pontjával, mindkét kezedben a kötél egy-egy végével.",
+   "Emeld mindkét véget a fejed fölé.",
+   "Csapd le őket olyan erősen, amennyire csak tudod.",
+   "Ismételd gyorsan, hátradőlés nélkül."
+  ]
+ },
+ "gf-rope-standing-slam": {
+  "n": "battle rope csapás",
+  "st": [
+   "Állj szemben a rögzítési ponttal, mindkét kezedben a kötél egy-egy végével, enyhén hajlított térdekkel.",
+   "Emeld mindkét véget a fejed fölé.",
+   "Csapd le őket erősen, negyed guggolásba ereszkedve.",
+   "Ismételd gyorsan."
+  ]
+ },
+ "gf-sandbag-bent-over-row": {
+  "n": "homokzsákos döntött törzsű evezés",
+  "st": [
+   "Fogd meg a homokzsákot a fogantyúinál, és dőlj előre csípőből egyenes háttal.",
+   "Húzd a zsákot a hasadhoz, összezárva a lapockáidat.",
+   "Engedd le kontrolláltan.",
+   "A hátad végig maradjon egyenes."
+  ]
+ },
+ "gf-sandbag-balance-step-lunge": {
+  "n": "homokzsákos egyensúlyozó kitörés",
+  "st": [
+   "Helyezd a homokzsákot a jobb vagy a bal válladra, a lábaid csípőszélességben legyenek.",
+   "Lépj előre kitörésbe azzal a lábaddal, amelyik oldalon a homokzsák van, az elülső talpad legyen laposan a talajon, a hátsó térded pedig a talaj fölött.",
+   "A kitörés alsó pontjáról rugaszkodj el az elülső lábaddal, hogy visszatérj a kiindulási helyzetbe, de közben emeld fel az elülső térdedet csípőmagasságig, és a mozdulat tetején tartsd ki két számolásig.",
+   "A következő kitörést ebből a helyzetből indítsd.",
+   "Kerüld: hogy nem tartod egyenesen a vállaidat; az egyensúly elvesztését felemelt térddel; hogy a hátsó térded a talajhoz érjen."
+  ]
+ },
+ "gf-sandbag-bear-hug-squat": {
+  "n": "homokzsákos ölelő guggolás",
+  "st": [
+   "Emeld fel a homokzsákot úgy, hogy függőlegesen álljon.",
+   "Öleld át a karjaiddal a zsák közepét úgy, hogy a homok fele a zsák felső, fele az alsó részében maradjon.",
+   "Húzd a vállaidat lefelé és hátra, miközben a könyöködet a bordáidhoz húzod.",
+   "Engedd a csípődet a talaj felé, miközben ereszkedés közben próbálod kifelé forgatni a lábfejeidet (ezt nevezik „újságtépésnek”).",
+   "Tartsd emelt helyzetben a mellkasodat, a talpaidat pedig laposan a talajon.",
+   "Tartsd meg a feszességet a hátad felső részében és a karjaidban, hogy a homok ne mozduljon át a felső részből az alsóba.",
+   "Amikor elérted a guggolás alsó pontját, nyomd a talajt, és told vissza a csípődet a kiindulási helyzetbe.",
+   "Kerüld: hogy a homok fentről lefelé mozduljon; a mellkas lesüllyesztését; hogy a talpad nem marad laposan a talajon; a térdek befelé dőlését."
+  ]
+ },
+ "gf-sandbag-biceps-curl": {
+  "n": "homokzsákos bicepszhajlítás",
+  "st": [
+   "Fogd meg a homokzsákot a fogantyúinál előre néző tenyérrel, nyújtott karral.",
+   "Hajlítsd fel a mellkasodig, a könyöködet a tested mellett tartva.",
+   "Lassan engedd le.",
+   "Ne lendíts."
+  ]
+ },
+ "gf-sandbag-clean": {
+  "n": "homokzsákos felvétel",
+  "st": [
+   "Kezdj állva, a lábaid csípőszélességben legyenek.",
+   "Guggolj le, fogd meg a homokzsákot a belső fogantyúinál, és állj fel úgy, hogy a zsákot combközépmagasságban tartsd.",
+   "Dőlj előre csípőből, a homokzsákot közel tartva a testedhez, amíg a legnagyobb terhelést nem érzed a farizmodban és a combhajlítóidban.",
+   "A csípőhajlítás alsó pontjáról nyújtsd ki robbanékonyan a csípődet, és húzd fel a vállaidat.",
+   "Amikor a zsák súlytalanná válik, engedd le a könyöködet, és fordítsd az alkarodat a zsák alá úgy, hogy az az állad alatt legyen.",
+   "Kerüld: hogy nem használod a csípődet; hogy csak a karjaiddal húzol."
+  ]
+ },
+ "gf-sandbag-cyclone": {
+  "n": "homokzsákos ciklon",
+  "st": [
+   "Állj széles terpeszben úgy, hogy a homokzsák a talajon legyen a lábaid között.",
+   "Fogd meg, emeld fel, és lendítsd körbe a fejed körül.",
+   "Hozd le a másik oldalon.",
+   "Váltogasd az irányt."
+  ]
+ },
+ "gf-sandbag-front-lunge": {
+  "n": "homokzsákos elülső kitörés",
+  "st": [
+   "Vedd fel a homokzsákot elülső tartásba úgy, hogy a vállad elülső részén pihenjen.",
+   "A felkarjaid legyenek párhuzamosak a talajjal.",
+   "Állj egyenesen úgy, hogy a vállad, a csípőd, a térded és a bokád egy egyenes vonalban legyen.",
+   "Lépj nagyot előre, az elülső talpadat laposan a talajra helyezve, a lábujjaid előre nézzenek.",
+   "Amint a talpad laposan a talajon van, engedd a csípődet a talaj felé, az elülső térdedet a bokád fölött tartva.",
+   "A hátsó lábad térde 90 fokba hajlik, és megáll, mielőtt a talajhoz érne.",
+   "A hátsó lábad sarka felemelkedik.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad álló helyzetbe, zárt lábbal.",
+   "Kerüld: hogy az elülső talpad nem marad laposan a talajon; a mellkas lesüllyesztését; hogy egy vonalba lépsz."
+  ]
+ },
+ "gf-sandbag-front-squat": {
+  "n": "homokzsákos elülső guggolás",
+  "st": [
+   "Vedd fel a homokzsákot elülső tartásba úgy, hogy a vállad elülső részén pihenjen.",
+   "A felkarjaid legyenek párhuzamosak a talajjal.",
+   "Állj egyenesen úgy, hogy a vállad, a csípőd, a térded és a bokád egy egyenes vonalban legyen.",
+   "Engedd a csípődet a talaj felé, miközben ereszkedés közben próbálod kifelé forgatni a lábfejeidet (ezt nevezik „újságtépésnek”).",
+   "Tartsd a könyöködet a talajjal párhuzamosan, a mellkasodat emelt helyzetben, a talpaidat laposan a talajon.",
+   "A testsúlyod egyenletesen oszoljon el a talpadon.",
+   "Amikor elérted a guggolás alsó pontját, nyomd a talajt, és told vissza a csípődet a kiindulási helyzetbe, ügyelve arra, hogy a talpad laposan a talajon maradjon, és a térdeid ne dőljenek befelé.",
+   "Kerüld: a mellkas lesüllyesztését; a könyökök leejtését; hogy a talpad nem marad laposan a talajon; a térdek befelé dőlését."
+  ]
+ },
+ "gf-sandbag-good-morning": {
+  "n": "homokzsákos jó reggelt",
+  "st": [
+   "Végezz egy szabályos guggolást, fogd meg a homokzsákot semleges fogással (tenyerek egymással szemben), és állj egyenesen úgy, hogy a lábad, a csípőd és a vállad egy egyenes vonalban legyen.",
+   "Vedd fel a homokzsákot, nyomd ki a fejed fölé, és helyezd a csuklyásizmodra és a vállaidra a fejed mögé.",
+   "A könyököd mutasson egyenesen lefelé a talaj felé, a vállaid kissé hátra és lefelé húzva.",
+   "Kezdd azzal, hogy hátratolod a csípődet, a fejedet és a gerincedet semleges helyzetben tartva.",
+   "A homokzsákot szorosan a csuklyásizmodhoz húzd, ne a nyakadhoz.",
+   "Amikor a csípőd eléri a természetes végpontját, told előre a csípődet, visszatérve a kiindulási helyzetbe.",
+   "Kerüld: a hát görbítését; a térd túlzott behajlítását; hogy tovább hajolsz előre azután is, hogy a csípőd már nem mozdul hátrafelé."
+  ]
+ },
+ "gf-sandbag-kneeling-around-world": {
+  "n": "homokzsákos térdelő fejkörzés",
+  "st": [
+   "Térdelj egyenes törzzsel, a homokzsákot a mellkasod előtt tartva.",
+   "Körözz vele a fejed körül, a csípődet mozdulatlanul tartva.",
+   "Hozd vissza előre.",
+   "Váltogasd az irányt."
+  ]
+ },
+ "gf-sandbag-lateral-drag": {
+  "n": "homokzsákos oldalirányú áthúzás",
+  "st": [
+   "Helyezkedj magas plank helyzetbe úgy, hogy a homokzsák az egyik kezed mellett legyen.",
+   "Nyúlj át a tested alatt a másik kezeddel, és húzd át a zsákot a túloldalra.",
+   "Ismételd a másik kezeddel.",
+   "Tartsd a csípődet mozdulatlanul és vízszintesen."
+  ]
+ },
+ "gf-sandbag-lateral-lunge": {
+  "n": "homokzsákos oldalkitörés",
+  "st": [
+   "Vedd fel a homokzsákot elülső tartásba úgy, hogy a vállad elülső részén pihenjen.",
+   "A felkarjaid legyenek párhuzamosak a talajjal.",
+   "Állj egyenesen úgy, hogy a vállad, a csípőd, a térded és a bokád egy egyenes vonalban legyen.",
+   "Lépj nagyot oldalra.",
+   "Amint a lábfejed a talajra ér, indítsd a mozdulatot csípőből, az ellentétes lábadat nyújtva tartva.",
+   "Engedd le a csípődet, amíg a térded 90 fokban nem hajlik, miközben a törzsed egyenes marad.",
+   "Mindkét lábad lábujjai előre mutassanak, és mindkét talpad legyen laposan a talajon.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: a lábujjak kifelé fordítását; hogy nem marad mindkét talpad laposan a talajon; a mellkas lesüllyesztését."
+  ]
+ },
+ "gf-sandbag-overhead-lateral-lunge": {
+  "n": "homokzsákos fej fölötti oldalkitörés",
+  "st": [
+   "Végezz egy szabályos guggolást, fogd meg a homokzsákot a két végén lévő külső fogantyúknál, és állj egyenesen úgy, hogy a lábad, a csípőd és a vállad egy egyenes vonalban legyen.",
+   "A lábaid csípőszélességben legyenek, és nyomd ki a homokzsákot a fejed fölé.",
+   "Próbáld széthúzni a fogantyúkat, hogy feszességet hozz létre a homokzsákban, és minél kevésbé lógjon be.",
+   "Lépj nagyot oldalra.",
+   "Amint a lábfejed a talajra ér, indítsd a mozdulatot csípőből, az ellentétes lábadat nyújtva tartva.",
+   "Engedd le a csípődet, amíg a térded 90 fokban nem hajlik, miközben a törzsed egyenes marad.",
+   "Mindkét lábad lábujjai előre mutassanak, és mindkét talpad legyen laposan a talajon.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: hogy a homokzsák középen belógjon; hogy nem marad mindkét talpad laposan a talajon; a mellkas lesüllyesztését."
+  ]
+ },
+ "gf-sandbag-overhead-squat": {
+  "n": "homokzsákos fej fölötti guggolás",
+  "st": [
+   "Vedd fel a homokzsákot úgy, hogy az ujjperceiden pihenjen.",
+   "Nyomd ki a zsákot a fejed fölé, amíg a könyököd teljesen ki nem nyúlik, és a bicepszed egy vonalba nem kerül a füleddel.",
+   "Engedd a csípődet a talaj felé, miközben ereszkedés közben próbálod kifelé forgatni a lábfejeidet (ezt nevezik „újságtépésnek”).",
+   "Tartsd emelt helyzetben a mellkasodat, a talpaidat laposan a talajon, a homokzsákot pedig közvetlenül a fejed fölött.",
+   "Amikor elérted a guggolás alsó pontját, nyomd a talajt, és told vissza a csípődet a kiindulási helyzetbe.",
+   "Kerüld: hogy nem tartod kinyújtva a könyöködet; a mellkas lesüllyesztését; hogy a talpad nem marad laposan a talajon; a térdek befelé dőlését; a lábfej befelé dőlését."
+  ]
+ },
+ "gf-sandbag-romanian-deadlift": {
+  "n": "homokzsákos román felhúzás",
+  "st": [
+   "Végezz egy szabályos guggolást, fogd meg a homokzsákot semleges fogással (tenyerek egymással szemben), és állj egyenesen úgy, hogy a lábad, a csípőd és a vállad egy egyenes vonalban legyen.",
+   "A lábaid csípőszélességben legyenek, a homokzsákot combközépmagasságban tartsd.",
+   "Lassan told hátra a csípődet, miközben a homokzsákot a talaj felé engeded.",
+   "A vállaid kissé a homokzsák fölött legyenek, a fejed és a gerinced semleges helyzetben.",
+   "A csípőhajlítás addig tart, amíg a csípőd el nem éri a természetes végpontját.",
+   "Told előre lendületesen a csípődet, visszatérve a kiindulási helyzetbe.",
+   "Kerüld: a hát görbítését; a vállak vagy a csípő elfordítását; hogy a csípőd a zsák előtt emelkedik, és nem egy egységként mozogsz."
+  ]
+ },
+ "gf-sandbag-rotational-lunge": {
+  "n": "homokzsákos kitörés törzsfordítással",
+  "st": [
+   "Végezz egy szabályos guggolást, fogd meg a homokzsákot semleges fogással (tenyerek egymással szemben), és állj egyenesen úgy, hogy a lábad, a csípőd és a vállad egy egyenes vonalban legyen.",
+   "A lábaid csípőszélességben legyenek, a homokzsákot combközépmagasságban tartsd.",
+   "Lépj hátra kitörésbe, az elülső talpadat laposan tartva, és ne hagyd, hogy a hátsó térded a talajhoz érjen.",
+   "Hátralépés közben lendítsd a zsákot az elülső lábad külső oldalához.",
+   "Egyetlen mozdulattal nyomd vissza magad a kiindulási helyzetbe, és lendítsd fel a zsákot mellmagasságig, átvezetve a következő kitörésbe az ellentétes lábon.",
+   "Kerüld: hogy nem a csípőddel hajtod a homokzsákot; hogy nem tartod kontroll alatt a homokzsákot."
+  ]
+ },
+ "gf-sandbag-shoulder-lunge": {
+  "n": "homokzsákos kitörés vállon",
+  "st": [
+   "Helyezd a homokzsákot a jobb vagy a bal válladra, a lábaid csípőszélességben legyenek.",
+   "Lépj nagyot előre, az elülső talpadat laposan a talajra helyezve, a lábujjaid előre nézzenek.",
+   "Amint a talpad laposan a talajon van, engedd a csípődet a talaj felé, az elülső térdedet a bokád fölött tartva.",
+   "A hátsó lábad térde 90 fokba hajlik, és megáll, mielőtt a talajhoz érne.",
+   "A hátsó lábad sarka felemelkedik.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad álló helyzetbe, zárt lábbal.",
+   "Kerüld: hogy nem tartod egyenesen a vállaidat; hogy az elülső talpad nem kerül laposan a talajra; hogy a hátsó térded a talajhoz érjen."
+  ]
+ },
+ "gf-sandbag-shoulder-squat": {
+  "n": "homokzsákos guggolás vállon",
+  "st": [
+   "Helyezd a homokzsákot a jobb vagy a bal válladra, a lábaid csípőszélességben legyenek.",
+   "Engedd a csípődet a talaj felé, miközben ereszkedés közben próbálod kifelé forgatni a lábfejeidet (ezt nevezik „újságtépésnek”).",
+   "Tartsd emelt helyzetben a mellkasodat, a talpaidat pedig laposan a talajon.",
+   "Amikor elérted a guggolás alsó pontját, nyomd a talajt, és told vissza a csípődet a kiindulási helyzetbe.",
+   "Kerüld: hogy nem tartod egyenesen a vállaidat; a mellkas lesüllyesztését; hogy a talpad nem marad laposan a talajon; a térdek befelé dőlését."
+  ]
+ },
+ "gf-sandbag-single-grip-row": {
+  "n": "homokzsákos egyfogású döntött törzsű evezés",
+  "st": [
+   "Fogd meg a homokzsákot az egyik fogantyújánál, és dőlj előre csípőből egyenes háttal.",
+   "Húzd a zsákot a csípődhöz.",
+   "Engedd le kontrolláltan, és állj ellen az elcsavarodásnak.",
+   "Fejezd be a sorozatot, majd válts kezet."
+  ]
+ },
+ "gf-sandbag-single-leg-deadlift": {
+  "n": "homokzsákos egylábas felhúzás",
+  "st": [
+   "Végezz egy szabályos guggolást, fogd meg a homokzsákot semleges fogással (tenyerek egymással szemben), és állj egyenesen úgy, hogy a lábad, a csípőd és a vállad egy egyenes vonalban legyen.",
+   "Aktiváld a vállaidat úgy, hogy lefelé és hátra húzod őket, a homokzsákot combközépmagasságban tartva.",
+   "Helyezd át a testsúlyodat a jobb vagy a bal lábadra.",
+   "Lazítsd a térdedet, és dőlj előre csípőből, miközben az ellentétes lábadat a talajjal párhuzamosan emeled.",
+   "Tartsd egyenesen a hátadat, a vállaidat és a csípődet a talajjal párhuzamosan.",
+   "Amikor a csípőd már nem mozdul tovább hátrafelé, feszítsd meg a farizmodat, és térj vissza a kiindulási helyzetbe.",
+   "Kerüld: a hát görbítését; a vállak vagy a csípő elfordítását; a dolgozó láb térdének túlzott behajlítását."
+  ]
+ },
+ "gf-sandbag-standing-around-world": {
+  "n": "homokzsákos álló fejkörzés",
+  "st": [
+   "Állj egyenesen, a homokzsákot a mellkasod előtt tartva.",
+   "Körözz vele a fejed körül, a csípődet mozdulatlanul tartva.",
+   "Hozd vissza előre.",
+   "Váltogasd az irányt."
+  ]
+ },
+ "gf-sandbag-suitcase-lunge": {
+  "n": "homokzsákos bőröndfogású kitörés",
+  "st": [
+   "Fogd meg a homokzsákot az egyik kezeddel felső fogással.",
+   "A homokzsák típusától függően lehet, hogy mindkét fogantyút középre kell húznod, félbehajtva a zsákot.",
+   "Lépj nagyot előre, az elülső talpadat laposan a talajra helyezve, a lábujjaid előre nézzenek.",
+   "Amint a talpad laposan a talajon van, engedd a csípődet a talaj felé, az elülső térdedet a bokád fölött tartva.",
+   "A hátsó lábad térde 90 fokba hajlik, és megáll, mielőtt a talajhoz érne.",
+   "A hátsó lábad sarka felemelkedik.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad álló helyzetbe, zárt lábbal.",
+   "Kerüld: hogy nem tartod egyenesen a vállaidat; hogy az elülső talpad nem kerül laposan a talajra; hogy a hátsó térded a talajhoz érjen."
+  ]
+ },
+ "gf-roll-calf": {
+  "n": "vádli hengerezése",
+  "st": [
+   "Helyezz egy SMR hengert a vádlid alá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-roll-forearm": {
+  "n": "alkar hengerezése",
+  "st": [
+   "Helyezz egy dupla masszázslabdát vagy két összeragasztott labdát az alkarod alá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-roll-glute": {
+  "n": "farizom hengerezése",
+  "st": [
+   "Helyezz egy SMR hengert a farizmod alá, és tedd keresztbe az azonos oldali bokádat a másik térdeden.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-roll-hamstring": {
+  "n": "combhajlító hengerezése",
+  "st": [
+   "Helyezz egy SMR hengert a combhajlítóid alá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-roll-it-band": {
+  "n": "külső comb hengerezése",
+  "st": [
+   "Feküdj az oldaladra, és helyezz egy SMR hengert a combod külső oldala alá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-roll-lower-back": {
+  "n": "derék hengerezése",
+  "st": [
+   "Helyezz egy SMR hengert a derekad alá, és öleld át a térdeidet.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-roll-quad": {
+  "n": "combfeszítő hengerezése",
+  "st": [
+   "Feküdj hasra, és helyezz egy SMR hengert a combjaid alá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-roll-t-spine": {
+  "n": "felső hát hengerezése",
+  "st": [
+   "Helyezz egy SMR hengert a hátad felső része alá, a kezeidet tedd a tarkódra.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-roll-triceps": {
+  "n": "tricepsz hengerezése",
+  "st": [
+   "Feküdj az oldaladra, és helyezz egy SMR hengert a felkarod hátsó része alá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-roll-hip-flexor": {
+  "n": "csípőhajlító hengerezése",
+  "st": [
+   "Feküdj hasra, és helyezz egy SMR hengert a csípőd elülső része alá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Hengerezz 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-ball-roll-lats": {
+  "n": "széles hátizom lazítása labdával",
+  "st": [
+   "Feküdj az oldaladra, és helyezz egy lacrosse-labdát a hátad oldalsó része alá, a hónaljad alatt.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Görgess 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-ball-roll-glute": {
+  "n": "farizom lazítása labdával",
+  "st": [
+   "Ülve helyezz egy lacrosse-labdát a farizmod alá, majd hajolj előre.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Görgess 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-ball-roll-foot": {
+  "n": "combhajlító lazítása labdával",
+  "st": [
+   "Ülve helyezz egy lacrosse-labdát a combod hátsó része alá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd magad fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Görgess 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-stick-quad": {
+  "n": "combfeszítő lazítása masszázsbottal",
+  "st": [
+   "Ülve helyezz egy masszázsbotot a combodra, és nyomd rá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Görgess 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-stick-shin": {
+  "n": "sípcsont lazítása masszázsbottal",
+  "st": [
+   "Ülve helyezz egy masszázsbotot a sípcsontodra, és nyomd rá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Görgess 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-stick-hamstring": {
+  "n": "combhajlító lazítása masszázsbottal",
+  "st": [
+   "Térdelve helyezz egy masszázsbotot a combod hátsó részére, és nyomd rá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Görgess 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-stick-lower-back": {
+  "n": "derék lazítása masszázsbottal",
+  "st": [
+   "Ülve helyezz egy masszázsbotot a derekadra, és nyomd rá.",
+   "Támaszkodj a kezeidre és a lábaidra, és lassan görgesd fel-le a területen.",
+   "A feszes pontokon állj meg, és lélegezz néhány másodpercig.",
+   "Görgess 30-60 másodpercig; kerüld az ízületeket és a csontokat."
+  ]
+ },
+ "gf-suspension-assisted-squat": {
+  "n": "hevederes segített guggolás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal, dőlj kissé hátra nyújtott karral, a lábaid csípőszélességben legyenek.",
+   "Ülj le mély guggolásba, a pántok segítségével tartva meg az egyensúlyodat és az egyenes testtartást.",
+   "A sarkadon átnyomva állj fel.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-squat-to-press": {
+  "n": "hevederes segített guggolás nyomással",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal, a fogantyúkat a mellkasodnál tartva.",
+   "Guggolj le, majd állj fel, és felállás közben nyomd ki a fogantyúkat a fejed fölé.",
+   "A következő guggolásba ereszkedve engedd le a kezeidet.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-balance-lunge": {
+  "n": "hevederes egyensúlyozó kitörés",
+  "st": [
+   "Állj szemben a rögzítési ponttal, az edzőhevedert közepes hosszúságra állítva, a karjaidat behajlítva a tested mellett tartva.",
+   "Dőlj kissé hátra, hogy megfeszüljön az edzőheveder.",
+   "Lépj hátra az egyik lábaddal, és engedd a csípődet a talaj felé.",
+   "Ereszkedj olyan mélyre, amennyire tudsz, de ne mélyebbre annál, hogy a combod párhuzamos legyen a talajjal.",
+   "A hátsó lábfejedet ne tedd le a talajra, hanem tartsd egy-két hüvelyknyire (kb. 2-5 cm-re) fölötte.",
+   "Az alsó helyzetből nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: a mellkas lesüllyesztését; hogy a hátsó lábad lábujja a talajhoz érjen; hogy nem engeded le a csípődet."
+  ]
+ },
+ "gf-suspension-crossing-balance-lunge": {
+  "n": "hevederes keresztező egyensúlyozó kitörés",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal nyújtott karral.",
+   "Lépj hátra az egyik lábaddal átlósan a másik mögé keresztező kitörésbe, és ereszkedj mélyre.",
+   "Az elülső talpadon átnyomva állj fel, és ismételd a másik oldalon.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-biceps-curl": {
+  "n": "hevederes bicepszhajlítás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal, és dőlj hátra, a karjaidat nyújtsd magad elé, tenyérrel felfelé.",
+   "Hajlítsd a kezeidet a homlokod felé, a könyöködet magasan és mozdulatlanul tartva.",
+   "Ereszkedj vissza kontrolláltan nyújtott karig.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-burpee": {
+  "n": "hevederes burpee",
+  "st": [
+   "Akaszd be az egyik lábfejedet az edzőheveder lábtartó hurkába, háttal a rögzítési pontnak.",
+   "Guggolj le, tedd a kezeidet a talajra, és ugrass a szabad lábaddal hátra plank helyzetbe.",
+   "Végezz egy fekvőtámaszt, ugrass vissza a lábaddal, és ugorj fel az álló lábadon.",
+   "Fejezd be a sorozatot, majd válts lábat."
+  ]
+ },
+ "gf-suspension-chest-press": {
+  "n": "hevederes mellnyomás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj háttal a rögzítési pontnak, és dőlj előre nyújtott karral, a tested egy vonalban legyen.",
+   "A könyököd behajlításával engedd le a mellkasodat a fogantyúk közé.",
+   "Nyomd vissza magad nyújtott karig.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-clock-press": {
+  "n": "hevederes óramutató-nyomás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj háttal a rögzítési pontnak, és dőlj előre nyújtott karral.",
+   "Nyisd ki az egyik karodat oldalra, mint egy óramutatót, miközben leengeded a testedet, a másik karodat nyújtva tartva.",
+   "Nyomd vissza magad középre, és ismételd a másik oldalra.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-cossack-squat": {
+  "n": "hevederes kozák guggolás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal széles terpeszben.",
+   "Helyezd át a testsúlyodat az egyik oldalra, és ülj mélyen erre a lábadra, a másik lábadat nyújtva, a lábujjaidat felfelé tartva.",
+   "Nyomd vissza magad középen át a másik oldalra.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-curtsy-lunge": {
+  "n": "hevederes keresztező kitörés",
+  "st": [
+   "Állj szemben a rögzítési ponttal, az edzőhevedert közepes hosszúságra állítva, a karjaidat behajlítva a tested mellett tartva.",
+   "Dőlj kissé hátra, hogy megfeszüljön az edzőheveder.",
+   "Lépj hátra az egyik lábaddal, és keresztezd a teherviselő lábad mögött.",
+   "Engedd a csípődet a talaj felé, a mellkasodat emelt helyzetben tartva.",
+   "Ereszkedj olyan mélyre, amennyire tudsz, de ne mélyebbre annál, hogy a combod párhuzamos legyen a talajjal.",
+   "A hátsó lábfejed egy-két hüvelyknyire (kb. 2-5 cm-re) lebegjen a talaj fölött.",
+   "Az alsó helyzetből nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: hogy a teherviselő lábad térde a lábujjad elé kerüljön; a mellkas lesüllyesztését; hogy a hátsó lábad lábujja a talajhoz érjen."
+  ]
+ },
+ "gf-suspension-forward-lunge-hip-flexor": {
+  "n": "hevederes előrelépéses kitörés csípőhajlító-nyújtással",
+  "st": [
+   "Állj háttal az edzőheveder rögzítési pontjának.",
+   "Mindkét kezedben legyen egy-egy fogantyú, előre néző tenyérrel.",
+   "Lépj előre a jobb lábaddal, és ereszkedj kitörésbe, az elülső térdedet a bokád fölött tartva.",
+   "Lépés közben nyúlj fel a bal kezeddel, az edzőhevedernek nyomva.",
+   "Aktiváld a bal lábad farizmát a jobb nyújtás érdekében.",
+   "Kerüld: hogy az edzőheveder belazuljon; hogy az elülső talpad nem marad laposan a talajon."
+  ]
+ },
+ "gf-suspension-half-kneeling-rollout": {
+  "n": "hevederes féltérdelő kitolás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Térdelj le az egyik térdedre háttal a rögzítési pontnak, a karjaidat nyújtsd magad elé, a fogantyúkat tartva.",
+   "Dőlj előre, és engedd a karjaidat a fejed fölé emelkedni, a testedet egy vonalban tartva a térdedtől a fejedig.",
+   "Húzd vissza magad a kiindulási helyzetbe a hasizmaid és a széles hátizmod erejével.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-half-kneeling-y-fly": {
+  "n": "hevederes féltérdelő y-repülés",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Térdelj le az egyik térdedre szemben a rögzítési ponttal, és dőlj hátra, a karjaidat nyújtsd magad elé.",
+   "Emeld a karjaidat felfelé és oldalra Y alakba, a mellkasodat a rögzítési pont felé húzva.",
+   "Ereszkedj vissza kontrolláltan.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-half-kneeling-split-squat": {
+  "n": "hevederes terpeszguggolás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal terpeszállásban, nyújtott karral.",
+   "Engedd a hátsó térdedet a talaj felé, a mellkasodat emelt helyzetben tartva.",
+   "Az elülső talpadon átnyomva állj fel; fejezd be a sorozatot, és válts lábat.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-high-row": {
+  "n": "hevederes magas evezés",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal, és dőlj hátra, a karjaidat nyújtsd magad elé vállmagasságban, tenyérrel lefelé.",
+   "Húzd a fogantyúkat az arcodhoz, a könyöködet magasan és oldalra tartva.",
+   "Ereszkedj vissza nyújtott karig.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-hip-abduction": {
+  "n": "hevederes csípőtávolítás",
+  "st": [
+   "Feküdj a hátadra, a sarkadat helyezd az edzőheveder lábtartó hurkaiba.",
+   "Emeld fel a csípődet a talajról, hogy a tested egyenes vonalat alkosson.",
+   "Nyisd szét szélesre a lábaidat, majd zárd vissza őket.",
+   "A csípőd végig maradjon fent."
+  ]
+ },
+ "gf-suspension-hip-drop": {
+  "n": "hevederes oldalsó csípőejtés",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj oldalt a rögzítési ponthoz, a fogantyúkat a fejed fölött tartva.",
+   "Engedd a csípődet kifelé, a rögzítési ponttól távolodva, nyújtva a tested oldalát.",
+   "Húzd vissza a csípődet magad alá, és állj egyenesen.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-hip-hinge": {
+  "n": "hevederes csípőhajlítás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal nyújtott, kissé megemelt karral.",
+   "Told hátra a csípődet egyenes háttal, hagyva, hogy a karjaid a fejed fölé emelkedjenek.",
+   "Told előre a csípődet, és állj egyenesen.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-single-leg-hip-hinge": {
+  "n": "hevederes egylábas csípőhajlítás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal egy lábon, nyújtott karral.",
+   "Dőlj előre csípőből, a másik lábadat hátranyújtva, amíg a tested közel vízszintes nem lesz.",
+   "Térj vissza álló helyzetbe; fejezd be a sorozatot, és válts lábat.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-hip-press": {
+  "n": "hevederes csípőemelés",
+  "st": [
+   "Feküdj a hátadra, a sarkadat helyezd a lábtartó hurkokba, a térdeidet hajlítsd be.",
+   "Nyomd lefelé a sarkadat, és emeld fel a csípődet, amíg a tested egyenes nem lesz a térdedtől a válladig.",
+   "Lassan ereszkedj vissza.",
+   "Az egyensúly kedvéért tartsd a karjaidat a talajon."
+  ]
+ },
+ "gf-suspension-hamstring-curl": {
+  "n": "hevederes lábhajlítás",
+  "st": [
+   "Feküdj a hátadra, a sarkadat helyezd a lábtartó hurkokba, a lábaidat nyújtsd ki.",
+   "Emeld fel a csípődet, majd húzd a sarkadat a farizmod felé.",
+   "Nyújtsd ki újra a lábaidat, a csípődet fent tartva.",
+   "Mozogj kontrolláltan."
+  ]
+ },
+ "gf-suspension-incline-press": {
+  "n": "hevederes ferde nyomás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj háttal a rögzítési pontnak, és dőlj előre, a fogantyúkat magasan tartva.",
+   "A könyököd behajlításával ereszkedj le, ferdén felfelé irányuló nyomással.",
+   "Nyomd vissza magad nyújtott karig.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-jump-squat": {
+  "n": "hevederes guggolóugrás",
+  "st": [
+   "Állj szemben a rögzítési ponttal, a lábaid csípőszélességben legyenek, az edzőhevedert közepes hosszúságra állítva.",
+   "Fogd a fogantyúkat egymás felé néző tenyérrel, a könyöködet behajlítva a tested mellett tartva.",
+   "Dőlj kissé hátra, hogy megfeszüljön az edzőheveder.",
+   "Engedd a csípődet a talaj felé, miközben ereszkedés közben próbálod kifelé forgatni a lábfejeidet (ezt nevezik „újságtépésnek”).",
+   "Tartsd emelt helyzetben a mellkasodat, a talpaidat pedig laposan a talajon.",
+   "Ereszkedés közben a karjaid felfelé emelkednek, a könyököd hajlítva marad.",
+   "Amikor elérted a guggolás alsó pontját, nyomd a talajt, és ugorj olyan magasra, amennyire csak tudsz.",
+   "Engedj csípőben, hogy elnyeld az érkezés erejét, és próbáld a lehető legrövidebbre csökkenteni a talajjal való érintkezés idejét.",
+   "Kerüld: a mellkas lesüllyesztését; hogy nem engedsz csípőben az érkezés erejének elnyeléséhez."
+  ]
+ },
+ "gf-suspension-long-torso-stretch": {
+  "n": "hevederes hosszú törzsnyújtás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj oldalt a rögzítési ponthoz, mindkét fogantyút a fejed fölött tartva.",
+   "Keresztezd a külső lábadat hátul, és told el a csípődet, hosszú ívet formálva a tested oldalán.",
+   "Tartsd ki, majd válts oldalt.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-lunge": {
+  "n": "hevederes kitörés",
+  "st": [
+   "Állítsd az edzőhevedert közepes hosszúságra, egyfogantyús módba.",
+   "Állj háttal az edzőhevedernek, a rögzítési ponttal ellentétes irányba nézve.",
+   "Helyezd az egyik lábfejedet a lábtartó hurokba, hogy csak az egyik lábad legyen a talajon.",
+   "Állj egyenesen úgy, hogy a lábad, a csípőd és a vállad egy egyenes vonalban legyen.",
+   "Ereszkedj kitörésbe, miközben a felfüggesztett lábadat hátrafelé nyomod.",
+   "Ügyelj arra, hogy a teherviselő lábad térde ne kerüljön a lábujjad elé.",
+   "Váltakozva lendítsd a karjaidat, a sprintelés technikáját utánozva.",
+   "Kerüld: hogy a teherviselő talpad nem marad laposan a talajon; a mellkas lesüllyesztését; hogy nem engeded hátrafelé mozdulni a felfüggesztett lábadat."
+  ]
+ },
+ "gf-suspension-lunge-hop": {
+  "n": "hevederes kitörés szökkenéssel",
+  "st": [
+   "Állítsd az edzőhevedert közepes hosszúságra, egyfogantyús módba.",
+   "Állj háttal az edzőhevedernek, a rögzítési ponttal ellentétes irányba nézve.",
+   "Helyezd az egyik lábfejedet a lábtartó hurokba, hogy csak az egyik lábad legyen a talajon.",
+   "Állj egyenesen úgy, hogy a lábad, a csípőd és a vállad egy egyenes vonalban legyen.",
+   "Ereszkedj kitörésbe, miközben a felfüggesztett lábadat hátrafelé nyomod.",
+   "Ügyelj arra, hogy a teherviselő lábad térde ne kerüljön a lábujjad elé.",
+   "Váltakozva lendítsd a karjaidat, a sprintelés technikáját utánozva.",
+   "Az alsó helyzetből rugaszkodj el az elülső lábaddal, és próbálj a lehető legmagasabbra ugrani.",
+   "Kerüld: a mellkas lesüllyesztését; hogy érkezéskor nem engedsz csípőben és térdben."
+  ]
+ },
+ "gf-suspension-mid-row": {
+  "n": "hevederes középső evezés",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal, és dőlj hátra nyújtott karral, egymás felé néző tenyérrel.",
+   "Húzd fel a mellkasodat a fogantyúkhoz, összezárva a lapockáidat.",
+   "Ereszkedj vissza nyújtott karig.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-overhead-back-extension": {
+  "n": "hevederes fej fölötti hátfeszítés",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal, és dőlj hátra nyújtott karral.",
+   "Húzd fel a karjaidat a fejed fölé, nyújtva tartva őket, és hozd a testedet függőleges helyzetbe.",
+   "Lassan ereszkedj vissza.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-pendulum": {
+  "n": "hevederes inga",
+  "st": [
+   "Helyezd a lábfejeidet a lábtartó hurkokba, és tarts magas plankot, a kezeid a vállad alatt legyenek.",
+   "Lendítsd a lábaidat az egyik oldalra és vissza, majd a másik oldalra.",
+   "Tartsd a csípődet vízszintesen, a karjaidat nyújtva.",
+   "Mozogj kontrolláltan."
+  ]
+ },
+ "gf-suspension-power-pull": {
+  "n": "hevederes robbanékony húzás",
+  "st": [
+   "Állj szemben a rögzítési ponttal, az egyik kezeddel fogj meg egy fogantyút, és dőlj hátra.",
+   "Nyújtsd hátra a szabad karodat, és fordítsd a testedet nyitva a talaj felé.",
+   "Húzd fel magad, és fordulj vissza a rögzítési pont felé, a szabad kezedet előrenyújtva.",
+   "Fejezd be a sorozatot, majd válts kezet."
+  ]
+ },
+ "gf-suspension-assisted-pull-up": {
+  "n": "hevederes segített húzódzkodás",
+  "st": [
+   "Állítsd a pántokat alacsonyra, ülj le alájuk, és fogd a fogantyúkat nyújtott karral.",
+   "Húzd fel a mellkasodat a fogantyúk közé, a lábaiddal a lehető legkevésbé segítve.",
+   "Lassan ereszkedj vissza nyújtott karig.",
+   "Tartsd lent a vállaidat."
+  ]
+ },
+ "gf-suspension-resisted-torso-rotation": {
+  "n": "hevederes törzsforgatás ellenállással",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj oldalt a rögzítési ponthoz, mindkét fogantyút nyújtott karral a mellkasod előtt tartva.",
+   "Fordítsd el a törzsedet a rögzítési ponttól, majd húzd vissza magad középre.",
+   "Fejezd be a sorozatot, majd válts oldalt.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-reverse-lunge": {
+  "n": "hevederes hátralépéses kitörés",
+  "st": [
+   "Állj szemben a rögzítési ponttal, az edzőhevedert közepes hosszúságra állítva, a karjaidat behajlítva a tested mellett tartva.",
+   "Dőlj kissé hátra, hogy megfeszüljön az edzőheveder.",
+   "Lépj nagyot hátra, az elülső talpadat laposan a talajon tartva, a lábujjaid előre nézzenek.",
+   "Amint a hátralépő lábad talppárnája a talajra ér, engedd le a csípődet, az elülső térdedet a bokád fölött tartva.",
+   "A hátsó lábad térde 90 fokba hajlik, és megáll, mielőtt a talajhoz érne.",
+   "Az alsó helyzetből egyetlen mozdulattal nyomd vissza magad a kiindulási helyzetbe.",
+   "Kerüld: hogy az alsó helyzetből túlságosan az edzőhevederrel húzod fel magad; hogy az elülső talpad nem marad laposan a talajon."
+  ]
+ },
+ "gf-suspension-single-arm-row": {
+  "n": "hevederes egykaros evezés",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal, fogj meg egy fogantyút, és dőlj hátra nyújtott karral.",
+   "Húzd fel a testedet, a csípődet és a vállaidat egyenesen tartva.",
+   "Lassan ereszkedj vissza; fejezd be a sorozatot, és válts kezet.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-single-leg-jump-squat": {
+  "n": "hevederes egylábas guggolóugrás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal egy lábon.",
+   "Guggolj le az álló lábadon, és ugorj fel robbanékonyan.",
+   "Érkezz puhán ugyanarra a lábadra; fejezd be a sorozatot, és válts lábat.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-single-leg-squat": {
+  "n": "hevederes egylábas guggolás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal egy lábon, a másik lábadat tartsd ki magad elé.",
+   "Ülj le lassan az álló lábadon, olyan mélyre, amennyire csak tudsz.",
+   "Nyomd fel magad állásba; fejezd be a sorozatot, és válts lábat.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-speed-skater": {
+  "n": "hevederes korcsolyázóugrás",
+  "st": [
+   "Állj szemben a rögzítési ponttal, az edzőhevedert közepes hosszúságra állítva, a karjaidat behajlítva a tested mellett tartva.",
+   "Dőlj kissé hátra, hogy megfeszüljön az edzőheveder.",
+   "Egyensúlyozz egy lábon, és ugorj oldalra olyan messzire, amennyire csak tudsz, az ellentétes lábadat az érkező láb mögött keresztezve, csípőben és térdben engedve, hogy elnyeld az ütközést.",
+   "Tartsd emelt helyzetben a mellkasodat, és amint földet értél, ugorj az ellenkező irányba.",
+   "Kerüld: a mellkas lesüllyesztését; hogy túl sok időt töltesz a talajon; hogy érkezéskor nem engedsz csípőben és térdben."
+  ]
+ },
+ "gf-suspension-spiderman-push-up": {
+  "n": "hevederes pókember-fekvőtámasz",
+  "st": [
+   "Helyezd a lábfejeidet a lábtartó hurkokba, és kezdj fekvőtámasz helyzetben.",
+   "Ahogy leereszkedsz a fekvőtámaszba, húzd az egyik térdedet az azonos oldali könyököd felé.",
+   "Nyomd fel magad, vidd vissza a lábadat, majd ismételd a másik oldalon.",
+   "Tartsd a csípődet vízszintesen."
+  ]
+ },
+ "gf-suspension-split-fly": {
+  "n": "hevederes egyoldali repülés",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj háttal a rögzítési pontnak, és dőlj előre nyújtott karral.",
+   "Nyisd ki az egyik karodat oldalra, miközben a másik elöl marad, és engedd le a mellkasodat.",
+   "Hozd vissza a karodat, és ismételd a másik oldalra.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-split-squat-m-fly": {
+  "n": "hevederes terpeszguggolás m-repüléssel",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal terpeszállásban, nyújtott karral hátradőlve.",
+   "Ereszkedj terpeszguggolásba, miközben a könyöködet lefelé és hátra húzod M alakba.",
+   "Állj fel, és nyújtsd ki a karjaidat; fejezd be a sorozatot, és válts lábat.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-split-squat-t-fly": {
+  "n": "hevederes terpeszguggolás t-repüléssel",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal terpeszállásban, nyújtott karral hátradőlve.",
+   "Ereszkedj terpeszguggolásba, miközben a nyújtott karjaidat oldalra nyitod T alakba.",
+   "Állj fel, és hozd vissza a karjaidat középre; fejezd be a sorozatot, és válts lábat.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-split-squat-y-fly": {
+  "n": "hevederes terpeszguggolás y-repüléssel",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal terpeszállásban, nyújtott karral hátradőlve.",
+   "Ereszkedj terpeszguggolásba, miközben a nyújtott karjaidat a fejed fölé emeled Y alakba.",
+   "Állj fel, és engedd le a karjaidat; fejezd be a sorozatot, és válts lábat.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-squat": {
+  "n": "hevederes guggolás",
+  "st": [
+   "Állj szemben a rögzítési ponttal, a lábaid csípőszélességben legyenek, az edzőhevedert közepes hosszúságra állítva.",
+   "Fogd a fogantyúkat egymás felé néző tenyérrel, a könyöködet behajlítva a tested mellett tartva.",
+   "Dőlj kissé hátra, hogy megfeszüljön az edzőheveder.",
+   "Engedd a csípődet a talaj felé, miközben ereszkedés közben próbálod kifelé forgatni a lábfejeidet (ezt nevezik „újságtépésnek”).",
+   "Tartsd emelt helyzetben a mellkasodat, a talpaidat pedig laposan a talajon.",
+   "Ereszkedés közben a karjaid felfelé emelkednek, a könyököd hajlítva marad.",
+   "Amikor elérted a guggolás alsó pontját, nyomd a talajt, és told vissza a csípődet a kiindulási helyzetbe.",
+   "Kerüld: a mellkas lesüllyesztését; hogy a talpad nem marad laposan a talajon; hogy az edzőheveder belazuljon."
+  ]
+ },
+ "gf-suspension-step-back-lunge": {
+  "n": "hevederes visszalépéses kitörés",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj szemben a rögzítési ponttal nyújtott karral.",
+   "Lépj hátra az egyik lábaddal, és ereszkedj kitörésbe.",
+   "Az elülső talpadon átnyomva lépj vissza; váltogasd a lábaidat.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-supine-plank": {
+  "n": "hevederes fordított plank",
+  "st": [
+   "Feküdj a hátadra, a sarkadat helyezd a lábtartó hurkokba, a karjaidat tedd a talajra.",
+   "Emeld fel a csípődet, amíg a tested egyenes nem lesz a sarkadtól a válladig.",
+   "Tartsd ki úgy, hogy a csípőd ne süllyedjen le.",
+   "Lassan ereszkedj vissza."
+  ]
+ },
+ "gf-suspension-t-spine-rotation": {
+  "n": "hevederes háti gerinc forgatás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj oldalt a rögzítési ponthoz, a közelebbi kezeddel fogj meg egy fogantyút, és dőlj hátra.",
+   "Nyúlj át a másik karoddal alul és keresztben, majd fordulj ki nyitottan, és nyújtsd fel és hátra.",
+   "A szemeddel kövesd a kezedet; fejezd be a sorozatot, és válts oldalt.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-triceps-press": {
+  "n": "hevederes tricepsznyomás",
+  "st": [
+   "Állítsd be az edzőheveder pántjait a megfelelő hosszúságra, és fogd meg mindkét fogantyút.",
+   "Állj háttal a rögzítési pontnak, és dőlj előre, a karjaidat vállmagasságban nyújtva.",
+   "Csak a könyöködet hajlítsd be, a kezeidet a homlokod felé hozva.",
+   "Nyújtsd ki a karjaidat, hogy visszanyomd magad.",
+   "A pántok végig maradjanak feszesek; a nehézség módosításához lépkedj közelebb vagy távolabb a lábaiddal."
+  ]
+ },
+ "gf-suspension-v-sit": {
+  "n": "hevederes v-ülés",
+  "st": [
+   "Feküdj a hátadra, a sarkadat helyezd a lábtartó hurkokba.",
+   "Emeld fel a felsőtestedet, és nyúlj a kezeiddel a lábfejeid felé, V alakot formálva.",
+   "Lassan ereszkedj vissza.",
+   "Tartsd nyújtva a lábaidat."
+  ]
+ },
+ "gf-suspension-abducted-lunge": {
+  "n": "hevederes oldalra nyújtott lábú kitörés",
+  "st": [
+   "Állítsd az edzőhevedert közepes hosszúságra, egyfogantyús módba.",
+   "Állj úgy, hogy a jobb vagy a bal vállad a rögzítési pont felé nézzen.",
+   "Helyezd a belső lábfejedet a lábtartó hurokba.",
+   "Teremts stabilitást a törzsedben úgy, hogy a karjaidat kinyújtod magad elé, és a tenyereidet izometrikusan egymásnak nyomod.",
+   "Told oldalra a felfüggesztett lábadat, és engedd a csípődet a talaj felé, amíg az elülső térded 90 fokban nem hajlik.",
+   "Az alsó helyzetből told vissza a csípődet a kiindulási helyzetbe, és hozd vissza a felfüggesztett lábadat semleges helyzetbe.",
+   "Kerüld: hogy a teherviselő talpad nem marad laposan a talajon; a mellkas lesüllyesztését."
+  ]
+ },
+ "gf-suspension-active-straight-leg-raise": {
+  "n": "hevederes aktív nyújtott lábemelés",
+  "st": [
+   "Állítsd az edzőhevedert egyfogantyús módba.",
+   "Feküdj hanyatt a talajon, és helyezd a jobb lábfejedet az edzőheveder lábtartó hurkába.",
+   "Csússz lejjebb a testeddel, amíg az edzőhevederben lévő lábad ki nem nyúlik, és nyújtást nem érzel a combhajlítódban.",
+   "Nyomd a kezeidet a talajba, és feszítsd meg a hasizmaidat.",
+   "Emeld az edzőhevederben nem lévő lábadat olyan magasra, amennyire csak tudod, miközben mindkét lábad teljesen nyújtva marad, és a csípőd a talajon.",
+   "Tartsd ki 2 számolásig, és térj vissza a kiindulási helyzetbe.",
+   "Kerüld: a csípő felemelkedését a talajról; a szabad láb kifelé fordulását."
+  ]
+ },
+ "gf-walking-plank": {
+  "n": "plank kisétálás",
+  "st": [
+   "Állj egyenesen, majd hajolj előre, és tedd a kezeidet a talajra.",
+   "Lépkedj előre a kezeiddel, amíg magas plank helyzetbe nem érsz.",
+   "Lépkedj vissza velük a lábaidhoz, és állj fel.",
+   "Tartsd a lábaidat annyira nyújtva, amennyire tudod."
+  ]
+ },
+ "gf-wall-ball": {
+  "n": "wall ball",
+  "st": [
+   "Állj szemben egy fallal, egy medicinlabdát a mellkasodnál tartva.",
+   "Guggolj le, majd robbanékonyan állj fel, és dobd fel a labdát a falon lévő célpontra.",
+   "Kapd el, és ereszkedj egyből a következő guggolásba.",
+   "Tartsd emelt helyzetben a mellkasodat."
+  ]
+ },
+ "gf-warrior-stretch": {
+  "n": "a világ legjobb nyújtása",
+  "st": [
+   "Lépj előre mély kitörésbe, és helyezd mindkét kezedet a talajra az elülső lábfejed belső oldalán.",
+   "Engedd az azonos oldali könyöködet az elülső lábfejed belső íve felé.",
+   "Fordulj el, és nyújtsd fel ezt a karodat a mennyezet felé, a szemeddel követve.",
+   "Térj vissza, és lépj át a másik oldalra."
+  ]
+ },
+ "gf-wide-outs": {
+  "n": "guggolós terpeszugrás",
+  "st": [
+   "Kezdj negyed guggolásban zárt lábbal, a kezeidet a mellkasodnál tartva.",
+   "Ugorj szét széles terpeszbe, és érkezz mélyebb guggolásba.",
+   "Ugorj vissza zárt lábba, és ismételd gyorsan.",
+   "Maradj végig alacsonyan."
+  ]
+ }
+}

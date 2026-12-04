@@ -40,7 +40,7 @@ struct EquipmentSettingsView: View {
                             set(on ? state.selected.filter { $0 != eq } : state.selected + [eq])
                         } label: {
                             Label {
-                                Text(eq.capitalizedWords).foregroundStyle(.primary)
+                                Text(Terms.label(eq)).foregroundStyle(.primary)
                             } icon: {
                                 Image(systemName: on ? "checkmark.circle.fill" : "circle")
                                     .foregroundStyle(on ? Color.accentColor : .secondary)

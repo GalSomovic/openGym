@@ -18,6 +18,8 @@ final class AppServices {
             ?? FileStateStorage(url: URL.temporaryDirectory.appending(path: "gym_state_v1.json"))
         store = GymStore(storage: storage)
         DebugLaunch.prepare(store, storage: storage)
+        // Exercise names, instructions and the engine's other text in the device's language.
+        store.followSystemLanguage()
         Fmt.sync(store)
         catalog = ExerciseCatalog(store: store)
         session = WorkoutSession(store: store, catalog: catalog)
