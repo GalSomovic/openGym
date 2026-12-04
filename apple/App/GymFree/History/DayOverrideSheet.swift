@@ -111,7 +111,7 @@ struct WorkoutRowView: View {
 }
 
 struct PRBadge: View {
-    var text = "PR"
+    var text: LocalizedStringKey = "PR"
 
     var body: some View {
         Label(text, systemImage: "trophy.fill")

@@ -132,16 +132,9 @@ extension GymStore {
 }
 
 extension Fmt {
-    /// "45 min", "1 h 20 min".
-    static func duration(_ minutes: Int) -> String {
-        let h = minutes / 60, m = minutes % 60
-        if h == 0 { return String(localized: "\(m) min") }
-        return m == 0 ? String(localized: "\(h) h") : String(localized: "\(h) h \(m) min")
-    }
-
     static func difficulty(_ level: String?) -> String? {
         switch level {
-        case "light": String(localized: "Light")
+        case "light": String(localized: "difficulty.light", defaultValue: "Light", comment: "How hard a routine is: light (not the appearance theme)")
         case "moderate": String(localized: "Moderate")
         case "hard": String(localized: "Hard")
         case "veryHard": String(localized: "Very hard")
@@ -248,7 +241,7 @@ struct RoutineSuggestionsSection: View {
 
     private func headline(_ d: Difficulty) -> String {
         if let o = d.over.first {
-            return String(localized: "\(catalog.muscleName(o.muscle)) gets \(Fmt.num(o.sets, decimals: 0)) sets in one session; past about 10, more add little.")
+            return String(localized: "\(catalog.muscleName(o.muscle)) gets \(Int(o.sets.rounded())) sets in one session; past about 10, more add little.")
         }
         if d.exercises > 8 { return String(localized: "\(d.exercises) exercises is a lot for one session.") }
         return String(localized: "About \(Fmt.duration(d.minutes)) and \(d.sets) hard sets: a long session.")
@@ -301,9 +294,13 @@ struct SuggestionText {
             icon = "square.split.2x1"
             title = String(localized: "Split into two routines")
             let m = s.minutes
-            let halves = m.count == 2 ? String(localized: "about \(m[0]) and \(m[1]) min") : ""
-            let how = b.by == "upperLower" ? String(localized: "Upper and lower body, \(halves)") : String(localized: "Two halves, \(halves)")
-            detail = b.day.map { how + String(localized: "; the new one on \(Fmt.weekday($0))") } ?? how
+            let how: String = switch (b.by == "upperLower", m.count == 2) {
+            case (true, true): String(localized: "Upper and lower body, about \(m[0]) and \(m[1]) min")
+            case (true, false): String(localized: "Upper and lower body")
+            case (false, true): String(localized: "Two halves, about \(m[0]) and \(m[1]) min")
+            case (false, false): String(localized: "Two halves")
+            }
+            detail = b.day.map { String(localized: "\(how); the new one on \(Fmt.weekday($0))") } ?? how
             action = String(localized: "Split")
         case "dropSet":
             icon = "minus.circle"
@@ -328,7 +325,14 @@ struct SuggestionText {
         case "addRoutine":
             icon = "calendar.badge.plus"
             let days = (b.days ?? []).map { Fmt.weekday($0, short: true) }.joined(separator: "/")
-            title = String(localized: "Add a \(Self.focusName(b.focus).lowercased()) routine (\(names.count) exercises, ~\(s.minutes.first ?? 15) min) on \(days)")
+            let n = names.count, min = s.minutes.first ?? 15
+            // A sentence per focus: the focus word can't simply be dropped into one.
+            title = switch b.focus {
+            case "core": String(localized: "Add a core routine (\(n) exercises, ~\(min) min) on \(days)")
+            case "lower": String(localized: "Add a leg routine (\(n) exercises, ~\(min) min) on \(days)")
+            case "upper": String(localized: "Add an upper-body routine (\(n) exercises, ~\(min) min) on \(days)")
+            default: String(localized: "Add an extra routine (\(n) exercises, ~\(min) min) on \(days)")
+            }
             detail = String(localized: "For \((b.muscles ?? []).map { catalog.muscleName($0) }.formatted(.list(type: .and))), twice a week.")
             action = String(localized: "Add")
         case "appendExercises":

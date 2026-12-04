@@ -35,7 +35,7 @@ struct WeightCardView: View {
             .controlSize(.small)
             if let last = card.last {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    Text("\(Text(Fmt.num(last.w)).font(.largeTitle.weight(.bold)).monospacedDigit()) \(Text(card.unit).font(.body).foregroundStyle(.secondary))")
+                    Text("\(Text(Fmt.num(last.w)).font(.largeTitle.weight(.bold)).monospacedDigit()) \(Text(Fmt.unit(card.unit)).font(.body).foregroundStyle(.secondary))")
                     if let delta = card.delta, let text = card.deltaText {
                         Label(text, systemImage: delta > 0 ? "arrow.up" : "arrow.down")
                             .font(.subheadline.weight(.medium))
@@ -90,7 +90,7 @@ struct WeightChart: View {
                     .lineStyle(StrokeStyle(lineWidth: 1, dash: [4, 3]))
                     .foregroundStyle(.yellow)
                     .annotation(position: .top, alignment: .leading) {
-                        Text("\(Fmt.num(goal)) \(unit)").font(.caption2).foregroundStyle(.yellow)
+                        Text(Fmt.weight(goal, unit: unit)).font(.caption2).foregroundStyle(.yellow)
                     }
             }
         }
@@ -107,7 +107,14 @@ struct WeightView: View {
     enum Range: String, CaseIterable, Identifiable {
         case month = "1M", quarter = "3M", year = "1Y", all = "All"
         var id: String { rawValue }
-        var label: LocalizedStringKey { LocalizedStringKey(rawValue) }
+        var label: LocalizedStringKey {
+            switch self {
+            case .month: "1M"
+            case .quarter: "3M"
+            case .year: "1Y"
+            case .all: "All"
+            }
+        }
         var start: Date? {
             let cal = Calendar.current
             switch self {

@@ -6,7 +6,7 @@ final class HealthSafetyTests: XCTestCase {
 
     private func openHealthSafety(region: String) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFReset", "YES", "-GFTab", "settings", "-AppleLocale", region]
+        app.launchArguments = Launch.english + ["-GFReset", "YES", "-GFTab", "settings", "-AppleLocale", region]
         app.launch()
         let about = app.buttons["settings.about"]
         for _ in 0..<4 where !about.exists { app.swipeUp() }
@@ -42,7 +42,7 @@ final class HealthSafetyTests: XCTestCase {
 
     func testCaloriesSetupLinksToSupport() {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFReset", "YES", "-GFTab", "settings", "-AppleLocale", "en_GB"]
+        app.launchArguments = Launch.english + ["-GFReset", "YES", "-GFTab", "settings", "-AppleLocale", "en_GB"]
         app.launch()
         let setup = app.buttons["nutrition.setup"]
         for _ in 0..<3 where !setup.exists { app.swipeUp() }

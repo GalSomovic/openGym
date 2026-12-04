@@ -51,7 +51,7 @@ struct HealthSettingsView: View {
                     Section {
                         if let latest {
                             LabeledContent("Latest body weight") {
-                                Text("\(Fmt.num(display(latest.kg))) \(unit) · \(latest.date.formatted(date: .abbreviated, time: .omitted))")
+                                Text("\(Fmt.weight(display(latest.kg), unit: unit)) · \(latest.date.formatted(date: .abbreviated, time: .omitted))")
                             }
                             if !latest.ours {
                                 Button(imported ? "Added to your weigh-ins" : "Add to my weigh-ins", systemImage: "square.and.arrow.down") {

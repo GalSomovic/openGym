@@ -97,7 +97,7 @@ struct ExerciseConfigForm: View {
     @ViewBuilder
     private func fields(_ info: ConfigInfo) -> some View {
         let restPause = draft["intensifier"]?["type"]?.string == "restpause"
-        let weightUnit = info.unit
+        let weightUnit = Fmt.unit(info.unit)
         Section {
             if !info.cardio {
                 Picker("Type", selection: Binding(
@@ -237,7 +237,7 @@ struct ExerciseConfigForm: View {
                     .font(.footnote).foregroundStyle(.secondary)
             }
             if info.policy != "off" && !climbsReps(info) {
-                NumberStepper(label: info.mode == "time" ? "Step (seconds)" : "Step (\(info.unit))",
+                NumberStepper(label: info.mode == "time" ? "Step (seconds)" : "Step (\(Fmt.unit(info.unit)))",
                               value: Binding(get: { draft["inc"]?.number ?? info.step }, set: { draft["inc"] = .number($0) }),
                               step: info.mode == "time" ? 5 : 1.25, decimals: info.mode == "time" ? 0 : 2)
                 if info.double {

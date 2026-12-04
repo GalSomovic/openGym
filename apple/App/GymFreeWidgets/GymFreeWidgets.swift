@@ -102,7 +102,7 @@ private struct LockScreenCard: View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(alignment: .firstTextBaseline) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(state.resting ? "Rest · next up" : name).font(.caption).foregroundStyle(.secondary)
+                    Text(state.resting ? String(localized: "Rest · next up") : name).font(.caption).foregroundStyle(.secondary)
                     Text(state.exercise).font(.headline).lineLimit(1)
                     Text(state.detail).font(.subheadline).foregroundStyle(.secondary).lineLimit(1)
                 }
@@ -126,7 +126,7 @@ struct MotionLiveActivity: Widget {
             HStack(alignment: .center, spacing: 14) {
                 Image(systemName: ctx.attributes.symbol).font(.title).foregroundStyle(lime)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(ctx.state.pausedClock != nil ? "\(ctx.attributes.name) · Paused" : ctx.attributes.name)
+                    Text(ctx.state.pausedClock != nil ? String(localized: "\(ctx.attributes.name) · Paused") : ctx.attributes.name)
                         .font(.caption).foregroundStyle(.secondary)
                     Text(ctx.state.distance).font(.title2.weight(.bold)).monospacedDigit()
                     Text(ctx.state.detail).font(.subheadline).foregroundStyle(.secondary).monospacedDigit()

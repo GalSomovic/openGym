@@ -27,6 +27,9 @@ struct PrivacyPolicyView: View {
 
     var body: some View {
         ScrollView {
+            EnglishOnlyNote(text: "The privacy policy is provided in English.")
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding([.horizontal, .top])
             VStack(alignment: .leading, spacing: 12) {
                 ForEach(Self.blocks, id: \.self) { block in
                     switch block {
@@ -47,6 +50,8 @@ struct PrivacyPolicyView: View {
             .font(.subheadline)
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding()
+            // The policy is in English: it reads left to right whatever the app's language.
+            .environment(\.layoutDirection, .leftToRight)
         }
         .navigationTitle("Privacy policy")
         .navigationBarTitleDisplayMode(.inline)

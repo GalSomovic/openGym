@@ -89,13 +89,13 @@ struct SettingsView: View {
                 }
             }
             .onChange(of: voice) { session.syncSettings() }
-            .confirmationDialog(Text("Convert to \(unitAsk ?? "")?"), isPresented: Binding(get: { unitAsk != nil }, set: { if !$0 { unitAsk = nil } }),
+            .confirmationDialog(Text("Convert to \(Fmt.unit(unitAsk))?"), isPresented: Binding(get: { unitAsk != nil }, set: { if !$0 { unitAsk = nil } }),
                                 titleVisibility: .visible, presenting: unitAsk) { unit in
                 Button("Convert the numbers") { store.setUnit(unit, convert: true) }
                 Button("Keep the numbers, change the label") { store.setUnit(unit, convert: false) }
                 Button("Cancel", role: .cancel) {}
             } message: { _ in
-                Text("Every stored weight — logged sets, working weights, routine targets, body weight, bar weights — is in \(store.prefs()?.unit ?? "kg"). Convert the numbers, or keep them and only change the label?")
+                Text("Every stored weight — logged sets, working weights, routine targets, body weight, bar weights — is in \(Fmt.unit(store.prefs()?.unit)). Convert the numbers, or keep them and only change the label?")
             }
             .navigationTitle("Settings")
         }
@@ -112,17 +112,17 @@ struct SettingsView: View {
     private func general(_ p: Prefs) -> some View {
         Section {
             Picker(selection: Binding(get: { p.unit }, set: { if $0 != p.unit { unitAsk = $0 } })) {
-                Text("kg").tag("kg")
-                Text("lb").tag("lb")
+                Text(Fmt.unit("kg")).tag("kg")
+                Text(Fmt.unit("lb")).tag("lb")
             } label: { Label("Weight unit", systemImage: "scalemass") }
             // Speeds stay stored in km/h; only what is shown and typed follows this (lib/speed.js).
             Picker(selection: pref(p.speedUnit, "speedUnit")) {
-                Text("km/h").tag("kmh")
-                Text("mph").tag("mph")
+                Text(MotionFormat(imperial: false).speedLabel).tag("kmh")
+                Text(MotionFormat(imperial: true).speedLabel).tag("mph")
             } label: { Label("Speed unit", systemImage: "figure.run") }
             Picker(selection: pref(p.wdec, "wdec") { Fmt.sync(store) }) {
-                Text("0.5").tag(1)
-                Text("0.25").tag(2)
+                Text(0.5, format: .number).tag(1)
+                Text(0.25, format: .number).tag(2)
             } label: { Label("Weight decimals", systemImage: "number") }
             Picker(selection: pref(p.weekStart, "weekStart")) {
                 Text(Fmt.weekday(1)).tag(1)
@@ -147,10 +147,10 @@ struct SettingsView: View {
             } label: { Label("Planned sessions start from", systemImage: "list.clipboard") }
             Picker(selection: pref(p.restSec, "restSec")) {
                 Text("Off").tag(0.0)
-                ForEach(options([60, 90, 120, 150, 180], p.restSec), id: \.self) { Text("\(Int($0))s").tag($0) }
+                ForEach(options([60, 90, 120, 150, 180], p.restSec), id: \.self) { Text(Fmt.seconds($0)).tag($0) }
             } label: { Label("Rest timer", systemImage: "timer") }
             Picker(selection: pref(p.restPauseSec, "restPauseSec")) {
-                ForEach(options([10, 15, 20, 30], p.restPauseSec), id: \.self) { Text("\(Int($0))s").tag($0) }
+                ForEach(options([10, 15, 20, 30], p.restPauseSec), id: \.self) { Text(Fmt.seconds($0)).tag($0) }
             } label: { Label("Rest-pause rest", systemImage: "bolt") }
             Picker(selection: Binding(get: { p.effort }, set: { store.setEffort($0) })) {
                 Text("Off").tag("none")
@@ -259,7 +259,7 @@ struct AboutView: View {
             } header: {
                 Text("Thanks to")
             } footer: {
-                Text("GymFree is an independent native version of openGym and runs openGym’s own training engine. Exercise animations © AscendAPI (ExerciseDB), used under its free non-commercial terms. Most videos are U.S. military fitness clips from DVIDS (public domain); others come from wger, Wikimedia Commons, Feeel and Pixabay under their own licences (mostly CC BY-SA, modified). Food values: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, public domain (CC0). \(Disclaimers.dvids)")
+                Text("GymFree is an independent native version of openGym and runs openGym’s own training engine. Exercise animations © AscendAPI (ExerciseDB), used under its free non-commercial terms. Most videos are U.S. military fitness clips from DVIDS (public domain); others come from wger, Wikimedia Commons, Feeel and Pixabay under their own licences (mostly CC BY-SA, modified). Food values: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, public domain (CC0). \(Disclaimers.dvidsTranslated)")
             }
         }
         .navigationTitle("About")
@@ -316,7 +316,7 @@ struct MediaCreditsView: View {
     private func footer(_ source: String) -> some View {
         switch source {
         case "DVIDS":
-            Text("Trimmed, resized, without sound. \(Disclaimers.dvids)")
+            Text("Trimmed, resized, without sound. \(Disclaimers.dvidsTranslated)")
         case "Pixabay":
             Text("Trimmed, cropped and resized. Credit isn't required by the Pixabay Content License but is given anyway.")
         default:

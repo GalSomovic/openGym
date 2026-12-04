@@ -5,6 +5,7 @@ options:
   deploymentTarget:
     iOS: "26.0"
   createIntermediateGroups: true
+  developmentLanguage: en
 settings:
   base:
     DEVELOPMENT_TEAM: 768BZ9W5AR
@@ -13,6 +14,10 @@ settings:
     SWIFT_VERSION: "6.0"
     SWIFT_STRICT_CONCURRENCY: complete
     STRING_CATALOG_GENERATE_SYMBOLS: NO
+    # Localised in String Catalogs (Localizable.xcstrings, InfoPlist.xcstrings), extracted
+    # from the Swift sources at build time.
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
 packages:
   OpenGymCore:
     path: ../OpenGymCore
@@ -77,8 +82,6 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         ENABLE_PREVIEWS: YES
-        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
-        SWIFT_EMIT_LOC_STRINGS: YES
         INFOPLIST_KEY_NSSupportsLiveActivities: YES
         INFOPLIST_KEY_NSAlarmKitUsageDescription: "GymFree rings when a rest is over, even in silent mode, so you know when to start your next set."
         # GPS walks, runs and rides: only while you track one, and it never leaves the phone.

@@ -139,7 +139,7 @@ struct NutritionSetupView: View {
                         Text("More than 3 years").tag("advanced")
                     }
                 }
-                Picker("Split", selection: $fatShare) {
+                Picker(String(localized: "macro.split", defaultValue: "Split", comment: "Picker: how calories are split between fat and carbs"), selection: $fatShare) {
                     Text("Balanced").tag(0.30)
                     Text("Lower fat").tag(0.225)
                     Text("Lower carb").tag(0.40)
@@ -205,6 +205,7 @@ struct NutritionSetupView: View {
 /// The target, or why there is none.
 struct TargetsSummary: View {
     let targets: NutritionTargets?
+    @Environment(GymStore.self) private var store
 
     var body: some View {
         if let t = targets {
@@ -217,16 +218,18 @@ struct TargetsSummary: View {
                     .accessibilityIdentifier("nutrition.edSupport")
                 }
             } else if let kcal = t.kcal {
-                LabeledContent("Calories", value: "\(kcal.formatted()) kcal a day")
-                if let p = t.protein { LabeledContent("Protein", value: "\(p) g") }
-                if let info = t.proteinInfo { LabeledContent("Protein (for information)", value: "about \(info) g") }
-                LabeledContent("Fat", value: "\(t.fat ?? 0) g")
-                LabeledContent("Carbs", value: "\(t.carbs ?? 0) g")
-                LabeledContent("Fibre, at least", value: "\(t.fibre ?? 25) g")
+                LabeledContent("Calories", value: String(localized: "\(kcal.formatted()) kcal a day"))
+                if let p = t.protein { LabeledContent("Protein", value: String(localized: "\(p) g")) }
+                if let info = t.proteinInfo { LabeledContent("Protein (for information)", value: String(localized: "about \(info) g")) }
+                LabeledContent("Fat", value: String(localized: "\(t.fat ?? 0) g"))
+                LabeledContent("Carbs", value: String(localized: "\(t.carbs ?? 0) g"))
+                LabeledContent("Fibre, at least", value: String(localized: "\(t.fibre ?? 25) g"))
                 if let kg = t.kgPerWeek, kg > 0 {
+                    let lb = store.pick("unit", as: String.self) == "lb"
+                    let rate = Fmt.weight(lb ? kg / 0.45359237 : kg, unit: lb ? "lb" : "kg", decimals: 2)
                     Text(t.goal == "lose"
-                         ? "About \(kg.formatted(.number.precision(.fractionLength(0...2)))) kg a week. A realistic aim is 5–10% of your weight over six months."
-                         : "About \(kg.formatted(.number.precision(.fractionLength(0...2)))) kg a week; strength rises faster than size.")
+                         ? "About \(rate) a week. A realistic aim is 5–10% of your weight over six months."
+                         : "About \(rate) a week; strength rises faster than size.")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
                 ForEach(t.notes ?? [], id: \.self) { n in
@@ -283,10 +286,10 @@ struct FoodLogView: View {
                         .disabled(iso >= Self.todayISO)
                 }
                 .listRowSeparator(.hidden)
-                MacroBar(label: "Calories", value: day?.total.kcal ?? 0, target: Double(t?.kcal ?? 0), unit: "kcal")
-                if let p = t?.protein { MacroBar(label: "Protein", value: day?.total.p ?? 0, target: Double(p), unit: "g") }
-                MacroBar(label: "Fat", value: day?.total.f ?? 0, target: Double(t?.fat ?? 0), unit: "g")
-                MacroBar(label: "Carbs", value: day?.total.c ?? 0, target: Double(t?.carbs ?? 0), unit: "g")
+                MacroBar(label: "Calories", value: day?.total.kcal ?? 0, target: Double(t?.kcal ?? 0), unit: Fmt.kcal)
+                if let p = t?.protein { MacroBar(label: "Protein", value: day?.total.p ?? 0, target: Double(p), unit: Fmt.grams) }
+                MacroBar(label: "Fat", value: day?.total.f ?? 0, target: Double(t?.fat ?? 0), unit: Fmt.grams)
+                MacroBar(label: "Carbs", value: day?.total.c ?? 0, target: Double(t?.carbs ?? 0), unit: Fmt.grams)
             }
             if let weekly { Section { Text(weekly).font(.footnote).foregroundStyle(.secondary) } }
             Section {
@@ -415,7 +418,7 @@ struct AddFoodSheet: View {
                     searchSection(saved: saved)
                 } else if let food = picked {
                     Section("Saved food") {
-                        LabeledContent(food.name, value: "\(Int(food.per100.kcal.rounded())) kcal / 100 g")
+                        LabeledContent(food.name, value: String(localized: "\(Int(food.per100.kcal.rounded())) kcal / 100 g"))
                         Button("Choose another food") { picked = nil; grams = nil }
                     }
                 } else if usda != nil {
@@ -525,11 +528,11 @@ struct AddFoodSheet: View {
     @ViewBuilder private var labelSection: some View {
         Section {
             TextField("Name", text: $name).accessibilityIdentifier("food.name")
-            field("Calories (optional)", $kcal, "kcal", id: "kcal")
-            field("Protein", $protein, "g", id: "protein")
-            field("Fat", $fat, "g", id: "fat")
-            field("Carbs", $carbs, "g", id: "carbs")
-            field("Fibre (optional)", $fiber, "g", id: "fiber")
+            field("Calories (optional)", $kcal, Fmt.kcal, id: "kcal")
+            field("Protein", $protein, Fmt.grams, id: "protein")
+            field("Fat", $fat, Fmt.grams, id: "fat")
+            field("Carbs", $carbs, Fmt.grams, id: "carbs")
+            field("Fibre (optional)", $fiber, Fmt.grams, id: "fiber")
             Toggle("Save this food", isOn: $save)
             Button(usda != nil ? "Search for another food" : "Search foods instead") { backToSearch() }
         } header: {
@@ -563,10 +566,10 @@ struct AddFoodSheet: View {
                 }
                 .scrollClipDisabled()
             }
-            field("Amount eaten", $grams, "g", id: "grams")
+            field("Amount eaten", $grams, Fmt.grams, id: "grams")
             if let a = amount {
-                LabeledContent("That's", value: "\(Int(a.kcal.rounded())) kcal")
-                LabeledContent("Protein · fat · carbs", value: "\(fmt(a.p)) · \(fmt(a.f)) · \(fmt(a.c)) g")
+                LabeledContent("That's", value: String(localized: "\(Int(a.kcal.rounded())) kcal"))
+                LabeledContent("Protein · fat · carbs", value: String(localized: "\(fmt(a.p)) · \(fmt(a.f)) · \(fmt(a.c)) g"))
             }
         }
     }
@@ -604,8 +607,15 @@ struct FoodTodayCard: View {
                     Image(systemName: "fork.knife").foregroundStyle(.tint).frame(width: 30)
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Food today")
-                        Text("\(Int((day?.total.kcal ?? 0).rounded())) / \(kcal.formatted()) kcal" + (t.protein.map { " · \(Int((day?.total.p ?? 0).rounded())) / \($0) g protein" } ?? ""))
-                            .font(.subheadline).foregroundStyle(.secondary)
+                        let eaten = Int((day?.total.kcal ?? 0).rounded()), protein = Int((day?.total.p ?? 0).rounded())
+                        Group {
+                            if let p = t.protein {
+                                Text("\(eaten.formatted()) / \(kcal.formatted()) kcal · \(protein) / \(p) g protein")
+                            } else {
+                                Text("\(eaten.formatted()) / \(kcal.formatted()) kcal")
+                            }
+                        }
+                        .font(.subheadline).foregroundStyle(.secondary)
                     }
                 }
             }

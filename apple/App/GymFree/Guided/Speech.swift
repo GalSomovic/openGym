@@ -26,8 +26,9 @@ enum Speech {
     }
 
     static func weightWords(_ w: Double, unit: String) -> String {
-        let n = Fmt.num(w, decimals: 2)
-        return unit == "lb" ? String(localized: "\(n) pounds") : String(localized: "\(n) kilos")
+        // "60 kilograms", "1 килограмм", "60 קילוגרם": the unit in words, in the right plural form.
+        Measurement(value: w, unit: Fmt.massUnit(unit)).formatted(
+            .measurement(width: .wide, usage: .asProvided, numberFormatStyle: .number.precision(.fractionLength(0...2))))
     }
 
     static func restStart(_ seconds: Double) -> String {

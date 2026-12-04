@@ -4,7 +4,7 @@ import XCTest
 final class DataSettingsTests: XCTestCase {
     private func launch(_ extra: [String] = [], env: [String: String] = [:]) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFReset", "YES", "-GFStarter", "full-body", "-GFTab", "settings"] + extra
+        app.launchArguments = Launch.englishUS + ["-GFReset", "YES", "-GFStarter", "full-body", "-GFTab", "settings"] + extra
         app.launchEnvironment = env
         app.launch()
         return app

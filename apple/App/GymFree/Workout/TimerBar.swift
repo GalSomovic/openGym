@@ -31,7 +31,7 @@ struct TimerBar: View {
             .frame(width: 40, height: 40)
             VStack(alignment: .leading, spacing: 0) {
                 Text(r.ready ? "Ready" : r.paused != nil ? "Paused" : "Rest").font(.caption).foregroundStyle(.secondary)
-                Text(r.ready ? "Go!" : Self.clock(left)).font(.title2.weight(.bold).monospacedDigit())
+                Text(r.ready ? String(localized: "Go!") : Self.clock(left)).font(.title2.weight(.bold).monospacedDigit())
                     .contentTransition(.numericText(countsDown: true))
             }
             Spacer()
@@ -70,8 +70,5 @@ struct TimerBar: View {
         return h.overtime && over > 0 ? "+" + clock(over.rounded(.down)) : clock(max(0, -over))
     }
 
-    static func clock(_ seconds: Double) -> String {
-        let s = Int(seconds.rounded(.up))
-        return String(format: "%d:%02d", s / 60, s % 60)
-    }
+    static func clock(_ seconds: Double) -> String { Fmt.clock(seconds.rounded(.up)) }
 }

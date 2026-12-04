@@ -126,7 +126,6 @@ struct WorkoutView: View {
         } message: {
             if let f = finishAsk {
                 Text(f.done == 0 ? "You haven’t checked off any sets. Finish the workout anyway?"
-                     : f.total - f.done == 1 ? "1 set still unchecked. Finish the workout now?"
                      : "\(f.total - f.done) sets still unchecked. Finish the workout now?")
             }
         }
@@ -203,8 +202,7 @@ struct WorkoutView: View {
     }
 
     static func elapsed(from start: Date, to now: Date) -> String {
-        let s = max(0, Int(now.timeIntervalSince(start)))
-        return s >= 3600 ? String(format: "%d:%02d:%02d", s / 3600, s / 60 % 60, s % 60) : String(format: "%d:%02d", s / 60, s % 60)
+        Fmt.clock(now.timeIntervalSince(start))
     }
 
     @ToolbarContentBuilder

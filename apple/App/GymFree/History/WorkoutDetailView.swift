@@ -204,7 +204,7 @@ struct WorkoutDurationSheet: View {
             Form {
                 Section {
                     NumberStepper(label: "Duration", value: Binding(get: { Double(minutes) }, set: { minutes = Int($0.rounded()) }),
-                                  step: 5, range: 0...1440, unit: String(localized: "min"))
+                                  step: 5, range: 0...1440, unit: Fmt.unitSymbol(UnitDuration.minutes))
                 } footer: {
                     if minutes < 1 {
                         Text("Enter how long it took — at least 1 minute.").foregroundStyle(.red)
@@ -244,14 +244,14 @@ private struct ActivityDetailSection: View {
             }
             LabeledContent("Distance", value: activity.distance)
                 .accessibilityIdentifier("detail.distance")
-            LabeledContent("Moving time", value: MotionFormat.clock(activity.movingSec))
+            LabeledContent("Moving time", value: Fmt.clock(activity.movingSec))
             if activity.activityKind == .cycle {
                 LabeledContent("Average speed", value: activity.speed)
             } else if let pace = activity.pace {
                 LabeledContent("Average pace", value: pace)
             }
             if let up = activity.ascent, up >= 1 {
-                LabeledContent("Climb", value: "\(Int(up)) m")
+                LabeledContent("Climb", value: Measurement(value: up.rounded(), unit: UnitLength.meters).formatted(.measurement(width: .abbreviated, usage: .asProvided)))
             }
             if activity.hk != nil {
                 Label("Saved to Apple Health", systemImage: "heart.fill").font(.footnote).foregroundStyle(.secondary)

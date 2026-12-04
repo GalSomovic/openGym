@@ -4,7 +4,7 @@ import XCTest
 final class HistoryFlowTests: XCTestCase {
     private func launch(_ extra: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFReset", "YES", "-GFStarter", "full-body"] + extra
+        app.launchArguments = Launch.englishUS + ["-GFReset", "YES", "-GFStarter", "full-body"] + extra
         app.launch()
         return app
     }

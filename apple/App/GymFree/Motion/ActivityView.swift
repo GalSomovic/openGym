@@ -64,19 +64,19 @@ struct ActivityView: View {
             if tracker.isActive {
                 ToolbarItem(placement: .primaryAction) {
                     Button(role: .destructive) { askDiscard = true } label: { Image(systemName: "trash") }
-                        .accessibilityLabel(Text("Discard \(tracker.kind.title.lowercased())"))
+                        .accessibilityLabel(Text(tracker.kind.discardLabel))
                         .accessibilityIdentifier("activity.discard")
                 }
             }
         }
-        .confirmationDialog("Finish \(tracker.kind.title.lowercased())?", isPresented: $askFinish, titleVisibility: .visible) {
+        .confirmationDialog(tracker.kind.finishQuestion, isPresented: $askFinish, titleVisibility: .visible) {
             Button("Save") { tracker.finish() }
                 .accessibilityIdentifier("activity.save")
             Button("Keep going", role: .cancel) {}
         } message: {
-            Text("It goes into your history\(health.writesWorkouts ? String(localized: " and Apple Health") : "").")
+            Text(health.writesWorkouts ? "It goes into your history and Apple Health." : "It goes into your history.")
         }
-        .confirmationDialog("Discard \(tracker.kind.title.lowercased())?", isPresented: $askDiscard, titleVisibility: .visible) {
+        .confirmationDialog(tracker.kind.discardQuestion, isPresented: $askDiscard, titleVisibility: .visible) {
             Button("Discard", role: .destructive) { tracker.discard(); dismiss() }
         } message: {
             Text("Nothing of it is saved.")
@@ -147,12 +147,12 @@ struct ActivityView: View {
                         Text(f.imperial ? "miles" : "kilometres").font(.subheadline).foregroundStyle(.secondary)
                     }
                     HStack {
-                        stat(MotionFormat.clock(moving), tracker.phase == .paused ? "Paused" : "Time")
+                        stat(Fmt.clock(moving), tracker.phase == .paused ? "Paused" : "Time")
                         if tracker.kind == .cycle {
-                            stat(f.speed(kmh: RouteMath.speedKmh(seconds: moving, meters: tracker.meters)), "Avg \(f.speedUnit)")
+                            stat(f.speed(kmh: RouteMath.speedKmh(seconds: moving, meters: tracker.meters)), "Avg \(f.speedLabel)")
                         } else {
-                            stat(f.pace(RouteMath.pace(seconds: moving, meters: tracker.meters, perMeters: f.perMeters)), "Avg pace /\(f.distanceUnit)")
-                            stat(f.pace(tracker.currentPace(perMeters: f.perMeters)), "Pace /\(f.distanceUnit)")
+                            stat(Fmt.pace(RouteMath.pace(seconds: moving, meters: tracker.meters, perMeters: f.perMeters)), "Avg pace /\(f.distanceLabel)")
+                            stat(Fmt.pace(tracker.currentPace(perMeters: f.perMeters)), "Pace /\(f.distanceLabel)")
                         }
                     }
                 }
@@ -188,7 +188,7 @@ struct ActivityView: View {
                         .buttonStyle(.bordered)
                 } else {
                     Button { tracker.start() } label: {
-                        Label("Start \(tracker.kind.title.lowercased())", systemImage: "play.fill")
+                        Label(tracker.kind.startLabel, systemImage: "play.fill")
                             .frame(maxWidth: .infinity).fontWeight(.semibold)
                     }
                     .buttonStyle(.borderedProminent)
@@ -242,7 +242,7 @@ struct ActivitySummaryView: View {
                     .font(.system(size: 56))
                     .foregroundStyle(Color.accentColor)
                     .padding(.top, 20)
-                Text("\(finished.kind.title) saved").font(.largeTitle.weight(.bold))
+                Text(finished.kind.savedTitle).font(.largeTitle.weight(.bold))
                     .accessibilityIdentifier("activity.saved")
                 if finished.segments.contains(where: { $0.count > 1 }) {
                     RouteMapView(segments: finished.segments)
@@ -251,16 +251,16 @@ struct ActivitySummaryView: View {
                 }
                 Grid(horizontalSpacing: 12, verticalSpacing: 12) {
                     GridRow {
-                        tile("\(f.distance(finished.meters)) \(f.distanceUnit)", "Distance")
-                        tile(MotionFormat.clock(finished.movingSec), "Moving time")
+                        tile(f.distanceText(finished.meters), "Distance")
+                        tile(Fmt.clock(finished.movingSec), "Moving time")
                     }
                     GridRow {
                         if finished.kind == .cycle {
-                            tile("\(f.speed(kmh: RouteMath.speedKmh(seconds: finished.movingSec, meters: finished.meters))) \(f.speedUnit)", "Avg speed")
+                            tile(f.speedText(kmh: RouteMath.speedKmh(seconds: finished.movingSec, meters: finished.meters)), "Avg speed")
                         } else {
-                            tile("\(f.pace(RouteMath.pace(seconds: finished.movingSec, meters: finished.meters, perMeters: f.perMeters))) /\(f.distanceUnit)", "Avg pace")
+                            tile(f.paceText(RouteMath.pace(seconds: finished.movingSec, meters: finished.meters, perMeters: f.perMeters)), "Avg pace")
                         }
-                        tile(finished.ascent >= 1 ? "\(Int(finished.ascent.rounded())) m" : "—", "Climb")
+                        tile(finished.ascent >= 1 ? Measurement(value: finished.ascent.rounded(), unit: UnitLength.meters).formatted(.measurement(width: .abbreviated, usage: .asProvided)) : "—", "Climb")
                     }
                 }
                 if toHealth {
@@ -301,15 +301,15 @@ struct ActivityBanner: View {
         if tracker.isActive {
             Button(action: open) {
                 LinkRow(symbol: tracker.kind.symbol, tint: .accentColor,
-                        title: Text(tracker.phase == .paused ? "\(tracker.kind.title) paused" : "\(tracker.kind.title) in progress"),
-                        subtitle: "\(f.distance(tracker.meters)) \(f.distanceUnit)", trailing: "chevron.forward")
+                        title: Text(tracker.phase == .paused ? tracker.kind.pausedTitle : tracker.kind.inProgressTitle),
+                        subtitle: f.distanceText(tracker.meters), trailing: "chevron.forward")
             }
             .buttonStyle(.plain)
             .accessibilityIdentifier("today.activityInProgress")
         } else if let d = tracker.recovered {
             VStack(alignment: .leading, spacing: 10) {
-                LinkRow(symbol: d.kind.symbol, tint: .orange, title: Text("Unfinished \(d.kind.title.lowercased())"),
-                        subtitle: "\(d.startedAt.formatted(date: .abbreviated, time: .shortened)) · \(f.distance(d.meters)) \(f.distanceUnit)",
+                LinkRow(symbol: d.kind.symbol, tint: .orange, title: Text(d.kind.unfinishedTitle),
+                        subtitle: "\(d.startedAt.formatted(date: .abbreviated, time: .shortened)) · \(f.distanceText(d.meters))",
                         trailing: "exclamationmark.circle")
                 HStack {
                     Button("Save it") { tracker.saveRecovered() }.buttonStyle(.borderedProminent)
@@ -317,6 +317,74 @@ struct ActivityBanner: View {
                 }
                 .controlSize(.small)
             }
+        }
+    }
+}
+
+extension ActivityKind {
+    // Whole phrases rather than "Start " + a lowercased title: words change with grammatical
+    // gender and case in most languages.
+    var startLabel: LocalizedStringKey {
+        switch self {
+        case .walk: "Start walk"
+        case .run: "Start run"
+        case .cycle: "Start ride"
+        }
+    }
+
+    var finishQuestion: LocalizedStringKey {
+        switch self {
+        case .walk: "Finish walk?"
+        case .run: "Finish run?"
+        case .cycle: "Finish ride?"
+        }
+    }
+
+    var discardQuestion: LocalizedStringKey {
+        switch self {
+        case .walk: "Discard walk?"
+        case .run: "Discard run?"
+        case .cycle: "Discard ride?"
+        }
+    }
+
+    var discardLabel: LocalizedStringKey {
+        switch self {
+        case .walk: "Discard walk"
+        case .run: "Discard run"
+        case .cycle: "Discard ride"
+        }
+    }
+
+    var savedTitle: LocalizedStringKey {
+        switch self {
+        case .walk: "Walk saved"
+        case .run: "Run saved"
+        case .cycle: "Ride saved"
+        }
+    }
+
+    var pausedTitle: LocalizedStringKey {
+        switch self {
+        case .walk: "Walk paused"
+        case .run: "Run paused"
+        case .cycle: "Ride paused"
+        }
+    }
+
+    var inProgressTitle: LocalizedStringKey {
+        switch self {
+        case .walk: "Walk in progress"
+        case .run: "Run in progress"
+        case .cycle: "Ride in progress"
+        }
+    }
+
+    var unfinishedTitle: LocalizedStringKey {
+        switch self {
+        case .walk: "Unfinished walk"
+        case .run: "Unfinished run"
+        case .cycle: "Unfinished ride"
         }
     }
 }

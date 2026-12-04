@@ -25,9 +25,9 @@ struct WeightInput: View {
                             guard focused, let v = Double(new.replacingOccurrences(of: ",", with: ".")) else { return }
                             value = v
                         }
-                        .accessibilityLabel(Text("Weight (\(unit))"))
+                        .accessibilityLabel(Text("Weight (\(Fmt.unit(unit)))"))
                         .accessibilityIdentifier("weight.field")
-                    Text(unit).font(.title3).foregroundStyle(.secondary)
+                    Text(Fmt.unit(unit)).font(.title3).foregroundStyle(.secondary)
                 }
                 round("plus", by: 0.1).accessibilityLabel(Text("Increase by \(Fmt.num(0.1))"))
             }

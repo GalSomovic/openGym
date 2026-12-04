@@ -51,12 +51,26 @@ final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
         guard enabled, voice, !text.isEmpty else { return }
         guard acquire(duck: true) else { return }
         let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = AVSpeechSynthesisVoice(language: Locale.preferredLanguages.first)
+        utterance.voice = AVSpeechSynthesisVoice(language: Self.speechLanguage)
         utterance.rate = AVSpeechUtteranceDefaultSpeechRate * 1.05
         utterance.volume = 1
         pending += 1
         speaking += 1
         speech.speak(utterance)
+    }
+
+    /// The voice speaks the language the app is shown in (not just the phone's first language,
+    /// which GymFree may not be translated into), in the user's own regional variant when they
+    /// have one: en-GB, pt-PT, zh-CN for Simplified Chinese.
+    static var speechLanguage: String? {
+        guard let app = Bundle.main.preferredLocalizations.first else { return nil }
+        let appLocale = Locale(identifier: app)
+        let match = Locale.preferredLanguages.map(Locale.init(identifier:))
+            .first { $0.language.languageCode == appLocale.language.languageCode }
+        let locale = match ?? appLocale
+        guard let code = locale.language.languageCode?.identifier else { return app }
+        if let region = locale.region?.identifier { return "\(code)-\(region)" }
+        return code == "zh" ? "zh-CN" : code
     }
 
     private func tones(_ notes: [(Double, Double)], gap: Double = 0.02) {

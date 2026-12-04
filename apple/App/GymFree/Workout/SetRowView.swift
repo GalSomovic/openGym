@@ -144,11 +144,11 @@ struct SetRowView: View {
         }
         ForEach(Array(source.drops.enumerated()), id: \.offset) { di, d in
             HStack(spacing: 8) {
-                Text("Drop \(di + 1)").font(.caption).foregroundStyle(.secondary).frame(width: 56, alignment: .leading)
-                SetValueCell(value: d.w, decimals: 2, label: "Weight", compact: true) { v in
+                Text("Drop \(di + 1)").font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7).frame(width: 56, alignment: .leading)
+                SetValueCell(value: d.w, decimals: 2, label: String(localized: "Weight"), compact: true) { v in
                     if let v { store.setDrop(entry, index, di, "w", v, side: side) }
                 } step: { store.bumpDrop(entry, index, di, "w", $0, side: side) }
-                SetValueCell(value: d.r, decimals: 0, label: "Reps", compact: true) { v in
+                SetValueCell(value: d.r, decimals: 0, label: String(localized: "Reps"), compact: true) { v in
                     if let v { store.setDrop(entry, index, di, "r", v, side: side) }
                 } step: { store.bumpDrop(entry, index, di, "r", $0, side: side) }
                 Button { store.removeDrop(entry, index, di) } label: { Image(systemName: "xmark") }
@@ -158,11 +158,11 @@ struct SetRowView: View {
         }
         ForEach(Array(source.bursts.enumerated()), id: \.offset) { ci, c in
             HStack(spacing: 8) {
-                Text("Burst \(ci + 1)").font(.caption).foregroundStyle(.secondary).frame(width: 56, alignment: .leading)
-                SetValueCell(value: c.r, decimals: 0, label: "Reps", compact: true) { v in
+                Text("Burst \(ci + 1)").font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.7).frame(width: 56, alignment: .leading)
+                SetValueCell(value: c.r, decimals: 0, label: String(localized: "Reps"), compact: true) { v in
                     if let v { store.setBurst(entry, index, ci, v, side: side) }
                 } step: { dir in store.setBurst(entry, index, ci, max(0, (c.r ?? 0) + Double(dir)), side: side) }
-                Text("\(Int(c.restSec ?? 15))s").font(.caption).foregroundStyle(.secondary)
+                Text(Fmt.seconds(c.restSec ?? 15)).font(.caption).foregroundStyle(.secondary)
                 Spacer()
                 Button { store.removeBurst(entry, index, ci) } label: { Image(systemName: "xmark") }
                     .buttonStyle(.borderless).accessibilityLabel(Text("Remove burst"))

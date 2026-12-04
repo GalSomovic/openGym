@@ -6,7 +6,7 @@ import XCTest
 final class MotionFlowTests: XCTestCase {
     private func launch(_ extra: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFReset", "YES", "-GFTab", "today", "-GFFakeRoute", "YES", "-GFNoHealth", "YES"] + extra
+        app.launchArguments = Launch.englishUS + ["-GFReset", "YES", "-GFTab", "today", "-GFFakeRoute", "YES", "-GFNoHealth", "YES"] + extra
         app.launch()
         return app
     }
@@ -73,7 +73,7 @@ final class MotionFlowTests: XCTestCase {
 
     func testAppleHealthIsOffUntilTurnedOn() {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFTab", "settings", "-GFNoHealth", "YES"]
+        app.launchArguments = Launch.englishUS + ["-GFTab", "settings", "-GFNoHealth", "YES"]
         app.launch()
         let row = app.buttons["settings.health"]
         for _ in 0..<6 where !(row.exists && row.isHittable) { app.swipeUp() }
