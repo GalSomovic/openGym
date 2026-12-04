@@ -16,6 +16,8 @@ final class TodayRouter {
         case progress(String)
         case progressPicker
         case balance
+        /// The running workout: one exercise (or superset) full screen, by its unit index.
+        case sessionUnit(Int)
     }
 
     enum Sheet: Identifiable, Hashable {

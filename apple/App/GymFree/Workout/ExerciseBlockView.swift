@@ -32,6 +32,7 @@ struct ExerciseBlockView: View {
                 ExerciseAnimation(exerciseId: e.id, toggle: true, naturalShape: true)
                     .frame(maxWidth: compact ? 260 : .infinity, maxHeight: compact ? 220 : 420)
                     .frame(maxWidth: .infinity)
+                    .background(Color.black)
                     .clipShape(.rect(cornerRadius: 16))
                     .overlay(alignment: .topTrailing) {
                         Button { withAnimation { demoHidden = true } } label: {

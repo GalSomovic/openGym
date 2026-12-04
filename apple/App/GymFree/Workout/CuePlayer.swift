@@ -1,11 +1,10 @@
 import AVFoundation
 import UIKit
 
-/// Chimes and spoken cues that play over whatever music is already going. The audio session
-/// is only active while a cue sounds, always with `.mixWithOthers` so the music never stops.
-/// Chimes play at full level on top of the music without touching it; only speech adds
-/// `.duckOthers`, which dips the music (by the amount iOS chooses) while the words are said.
-/// Deactivating with `.notifyOthersOnDeactivation` brings it straight back up.
+/// Chimes and spoken cues that play on top of whatever music is already going. Everything plays
+/// in the `.ambient` mode the app rests in: it can never pause or dip another app's audio (the
+/// `.playback` mode with `.duckOthers` tried, and some music apps paused outright), and it obeys
+/// the silent switch, so a muted phone stays quiet. Cues are loud enough to cut through instead.
 @MainActor
 final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
     /// openGym's `sound` setting.
@@ -25,8 +24,6 @@ final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
         return s
     }()
     private var pending = 0
-    /// Utterances still to finish: the music stays dipped only while one is.
-    private var speaking = 0
     private var releaseTask: Task<Void, Never>?
 
     private func wireIfNeeded() {
@@ -49,13 +46,12 @@ final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
 
     func say(_ text: String) {
         guard enabled, voice, !text.isEmpty else { return }
-        guard acquire(duck: true) else { return }
+        guard acquire() else { return }
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = AVSpeechSynthesisVoice(language: Self.speechLanguage)
         utterance.rate = AVSpeechUtteranceDefaultSpeechRate * 1.05
         utterance.volume = 1
         pending += 1
-        speaking += 1
         speech.speak(utterance)
     }
 
@@ -74,7 +70,7 @@ final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
     }
 
     private func tones(_ notes: [(Double, Double)], gap: Double = 0.02) {
-        guard enabled, acquire(duck: speaking > 0) else { return }
+        guard enabled, acquire() else { return }
         let buffer = Self.render(notes, gap: gap)
         do {
             wireIfNeeded()
@@ -110,15 +106,11 @@ final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
         return buffer
     }
 
-    private func acquire(duck: Bool) -> Bool {
+    private func acquire() -> Bool {
         releaseTask?.cancel()
         do {
-            let session = AVAudioSession.sharedInstance()
-            let options: AVAudioSession.CategoryOptions = duck ? [.mixWithOthers, .duckOthers] : [.mixWithOthers]
-            if session.category != .playback || session.categoryOptions != options {
-                try session.setCategory(.playback, mode: duck ? .voicePrompt : .default, options: options)
-            }
-            try session.setActive(true)
+            Self.mixWithMusic()
+            try AVAudioSession.sharedInstance().setActive(true)
             return true
         } catch {
             return false
@@ -130,25 +122,14 @@ final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
         if pending == 0 { release() }
     }
 
-    /// A moment after the last cue, so back-to-back cues do not pump the music up and down.
+    /// A moment after the last cue, so back-to-back cues share one activation.
     private func release() {
         releaseTask?.cancel()
         releaseTask = Task { [weak self] in
             try? await Task.sleep(for: .milliseconds(350))
             guard !Task.isCancelled, let self, self.pending == 0 else { return }
             if self.wired { self.engine.pause() }
-            // Deactivating fails while audio is still draining; a session left active would keep
-            // the music dipped, so try again a few times before settling.
-            for _ in 0..<4 {
-                do {
-                    try AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
-                    break
-                } catch {
-                    try? await Task.sleep(for: .milliseconds(250))
-                    guard !Task.isCancelled, self.pending == 0 else { return }
-                }
-            }
-            Self.mixWithMusic()
+            try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
         }
     }
 
@@ -167,15 +148,10 @@ final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
     }
 
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
-        Task { @MainActor in self.spoke() }
+        Task { @MainActor in self.done() }
     }
 
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
-        Task { @MainActor in self.spoke() }
-    }
-
-    private func spoke() {
-        speaking = max(0, speaking - 1)
-        done()
+        Task { @MainActor in self.done() }
     }
 }

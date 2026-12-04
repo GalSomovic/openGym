@@ -33,6 +33,7 @@ struct GuidedWorkoutView: View {
             }
             .frame(maxWidth: 640)
             .frame(maxWidth: .infinity)
+            .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button { close() } label: { Image(systemName: "list.bullet") }
@@ -81,9 +82,12 @@ private struct StepPanel: View {
         ScrollView {
             VStack(spacing: 14) {
                 // The credit line under the demo names the right source for each version.
+                // Rounded as one card with its switcher, like the exercise screen.
                 ExerciseAnimation(exerciseId: step.exerciseId, toggle: true, naturalShape: true)
                     .frame(maxWidth: .infinity, maxHeight: demoSize)
-                    .clipShape(.rect(cornerRadius: 22))
+                    .background(Color.black)
+                    .clipShape(.rect(cornerRadius: 16))
+                    .padding(.horizontal)
                     .padding(.top, 4)
                 VStack(spacing: 6) {
                     Text(catalog.name(step.exerciseId))

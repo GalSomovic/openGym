@@ -101,6 +101,8 @@ def text(info, version, shots):
     for locale in set(info_locs) - set(SHIP):
         print("remove", locale)
         ok(f"remove info {locale}", asc.call("DELETE", f"/v1/appInfoLocalizations/{info_locs[locale]}"))
+    # Removing a locale's app info takes its version page with it; only strays are left.
+    version_locs = by_locale(f"/v1/appStoreVersions/{version}/appStoreVersionLocalizations")
     for locale in set(version_locs) - set(SHIP):
         ok(f"remove version {locale}", asc.call("DELETE", f"/v1/appStoreVersionLocalizations/{version_locs[locale]}"))
     for locale in SHIP:

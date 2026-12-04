@@ -1,17 +1,17 @@
 import OpenGymCore
 import SwiftUI
 
-/// The running session (Workout.jsx ActiveWorkout). Cards show one exercise (or superset) at a
-/// time with Prev and Next; List and Compact stack the whole session.
+/// The running session (Workout.jsx ActiveWorkout): the list of the session's exercises; each opens
+/// full screen with its demo and sets.
 struct WorkoutView: View {
-    var onSummaryClosed: () -> Void = {}
+    /// The finished workout's summary (owned by the Today tab).
+    @Binding var summary: FinishSummary?
     @Environment(GymStore.self) private var store
     @Environment(WorkoutSession.self) private var session
     @Environment(ExerciseCatalog.self) private var catalog
     @Environment(HealthSync.self) private var health
     @State private var adding = false
     @State private var finishAsk: FinishCheck?
-    @State private var summary: FinishSummary?
     @State private var discardAsk = false
     @State private var renaming = false
     @State private var newName = ""
@@ -26,82 +26,36 @@ struct WorkoutView: View {
         if let a = store.active {
             content(a)
         } else if let summary {
-            FinishSummaryView(summary: summary) {
-                self.summary = nil
-                onSummaryClosed()
-            }
-        } else {
-            Color.clear.onAppear(perform: onSummaryClosed)
+            FinishSummaryView(summary: summary) { self.summary = nil }
         }
     }
 
-    private func layout(_ a: ActiveSession) -> String { a.workoutView ?? store.pick("workoutView", as: String.self) ?? "cards" }
-
     @ViewBuilder
     private func content(_ a: ActiveSession) -> some View {
-        let mode = layout(a)
-        let cur = min(max(a.cur, 0), max(0, a.entries.count - 1))
-        let unitIdx = a.units.firstIndex { $0.contains(cur) } ?? 0
-        ScrollViewReader { proxy in
-            ScrollView {
-                VStack(alignment: .leading, spacing: 18) {
-                    header(a)
-                    if a.entries.isEmpty {
-                        ContentUnavailableView("No exercises yet", systemImage: "dumbbell",
-                                               description: Text("Add your first exercise to get going."))
-                    } else if mode == "cards" {
-                        let unit = a.units[safe: unitIdx] ?? []
-                        if unit.count > 1 { SupersetLabel() }
-                        ForEach(unit, id: \.self) { i in
-                            ExerciseBlockView(entry: i, showDemo: true, compact: unit.count > 1)
-                                .id(i)
-                        }
-                        HStack {
-                            Button { store.navigate(-1) } label: { Label("Prev", systemImage: "chevron.backward") }
-                                .disabled(unitIdx <= 0)
-                            Spacer()
-                            Text("\(unitIdx + 1) / \(a.units.count)").font(.footnote).foregroundStyle(.secondary).monospacedDigit()
-                            Spacer()
-                            Button { store.navigate(1) } label: {
-                                Label("Next", systemImage: "chevron.forward").labelStyle(TrailingIconLabelStyle())
-                            }
-                            .disabled(unitIdx >= a.units.count - 1)
-                        }
-                        .buttonStyle(.bordered)
-                    } else {
-                        ForEach(Array(a.units.enumerated()), id: \.offset) { ui, unit in
-                            VStack(alignment: .leading, spacing: 14) {
-                                if unit.count > 1 { SupersetLabel() }
-                                ForEach(unit, id: \.self) { i in
-                                    ExerciseBlockView(entry: i, showDemo: mode == "list", compact: mode == "compact").id(i)
-                                }
-                            }
-                            .padding(12)
-                            .background(ui == unitIdx ? Color.accentColor.opacity(0.08) : .clear, in: .rect(cornerRadius: 18))
-                            .onTapGesture(count: 2) { store.setCurrent(unit[0]) }
-                        }
-                    }
-                    Button { adding = true } label: {
-                        Label("Add exercise", systemImage: "plus").frame(maxWidth: .infinity)
-                    }
-                    .buttonStyle(.bordered)
-                    .controlSize(.large)
+        // The session at a glance: one row per exercise (a superset's rows grouped), and the
+        // exercise itself, with its demo and sets, one tap in. The common path (guided mode, or
+        // pick an exercise and log it) is up front; everything else sits in the ⋯ menu.
+        List {
+            Section { header(a) }
+            Section {
+                if a.entries.isEmpty {
+                    Text("Add your first exercise to get going.").foregroundStyle(.secondary)
                 }
-                .padding(.horizontal)
-                .padding(.bottom, 24)
-                .frame(maxWidth: 720)
-                .frame(maxWidth: .infinity)
-            }
-            .scrollDismissesKeyboard(.interactively)
-            .onChange(of: a.cur) { _, new in
-                if mode != "cards" { withAnimation { proxy.scrollTo(new, anchor: .top) } }
+                ForEach(Array(a.units.enumerated()), id: \.offset) { ui, unit in
+                    NavigationLink(value: TodayRouter.Route.sessionUnit(ui)) {
+                        UnitRow(unit: unit, current: unit.contains(a.cur))
+                    }
+                    .accessibilityIdentifier("workout.unit.\(ui)")
+                }
+                Button { adding = true } label: { Label("Add exercise", systemImage: "plus") }
+            } header: {
+                Text("Exercises")
             }
         }
-        .safeAreaInset(edge: .bottom) {
-            if !guided, session.rest != nil || session.hold != nil { TimerBar().padding(.horizontal).padding(.bottom, 6) }
-        }
+        .safeAreaInset(edge: .bottom) { bottomBar(a) }
         .navigationTitle(a.name ?? "")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar(.hidden, for: .tabBar)
         .toolbar { toolbar(a) }
         .sheet(isPresented: $adding) { addSheet(a) }
         .sheet(isPresented: $addingRoutine) { AddRoutineToSessionSheet() }
@@ -162,16 +116,6 @@ struct WorkoutView: View {
 
     private func header(_ a: ActiveSession) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            if !a.entries.isEmpty && !a.isBackfill && !a.isEditing {
-                Button { guided = true } label: {
-                    Label("Guided mode", systemImage: "figure.strengthtraining.traditional")
-                        .font(.headline)
-                        .frame(maxWidth: .infinity, minHeight: 44)
-                }
-                .buttonStyle(.borderedProminent)
-                .buttonBorderShape(.roundedRectangle(radius: 14))
-                .accessibilityHint(Text("One set at a time, with spoken cues over your music"))
-            }
             HStack {
                 if a.isEditing {
                     Label("Edit workout", systemImage: "pencil").font(.subheadline).foregroundStyle(.orange)
@@ -198,6 +142,24 @@ struct WorkoutView: View {
                 .buttonStyle(.plain)
                 .accessibilityHint(Text("Edit the session note"))
             }
+        }
+    }
+
+    /// The one big action at the bottom: the rest timer while resting, otherwise guided mode.
+    @ViewBuilder
+    private func bottomBar(_ a: ActiveSession) -> some View {
+        if !guided, session.rest != nil || session.hold != nil {
+            TimerBar().padding(.horizontal).padding(.bottom, 6)
+        } else if !a.entries.isEmpty && !a.isBackfill && !a.isEditing {
+            Button { guided = true } label: {
+                Label("Guided mode", systemImage: "figure.strengthtraining.traditional")
+                    .font(.headline)
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            }
+            .buttonStyle(.glassProminent)
+            .padding(.horizontal)
+            .padding(.bottom, 6)
+            .accessibilityHint(Text("One set at a time, with spoken cues over your music"))
         }
     }
 
@@ -228,14 +190,6 @@ struct WorkoutView: View {
                 Button("Rename workout", systemImage: "pencil") { newName = a.name ?? ""; renaming = true }
                 Button("Add routine", systemImage: "plus.square.on.square") { addingRoutine = true }
                 Button("Don’t count for progression", systemImage: "pause.circle") { store.toggleSessionNoProgression() }
-                Picker(selection: Binding(get: { layout(a) }, set: { store.setWorkoutView($0) })) {
-                    Label("Cards", systemImage: "rectangle.portrait").tag("cards")
-                    Label("List", systemImage: "list.bullet").tag("list")
-                    Label("Compact", systemImage: "list.dash").tag("compact")
-                } label: {
-                    Label("Layout", systemImage: "square.grid.2x2")
-                }
-                .pickerStyle(.menu)
             } label: { Image(systemName: "ellipsis") }
             .accessibilityLabel(Text("More"))
         }
@@ -292,7 +246,7 @@ struct WorkoutView: View {
     }
 }
 
-private struct SupersetLabel: View {
+struct SupersetLabel: View {
     var body: some View {
         Label("Superset", systemImage: "link").font(.caption.weight(.semibold)).foregroundStyle(Color.accentColor)
             .textCase(.uppercase)

@@ -31,10 +31,12 @@ final class HistoryFlowTests: XCTestCase {
 
     func testFinishedWorkoutIsInHistoryAndItsDetailOpens() {
         let app = launch(["-GFTab", "today", "-GFStart", "0"])
+        app.openExercise()
         let tick = app.buttons["Mark set done"].firstMatch
         XCTAssertTrue(tick.waitForExistence(timeout: 5))
         tick.tap()
         if app.buttons["Skip rest"].waitForExistence(timeout: 2) { app.buttons["Skip rest"].tap() }
+        app.backToWorkout()
         let finish = app.buttons["Finish"]
         XCTAssertTrue(finish.waitForExistence(timeout: 3))
         finish.tap()

@@ -20,12 +20,14 @@ final class WorkoutFlowTests: XCTestCase {
         XCTAssertTrue(skipWeighIn.waitForExistence(timeout: 3), "the weigh-in comes first")
         skipWeighIn.tap()
 
+        app.openExercise()
         let tick = app.buttons["Mark set done"].firstMatch
         XCTAssertTrue(tick.waitForExistence(timeout: 5))
         tick.tap()
         XCTAssertTrue(app.buttons["Skip rest"].waitForExistence(timeout: 3), "a rest starts after a set")
         app.buttons["Skip rest"].tap()
 
+        app.backToWorkout()
         app.buttons["Finish"].tap()
         let finishEarly = app.buttons["Finish workout"]
         XCTAssertTrue(finishEarly.waitForExistence(timeout: 3), "finishing early asks first")
@@ -37,6 +39,7 @@ final class WorkoutFlowTests: XCTestCase {
 
     func testStepperChangesTheWeight() {
         let app = launch(["-GFTab", "today", "-GFStart", "0"])
+        app.openExercise()
         let plus = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Increase Weight'")).firstMatch
         XCTAssertTrue(plus.waitForExistence(timeout: 5))
         plus.tap()

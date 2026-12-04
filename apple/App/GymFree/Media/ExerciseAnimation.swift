@@ -156,7 +156,9 @@ struct ExerciseAnimation: View {
             if animated {
                 LoopingVideo(url: url, playing: playing)
             } else {
-                ZStack { Color.black; if let poster { Image(uiImage: poster).resizable().scaledToFit() } }
+                // A still in a list square: the frame fills it (the sides of a wide clip are cropped)
+                // rather than sitting in black bars.
+                Color.black.overlay { if let poster { Image(uiImage: poster).resizable().scaledToFill() } }.clipped()
             }
         case .frames(let urls):
             FrameSequence(urls: animated ? urls : Array(urls.prefix(1)), playing: playing)

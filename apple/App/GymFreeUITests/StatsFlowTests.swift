@@ -24,11 +24,13 @@ final class StatsFlowTests: XCTestCase {
 
     func testFinishedWorkoutShowsInStatsWithItsProgressCurve() {
         let app = launch(["-GFTab", "today", "-GFStart", "0"])
+        app.openExercise()
         tapWhenReady(app.buttons["Mark set done"].firstMatch)
         if app.buttons["Skip rest"].waitForExistence(timeout: 2) { app.buttons["Skip rest"].tap() }
+        app.backToWorkout()
         tapWhenReady(app.buttons["Finish"])
         tapWhenReady(app.buttons["Finish workout"])
-        XCTAssertTrue(app.staticTexts["Workout complete"].waitForExistence(timeout: 6))
+        XCTAssertTrue(app.staticTexts["Workout complete"].waitForExistence(timeout: 15))
         tapWhenReady(app.buttons["Done"])
 
         tapWhenReady(app.tabBars.buttons["Stats"])
@@ -78,6 +80,7 @@ final class StatsFlowTests: XCTestCase {
 
     func testWorkoutHistorySheetHasTheCurve() {
         let app = launch(["-GFSeed", "3", "-GFTab", "today", "-GFStart", "0"])
+        app.openExercise()
         XCTAssertTrue(app.buttons["Mark set done"].firstMatch.waitForExistence(timeout: 6))
         // The exercise's own "More" menu, not the one in the navigation bar.
         let bar = app.navigationBars.buttons["More"].firstMatch

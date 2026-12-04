@@ -7,23 +7,23 @@ struct TodayView: View {
     @Binding var tab: AppTab
     @Environment(GymStore.self) private var store
     @Environment(ActivityTracker.self) private var tracker
-    /// Keeps the workout screen up after finishing, for its summary.
-    @State private var finished = false
+    /// The finished workout's summary, shown in place of the workout until it is closed. Kept here,
+    /// not in the workout screen: the navigation stack can hold more than one copy of that screen.
+    @State private var summary: FinishSummary?
     @State private var router = TodayRouter()
 
     var body: some View {
         NavigationStack(path: $router.path) {
             Group {
-                if store.active != nil || finished {
-                    WorkoutView(onSummaryClosed: { finished = false })
-                        .onAppear { finished = true }
+                if store.active != nil || summary != nil {
+                    WorkoutView(summary: $summary)
                 } else {
                     StartChooser()
                 }
             }
             .navigationDestination(for: TodayRouter.Route.self) { route in RouteDestination(route: route) }
         }
-        .overlay(alignment: .top) { if store.active == nil && !finished { ToastView() } }
+        .overlay(alignment: .top) { if store.active == nil && summary == nil { ToastView() } }
         .sheet(item: $router.sheet) { sheet in
             TodaySheetView(sheet: sheet)
         }
@@ -60,6 +60,7 @@ struct RouteDestination: View {
         case .progress(let id): ExerciseProgressView(exerciseId: id)
         case .progressPicker: ProgressPickerView()
         case .balance: StructuralBalanceView()
+        case .sessionUnit(let unit): ExerciseUnitView(unit: unit)
         }
     }
 }
