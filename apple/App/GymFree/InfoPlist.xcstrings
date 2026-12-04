@@ -16,6 +16,18 @@
             "state" : "translated",
             "value" : "GymFree מצלצלת כשמנוחה מסתיימת, גם במצב שקט, כדי שיהיה ברור מתי להתחיל את הסט הבא."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GymFree sonne à la fin d’un repos, même en mode silencieux, pour que vous sachiez quand commencer votre série suivante."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GymFree подаёт сигнал, когда отдых окончен, даже в бесшумном режиме, чтобы вы знали, когда начинать следующий подход."
+          }
         }
       }
     },
@@ -33,6 +45,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "GymFree קוראת את משקל הגוף שלך, כדי להוסיף אותו לשקילות שלך אם בוחרים בכך, ואת הצעדים היומיים שלך, עבור חלק הפעילות בהערכת הקלוריות. שום דבר לא יוצא מה־iPhone שלך."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GymFree lit votre poids corporel, pour l’ajouter à vos pesées si vous le souhaitez, et vos pas quotidiens, pour la partie activité de votre estimation calorique. Rien ne quitte votre iPhone."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GymFree читает ваш вес тела, чтобы по вашему желанию добавлять его к взвешиваниям, и количество шагов за день — для расчёта активности в оценке калорий. Ничего не покидает ваш iPhone."
           }
         }
       }
@@ -52,6 +76,18 @@
             "state" : "translated",
             "value" : "GymFree שומרת את האימונים, ההליכות, הריצות והרכיבות שלך (עם המסלולים שלהם) ואת השקילות שלך ב\"בריאות\"."
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GymFree enregistre vos entraînements, marches, courses et sorties à vélo (avec leurs parcours) ainsi que vos pesées dans Santé."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GymFree сохраняет ваши тренировки, прогулки, пробежки и заезды (с маршрутами) и взвешивания в «Здоровье»."
+          }
         }
       }
     },
@@ -69,6 +105,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "GymFree משתמשת במיקום שלך רק בזמן מעקב אחרי הליכה, ריצה או רכיבה, כדי לשרטט את המסלול ולמדוד מרחק וקצב. המיקום נשאר ב־iPhone שלך."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GymFree utilise votre position uniquement pendant le suivi d’une marche, d’une course ou d’une sortie à vélo, pour tracer votre parcours et mesurer la distance et l’allure. Elle reste sur votre iPhone."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GymFree использует вашу геопозицию только во время записи прогулки, пробежки или заезда, чтобы нарисовать маршрут и измерить расстояние и темп. Данные остаются на вашем iPhone."
           }
         }
       }

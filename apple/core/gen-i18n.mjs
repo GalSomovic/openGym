@@ -7,7 +7,8 @@
 // A pack is { ui, instr, names }, merged from, in order (later wins):
 //   ui     openGym's frontend/src/locales/<l>.js, only the strings the bundled engine contains
 //          (the rest belong to openGym's React screens, which the app does not ship);
-//          i18n/ui/<l>.json, the same openGym strings for the languages openGym lacks (he, ja);
+//          i18n/ui/<l>.json, the same openGym strings for the languages openGym lacks (he, ja), or
+//          overrides of openGym's (fr: the formal « vous » the rest of GymFree uses);
 //          i18n/gf/<l>.json, GymFree's own engine strings (keys in i18n/gf-source.json).
 //   names  openGym's frontend/src/exercise-names/<l>.js; i18n/names/<l>.json, catalogue names for
 //          the languages openGym has none for; i18n/extras/<l>.json, GymFree's extra exercises.

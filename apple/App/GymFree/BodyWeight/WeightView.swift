@@ -19,20 +19,30 @@ struct WeightCardView: View {
     @Environment(GymStore.self) private var store
     @Environment(TodayRouter.self) private var router
 
+    private var buttons: some View {
+        HStack(spacing: 8) {
+            Button { router.sheet = .goal } label: {
+                Label { Text(card.goal.map { Fmt.num($0) } ?? String(localized: "Goal")).fixedSize() } icon: { Image(systemName: "target") }
+            }
+            .foregroundStyle(card.goal != nil ? Color.yellow : Color.accentColor)
+            Button { router.sheet = .logWeight } label: {
+                Label { Text("Log").fixedSize() } icon: { Image(systemName: "plus") }
+            }
+            .accessibilityIdentifier("weight.log")
+        }
+        .buttonStyle(.bordered)
+        .controlSize(.small)
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
+            // The buttons keep their full size; the title wraps instead when a language's words
+            // need the room.
             HStack {
-                Text("Body weight").font(.headline)
-                Spacer()
-                Button { router.sheet = .goal } label: {
-                    Label { Text(card.goal.map { Fmt.num($0) } ?? String(localized: "Goal")) } icon: { Image(systemName: "target") }
-                }
-                .foregroundStyle(card.goal != nil ? Color.yellow : Color.accentColor)
-                Button { router.sheet = .logWeight } label: { Label("Log", systemImage: "plus") }
-                    .accessibilityIdentifier("weight.log")
+                Text("Body weight").font(.headline).lineLimit(2)
+                Spacer(minLength: 8)
+                buttons
             }
-            .buttonStyle(.bordered)
-            .controlSize(.small)
             if let last = card.last {
                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                     Text("\(Text(Fmt.num(last.w)).font(.largeTitle.weight(.bold)).monospacedDigit()) \(Text(Fmt.unit(card.unit)).font(.body).foregroundStyle(.secondary))")

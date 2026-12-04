@@ -8,6 +8,18 @@
             "state" : "translated",
             "value" : "%@ · בהשהיה"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · En pause"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · На паузе"
+          }
         }
       }
     },
@@ -21,6 +33,18 @@
             "state" : "translated",
             "value" : "+15 שנ׳"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+15 s"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+15 с"
+          }
         }
       }
     },
@@ -31,6 +55,18 @@
             "state" : "translated",
             "value" : "הוספת 15 שניות מנוחה"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter 15 secondes de repos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить 15 секунд отдыха"
+          }
         }
       }
     },
@@ -40,6 +76,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "כל הסטים הושלמו. לסיום, יש לפתוח את GymFree."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les séries sont faites. Ouvrez GymFree pour terminer."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все подходы выполнены. Откройте GymFree, чтобы завершить."
           }
         }
       }
@@ -53,6 +101,18 @@
             "state" : "translated",
             "value" : "המנוחה הסתיימה"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repos terminé"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отдых окончен"
+          }
         }
       }
     },
@@ -62,6 +122,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מנוחה · הבא בתור"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repos · à suivre"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отдых · далее"
           }
         }
       }
@@ -75,6 +147,18 @@
             "state" : "translated",
             "value" : "במנוחה"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repos en cours"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отдых"
+          }
         }
       }
     },
@@ -85,6 +169,18 @@
             "state" : "translated",
             "value" : "סיום סט"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Série faite"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подход выполнен"
+          }
         }
       }
     },
@@ -94,6 +190,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "דילוג על המנוחה"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passer le repos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пропустить отдых"
           }
         }
       }
@@ -107,6 +215,18 @@
             "state" : "translated",
             "value" : "עצירה"
           }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêter"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стоп"
+          }
         }
       }
     },
@@ -116,6 +236,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "מסמן את הסט הנוכחי כבוצע ומתחיל את המנוחה."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coche la série en cours et lance le repos."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмечает текущий подход и запускает отдых."
           }
         }
       }
