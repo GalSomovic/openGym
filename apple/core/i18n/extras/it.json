@@ -1,0 +1,2611 @@
+{
+ "gf-squat": {
+  "n": "squat a corpo libero",
+  "st": [
+   "Mettiti in piedi con i piedi circa alla larghezza delle spalle e le punte leggermente ruotate verso l'esterno.",
+   "Spingi i fianchi indietro e piega le ginocchia, mantenendo il petto in alto e i talloni a terra; allunga le braccia in avanti per mantenere l'equilibrio.",
+   "Scendi finché le cosce non sono almeno parallele al pavimento, con le ginocchia allineate alle punte dei piedi.",
+   "Spingi con tutto il piede per tornare in piedi, contraendo i glutei in alto."
+  ]
+ },
+ "gf-plank": {
+  "n": "plank",
+  "st": [
+   "Appoggiati sugli avambracci con i gomiti esattamente sotto le spalle.",
+   "Porta i piedi indietro in modo che il corpo formi una linea retta dalla testa ai talloni.",
+   "Contrai gli addominali e i glutei; non lasciare che i fianchi cedano verso il basso o si alzino troppo.",
+   "Respira in modo regolare e mantieni la posizione per il tempo stabilito."
+  ]
+ },
+ "gf-bulgarian-split-squat": {
+  "n": "squat bulgaro",
+  "st": [
+   "Mettiti a un passo di distanza davanti a una panca e appoggiaci sopra il dorso del piede posteriore.",
+   "Mantieni il petto in alto e scendi in verticale finché la coscia anteriore non è circa parallela al pavimento.",
+   "Tieni il ginocchio anteriore sopra il piede e la maggior parte del peso sulla gamba anteriore.",
+   "Spingi con il tallone anteriore per tornare in piedi. Completa tutte le ripetizioni, poi cambia gamba."
+  ]
+ },
+ "gf-reverse-lunge": {
+  "n": "affondo indietro",
+  "st": [
+   "Mettiti in piedi ben dritto con i piedi alla larghezza dei fianchi.",
+   "Fai un passo indietro con un piede e scendi finché entrambe le ginocchia non sono piegate a circa 90 gradi, con il ginocchio posteriore appena sopra il pavimento.",
+   "Mantieni il busto eretto e il ginocchio anteriore sopra la caviglia.",
+   "Spingi con il tallone anteriore per riportare avanti il piede posteriore e tornare in piedi. Alterna le gambe."
+  ]
+ },
+ "gf-wall-sit": {
+  "n": "sedia al muro",
+  "st": [
+   "Mettiti con la schiena contro un muro e i piedi a circa 60 centimetri davanti a te.",
+   "Scivola lungo il muro finché le cosce non sono parallele al pavimento e le ginocchia sopra le caviglie.",
+   "Tieni la schiena ben aderente al muro e il peso sui talloni.",
+   "Mantieni la posizione per il tempo stabilito respirando regolarmente, poi risali scivolando lungo il muro."
+  ]
+ },
+ "gf-step-up": {
+  "n": "step-up",
+  "st": [
+   "Mettiti di fronte a un box o a un gradino stabile, alto circa fino al ginocchio.",
+   "Appoggia tutto un piede sul box e spingi con quel tallone per salirci sopra.",
+   "Porta su anche l'altro piede, restando ben dritto in alto.",
+   "Scendi prima con la gamba che segue, poi con quella che guida. Ripeti, poi cambia la gamba che guida."
+  ]
+ },
+ "gf-dead-hang": {
+  "n": "sospensione passiva alla sbarra",
+  "st": [
+   "Afferra una sbarra per trazioni con presa prona, le mani circa alla larghezza delle spalle.",
+   "Resta appeso con le braccia tese e i piedi sollevati da terra.",
+   "Mantieni le spalle attive, non sollevate verso le orecchie, e il corpo fermo.",
+   "Mantieni la posizione per il tempo stabilito, poi scendi."
+  ]
+ },
+ "gf-negative-pull-up": {
+  "n": "trazioni negative",
+  "st": [
+   "Salta o sali su un appoggio in modo da avere il mento sopra la sbarra, impugnandola con presa prona.",
+   "Mantieni la posizione in alto per un momento, con il petto in fuori.",
+   "Scendi il più lentamente possibile, impiegando da tre a cinque secondi, finché le braccia non sono tese.",
+   "Scendi, riposizionati e ripeti."
+  ]
+ },
+ "gf-toes-to-bar": {
+  "n": "toes to bar",
+  "st": [
+   "Appenditi a una sbarra per trazioni con le braccia tese.",
+   "Contrai gli addominali e solleva le gambe tese, spingendo la sbarra verso il basso con le braccia tese.",
+   "Porta le punte dei piedi a toccare la sbarra tra le mani.",
+   "Abbassa le gambe in modo controllato senza oscillare."
+  ]
+ },
+ "gf-jumping-jack": {
+  "n": "jumping jack",
+  "st": [
+   "Mettiti in piedi ben dritto con i piedi uniti e le braccia lungo i fianchi.",
+   "Salta aprendo i piedi oltre la larghezza delle spalle mentre porti le braccia lateralmente fin sopra la testa.",
+   "Salta tornando alla posizione iniziale, con i piedi uniti e le braccia in basso.",
+   "Mantieni un ritmo costante e atterra morbidamente sugli avampiedi."
+  ]
+ },
+ "gf-high-knees": {
+  "n": "skip alto",
+  "st": [
+   "Mettiti in piedi ben dritto con i piedi alla larghezza dei fianchi.",
+   "Corri sul posto, portando ogni ginocchio all'altezza dei fianchi.",
+   "Muovi le braccia a tempo con le gambe e resta sugli avampiedi.",
+   "Mantieni il petto in alto e il core contratto per il tempo stabilito."
+  ]
+ },
+ "gf-pike-push-up": {
+  "n": "piegamenti a V",
+  "st": [
+   "Parti in posizione di piegamento, poi avvicina i piedi alle mani e solleva i fianchi in alto in modo che il corpo formi una V rovesciata.",
+   "Tieni le gambe il più tese possibile e la testa tra le braccia.",
+   "Piega i gomiti per abbassare la sommità della testa verso il pavimento, poco più avanti delle mani.",
+   "Spingi di nuovo fino a distendere le braccia. Tieni i fianchi alti per tutto il movimento."
+  ]
+ },
+ "gf-lying-leg-raise": {
+  "n": "sollevamento gambe da sdraiato",
+  "st": [
+   "Sdraiati sulla schiena con le gambe tese e le mani lungo i fianchi o sotto i glutei.",
+   "Premi la zona lombare contro il pavimento e solleva le gambe tese finché non puntano verso il soffitto.",
+   "Abbassale lentamente finché non restano sospese appena sopra il pavimento, senza inarcare la schiena.",
+   "Ripeti per il numero di ripetizioni stabilito."
+  ]
+ },
+ "gf-hollow-hold": {
+  "n": "hollow body hold",
+  "st": [
+   "Sdraiati sulla schiena con le braccia tese sopra la testa e le gambe unite.",
+   "Premi la zona lombare contro il pavimento e solleva spalle, braccia e gambe di qualche centimetro.",
+   "Il corpo forma una leggera curva come una banana; tieni la zona lombare a terra per tutto il tempo.",
+   "Mantieni la posizione per il tempo stabilito respirando regolarmente."
+  ]
+ },
+ "gf-bird-dog": {
+  "n": "bird dog",
+  "st": [
+   "Mettiti a quattro zampe, con le mani sotto le spalle e le ginocchia sotto i fianchi.",
+   "Contrai il core e allunga un braccio in avanti mentre distendi indietro la gamba opposta.",
+   "Mantieni per un momento con la schiena piatta e i fianchi in linea.",
+   "Torna a quattro zampe e cambia lato."
+  ]
+ },
+ "gf-hand-release-push-up": {
+  "n": "piegamenti con stacco delle mani",
+  "st": [
+   "Parti in plank alto, con le mani sotto le spalle e il corpo in linea retta.",
+   "Scendi completamente finché petto, fianchi e cosce non toccano il pavimento.",
+   "Solleva le mani da terra e apri le braccia lateralmente a formare una T, poi riportale sotto le spalle.",
+   "Spingi per tornare in plank mantenendo il corpo in linea retta. Questa è una ripetizione."
+  ]
+ },
+ "gf-side-plank": {
+  "n": "plank laterale",
+  "st": [
+   "Sdraiati su un fianco con le gambe tese e sovrapposte, appoggiato sull'avambraccio con il gomito sotto la spalla.",
+   "Solleva i fianchi in modo che il corpo formi una linea retta dalla testa ai piedi.",
+   "Tieni i fianchi alti e la mano superiore sul fianco o tesa verso l'alto.",
+   "Mantieni la posizione per il tempo stabilito, poi cambia lato."
+  ]
+ },
+ "gf-v-up": {
+  "n": "v-up",
+  "st": [
+   "Sdraiati sulla schiena con le braccia tese sopra la testa e le gambe tese.",
+   "Con un unico movimento, solleva le gambe e il busto e porta le mani verso le punte dei piedi, in equilibrio sui glutei.",
+   "Torna giù in modo controllato senza appoggiare i piedi o le spalle a terra.",
+   "Ripeti per il numero di ripetizioni stabilito."
+  ]
+ },
+ "gf-bicycle-crunch": {
+  "n": "crunch bicicletta",
+  "st": [
+   "Sdraiati sulla schiena con le mani appoggiate leggermente dietro la testa e le spalle sollevate.",
+   "Porta un ginocchio verso il petto mentre distendi l'altra gamba in basso.",
+   "Ruota il busto per avvicinare il gomito opposto al ginocchio piegato.",
+   "Cambia lato con un movimento fluido, come se pedalassi."
+  ]
+ },
+ "gf-superman": {
+  "n": "superman",
+  "st": [
+   "Sdraiati a pancia in giù con le braccia tese sopra la testa e le gambe tese.",
+   "Contrai i glutei e solleva di qualche centimetro da terra una gamba tesa e il braccio opposto.",
+   "Mantieni per un momento, abbassa in modo controllato, poi solleva l'altra gamba e l'altro braccio; continua ad alternare.",
+   "Tieni i fianchi a terra e il collo allungato. Più facile: appoggia la fronte sulle mani e solleva una gamba alla volta. Più difficile: solleva entrambe le braccia ed entrambe le gambe insieme."
+  ]
+ },
+ "gf-sit-to-stand": {
+  "n": "alzate dalla sedia",
+  "st": [
+   "Siediti verso il bordo anteriore di una sedia stabile con i piedi ben appoggiati alla larghezza dei fianchi, le braccia incrociate o tese in avanti.",
+   "Inclina il petto in avanti e alzati spingendo con tutto il piede, senza usare le mani se ci riesci.",
+   "Raddrizzati completamente, poi siediti di nuovo lentamente e in modo controllato.",
+   "All'inizio usa pure le mani sui braccioli se ne hai bisogno; cerca di dipendere sempre meno da esse nel corso delle settimane."
+  ]
+ },
+ "gf-tandem-stance": {
+  "n": "posizione in tandem",
+  "st": [
+   "Mettiti accanto a un piano di lavoro o a un muro che puoi toccare per sostenerti.",
+   "Metti un piede esattamente davanti all'altro, con il tallone che tocca le dita, come su una corda tesa.",
+   "Resta stabile per il tempo stabilito guardando avanti, toccando il sostegno solo se necessario.",
+   "Cambia il piede davanti e ripeti."
+  ]
+ },
+ "gf-single-leg-stance": {
+  "n": "equilibrio su una gamba",
+  "st": [
+   "Mettiti accanto a un piano di lavoro o a un muro che puoi toccare per sostenerti.",
+   "Sposta il peso su un piede e solleva leggermente l'altro dal pavimento.",
+   "Resta stabile per il tempo stabilito; appoggia un dito sul sostegno se perdi l'equilibrio.",
+   "Cambia gamba. Più difficile: lascia il sostegno, oppure gira lentamente la testa da un lato all'altro."
+  ]
+ },
+ "gf-heel-to-toe-walk": {
+  "n": "camminata tallone-punta",
+  "st": [
+   "Mettiti a un'estremità di un corridoio o accanto a un piano di lavoro, in modo da poter raggiungere un sostegno.",
+   "Cammina in avanti mettendo il tallone di ogni piede esattamente davanti alle dita dell'altro.",
+   "Guarda avanti anziché i piedi e mantieni un passo lento e costante.",
+   "Fai da 10 a 20 passi, girati con attenzione e torna indietro."
+  ]
+ },
+ "gf-walk": {
+  "n": "camminata",
+  "st": [
+   "Cammina ben dritto con la testa alta, le spalle rilassate e le braccia che oscillano in modo naturale.",
+   "Appoggia il tallone e rulla sul piede fino a spingere con le dita.",
+   "Per una camminata veloce, scegli un ritmo che ti permetta di parlare ma non di cantare."
+  ]
+ },
+ "gf-cycling": {
+  "n": "ciclismo",
+  "st": [
+   "Regola la sella in modo che il ginocchio sia solo leggermente piegato nel punto più basso di ogni pedalata.",
+   "Impugna il manubrio senza stringere, con i gomiti morbidi e la schiena allungata.",
+   "Pedala con movimenti circolari fluidi e cambia marcia per mantenere una cadenza costante in salita.",
+   "Indossa il casco e rispetta il codice della strada."
+  ]
+ },
+ "gf-half-kneeling-wall-rotation": {
+  "n": "rotazione al muro in mezza ginocchiata",
+  "st": [
+   "Mettiti in ginocchio su un ginocchio con il fianco rivolto verso un muro e le braccia tese davanti a te all'altezza delle spalle.",
+   "Tieni i fianchi frontali e apri il braccio superiore attraverso il corpo verso il muro dietro di te, seguendo la mano con lo sguardo.",
+   "Ruota solo con la parte alta della schiena; tieni ferma la zona lombare e i fianchi.",
+   "Torna in modo controllato e ripeti, poi cambia lato."
+  ]
+ },
+ "gf-knee-to-wall-ankle-mobilization": {
+  "n": "ginocchio al muro in 3 direzioni",
+  "st": [
+   "Mettiti in una corta posizione divaricata di fronte a un muro, con le dita del piede anteriore a pochi centimetri da esso.",
+   "Mantenendo il tallone anteriore a terra, spingi il ginocchio anteriore in avanti fino a toccare il muro, in linea con le dita del piede.",
+   "Ripeti verso l'esterno del piede e poi verso l'interno.",
+   "Allontana il piede man mano che la caviglia si scioglie; cambia gamba."
+  ]
+ },
+ "gf-90-90-active-hamstring": {
+  "n": "stretching attivo dei femorali 90/90",
+  "st": [
+   "Sdraiati a terra a pancia in su.",
+   "Porta in alto la gamba destra o sinistra in modo che l'anca sia piegata a 90 gradi e anche il ginocchio sia piegato a 90 gradi.",
+   "Afferra la parte posteriore della gamba con entrambe le mani mantenendo le spalle a terra.",
+   "Fletti il piede verso di te ed estendi il ginocchio della gamba sollevata il più possibile.",
+   "Mantieni per un conteggio di 2 e riporta il ginocchio a 90 gradi.",
+   "Evita: piegare il ginocchio opposto; portare l'anca sotto o oltre i 90 gradi."
+  ]
+ },
+ "gf-arm-circles": {
+  "n": "circonduzioni delle braccia",
+  "st": [
+   "Mettiti in piedi con le braccia tese lateralmente e i palmi rivolti verso l'alto.",
+   "Ruota le braccia in senso orario, aumentando l'ampiezza dei cerchi.",
+   "Evita: non tenere i palmi rivolti verso l'alto."
+  ]
+ },
+ "gf-cat-camel": {
+  "n": "gatto-cammello",
+  "st": [
+   "Parti a quattro zampe, con le mani sotto le spalle e le ginocchia sotto i fianchi.",
+   "Inarca la schiena verso il soffitto, portando il mento al petto e ruotando il bacino in dentro.",
+   "Poi lascia scendere la pancia e solleva il petto e il coccige, inarcando la schiena.",
+   "Passa lentamente da una posizione all'altra seguendo il respiro."
+  ]
+ },
+ "gf-childs-pose": {
+  "n": "posizione del bambino",
+  "st": [
+   "Mettiti in ginocchio con gli alluci uniti e le ginocchia divaricate.",
+   "Porta i fianchi indietro verso i talloni e fai avanzare le mani finché il petto non scende verso il pavimento.",
+   "Appoggia la fronte a terra e allunga bene le braccia.",
+   "Respira lentamente e mantieni la posizione."
+  ]
+ },
+ "gf-90-90-hip-switch": {
+  "n": "cambio anche 90/90",
+  "st": [
+   "Siediti ben dritto con le ginocchia piegate e i piedi più larghi dei fianchi, con le mani dietro di te se necessario.",
+   "Lascia cadere entrambe le ginocchia da un lato in modo che la gamba anteriore e quella posteriore formino ciascuna un angolo di 90 gradi.",
+   "Solleva le ginocchia e ruotale verso l'altro lato.",
+   "Mantieni il petto in alto e muoviti in modo fluido da un lato all'altro."
+  ]
+ },
+ "gf-couch-stretch": {
+  "n": "couch stretch",
+  "st": [
+   "Mettiti in ginocchio dando le spalle a un muro, una panca o un divano e appoggia uno stinco contro di esso, con il ginocchio su un cuscinetto.",
+   "Porta l'altro piede in avanti in posizione di affondo.",
+   "Contrai il gluteo della gamba posteriore e solleva bene il petto finché non senti un allungamento nella parte anteriore dell'anca e della coscia.",
+   "Mantieni, poi cambia gamba."
+  ]
+ },
+ "gf-cross-body-shoulder-stretch": {
+  "n": "stretching della spalla a braccio incrociato",
+  "st": [
+   "Porta un braccio teso davanti al petto.",
+   "Tienilo sopra il gomito con l'altra mano e tiralo delicatamente verso di te.",
+   "Tieni la spalla bassa, lontana dall'orecchio.",
+   "Mantieni, poi cambia braccio."
+  ]
+ },
+ "gf-figure-4-stretch": {
+  "n": "stretching a figura 4",
+  "st": [
+   "Sdraiati sulla schiena con le ginocchia piegate.",
+   "Incrocia una caviglia sopra il ginocchio opposto.",
+   "Passa le mani e afferra la parte bassa della coscia da dietro, poi tirala verso il petto finché non senti un allungamento nell'anca.",
+   "Mantieni, poi cambia lato."
+  ]
+ },
+ "gf-half-kneeling-ankle-mobilization": {
+  "n": "mobilità della caviglia in mezza ginocchiata",
+  "st": [
+   "Mettiti in posizione di mezza ginocchiata.",
+   "Mantieni la schiena dritta, con entrambe le ginocchia piegate a 90°.",
+   "Posiziona un bastone in PVC all'esterno del piede anteriore, vicino al mignolo.",
+   "Spingi il bastone in PVC contro il pavimento e attiva gli addominali.",
+   "Tieni il tallone del piede anteriore ben appoggiato a terra.",
+   "Spingi il ginocchio verso l'esterno del bastone in PVC.",
+   "Evita: sollevare i talloni da terra."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-rotation": {
+  "n": "stretching dei flessori dell'anca in mezza ginocchiata con rotazione",
+  "st": [
+   "Mettiti in ginocchio con il piede destro appoggiato a terra e il ginocchio sinistro sul pavimento.",
+   "Posiziona un bastone in PVC orizzontalmente dietro le spalle e tieni sia la gamba anteriore sia quella posteriore piegate a 90 gradi.",
+   "Attiva il core, tira leggermente verso il basso il bastone in PVC e ruota verso la gamba anteriore.",
+   "Attiva il gluteo del lato che viene allungato e tieni il ginocchio della gamba anteriore sopra la caviglia.",
+   "Evita: inclinarti in avanti invece di contrarre il gluteo."
+  ]
+ },
+ "gf-seated-hip-cross-stretch": {
+  "n": "stretching dell'anca incrociato da seduto",
+  "st": [
+   "Siediti con entrambe le gambe tese.",
+   "Incrocia un piede sopra il ginocchio opposto e appoggialo a terra.",
+   "Abbraccia il ginocchio piegato verso il petto e siediti ben dritto, ruotando il petto verso il ginocchio piegato.",
+   "Mantieni, poi cambia lato."
+  ]
+ },
+ "gf-supine-knee-crossover": {
+  "n": "ginocchio incrociato da supino",
+  "st": [
+   "Sdraiati sulla schiena con le braccia aperte lateralmente.",
+   "Piega un ginocchio e lascialo cadere attraverso il corpo verso il pavimento.",
+   "Tieni entrambe le spalle a terra e gira la testa dalla parte opposta al ginocchio.",
+   "Mantieni, torna al centro e cambia lato."
+  ]
+ },
+ "gf-seated-hip-internal-rotation": {
+  "n": "rotazione interna dell'anca da seduto",
+  "st": [
+   "Siediti inclinato all'indietro appoggiandoti sulle mani, con le ginocchia piegate e i piedi più larghi dei fianchi.",
+   "Lascia cadere un ginocchio verso l'interno in direzione del pavimento, ruotando internamente quell'anca.",
+   "Riportalo su e ripeti con l'altro ginocchio.",
+   "Tieni i piedi fermi e muoviti lentamente."
+  ]
+ },
+ "gf-passive-strap-hamstring-stretch": {
+  "n": "stretching dei femorali da sdraiato con cinghia",
+  "st": [
+   "Sdraiati sulla schiena e passa una cinghia o un asciugamano attorno a un piede.",
+   "Distendi quella gamba verso il soffitto, tenendo l'altra gamba distesa a terra.",
+   "Usa la cinghia per tirare delicatamente la gamba verso di te finché non senti un allungamento dietro la coscia.",
+   "Mantieni, poi cambia gamba."
+  ]
+ },
+ "gf-seated-tibialis-stretch": {
+  "n": "stretching del tibiale da seduto",
+  "st": [
+   "Siediti con una gamba tesa e incrocia l'altra caviglia sopra quel ginocchio.",
+   "Afferra il dorso del piede incrociato e tira le dita verso il basso e verso l'interno.",
+   "Senti l'allungamento lungo la parte anteriore dello stinco.",
+   "Mantieni, poi cambia lato."
+  ]
+ },
+ "gf-kneeling-wrist-stretch": {
+  "n": "stretching dei polsi in ginocchio",
+  "st": [
+   "Mettiti a quattro zampe e ruota le mani in modo che le dita puntino indietro verso le ginocchia.",
+   "Tenendo i palmi aderenti al pavimento, porta delicatamente i fianchi indietro finché non senti un allungamento negli avambracci.",
+   "Dondola lentamente avanti e indietro, poi prova con il dorso delle mani a terra.",
+   "Non devi sentire dolore."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-stretch": {
+  "n": "stretching dei flessori dell'anca in mezza ginocchiata",
+  "st": [
+   "Mettiti in ginocchio su un ginocchio tenendo un manico di scopa o un bastone in PVC verticale accanto a te per l'equilibrio.",
+   "Ruota il bacino in dentro e contrai il gluteo della gamba in ginocchio.",
+   "Sposta i fianchi in avanti finché non senti un allungamento nella parte anteriore dell'anca; porta il braccio dello stesso lato sopra la testa per intensificarlo.",
+   "Mantieni, poi cambia lato."
+  ]
+ },
+ "gf-dowel-hip-hinge": {
+  "n": "hip hinge con bastone",
+  "st": [
+   "Mettiti in piedi tenendo un manico di scopa o un bastone in PVC davanti alle cosce con presa prona.",
+   "Sblocca le ginocchia e spingi i fianchi indietro, facendo scivolare il bastone lungo le cosce con la schiena piatta.",
+   "Scendi finché non senti un allungamento nei femorali, poi spingi i fianchi in avanti per tornare in piedi.",
+   "Tieni la schiena piatta per tutto il movimento."
+  ]
+ },
+ "gf-standing-quad-stretch": {
+  "n": "stretching dei quadricipiti in piedi",
+  "st": [
+   "Mettiti in piedi ben dritto e piega un ginocchio, portando il tallone verso i glutei.",
+   "Afferra la caviglia con la mano dello stesso lato.",
+   "Tieni le ginocchia unite e spingi leggermente l'anca in avanti finché non senti un allungamento nella parte anteriore della coscia.",
+   "Mantieni, poi cambia gamba."
+  ]
+ },
+ "gf-side-sitting-forward-lean": {
+  "n": "inclinazione in avanti da seduto di lato",
+  "st": [
+   "Siediti con una gamba piegata davanti a te e l'altra piegata dietro, entrambe a circa 90 gradi.",
+   "Siediti ben dritto sopra lo stinco anteriore.",
+   "Piegati in avanti dalle anche sopra la gamba anteriore con la schiena allungata finché non senti un allungamento nell'anca.",
+   "Mantieni, poi cambia lato."
+  ]
+ },
+ "gf-slant-board-calf-stretch": {
+  "n": "stretching dei polpacci su pedana inclinata",
+  "st": [
+   "Sali su una pedana inclinata o su un gradino con i talloni più bassi delle dita dei piedi.",
+   "Tieni le gambe tese e il corpo ben dritto.",
+   "Porta leggermente i fianchi in avanti finché non senti un allungamento nei polpacci.",
+   "Mantieni, poi piega un po' le ginocchia per allungare la parte bassa del polpaccio."
+  ]
+ },
+ "gf-star-stretch": {
+  "n": "stretching a stella",
+  "st": [
+   "Mettiti in piedi con i piedi molto divaricati e le braccia aperte lateralmente.",
+   "Porta una mano verso il piede opposto mentre l'altro braccio si allunga verso l'alto.",
+   "Torna nella posizione a stella e ripeti dall'altro lato.",
+   "Tieni le gambe tese ma non bloccate."
+  ]
+ },
+ "gf-overhead-strap-triceps-stretch": {
+  "n": "stretching dei tricipiti sopra la testa con cinghia",
+  "st": [
+   "Tieni una cinghia o un asciugamano in una mano e lascialo cadere dietro la testa, con il gomito rivolto verso l'alto.",
+   "Porta l'altra mano dietro la schiena e afferra la cinghia.",
+   "Tira delicatamente verso il basso con la mano inferiore per allungare il braccio superiore.",
+   "Mantieni, poi cambia lato."
+  ]
+ },
+ "gf-sumo-squat-stretch": {
+  "n": "stretching in squat sumo",
+  "st": [
+   "Mettiti in piedi con i piedi più larghi delle spalle e le punte ruotate verso l'esterno.",
+   "Scendi in uno squat profondo con il petto in alto.",
+   "Premi i gomiti contro l'interno delle ginocchia per spingerle verso l'esterno.",
+   "Mantieni la posizione respirando lentamente."
+  ]
+ },
+ "gf-supine-knee-to-chest": {
+  "n": "stretching ginocchio al petto da supino",
+  "st": [
+   "Sdraiati sulla schiena con entrambe le gambe tese.",
+   "Tira un ginocchio al petto con entrambe le mani.",
+   "Tieni l'altra gamba distesa a terra.",
+   "Mantieni, poi cambia gamba."
+  ]
+ },
+ "gf-supine-leg-over": {
+  "n": "gamba incrociata da supino",
+  "st": [
+   "Parti sdraiato sulla schiena con la testa appoggiata a terra.",
+   "Tieni i piedi uniti e le braccia aperte lateralmente, con i palmi rivolti verso il basso.",
+   "Cerca di toccare con il piede la mano opposta mantenendo le spalle a terra.",
+   "Alterna le gambe.",
+   "Evita: sollevare le spalle da terra; piegare il ginocchio."
+  ]
+ },
+ "gf-supine-straight-leg-raise": {
+  "n": "sollevamento della gamba tesa da supino",
+  "st": [
+   "Parti sdraiato sulla schiena sul pavimento.",
+   "Tieni un piede appoggiato a terra e l'altra gamba distesa.",
+   "Tieni le braccia aperte lateralmente, con i palmi rivolti verso il basso, e la testa appoggiata a terra.",
+   "Solleva la gamba il più in alto possibile mantenendo i glutei a terra, la gamba tesa e la punta del piede flessa verso di te.",
+   "Abbassa rapidamente la gamba verso il pavimento, fermandoti a circa 5 centimetri prima che il tallone tocchi terra.",
+   "Evita: non flettere la punta del piede; colpire il pavimento con il tallone; sollevare i fianchi da terra."
+  ]
+ },
+ "gf-t-spine-heel-sit-reach": {
+  "n": "rotazione toracica seduto sui talloni",
+  "st": [
+   "Mettiti in ginocchio e porta i fianchi indietro sui talloni, poi appoggia una mano a terra davanti a te.",
+   "Metti l'altra mano dietro la testa.",
+   "Ruota quel gomito verso il soffitto seguendolo con lo sguardo, poi riportalo verso il braccio a terra.",
+   "Ripeti, poi cambia lato."
+  ]
+ },
+ "gf-t-spine-rib-grab": {
+  "n": "rotazione toracica con presa delle costole",
+  "st": [
+   "Sdraiati su un fianco con le ginocchia piegate all'altezza dei fianchi e le braccia tese davanti a te.",
+   "Appoggia la mano superiore sulle costole inferiori.",
+   "Ruota la spalla superiore all'indietro verso il pavimento dietro di te, tenendo le ginocchia unite.",
+   "Torna e ripeti, poi cambia lato."
+  ]
+ },
+ "gf-trunk-circles": {
+  "n": "circonduzioni del busto",
+  "st": [
+   "Parti in piedi ben dritto con le mani sui fianchi e i piedi alla larghezza dei fianchi.",
+   "Piegati in avanti dalle anche finché il petto non è parallelo al pavimento.",
+   "Ruota il busto con un movimento circolare, mantenendo le gambe tese.",
+   "Una volta raggiunto il numero di ripetizioni stabilito, inverti il senso di rotazione.",
+   "Evita: incurvare la schiena."
+  ]
+ },
+ "gf-trunk-flexion-extension": {
+  "n": "flessione ed estensione del busto",
+  "st": [
+   "Mettiti in piedi ben dritto con le mani sui fianchi.",
+   "Tieni le gambe tese mentre ti pieghi in avanti dalle anche il più possibile senza incurvare la schiena.",
+   "Estenditi all'indietro dalle anche.",
+   "Evita: incurvare la parte alta della schiena."
+  ]
+ },
+ "gf-trunk-twists": {
+  "n": "torsioni del busto",
+  "st": [
+   "Mettiti in piedi ben dritto, con i piedi alla larghezza dei fianchi e le braccia aperte lateralmente.",
+   "Mantenendo le spalle sopra i fianchi, ruota il busto ruotando sul piede opposto alla direzione della torsione.",
+   "Ruota nella direzione opposta, ruotando sull'altro piede.",
+   "Evita: non tenere le spalle sopra i fianchi; non ruotare il tallone verso l'esterno."
+  ]
+ },
+ "gf-long-arm-chest-stretch": {
+  "n": "stretching del petto a braccio teso",
+  "st": [
+   "Mettiti accanto a un palo o a uno stipite e appoggiaci la mano all'altezza della spalla dietro di te, con il braccio teso.",
+   "Fai un passo avanti con il piede più vicino.",
+   "Ruota lentamente il petto dalla parte opposta al braccio finché non senti un allungamento sul petto e sulla parte anteriore del braccio.",
+   "Mantieni, poi cambia lato."
+  ]
+ },
+ "gf-4-way-bear-crawl": {
+  "n": "camminata dell'orso in 4 direzioni",
+  "st": [
+   "Mettiti su mani e piedi con le ginocchia piegate e sollevate appena da terra.",
+   "Avanza gattonando per qualche passo, muovendo insieme la mano e il piede opposti.",
+   "Poi muoviti lateralmente, all'indietro e verso l'altro lato.",
+   "Tieni la schiena piatta e le ginocchia basse."
+  ]
+ },
+ "gf-butt-kicks": {
+  "n": "calciata dietro",
+  "st": [
+   "Parti in piedi ben dritto.",
+   "Piega una gamba all'indietro portando il tallone il più vicino possibile ai glutei, sollevando contemporaneamente il braccio opposto.",
+   "Ripeti dall'altro lato e alterna.",
+   "Evita: muovere i piedi troppo lentamente; calciare verso la zona lombare anziché sotto l'anca."
+  ]
+ },
+ "gf-carioca": {
+  "n": "carioca",
+  "st": [
+   "Parti in piedi ben dritto con le braccia aperte lateralmente e i palmi rivolti verso l'alto.",
+   "Fai un passo rapido portando il piede sinistro dietro il piede destro.",
+   "Porta il piede destro parallelo al sinistro, poi incrocia il piede sinistro davanti al destro, ripetendo per la distanza stabilita.",
+   "Il movimento parte dai fianchi; la parte superiore del corpo non deve ruotare.",
+   "Evita: ruotare la parte superiore del corpo."
+  ]
+ },
+ "gf-carioca-knee-drive": {
+  "n": "carioca con spinta del ginocchio",
+  "st": [
+   "Parti in piedi ben dritto con le braccia aperte lateralmente e i palmi rivolti verso l'alto.",
+   "Fai un passo rapido portando il piede sinistro dietro il piede destro.",
+   "Porta il piede destro parallelo al sinistro sollevando il ginocchio in alto, poi incrocia il piede sinistro davanti al destro, ripetendo per la distanza stabilita.",
+   "Il movimento parte dai fianchi; la parte superiore del corpo non deve ruotare.",
+   "Evita: non portare il ginocchio all'altezza dell'anca."
+  ]
+ },
+ "gf-crab-walk": {
+  "n": "camminata del granchio",
+  "st": [
+   "Parti con mani e piedi a terra e la schiena rivolta verso il pavimento.",
+   "Cerca di spingere i fianchi verso l'alto.",
+   "Mantieni il busto piatto mentre porti avanti il braccio destro e il piede sinistro, alternando il movimento fino a coprire la distanza stabilita.",
+   "Evita: lasciar cadere i fianchi verso il pavimento; non tenere la testa indietro."
+  ]
+ },
+ "gf-crossover-lunge": {
+  "n": "affondo incrociato",
+  "st": [
+   "Parti in piedi ben dritto con i piedi alla larghezza delle spalle e le mani lungo i fianchi.",
+   "Incrocia il piede sinistro sopra il destro.",
+   "Scendi in squat, portando il ginocchio destro dietro il tallone sinistro.",
+   "Il piede sinistro deve essere ben appoggiato a terra e il ginocchio sinistro sopra la caviglia.",
+   "Torna in piedi nella posizione iniziale.",
+   "Evita: non tornare indietro sulla stessa linea; non portare la gamba che incrocia abbastanza avanti."
+  ]
+ },
+ "gf-crossover-walk": {
+  "n": "camminata incrociata",
+  "st": [
+   "Parti in posizione di squat.",
+   "Incrocia una gamba sopra l'altra e poi fai un passo laterale.",
+   "I fianchi devono restare bassi per tutto il movimento.",
+   "Continua il movimento fino a coprire la distanza stabilita.",
+   "Evita: lasciar salire i fianchi."
+  ]
+ },
+ "gf-diagonal-lunge": {
+  "n": "affondo diagonale",
+  "st": [
+   "Parti in piedi ben dritto con i piedi alla larghezza dei fianchi.",
+   "Fai un passo con una gamba con un'angolazione di 45 gradi, mantenendo le spalle rivolte nella direzione in cui guardi.",
+   "Abbassa i fianchi verso il pavimento mantenendo il piede anteriore ben appoggiato e il petto in alto.",
+   "Il ginocchio posteriore non deve toccare il pavimento.",
+   "Spingi con la gamba anteriore e torna alla posizione iniziale, ripetendo dall'altro lato.",
+   "Evita: ruotare il petto verso la direzione del passo."
+  ]
+ },
+ "gf-fire-hydrants": {
+  "n": "fire hydrant",
+  "st": [
+   "Parti a quattro zampe, con le mani sotto le spalle e le ginocchia sotto i fianchi.",
+   "Mantenendo il ginocchio piegato, solleva una gamba lateralmente finché la coscia non è circa all'altezza del fianco.",
+   "Mantieni brevemente senza inclinare i fianchi, poi abbassa in modo controllato.",
+   "Completa la serie, poi cambia lato."
+  ]
+ },
+ "gf-frankenstein-walk": {
+  "n": "camminata frankenstein",
+  "st": [
+   "Parti in piedi ben dritto con le mani lungo i fianchi.",
+   "Fai un passo avanti e slancia la gamba libera tesa il più in alto possibile, portando il braccio opposto a toccare la punta del piede.",
+   "Riporta la gamba a terra, fai un passo avanti con quella gamba e slancia l'altra gamba tesa verso l'alto, portando il braccio opposto a toccare la punta del piede.",
+   "Evita: salire sulle punte con la gamba posteriore; piegare il ginocchio della gamba che slancia."
+  ]
+ },
+ "gf-lateral-leg-swing": {
+  "n": "slanci laterali delle gambe",
+  "st": [
+   "Mettiti in piedi ben dritto e fermo.",
+   "Puoi appoggiarti a un muro per sostenerti.",
+   "Slancia la gamba lontano dal corpo.",
+   "Slancia la gamba davanti al corpo, mantenendola tesa e con il piede flesso verso di te.",
+   "Ripeti questo movimento.",
+   "Evita: abbassare il petto; ruotare troppo i fianchi."
+  ]
+ },
+ "gf-front-leg-swing": {
+  "n": "slanci delle gambe avanti e indietro",
+  "st": [
+   "Mettiti in piedi ben dritto con una mano appoggiata a un muro o a una superficie stabile.",
+   "Slancia una gamba in avanti il più in alto possibile senza lasciar cadere il petto all'indietro, e con un unico movimento slanciala dietro di te senza far cadere il petto in avanti.",
+   "Evita: lasciar cadere il petto."
+  ]
+ },
+ "gf-groiners": {
+  "n": "groiner",
+  "st": [
+   "Parti in posizione di piegamento.",
+   "Porta un piede all'esterno della mano dello stesso lato.",
+   "Riporta indietro quel piede e poi porta l'altro piede all'esterno della mano opposta.",
+   "Evita: non portare il piede proprio accanto alla mano; non appoggiare completamente il piede nella fase in avanti."
+  ]
+ },
+ "gf-heel-toe-raises": {
+  "n": "sollevamenti su punte e talloni",
+  "st": [
+   "Mettiti in piedi ben dritto con le mani sui fianchi e i piedi alla larghezza dei fianchi.",
+   "Prima sali sugli avampiedi, poi solleva le dita dei piedi in modo da stare sui talloni.",
+   "Ripeti questo movimento.",
+   "Evita: spingere i fianchi indietro quando sollevi le dita dei piedi."
+  ]
+ },
+ "gf-highland-flings": {
+  "n": "highland fling",
+  "st": [
+   "Mettiti in piedi ben dritto con i piedi alla larghezza dei fianchi e le braccia aperte lateralmente.",
+   "Incrocia il braccio sinistro e la gamba sinistra davanti al braccio destro e alla gamba destra.",
+   "Alterna il movimento, incrociando il braccio destro e la gamba destra davanti al braccio sinistro e alla gamba sinistra.",
+   "Evita: non aprire abbastanza le braccia e le gambe."
+  ]
+ },
+ "gf-lateral-lunge": {
+  "n": "affondo laterale",
+  "st": [
+   "Mettiti in piedi con i piedi uniti e le mani al petto.",
+   "Fai un ampio passo laterale, portando i fianchi indietro sopra la gamba che avanza mentre l'altra gamba resta tesa.",
+   "Mantieni il petto in alto ed entrambi i piedi rivolti in avanti.",
+   "Spingi per tornare e ripeti dall'altro lato."
+  ]
+ },
+ "gf-lateral-shuffle": {
+  "n": "spostamenti laterali",
+  "st": [
+   "Parti in posizione atletica con i fianchi bassi e il petto in alto.",
+   "Mantieni la posizione atletica mentre ti sposti lateralmente, spingendo con il piede posteriore e cercando di mantenere sempre la stessa distanza tra i piedi.",
+   "Evita: ruotare verso l'esterno il piede della gamba che guida; far toccare i talloni."
+  ]
+ },
+ "gf-standing-side-bend": {
+  "n": "piegamenti laterali in piedi",
+  "st": [
+   "Mettiti in piedi ben dritto con le mani sui fianchi e i piedi alla larghezza dei fianchi.",
+   "Tieni piedi, fianchi e testa rivolti in avanti mentre ti inclini lateralmente.",
+   "Torna alla posizione iniziale prima di piegarti dal lato opposto.",
+   "Evita: piegarti in avanti."
+  ]
+ },
+ "gf-lateral-squat-wave": {
+  "n": "squat laterale a onda",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza delle spalle.",
+   "Scendi in squat e poi fai un passo laterale, mantenendo il peso del corpo sulla gamba che segue.",
+   "Mentre la gamba che guida si distende, trasferisci il peso del corpo dalla gamba che segue a quella che guida.",
+   "Spalle e punte dei piedi restano rivolte in avanti per tutto il movimento.",
+   "A quel punto, riporta la gamba che segue in posizione di squat e ripeti il movimento.",
+   "Evita: abbassare il petto; non trasferire il carico da una gamba alla gamba che guida."
+  ]
+ },
+ "gf-lateral-step-squat": {
+  "n": "squat con passo laterale",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Fai un passo laterale e scendi in posizione di squat, mantenendo i piedi ben appoggiati e il petto in alto.",
+   "Torna in piedi, riunisci i piedi e ripeti il movimento.",
+   "Evita: non riunire i piedi prima di fare di nuovo il passo laterale."
+  ]
+ },
+ "gf-long-strider": {
+  "n": "falcata lunga",
+  "st": [
+   "Parti in piedi ben dritto con i piedi alla larghezza dei fianchi.",
+   "Porta in avanti il braccio e la gamba opposti.",
+   "Alterna braccia e gambe restando sul posto.",
+   "Evita: usare braccio e gamba dello stesso lato."
+  ]
+ },
+ "gf-lunge-power-skip": {
+  "n": "affondo con skip esplosivo",
+  "st": [
+   "Parti in piedi ben dritto.",
+   "Fai un passo avanti in affondo, mantenendo il petto in alto.",
+   "Spingi con la gamba anteriore sollevando la gamba posteriore.",
+   "Atterra e torna in posizione di affondo con la gamba sollevata che ora diventa la gamba anteriore dell'affondo.",
+   "Evita: abbassare il petto; spingere in avanti invece che verso l'alto."
+  ]
+ },
+ "gf-plank-leg-extension": {
+  "n": "plank con estensione della gamba",
+  "st": [
+   "Parti in posizione di piegamento con le mani sotto le spalle e i piedi alla larghezza dei fianchi.",
+   "Porta una gamba tesa verso la mano dello stesso lato, o il più in alto possibile mantenendo la gamba tesa, e tocca il pavimento con il tallone.",
+   "Riporta la gamba nella posizione iniziale e ripeti dal lato opposto.",
+   "Evita: piegare il ginocchio della gamba che si muove; non mantenere un plank attivo."
+  ]
+ },
+ "gf-plank-hand-raise": {
+  "n": "plank con sollevamento del braccio",
+  "st": [
+   "Parti in plank alto con le mani sotto le spalle e i piedi leggermente divaricati.",
+   "Contrai il core e solleva un braccio teso davanti a te.",
+   "Tieni i fianchi in linea e fermi, poi riappoggia la mano.",
+   "Alterna le braccia."
+  ]
+ },
+ "gf-prone-leg-over": {
+  "n": "gamba incrociata da prono",
+  "st": [
+   "Sdraiati a pancia in giù con le braccia aperte lateralmente.",
+   "Solleva una gamba e portala attraverso il corpo verso la mano opposta, lasciando ruotare l'anca.",
+   "Torna e ripeti con l'altra gamba.",
+   "Tieni il petto il più basso possibile."
+  ]
+ },
+ "gf-scorpion": {
+  "n": "scorpione",
+  "st": [
+   "Parti a quattro zampe con mani, ginocchia e punte dei piedi a contatto con il pavimento.",
+   "Mantenendo le spalle parallele al pavimento, porta una gamba il più in alto possibile mantenendo il ginocchio piegato a 90 gradi e la punta del piede flessa verso di te.",
+   "Evita: ruotare le spalle o i fianchi; rilassare la punta del piede; non mantenere il ginocchio piegato a 90 gradi."
+  ]
+ },
+ "gf-side-slide-arm-swing": {
+  "n": "passo laterale con slancio delle braccia",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Spostati lateralmente a passi scivolati, lasciando oscillare liberamente le braccia e incrociandole davanti a te e sopra la testa.",
+   "Tieni le braccia sciolte per tutto il movimento.",
+   "Evita: ruotare i fianchi."
+  ]
+ },
+ "gf-single-leg-balance-reach": {
+  "n": "equilibrio su una gamba con allungo",
+  "st": [
+   "Parti in piedi ben dritto con le mani lungo i fianchi.",
+   "Piegati in avanti dalle anche, mantenendo un piede a terra e lasciando che l'altra gamba si sollevi tesa all'indietro.",
+   "La gamba distesa deve essere in linea con i fianchi e le spalle parallele al pavimento.",
+   "Abbassa la gamba, fai un passo avanti e ripeti dall'altro lato.",
+   "Evita: ruotare i fianchi e/o le spalle."
+  ]
+ },
+ "gf-spiderman-crawl": {
+  "n": "camminata spiderman",
+  "st": [
+   "Parti in posizione di piegamento.",
+   "Allunga il braccio sinistro in avanti mentre porti il ginocchio destro verso il gomito destro.",
+   "Allunga in avanti il braccio destro e porta il ginocchio sinistro verso il gomito sinistro.",
+   "Continua ad alternare il movimento fino a coprire la distanza stabilita.",
+   "Evita: muovere insieme braccio e gamba dello stesso lato."
+  ]
+ },
+ "gf-split-jack": {
+  "n": "split jack frontale",
+  "st": [
+   "Parti con i piedi uniti e le mani lungo i fianchi.",
+   "Porta un piede indietro e uno in avanti incrociando le braccia sopra la testa, come in un jumping jack.",
+   "Evita: piegare i gomiti; non alternare la mano che incrocia davanti."
+  ]
+ },
+ "gf-split-squat-drops": {
+  "n": "split squat drop",
+  "st": [
+   "Parti in piedi con i piedi uniti.",
+   "Scendi in affondo, mantenendo il ginocchio sopra la caviglia, il piede anteriore ben appoggiato e il ginocchio posteriore sollevato dal pavimento.",
+   "Con un unico movimento, torna con un salto alla posizione iniziale e ripeti il movimento dall'altro lato.",
+   "Evita: lasciar toccare il pavimento al ginocchio posteriore."
+  ]
+ },
+ "gf-squat-to-stand": {
+  "n": "squat to stand",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Scendi in squat e appoggia entrambe le mani a terra tra i piedi.",
+   "Tenendo le mani ben appoggiate, raddrizza le gambe e spingi i fianchi il più in alto possibile; in alto mantieni per un conteggio di 2 e torna alla posizione iniziale.",
+   "Evita: staccare le mani dal pavimento."
+  ]
+ },
+ "gf-walking-knee-hug": {
+  "n": "camminata con ginocchio al petto",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Solleva un ginocchio e afferralo con entrambe le mani, tirandolo verso il petto mantenendo il piede della gamba d'appoggio ben appoggiato a terra.",
+   "Abbassa la gamba sollevata e appoggiati su di essa.",
+   "Poi porta l'altro ginocchio al petto.",
+   "Evita: abbassare il petto; non flettere il piede verso di te; lasciar ruotare il bacino in dentro."
+  ]
+ },
+ "gf-walking-leg-cradle": {
+  "n": "camminata con culla della gamba",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Solleva una gamba, tenendo la caviglia con una mano e appoggiando l'altra sul ginocchio.",
+   "Tira leggermente verso l'alto la caviglia e spingi verso il basso il ginocchio, mantenendo allo stesso tempo il piede della gamba d'appoggio ben appoggiato a terra.",
+   "Abbassa la gamba sollevata e appoggiati su di essa.",
+   "Solleva l'altra gamba e ripeti l'esercizio.",
+   "Evita: abbassare il petto."
+  ]
+ },
+ "gf-walking-lunge-elbow-to-instep": {
+  "n": "affondo camminato con gomito al collo del piede",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Fai un passo avanti con una gamba e abbassa i fianchi verso il pavimento, mantenendo la gamba posteriore tesa, il ginocchio anteriore dietro la punta del piede e il piede anteriore ben appoggiato.",
+   "Appoggia a terra la mano opposta alla gamba che avanza.",
+   "Porta l'altro gomito all'interno del ginocchio in affondo.",
+   "Torna alla posizione iniziale, poi ripeti con la gamba opposta.",
+   "Evita: ruotare la parte alta della schiena; non tenere la gamba posteriore allungata."
+  ]
+ },
+ "gf-walking-lunge-side-reach": {
+  "n": "affondo camminato con allungo laterale",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Fai un passo avanti con una gamba e abbassa i fianchi verso il pavimento, mantenendo la gamba posteriore tesa, il ginocchio anteriore dietro la punta del piede, il piede anteriore ben appoggiato e il petto in alto.",
+   "In fondo all'affondo, allunga verso l'alto il più possibile la mano opposta alla gamba anteriore e poi portala lateralmente.",
+   "Sali sulla gamba anteriore e ripeti dall'altro lato.",
+   "Evita: non tenere il piede anteriore ben appoggiato; non allungarti verso l'alto prima di piegarti lateralmente."
+  ]
+ },
+ "gf-walking-quad-stretch": {
+  "n": "stretching dei quadricipiti camminando",
+  "st": [
+   "Parti in piedi con i piedi uniti.",
+   "Porta una gamba in alto davanti a te, afferra la caviglia e tira il piede indietro dietro di te.",
+   "Mantieni il petto in alto, le ginocchia unite e tieni per un conteggio di 1.",
+   "Abbassa il piede, fai un passo avanti e ripeti dal lato opposto.",
+   "Evita: aprire lateralmente il ginocchio della gamba sollevata; lasciar cadere il petto in avanti."
+  ]
+ },
+ "gf-box-depth-jump": {
+  "n": "depth jump",
+  "st": [
+   "Parti in piedi sopra il box con le punte dei piedi sul bordo.",
+   "Scendi dal box con una gamba come se stessi «scendendo da un trampolino».",
+   "Atterra sul pavimento cedendo con anche e ginocchia per assorbire l'impatto dell'atterraggio.",
+   "Dalla posizione bassa salta verso l'alto il più in alto possibile.",
+   "Evita: non atterrare con entrambi i piedi contemporaneamente; restare troppo a lungo nella posizione bassa dell'atterraggio."
+  ]
+ },
+ "gf-box-jump": {
+  "n": "box jump",
+  "st": [
+   "Mettiti di fronte a un box con i piedi alla larghezza dei fianchi e le punte a 10-15 centimetri dal bordo anteriore.",
+   "Piegati dalle anche e, con un unico movimento esplosivo dal basso, slancia le braccia ed estendi i fianchi verso l'alto.",
+   "Atterra sopra il box con tutto il piede e piega di nuovo anche e ginocchia per assorbire la forza dell'atterraggio.",
+   "Scendi dal box e ripeti per il numero di ripetizioni prescritto.",
+   "Evita: non atterrare con i piedi completamente sul box; non assorbire la forza dell'atterraggio; restare sulle punte."
+  ]
+ },
+ "gf-single-leg-box-tuck-jump": {
+  "n": "tuck jump su una gamba al box",
+  "st": [
+   "Mettiti di fronte a un box o a una superficie stabile con un piede appoggiato sopra.",
+   "Il piede va appoggiato sul box in modo che il tallone sia completamente sul box e ginocchio e anca siano a 90 gradi o poco sotto.",
+   "Spingi con la gamba sul box, cercando di saltare il più in alto possibile mentre porti la gamba a terra all'altezza dell'anca.",
+   "Scendi riappoggiando lo stesso piede sul box da cui sei partito, atterrando morbidamente nella posizione iniziale.",
+   "Evita: un box troppo alto; non appoggiare il piede anteriore completamente sul box; dondolare il corpo avanti e indietro."
+  ]
+ },
+ "gf-lateral-box-jump": {
+  "n": "box jump laterale",
+  "st": [
+   "Mettiti accanto a un box basso con i piedi alla larghezza dei fianchi.",
+   "Scendi in un quarto di squat e salta lateralmente sul box, atterrando morbidamente con entrambi i piedi.",
+   "Scendi con un passo o con un salto e ripeti.",
+   "Atterra con le ginocchia piegate e cambia lato a ogni serie."
+  ]
+ },
+ "gf-lateral-squat-jump": {
+  "n": "squat jump laterale",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Salta il più lontano possibile verso destra o sinistra, mantenendo fianchi e spalle rivolti nella direzione in cui guardi.",
+   "Quando atterri, assorbi la forza piegando anche e ginocchia e mantenendo il petto in alto.",
+   "Appena atterri, cerca di saltare di nuovo nella posizione iniziale.",
+   "Evita: atterrare con il ginocchio bloccato; non assorbire la forza dell'atterraggio; restare sulle punte."
+  ]
+ },
+ "gf-pike-jump": {
+  "n": "salto carpiato",
+  "st": [
+   "Mettiti in piedi con i piedi uniti e le braccia lungo i fianchi.",
+   "Salta verso l'alto e solleva le gambe tese davanti a te, portando le mani verso le punte dei piedi.",
+   "Riporta le gambe sotto di te e atterra morbidamente.",
+   "Riposizionati e ripeti."
+  ]
+ },
+ "gf-split-squat-jump-combo": {
+  "n": "combo di split squat saltati",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Salta il più in alto possibile e atterra in posizione di split squat abbassando i fianchi verso il pavimento e mantenendo il petto in alto.",
+   "Dalla posizione bassa salta verso l'alto alternando il piede anteriore.",
+   "Quando atterri, abbassa i fianchi verso il pavimento e mantieni il petto in alto.",
+   "Dalla posizione bassa salta e atterra in posizione di squat con i piedi alla larghezza dei fianchi, abbassando i fianchi verso il pavimento e mantenendo il petto in alto.",
+   "Evita: atterrare con il ginocchio bloccato; non assorbire la forza dell'atterraggio; restare sulle punte; abbassare il petto."
+  ]
+ },
+ "gf-triple-extension-jump": {
+  "n": "salto a tripla estensione",
+  "st": [
+   "Tieni il bilanciere a metà coscia con presa prona, le mani poco più larghe delle spalle.",
+   "Tieni i piedi alla larghezza dei fianchi.",
+   "Piegati dalle anche finché il bilanciere non è appena sopra la rotula.",
+   "Con un unico movimento estendi con forza anche, ginocchia e caviglie.",
+   "Al culmine del movimento solleva le spalle il più in alto possibile.",
+   "Visti di lato, anche, ginocchia e caviglie devono essere completamente estese e in linea retta.",
+   "Data la natura esplosiva del movimento, il busto può trovarsi leggermente dietro i fianchi.",
+   "Evita: tirare con le braccia; muoverti troppo lentamente; non completare la tripla estensione."
+  ]
+ },
+ "gf-traveling-push-up": {
+  "n": "piegamenti in movimento",
+  "st": [
+   "Parti in posizione di piegamento.",
+   "Esegui un piegamento, poi sposta mani e piedi di un passo verso un lato.",
+   "Esegui un altro piegamento e continua a spostarti.",
+   "Tieni il corpo dritto mentre ti muovi."
+  ]
+ },
+ "gf-depth-push-up": {
+  "n": "piegamenti in profondità",
+  "st": [
+   "Posiziona due blocchi o dischi bassi alla larghezza delle spalle e parti in posizione di piegamento con le mani appoggiate sopra.",
+   "Abbassa il petto tra i blocchi, sotto il livello delle mani.",
+   "Spingi con forza, porta con un balzo le mani a terra e poi di nuovo sui blocchi.",
+   "Tieni il corpo dritto e atterra con i gomiti morbidi."
+  ]
+ },
+ "gf-clap-to-chest-push-up": {
+  "n": "piegamenti con battito al petto",
+  "st": [
+   "Parti in posizione di piegamento.",
+   "Scendi e spingi in modo esplosivo così che le mani si stacchino dal pavimento.",
+   "Batti le mani sul petto e riportale a terra prima di atterrare.",
+   "Atterra con i gomiti morbidi e passa subito alla ripetizione successiva."
+  ]
+ },
+ "gf-single-arm-plyo-push-up": {
+  "n": "piegamenti pliometrici a un braccio sulla palla",
+  "st": [
+   "Parti in posizione di piegamento con una mano su una palla medica e l'altra a terra.",
+   "Scendi, poi spingi in modo esplosivo e passa sopra la palla in modo che l'altra mano atterri su di essa.",
+   "Scendi di nuovo dal nuovo lato.",
+   "Tieni i fianchi in linea e spostati rapidamente da un lato all'altro."
+  ]
+ },
+ "gf-band-bent-over-row": {
+  "n": "rematore a busto piegato con fascia elastica",
+  "st": [
+   "Mettiti in piedi al centro di una fascia con i piedi alla larghezza dei fianchi, tenendo un'estremità in ciascuna mano.",
+   "Piegati in avanti dalle anche con la schiena piatta e lascia pendere le braccia.",
+   "Tira i gomiti indietro verso i fianchi, stringendo le scapole.",
+   "Abbassa in modo controllato."
+  ]
+ },
+ "gf-band-bent-over-lateral-raise": {
+  "n": "alzate laterali a busto piegato con fascia elastica",
+  "st": [
+   "Mettiti in piedi al centro di una fascia, tenendo un'estremità in ciascuna mano, e piegati in avanti dalle anche con la schiena piatta.",
+   "Con i gomiti leggermente piegati, solleva le braccia lateralmente finché non sono in linea con la schiena.",
+   "Stringi le scapole, poi abbassa lentamente.",
+   "Tieni il collo allungato ed evita di dondolare."
+  ]
+ },
+ "gf-band-deadlift": {
+  "n": "stacco con fascia elastica",
+  "st": [
+   "Parti in piedi sulla fascia con i piedi alla larghezza delle spalle.",
+   "Piegati dalle anche il più possibile e poi scendi in squat per la distanza restante necessaria ad afferrare il centro della fascia.",
+   "I fianchi devono essere più bassi delle spalle.",
+   "Alzati tenendo la fascia con entrambe le mani, contraendo i glutei e mantenendo la schiena piatta finché i fianchi non sono completamente estesi.",
+   "Al culmine del movimento, visti di lato, spalle, fianchi, ginocchia e caviglie sono in linea retta.",
+   "Inizia piegando le anche e inverti il movimento per tornare alla posizione iniziale.",
+   "Evita: incurvare la schiena; alzare per primi i fianchi; accosciarti troppo senza piegarti dalle anche."
+  ]
+ },
+ "gf-band-good-morning": {
+  "n": "good morning con fascia elastica",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Tieni la fascia sotto i piedi e l'altra estremità sopra la parte posteriore delle spalle, non sul collo.",
+   "Sblocca le ginocchia e piegati dalle anche.",
+   "Tieni la schiena piatta e il core attivo.",
+   "Quando i fianchi smettono di andare indietro e senti il carico massimo su femorali e glutei, torna alla posizione iniziale.",
+   "Evita: incurvare la schiena; piegare troppo le ginocchia; continuare a piegarti anche dopo che i fianchi si sono fermati."
+  ]
+ },
+ "gf-band-lat-pulldown": {
+  "n": "lat machine con fascia elastica",
+  "st": [
+   "Fissa una fascia in alto e mettiti in ginocchio di fronte a essa, tenendola con le braccia tese sopra la testa.",
+   "Tira i gomiti verso il basso ai lati del corpo, contraendo i dorsali e stringendo le scapole.",
+   "Mantieni il petto in alto e il busto fermo.",
+   "Torna in modo controllato."
+  ]
+ },
+ "gf-band-overhead-squat": {
+  "n": "squat overhead con fascia elastica",
+  "st": [
+   "Afferra la fascia e portala sopra la testa con le braccia completamente tese.",
+   "Allontana le mani finché le braccia non formano una «Y» sopra la testa.",
+   "Mantenendo la fascia in tensione e tenendola esattamente sopra la testa, inizia il movimento dalle anche e scendi in squat.",
+   "Mantieni il petto in alto e i piedi ben appoggiati a terra.",
+   "Dalla posizione bassa, torna in piedi nella posizione iniziale.",
+   "Evita: abbassare il petto; lasciar cadere le braccia in avanti; non mantenere la fascia in tensione."
+  ]
+ },
+ "gf-band-lateral-raise": {
+  "n": "alzate laterali con fascia elastica",
+  "st": [
+   "Mettiti in piedi al centro di una fascia, tenendo un'estremità in ciascuna mano lungo i fianchi.",
+   "Con i gomiti leggermente piegati, solleva le braccia lateralmente fino all'altezza delle spalle.",
+   "Fai una pausa, poi abbassa lentamente.",
+   "Tieni le spalle basse ed evita di dondolare."
+  ]
+ },
+ "gf-band-standing-chest-press": {
+  "n": "distensione per il petto in piedi con fascia elastica",
+  "st": [
+   "Fissa una fascia dietro di te all'altezza del petto e mettiti di spalle all'ancoraggio in posizione divaricata, con le mani al petto.",
+   "Spingi entrambe le mani in avanti finché le braccia non sono distese.",
+   "Torna lentamente finché le mani non sono di nuovo al petto.",
+   "Tieni il core contratto e non inclinarti in avanti."
+  ]
+ },
+ "gf-band-biceps-curl": {
+  "n": "curl bicipiti con fascia elastica",
+  "st": [
+   "Mettiti in piedi al centro di una fascia, tenendo un'estremità in ciascuna mano con i palmi in avanti.",
+   "Tieni i gomiti lungo i fianchi e porta le mani verso le spalle.",
+   "Contrai in alto, poi abbassa lentamente.",
+   "Non dondolare con il corpo."
+  ]
+ },
+ "gf-band-standing-twist": {
+  "n": "torsione in piedi con fascia elastica",
+  "st": [
+   "Fissa una fascia all'altezza del petto e mettiti di fianco a essa, tenendola con entrambe le mani al petto.",
+   "Distendi le braccia in avanti e ruota il busto dalla parte opposta all'ancoraggio.",
+   "Torna lentamente in modo controllato.",
+   "Completa la serie, poi girati dall'altra parte."
+  ]
+ },
+ "gf-band-triceps-kickback": {
+  "n": "kickback tricipiti con fascia elastica",
+  "st": [
+   "Mettiti in piedi su una fascia e piegati in avanti dalle anche con la schiena piatta, i gomiti piegati e bloccati lungo i fianchi.",
+   "Distendi le braccia indietro dietro di te.",
+   "Contrai i tricipiti, poi torna lentamente.",
+   "Tieni fermi i bracci."
+  ]
+ },
+ "gf-band-triceps-pushdown": {
+  "n": "pushdown tricipiti con fascia elastica",
+  "st": [
+   "Fissa una fascia in alto e tienila con entrambe le mani, i gomiti piegati lungo i fianchi.",
+   "Spingi le mani verso il basso finché le braccia non sono tese.",
+   "Contrai, poi lascia risalire lentamente le mani.",
+   "Tieni i gomiti vicini al corpo."
+  ]
+ },
+ "gf-band-wood-chop-high-to-low": {
+  "n": "wood chop dall'alto verso il basso con fascia elastica",
+  "st": [
+   "Fissa una fascia in alto e mettiti di fianco a essa, tenendola con entrambe le mani sopra la spalla più vicina.",
+   "Tira la fascia verso il basso e attraverso il corpo verso il fianco opposto, ruotando il busto e facendo perno sul piede posteriore.",
+   "Torna lentamente.",
+   "Completa la serie, poi cambia lato."
+  ]
+ },
+ "gf-band-upright-row": {
+  "n": "tirata al mento con fascia elastica",
+  "st": [
+   "Mettiti in piedi al centro di una fascia, tenendo le estremità davanti alle cosce.",
+   "Tira le mani verso l'alto fino all'altezza del petto, guidando il movimento con i gomiti.",
+   "Abbassa lentamente.",
+   "Tieni la fascia vicina al corpo."
+  ]
+ },
+ "gf-dumbbell-3-way-shoulder-raise": {
+  "n": "alzate per le spalle in 3 direzioni con manubri",
+  "st": [
+   "Mettiti in piedi con un manubrio leggero in ciascuna mano.",
+   "Solleva i manubri davanti a te, poi abbassali; sollevali lateralmente, poi abbassali.",
+   "Piegati in avanti dalle anche e sollevali lateralmente per i deltoidi posteriori.",
+   "Questa è una ripetizione; usa pesi leggeri e movimenti controllati."
+  ]
+ },
+ "gf-dumbbell-curtsy-lunge": {
+  "n": "affondo incrociato dietro con manubri",
+  "st": [
+   "Tieni un manubrio in ciascuna mano con le braccia distese.",
+   "Mettiti in piedi ben dritto con spalle, fianchi e ginocchia in linea retta e i piedi alla larghezza dei fianchi.",
+   "Fai un passo dietro la gamba destra, mantenendo spalle e fianchi rivolti in avanti e il tallone del piede posteriore sollevato da terra.",
+   "Mantieni il petto in alto e il piede anteriore ben appoggiato a terra con le punte rivolte in avanti.",
+   "Dalla posizione bassa, spingi per tornare alla posizione iniziale.",
+   "Evita: abbassare il petto; non tenere il piede anteriore ben appoggiato; toccare il pavimento con il ginocchio posteriore."
+  ]
+ },
+ "gf-dumbbell-lateral-lunge": {
+  "n": "affondo laterale con manubri",
+  "st": [
+   "Tieni un manubrio in ciascuna mano con le braccia distese.",
+   "Mettiti in piedi ben dritto con spalle, fianchi e ginocchia in linea retta e i piedi alla larghezza dei fianchi.",
+   "Fai un passo laterale e abbassa i fianchi sopra il piede del lato verso cui ti muovi.",
+   "Tieni entrambi i piedi ben appoggiati e il petto in alto.",
+   "La gamba del lato opposto è completamente distesa, con il piede ben appoggiato a terra e le punte rivolte in avanti.",
+   "Dalla posizione bassa, spingi per tornare alla posizione iniziale.",
+   "Evita: abbassare il petto; non tenere entrambi i piedi ben appoggiati; non tenere tesa la gamba opposta all'affondo."
+  ]
+ },
+ "gf-dumbbell-lateral-squat": {
+  "n": "squat laterale con manubri",
+  "st": [
+   "Afferra un manubrio in ciascuna mano e portali in alto in modo che poggino sulla parte anteriore delle spalle.",
+   "Assumi una posizione più larga delle spalle con le punte dei piedi rivolte in avanti.",
+   "Sposta il peso su una gamba e abbassa i fianchi verso il pavimento mantenendo tesa la gamba opposta.",
+   "Dalla posizione bassa spingi i fianchi verso l'alto per tornare alla posizione iniziale.",
+   "Evita: ruotare le punte verso l'esterno; abbassare il petto; non tenere entrambi i piedi ben appoggiati a terra."
+  ]
+ },
+ "gf-dumbbell-lunge-to-press": {
+  "n": "affondo con distensione sopra la testa con manubri",
+  "st": [
+   "Tieni un manubrio in ciascuna mano con le braccia distese.",
+   "Mettiti in piedi ben dritto con spalle, fianchi e ginocchia in linea e i piedi alla larghezza dei fianchi.",
+   "Fai un ampio passo indietro, mantenendo il piede anteriore ben appoggiato a terra con le punte rivolte in avanti.",
+   "Quando l'avampiede della gamba che arretra tocca terra, abbassa i fianchi mantenendo il ginocchio anteriore sopra la caviglia.",
+   "Il ginocchio della gamba posteriore si piega a 90 gradi fermandosi prima di toccare il pavimento.",
+   "Dalla posizione bassa esegui un curl con i manubri e spingili sopra la testa.",
+   "Riporta i manubri alle spalle e distendi di nuovo le braccia verso il basso.",
+   "Spingi dalla posizione bassa per tornare alla posizione iniziale.",
+   "Evita: abbassare il petto; toccare il pavimento con il ginocchio posteriore."
+  ]
+ },
+ "gf-dumbbell-push-up": {
+  "n": "piegamenti sui manubri",
+  "st": [
+   "Posiziona due manubri alla larghezza delle spalle e impugnali in posizione di piegamento.",
+   "Abbassa il petto tra le impugnature.",
+   "Spingi di nuovo fino a distendere le braccia.",
+   "Tieni i polsi dritti e il corpo in linea."
+  ]
+ },
+ "gf-dumbbell-push-up-row": {
+  "n": "piegamenti con rematore con manubri",
+  "st": [
+   "Parti in posizione di piegamento impugnando due manubri, con i piedi un po' più larghi del solito.",
+   "Esegui un piegamento.",
+   "In alto, tira un manubrio verso il fianco, abbassalo, poi tira l'altro.",
+   "Tieni i fianchi in linea per tutto il movimento."
+  ]
+ },
+ "gf-dumbbell-rotational-lunge": {
+  "n": "affondo con rotazione con manubrio",
+  "st": [
+   "Mettiti in piedi tenendo un manubrio con entrambe le mani al petto.",
+   "Fai un passo indietro in affondo e ruota il busto sopra la gamba anteriore.",
+   "Torna al centro e risali.",
+   "Alterna le gambe."
+  ]
+ },
+ "gf-dumbbell-step-down": {
+  "n": "step-down su una gamba con manubri",
+  "st": [
+   "Mettiti in piedi sopra un box di 45-60 centimetri con un manubrio in ciascuna mano e le braccia distese lungo i fianchi.",
+   "Scendi all'indietro dal box con la gamba sinistra e piegati dalle anche cercando di mantenere il petto in alto.",
+   "Abbassa il piede sinistro verso il pavimento e tocca leggermente terra con l'avampiede.",
+   "Senza rilassarti né appoggiare tutto il piede a terra, spingi con la gamba destra per tornare alla posizione iniziale.",
+   "Evita: abbassare il petto; rilassarti nella parte bassa del movimento."
+  ]
+ },
+ "gf-kettlebell-windmill-curl-press": {
+  "n": "doppio windmill con curl e distensione con kettlebell",
+  "st": [
+   "Tieni un kettlebell sopra la testa con una mano e un altro appeso nell'altra mano.",
+   "Spingi i fianchi verso il lato del kettlebell in alto e piegati verso il basso, con lo sguardo sul kettlebell in alto.",
+   "In basso, esegui un curl con il kettlebell basso, poi spingilo verso l'alto mentre torni in piedi.",
+   "Completa la serie, poi cambia lato."
+  ]
+ },
+ "gf-kettlebell-lateral-lunge": {
+  "n": "affondo laterale con kettlebell",
+  "st": [
+   "Scendi in squat verticale con i piedi alla larghezza dei fianchi.",
+   "Mantenendo la schiena piatta, afferra il kettlebell per i lati della maniglia con presa prona e alzati in piedi.",
+   "Le impugnature si trovano sotto il mento, con il kettlebell al centro del petto.",
+   "Una volta in posizione con il kettlebell, unisci i piedi.",
+   "Fai un ampio passo laterale.",
+   "Quando il piede tocca il pavimento, piegati dalle anche mantenendo tesa la gamba opposta.",
+   "Abbassa i fianchi finché il ginocchio non è piegato a 90 gradi mantenendo il busto eretto.",
+   "Le punte di entrambi i piedi devono essere rivolte in avanti ed entrambi i piedi ben appoggiati a terra.",
+   "Dalla posizione bassa, spingi per tornare con un unico movimento alla posizione iniziale.",
+   "Evita: ruotare le punte verso l'esterno; non tenere entrambi i piedi ben appoggiati; abbassare il petto."
+  ]
+ },
+ "gf-kettlebell-overhead-lunge": {
+  "n": "affondo overhead con kettlebell",
+  "st": [
+   "Scendi in squat verticale con i piedi alla larghezza dei fianchi.",
+   "Mantenendo la schiena piatta, afferra un kettlebell in ciascuna mano e alzati in piedi.",
+   "Spingi entrambi i kettlebell sopra la testa finché le braccia non sono completamente distese.",
+   "Fai un ampio passo indietro, mantenendo il piede anteriore ben appoggiato a terra con le punte rivolte in avanti.",
+   "Quando l'avampiede della gamba che arretra tocca terra, abbassa i fianchi mantenendo il ginocchio anteriore sopra la caviglia.",
+   "Il ginocchio della gamba posteriore si piega a 90 gradi, fermandosi prima di toccare il pavimento.",
+   "Le braccia devono restare distese e tenere i kettlebell sopra la testa per tutto il movimento.",
+   "Con un unico movimento dalla posizione bassa, spingi per tornare alla posizione iniziale.",
+   "Evita: abbassare il petto; lasciar toccare il pavimento al ginocchio posteriore; non tenere il piede anteriore ben appoggiato."
+  ]
+ },
+ "gf-kettlebell-overhead-split-squat": {
+  "n": "split squat overhead con kettlebell",
+  "st": [
+   "Spingi due kettlebell sopra la testa finché i gomiti non sono distesi e i bicipiti in linea con le orecchie.",
+   "Posiziona i piedi in una posizione sfalsata ampia, mantenendo il piede anteriore ben appoggiato e il tallone del piede posteriore sollevato da terra.",
+   "Porta le scapole in basso e indietro per bloccare la posizione del busto.",
+   "Abbassa i fianchi in verticale tra i piedi, mantenendo il piede anteriore ben appoggiato e il ginocchio della gamba anteriore dietro le punte.",
+   "Dalla posizione bassa spingi i fianchi verso l'alto in verticale fino alla posizione iniziale.",
+   "Evita: piegare i gomiti; non tenere il piede anteriore ben appoggiato; non abbassare i fianchi in verticale."
+  ]
+ },
+ "gf-kettlebell-romanian-deadlift": {
+  "n": "stacco rumeno con kettlebell",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi, impugnando la maniglia del kettlebell con entrambe le mani.",
+   "Mettiti ben dritto con le scapole in basso e indietro, mantenendo testa e colonna in posizione neutra.",
+   "Il kettlebell va tenuto a metà coscia.",
+   "Sblocca leggermente le ginocchia e piegati dalle anche, mantenendo la schiena piatta.",
+   "Il kettlebell deve restare vicino al corpo durante la discesa.",
+   "Quando i fianchi raggiungono il punto in cui non possono più andare indietro, contrai i glutei e torna alla posizione iniziale.",
+   "Evita: incurvare la schiena; non lasciare che i fianchi vadano indietro; tenere le ginocchia bloccate durante il movimento."
+  ]
+ },
+ "gf-kettlebell-one-arm-swing": {
+  "n": "swing a un braccio con kettlebell",
+  "st": [
+   "Mettiti in piedi con il kettlebell a circa 30 centimetri davanti a te, i piedi poco più larghi dei fianchi.",
+   "Piegati dalle anche, afferralo con una mano e spingilo indietro tra le gambe.",
+   "Spingi con forza i fianchi in avanti per farlo oscillare fino all'altezza del petto, con il braccio teso.",
+   "Lascialo ricadere nel piegamento successivo; completa la serie e cambia mano."
+  ]
+ },
+ "gf-kettlebell-upright-row": {
+  "n": "tirata al mento con kettlebell",
+  "st": [
+   "Tieni un kettlebell per i lati della maniglia davanti alle cosce.",
+   "Tiralo verso l'alto fino all'altezza del petto, guidando il movimento con i gomiti.",
+   "Abbassa lentamente.",
+   "Tieni il kettlebell vicino al corpo."
+  ]
+ },
+ "gf-landmine-rotation": {
+  "n": "rotazione landmine",
+  "st": [
+   "Blocca un'estremità di un bilanciere in un angolo o in una landmine e tieni l'altra estremità sopra la testa con le braccia tese.",
+   "Ruota il bilanciere verso il basso fino a un fianco, facendo perno sui piedi e ruotando il busto.",
+   "Riportalo sopra la testa e giù verso l'altro lato.",
+   "Tieni le braccia distese e muoviti in modo controllato."
+  ]
+ },
+ "gf-overhead-plate-lunge": {
+  "n": "affondo con disco sopra la testa",
+  "st": [
+   "Esegui uno squat corretto, afferra il disco per i bordi esterni e alzati ben dritto con piedi, fianchi e spalle in linea retta.",
+   "Tieni i piedi alla larghezza dei fianchi e spingi il disco sopra la testa.",
+   "Cerca di tirare il disco verso l'esterno per creare tensione nella parte alta della schiena e nelle spalle e guadagnare stabilità.",
+   "Fai un ampio passo avanti, appoggiando il piede anteriore a terra con le punte rivolte in avanti.",
+   "Quando il piede è ben appoggiato a terra, abbassa i fianchi verso il pavimento mantenendo il ginocchio anteriore sopra la caviglia.",
+   "Il ginocchio della gamba posteriore si piega a 90 gradi, fermandosi prima di toccare il pavimento.",
+   "Il tallone del piede posteriore si solleva.",
+   "Con un unico movimento dalla posizione bassa, spingi per tornare in piedi con i piedi uniti.",
+   "Evita: non tenere il disco sopra la testa; lasciar toccare il pavimento al ginocchio posteriore; non tenere il piede anteriore ben appoggiato."
+  ]
+ },
+ "gf-barbell-diagonal-lunge": {
+  "n": "affondo diagonale con bilanciere",
+  "st": [
+   "Stacca il bilanciere dal rack tenendolo sulla parte posteriore delle spalle, con i piedi alla larghezza dei fianchi.",
+   "Fai un passo avanti con un'angolazione di 45 gradi, mantenendo l'avampiede posteriore a terra e le spalle rivolte in avanti.",
+   "Abbassa i fianchi verso il pavimento, mantenendo il piede anteriore ben appoggiato e il ginocchio sopra la caviglia.",
+   "Le punte del piede anteriore sono rivolte a 45 gradi mentre spalle e fianchi restano rivolti in avanti.",
+   "Evita: non tenere il piede anteriore ben appoggiato; ruotare le spalle invece di tenerle frontali; ruotare sul piede posteriore."
+  ]
+ },
+ "gf-barbell-lateral-squat": {
+  "n": "squat laterale con bilanciere",
+  "st": [
+   "Mettiti sotto il bilanciere in modo che appoggi sulla parte posteriore delle spalle, con le ginocchia leggermente piegate e i piedi alla larghezza dei fianchi.",
+   "Distendi le gambe, solleva il bilanciere dal rack, fai un piccolo passo indietro per allontanarti dal rack e unisci i piedi.",
+   "Visti di lato, spalle, fianchi, ginocchia e caviglie formano una linea retta.",
+   "Fai un passo laterale portando i piedi alla larghezza dei fianchi e contemporaneamente abbassa i fianchi verso il pavimento.",
+   "Scendi fino in fondo allo squat e con un unico movimento spingi per tornare alla posizione iniziale.",
+   "Evita: fare un passo troppo ampio; non tenere le punte di entrambi i piedi rivolte in avanti; far cadere il petto in avanti; non eseguire discesa e risalita come un unico movimento."
+  ]
+ },
+ "gf-barbell-push-press": {
+  "n": "push press con bilanciere",
+  "st": [
+   "Tieni un bilanciere in posizione di front rack sulle spalle, con le mani poco più larghe delle spalle.",
+   "Scendi di qualche centimetro piegando le ginocchia, con il petto in alto.",
+   "Spingi con le gambe e porta il bilanciere sopra la testa fino a distendere completamente le braccia.",
+   "Riportalo alle spalle in modo controllato."
+  ]
+ },
+ "gf-barbell-shrug-upright-row": {
+  "n": "scrollate e tirata al mento con bilanciere",
+  "st": [
+   "Tieni un bilanciere davanti alle cosce con presa prona.",
+   "Solleva le spalle verso l'alto, poi abbassale.",
+   "Tira il bilanciere fino all'altezza del petto guidando con i gomiti, poi abbassalo.",
+   "Questa è una ripetizione."
+  ]
+ },
+ "gf-barbell-clean-hang-pull": {
+  "n": "hang clean pull con bilanciere",
+  "st": [
+   "Tieni il bilanciere a metà coscia con presa prona, le mani poco più larghe delle spalle.",
+   "Tieni i piedi alla larghezza dei fianchi.",
+   "Piegati dalle anche finché il bilanciere non è appena sopra le rotule.",
+   "Con un unico movimento estendi con forza anche, ginocchia e caviglie.",
+   "Al culmine del movimento solleva le spalle e poi piega i gomiti per far salire il bilanciere vicino al corpo.",
+   "Evita: muovere le anche troppo lentamente; non completare la tripla estensione; tirare troppo con le braccia."
+  ]
+ },
+ "gf-barbell-clean-high-pull": {
+  "n": "clean high pull con bilanciere",
+  "st": [
+   "Avvicinati al bilanciere in modo che le punte dei piedi siano sotto di esso e i piedi alla larghezza dei fianchi.",
+   "Scendi in squat in modo che i fianchi siano più bassi delle spalle e la schiena piatta.",
+   "Afferra il bilanciere con presa prona poco più larga delle spalle, all'esterno delle ginocchia.",
+   "Solleva il bilanciere da terra estendendo con forza anche e ginocchia senza lasciare che i fianchi salgano più velocemente delle spalle.",
+   "Quando il bilanciere supera appena il ginocchio, spingi leggermente i fianchi in avanti e fletti le ginocchia per portare le cosce contro il bilanciere e le ginocchia sotto di esso, movimento noto anche come «scoop».",
+   "Da questa posizione continua a estendere con forza anche, ginocchia e caviglie.",
+   "Al culmine del movimento solleva le spalle e poi piega i gomiti per far salire il bilanciere vicino al corpo.",
+   "Evita: alzare prima i fianchi; incurvare la schiena; tirare con le braccia troppo presto."
+  ]
+ },
+ "gf-barbell-hang-clean": {
+  "n": "hang clean con bilanciere",
+  "st": [
+   "Mettiti in piedi tenendo un bilanciere all'altezza delle cosce, con le mani appena all'esterno delle gambe.",
+   "Piegati dalle anche finché il bilanciere non è sopra le ginocchia.",
+   "Spingi con forza i fianchi in avanti, solleva le spalle e tirati sotto il bilanciere, ricevendolo sulle spalle con i gomiti alti.",
+   "Alzati in piedi, poi riporta il bilanciere alle cosce."
+  ]
+ },
+ "gf-barbell-hang-snatch": {
+  "n": "strappo dalla posizione di hang con bilanciere",
+  "st": [
+   "Tieni un bilanciere con presa larga all'altezza delle cosce.",
+   "Piegati dalle anche finché il bilanciere non è sopra le ginocchia.",
+   "Spingi con forza i fianchi in avanti e tirati sotto il bilanciere, ricevendolo sopra la testa con le braccia distese in un mezzo squat.",
+   "Alzati in piedi, poi abbassa il bilanciere."
+  ]
+ },
+ "gf-barbell-power-snatch": {
+  "n": "power snatch con bilanciere",
+  "st": [
+   "Mettiti sopra il bilanciere con presa larga, i fianchi più bassi delle spalle e la schiena piatta.",
+   "Spingi il pavimento per sollevare il bilanciere oltre le ginocchia, poi estendi i fianchi in modo esplosivo.",
+   "Tirati sotto il bilanciere e ricevilo sopra la testa con le braccia distese in un mezzo squat.",
+   "Alzati in piedi e abbassa il bilanciere."
+  ]
+ },
+ "gf-barbell-split-jerk": {
+  "n": "split jerk con bilanciere",
+  "st": [
+   "Tieni il bilanciere in posizione di front rack sulle spalle.",
+   "Piega leggermente le gambe e spingi il bilanciere verso l'alto, divaricando i piedi in affondo mentre ti spingi sotto di esso.",
+   "Ricevilo sopra la testa con le braccia distese.",
+   "Porta indietro il piede anteriore, poi avanti il piede posteriore, e abbassa il bilanciere."
+  ]
+ },
+ "gf-snatch-press-under": {
+  "n": "snatch press under",
+  "st": [
+   "Mettiti in piedi con un bilanciere leggero o un bastone in PVC sulla schiena con presa larga da strappo, i piedi in posizione da squat.",
+   "Spingi te stesso verso il basso sotto il bilanciere fino a uno squat overhead, mentre spingi il bilanciere verso l'alto.",
+   "Alzati in piedi con il bilanciere sopra la testa.",
+   "Usa questo esercizio per allenare la ricezione dello strappo."
+  ]
+ },
+ "gf-snatch-quick-drop": {
+  "n": "snatch drop veloce",
+  "st": [
+   "Mettiti in piedi con un bilanciere leggero o un bastone in PVC sulla schiena con presa larga da strappo.",
+   "Scendi rapidamente in uno squat overhead, spingendo il bilanciere verso l'alto fino a distendere le braccia.",
+   "Mantieni brevemente la posizione bassa, poi alzati in piedi.",
+   "Allena la velocità sotto il bilanciere."
+  ]
+ },
+ "gf-scarecrow": {
+  "n": "spaventapasseri",
+  "st": [
+   "Tieni un manico di scopa o un bastone in PVC con i gomiti aperti all'altezza delle spalle e piegati a 90 gradi, gli avambracci rivolti verso il basso.",
+   "Ruota gli avambracci verso l'alto finché non puntano verso il soffitto.",
+   "Ruota di nuovo verso il basso lentamente.",
+   "Tieni i gomiti all'altezza delle spalle."
+  ]
+ },
+ "gf-hanging-flutter-kicks": {
+  "n": "flutter kick da appeso",
+  "st": [
+   "Appenditi a una sbarra per trazioni con le braccia tese.",
+   "Solleva leggermente le gambe tese davanti a te.",
+   "Muovile su e giù con piccoli movimenti rapidi e alternati.",
+   "Evita che il corpo oscilli."
+  ]
+ },
+ "gf-hanging-leg-lowers": {
+  "n": "discesa delle gambe da appeso",
+  "st": [
+   "Appenditi a una sbarra per trazioni e solleva le gambe finché non sono all'altezza dei fianchi o più in alto.",
+   "Abbassale lentamente fino in fondo.",
+   "Sollevale di nuovo senza oscillare.",
+   "Controlla la fase di discesa."
+  ]
+ },
+ "gf-hanging-windmill": {
+  "n": "tergicristallo da appeso",
+  "st": [
+   "Appenditi a una sbarra per trazioni e solleva le gambe.",
+   "Ruotale verso il basso da un lato e riportale su.",
+   "Poi ruotale verso l'altro lato.",
+   "Tieni le spalle stabili."
+  ]
+ },
+ "gf-med-ball-arch-chop": {
+  "n": "chop ad arco con palla medica",
+  "st": [
+   "Tieni una palla medica sopra la testa con le braccia tese.",
+   "Portala in diagonale verso il basso all'esterno di un piede, piegando le ginocchia.",
+   "Riportala in alto sopra la spalla opposta descrivendo un arco.",
+   "Alterna i lati."
+  ]
+ },
+ "gf-med-ball-crunch": {
+  "n": "crunch con palla medica",
+  "st": [
+   "Sdraiati sulla schiena con le ginocchia piegate, tenendo una palla medica tesa sopra il petto.",
+   "Esegui un crunch, spingendo la palla verso il soffitto.",
+   "Abbassa lentamente.",
+   "Tieni il collo rilassato."
+  ]
+ },
+ "gf-med-ball-figure-8": {
+  "n": "figura a 8 con palla medica",
+  "st": [
+   "Siediti inclinato all'indietro con i piedi sollevati da terra, tenendo una palla medica.",
+   "Passa la palla sotto una gamba e sopra l'altra disegnando un 8.",
+   "Continua a muovere le gambe e tieni il petto in alto.",
+   "A metà serie inverti la direzione."
+  ]
+ },
+ "gf-med-ball-single-leg-v-up": {
+  "n": "v-up a una gamba con palla medica",
+  "st": [
+   "Sdraiati sulla schiena tenendo una palla medica sopra la testa.",
+   "Solleva una gamba tesa e il busto, portando la palla verso il piede.",
+   "Torna giù.",
+   "Alterna le gambe."
+  ]
+ },
+ "gf-med-ball-toe-touches": {
+  "n": "tocchi delle punte con palla medica",
+  "st": [
+   "Sdraiati sulla schiena con le gambe tese verso il soffitto.",
+   "Tieni una palla medica con le braccia tese sopra il petto.",
+   "Esegui un crunch e tocca le punte dei piedi con la palla.",
+   "Abbassa lentamente."
+  ]
+ },
+ "gf-med-ball-v-up": {
+  "n": "v-up con palla medica",
+  "st": [
+   "Sdraiati disteso tenendo una palla medica sopra la testa.",
+   "Solleva insieme gambe e busto e passa la palla ai piedi.",
+   "Torna giù, poi risali per riprendere la palla con le mani.",
+   "Muoviti in modo controllato."
+  ]
+ },
+ "gf-med-ball-wood-chop": {
+  "n": "wood chop con palla medica",
+  "st": [
+   "Tieni una palla medica sopra una spalla.",
+   "Scendi in squat e portala verso il basso attraverso il corpo, all'esterno del ginocchio opposto.",
+   "Spingi per tornare alla posizione iniziale.",
+   "Completa la serie, poi cambia lato."
+  ]
+ },
+ "gf-split-squat-med-ball-slam": {
+  "n": "split squat con slam della palla medica",
+  "st": [
+   "Parti in piedi con i piedi in posizione sfalsata e una palla medica tenuta con entrambe le mani al centro del petto.",
+   "Piegati dalle anche mantenendo il petto in alto e salta il più in alto possibile.",
+   "In aria inverti il piede che si trova davanti.",
+   "Quando atterri, piega anche e ginocchia e lancia con forza la palla medica a terra all'esterno della gamba anteriore.",
+   "Riprendi la palla medica al rimbalzo, salta contemporaneamente e in aria inverti di nuovo la gamba davanti.",
+   "Piega anche e ginocchia e lancia con forza la palla medica a terra all'esterno di quella gamba.",
+   "Evita: non piegarti dalle anche; abbassare il petto durante il lancio."
+  ]
+ },
+ "gf-rope-wave-lateral-lunge": {
+  "n": "onde con battle rope e affondo laterale",
+  "st": [
+   "Parti in piedi di fronte al punto di ancoraggio della corda.",
+   "Fai un passo avanti con le mani lungo i fianchi in modo che la corda passi all'esterno delle gambe.",
+   "Crea piccole onde alternate nella corda che arrivino fino al punto di ancoraggio.",
+   "Per farlo, porta un braccio all'altezza della spalla e abbassalo di scatto verso il pavimento mentre il braccio opposto sale all'altezza della spalla.",
+   "Fai un ampio passo laterale.",
+   "Quando il piede tocca il pavimento, piegati dalle anche mantenendo tesa la gamba opposta.",
+   "Abbassa i fianchi finché il ginocchio non è piegato a 90 gradi mantenendo il busto eretto.",
+   "Le punte di entrambi i piedi devono essere rivolte in avanti ed entrambi i piedi ben appoggiati a terra.",
+   "Dalla posizione bassa, spingi per tornare con un unico movimento alla posizione iniziale.",
+   "Errore comune: - Non continuare le onde durante l'affondo - Abbassare il petto durante l'affondo."
+  ]
+ },
+ "gf-rope-wave-lunge": {
+  "n": "onde con battle rope e affondo",
+  "st": [
+   "Parti in piedi di fronte al punto di ancoraggio della corda.",
+   "Fai un passo avanti con le mani lungo i fianchi in modo che la corda passi all'esterno delle gambe.",
+   "Crea piccole onde alternate nella corda che arrivino fino al punto di ancoraggio.",
+   "Per farlo, porta un braccio all'altezza della spalla e abbassalo di scatto verso il pavimento mentre il braccio opposto sale all'altezza della spalla.",
+   "Una volta impostato il ritmo delle onde, fai un passo indietro e scendi in affondo mantenendo il petto in alto.",
+   "Torna completamente in piedi e ripeti con la gamba opposta.",
+   "Errore comune: - Non continuare le onde durante l'affondo.",
+   "- Abbassare il petto durante l'affondo."
+  ]
+ },
+ "gf-rope-wave-split-squat": {
+  "n": "onde con battle rope e split squat",
+  "st": [
+   "Parti in piedi di fronte al punto di ancoraggio della corda.",
+   "Fai un passo avanti con le mani lungo i fianchi in modo che la corda passi all'esterno delle gambe.",
+   "Assumi un'ampia posizione sfalsata.",
+   "Crea piccole onde alternate nella corda che arrivino fino al punto di ancoraggio.",
+   "Per farlo, porta un braccio all'altezza della spalla e abbassalo di scatto verso il pavimento mentre il braccio opposto sale all'altezza della spalla.",
+   "Una volta impostato il ritmo delle onde, abbassa i fianchi verso il pavimento finché anche e ginocchio anteriore non sono piegati a 90 gradi.",
+   "Dalla posizione bassa spingi i fianchi per tornare alla posizione iniziale mantenendo lo stesso ritmo delle onde nella corda.",
+   "Errore comune: - Non continuare le onde durante lo squat.",
+   "- Abbassare il petto durante l'affondo."
+  ]
+ },
+ "gf-rope-side-plank-spiral": {
+  "n": "spirali con battle rope in plank laterale",
+  "st": [
+   "Tieni un'estremità di una battle rope e mettiti in plank laterale sull'altro avambraccio.",
+   "Disegna dei cerchi con la corda, mantenendo i fianchi sollevati.",
+   "Tieni il corpo in linea retta.",
+   "Completa la serie, poi cambia lato."
+  ]
+ },
+ "gf-rope-side-plank-waves": {
+  "n": "onde con battle rope in plank laterale",
+  "st": [
+   "Tieni un'estremità di una battle rope e mettiti in plank laterale sull'altro avambraccio.",
+   "Crea onde rapide su e giù con la corda.",
+   "Tieni i fianchi sollevati e fermi.",
+   "Completa la serie, poi cambia lato."
+  ]
+ },
+ "gf-rope-kneeling-slam": {
+  "n": "slam con battle rope in ginocchio",
+  "st": [
+   "Mettiti in ginocchio di fronte all'ancoraggio della corda tenendo un'estremità in ciascuna mano.",
+   "Solleva entrambe le estremità sopra la testa.",
+   "Sbattile a terra con tutta la forza possibile.",
+   "Ripeti rapidamente senza inclinarti all'indietro."
+  ]
+ },
+ "gf-rope-standing-slam": {
+  "n": "slam con battle rope",
+  "st": [
+   "Mettiti in piedi di fronte all'ancoraggio tenendo un'estremità della corda in ciascuna mano, con le ginocchia leggermente piegate.",
+   "Solleva entrambe le estremità sopra la testa.",
+   "Sbattile a terra con forza, scendendo in un quarto di squat.",
+   "Ripeti rapidamente."
+  ]
+ },
+ "gf-sandbag-bent-over-row": {
+  "n": "rematore a busto piegato con sandbag",
+  "st": [
+   "Tieni un sandbag per le maniglie e piegati in avanti dalle anche con la schiena piatta.",
+   "Tira il sandbag verso l'addome, stringendo le scapole.",
+   "Abbassa in modo controllato.",
+   "Tieni la schiena piatta per tutto il movimento."
+  ]
+ },
+ "gf-sandbag-balance-step-lunge": {
+  "n": "affondo con equilibrio con sandbag",
+  "st": [
+   "Appoggia il sandbag sulla spalla destra o sinistra con i piedi alla larghezza dei fianchi.",
+   "Fai un passo avanti in affondo con la gamba dello stesso lato del sandbag, con il piede anteriore ben appoggiato a terra e il ginocchio posteriore sollevato dal pavimento.",
+   "Dalla posizione bassa dell'affondo spingi con il piede anteriore per tornare alla posizione iniziale, portando però il ginocchio anteriore all'altezza dell'anca e mantenendo per un conteggio di due al culmine del movimento.",
+   "Inizia l'affondo successivo da questa posizione.",
+   "Evita: non tenere le spalle frontali; perdere l'equilibrio con il ginocchio sollevato; lasciar toccare il pavimento al ginocchio posteriore."
+  ]
+ },
+ "gf-sandbag-bear-hug-squat": {
+  "n": "squat bear hug con sandbag",
+  "st": [
+   "Solleva il sandbag in modo che sia in posizione verticale.",
+   "Avvolgi le braccia attorno al centro del sandbag in modo che metà della sabbia resti bloccata nella metà superiore e metà nella metà inferiore.",
+   "Porta le spalle in basso e indietro tirando i gomiti verso le costole.",
+   "Abbassa i fianchi verso il pavimento cercando di ruotare i piedi verso l'esterno durante la discesa, come se volessi «strappare il giornale».",
+   "Mantieni il petto in alto e i piedi ben appoggiati a terra.",
+   "Devi mantenere la tensione nella parte alta della schiena e nelle braccia per non far scivolare la sabbia dalla metà superiore a quella inferiore.",
+   "Una volta arrivato in fondo allo squat, spingi contro il pavimento e riporta i fianchi verso l'alto fino alla posizione iniziale.",
+   "Evita: lasciar scivolare la sabbia dall'alto verso il basso; abbassare il petto; non tenere i piedi ben appoggiati; far cedere le ginocchia verso l'interno."
+  ]
+ },
+ "gf-sandbag-biceps-curl": {
+  "n": "curl bicipiti con sandbag",
+  "st": [
+   "Tieni un sandbag per le maniglie con i palmi in avanti e le braccia tese.",
+   "Portalo al petto tenendo i gomiti lungo i fianchi.",
+   "Abbassa lentamente.",
+   "Non dondolare."
+  ]
+ },
+ "gf-sandbag-clean": {
+  "n": "clean con sandbag",
+  "st": [
+   "Parti in piedi con i piedi alla larghezza dei fianchi.",
+   "Scendi in squat, afferra il sandbag per le maniglie interne e alzati in modo da tenerlo a metà coscia.",
+   "Piegati in avanti dalle anche, tenendo il sandbag vicino al corpo, finché non senti il carico massimo su glutei e femorali.",
+   "Dalla posizione bassa estendi in modo esplosivo le anche e solleva le spalle.",
+   "Quando il sandbag diventa leggero, abbassa i gomiti e ruota gli avambracci sotto di esso in modo da tenerlo sotto il mento.",
+   "Evita: non usare le anche; tirare solo con le braccia."
+  ]
+ },
+ "gf-sandbag-cyclone": {
+  "n": "ciclone con sandbag",
+  "st": [
+   "Mettiti in piedi con un sandbag a terra tra i piedi, i piedi ben divaricati.",
+   "Afferralo, sollevalo e fallo girare in cerchio attorno alla testa.",
+   "Portalo giù dall'altro lato.",
+   "Alterna le direzioni."
+  ]
+ },
+ "gf-sandbag-front-lunge": {
+  "n": "affondo frontale con sandbag",
+  "st": [
+   "Porta il sandbag in posizione di front rack con un clean, in modo che appoggi sulla parte anteriore delle spalle.",
+   "I bracci sono paralleli al pavimento.",
+   "Mettiti in piedi ben dritto con spalle, fianchi, ginocchia e caviglie in linea retta.",
+   "Fai un ampio passo avanti, appoggiando il piede anteriore a terra con le punte rivolte in avanti.",
+   "Quando il piede è ben appoggiato a terra, abbassa i fianchi verso il pavimento mantenendo il ginocchio anteriore sopra la caviglia.",
+   "Il ginocchio della gamba posteriore si piega a 90 gradi, fermandosi prima di toccare il pavimento.",
+   "Il tallone del piede posteriore si solleva.",
+   "Con un unico movimento dalla posizione bassa, spingi per tornare in piedi con i piedi uniti.",
+   "Evita: non tenere il piede anteriore ben appoggiato; abbassare il petto; mettere i piedi sulla stessa linea."
+  ]
+ },
+ "gf-sandbag-front-squat": {
+  "n": "front squat con sandbag",
+  "st": [
+   "Porta il sandbag in posizione di front rack con un clean, in modo che appoggi sulla parte anteriore delle spalle.",
+   "I bracci sono paralleli al pavimento.",
+   "Mettiti in piedi ben dritto con spalle, fianchi, ginocchia e caviglie in linea retta.",
+   "Abbassa i fianchi verso il pavimento cercando di ruotare i piedi verso l'esterno durante la discesa, come se volessi «strappare il giornale».",
+   "Tieni i gomiti paralleli al pavimento, il petto in alto e i piedi ben appoggiati a terra.",
+   "Il peso deve essere distribuito uniformemente su tutto il piede.",
+   "Una volta arrivato in fondo allo squat, spingi contro il pavimento e riporta i fianchi verso l'alto fino alla posizione iniziale, assicurandoti che i piedi restino ben appoggiati e le ginocchia non cedano verso l'interno.",
+   "Evita: abbassare il petto; abbassare i gomiti; non tenere i piedi ben appoggiati a terra; far cedere le ginocchia verso l'interno."
+  ]
+ },
+ "gf-sandbag-good-morning": {
+  "n": "good morning con sandbag",
+  "st": [
+   "Esegui uno squat corretto, afferra il sandbag con presa neutra (palmi rivolti l'uno verso l'altro) e alzati ben dritto con piedi, fianchi e spalle in linea retta.",
+   "Porta il sandbag in alto con un clean e una distensione, appoggiandolo su trapezi e spalle dietro la testa.",
+   "I gomiti puntano dritti verso il pavimento, con le spalle leggermente indietro e in basso.",
+   "Inizia spingendo i fianchi indietro, mantenendo testa e colonna in posizione neutra.",
+   "Il sandbag deve essere tirato ben aderente ai trapezi, non contro il collo.",
+   "Quando i fianchi raggiungono il loro punto di arresto naturale, spingili in avanti tornando alla posizione iniziale.",
+   "Evita: incurvare la schiena; piegare troppo le ginocchia; continuare a piegarti anche dopo che i fianchi hanno smesso di andare indietro."
+  ]
+ },
+ "gf-sandbag-kneeling-around-world": {
+  "n": "giro del mondo in ginocchio con sandbag",
+  "st": [
+   "Mettiti in ginocchio con il busto eretto, tenendo un sandbag davanti al petto.",
+   "Fallo girare attorno alla testa, tenendo i fianchi fermi.",
+   "Riportalo davanti.",
+   "Alterna le direzioni."
+  ]
+ },
+ "gf-sandbag-lateral-drag": {
+  "n": "trascinamento laterale del sandbag",
+  "st": [
+   "Mettiti in plank alto con un sandbag accanto a una mano.",
+   "Passa l'altra mano sotto il corpo e trascina il sandbag fino al lato opposto.",
+   "Ripeti con l'altra mano.",
+   "Tieni i fianchi fermi e in linea."
+  ]
+ },
+ "gf-sandbag-lateral-lunge": {
+  "n": "affondo laterale con sandbag",
+  "st": [
+   "Porta il sandbag in posizione di front rack con un clean, in modo che appoggi sulla parte anteriore delle spalle.",
+   "I bracci sono paralleli al pavimento.",
+   "Mettiti in piedi ben dritto con spalle, fianchi, ginocchia e caviglie in linea retta.",
+   "Fai un ampio passo laterale.",
+   "Quando il piede tocca il pavimento, piegati dalle anche mantenendo tesa la gamba opposta.",
+   "Abbassa i fianchi finché il ginocchio non è piegato a 90 gradi mantenendo il busto eretto.",
+   "Le punte di entrambi i piedi devono essere rivolte in avanti ed entrambi i piedi ben appoggiati a terra.",
+   "Dalla posizione bassa spingi per tornare con un unico movimento alla posizione iniziale.",
+   "Evita: ruotare le punte verso l'esterno; non tenere entrambi i piedi ben appoggiati; abbassare il petto."
+  ]
+ },
+ "gf-sandbag-overhead-lateral-lunge": {
+  "n": "affondo laterale overhead con sandbag",
+  "st": [
+   "Esegui uno squat corretto, afferra il sandbag per le maniglie alle estremità esterne e alzati ben dritto con piedi, fianchi e spalle in linea retta.",
+   "Tieni i piedi alla larghezza dei fianchi e spingi il sandbag sopra la testa.",
+   "Cerca di allontanare le maniglie per creare tensione nel sandbag e limitarne il cedimento al centro.",
+   "Fai un ampio passo laterale.",
+   "Quando il piede tocca il pavimento, piegati dalle anche mantenendo tesa la gamba opposta.",
+   "Abbassa i fianchi finché il ginocchio non è piegato a 90 gradi mantenendo il busto eretto.",
+   "Le punte di entrambi i piedi devono essere rivolte in avanti ed entrambi i piedi ben appoggiati a terra.",
+   "Dalla posizione bassa spingi per tornare con un unico movimento alla posizione iniziale.",
+   "Evita: lasciar cedere il sandbag al centro; non tenere entrambi i piedi ben appoggiati; abbassare il petto."
+  ]
+ },
+ "gf-sandbag-overhead-squat": {
+  "n": "squat overhead con sandbag",
+  "st": [
+   "Porta il sandbag in alto con un clean in modo che appoggi sopra le nocche.",
+   "Spingi il sandbag sopra la testa finché i gomiti non sono distesi e i bicipiti all'altezza delle orecchie.",
+   "Abbassa i fianchi verso il pavimento cercando di ruotare i piedi verso l'esterno durante la discesa, come se volessi «strappare il giornale».",
+   "Mantieni il petto in alto, i piedi ben appoggiati a terra e il sandbag esattamente sopra la testa.",
+   "Una volta arrivato in fondo allo squat, spingi contro il pavimento e riporta i fianchi verso l'alto fino alla posizione iniziale.",
+   "Evita: non tenere i gomiti distesi; abbassare il petto; non tenere i piedi ben appoggiati a terra; far cedere le ginocchia verso l'interno; lasciar ruotare i piedi verso l'interno."
+  ]
+ },
+ "gf-sandbag-romanian-deadlift": {
+  "n": "stacco rumeno con sandbag",
+  "st": [
+   "Esegui uno squat corretto, afferra il sandbag con presa neutra (palmi rivolti l'uno verso l'altro) e alzati ben dritto con piedi, fianchi e spalle in linea retta.",
+   "Tieni i piedi alla larghezza dei fianchi e il sandbag a metà coscia.",
+   "Spingi lentamente i fianchi indietro mentre abbassi il sandbag verso il pavimento.",
+   "Le spalle sono leggermente sopra il sandbag, con testa e colonna in posizione neutra.",
+   "Continua a piegarti dalle anche finché i fianchi non raggiungono il loro punto di arresto naturale.",
+   "Riporta con decisione i fianchi in avanti tornando alla posizione iniziale.",
+   "Evita: incurvare la schiena; ruotare spalle o fianchi; alzare i fianchi prima del sandbag invece di muoverti come un unico blocco."
+  ]
+ },
+ "gf-sandbag-rotational-lunge": {
+  "n": "affondo con rotazione con sandbag",
+  "st": [
+   "Esegui uno squat corretto, afferra il sandbag con presa neutra (palmi rivolti l'uno verso l'altro) e alzati ben dritto con piedi, fianchi e spalle in linea retta.",
+   "Tieni i piedi alla larghezza dei fianchi e il sandbag a metà coscia.",
+   "Fai un passo indietro in affondo, mantenendo il piede anteriore ben appoggiato e senza lasciare che il ginocchio posteriore tocchi il pavimento.",
+   "Mentre arretri, porta il sandbag all'esterno della gamba anteriore.",
+   "Con un unico movimento spingi per tornare alla posizione iniziale e porta il sandbag all'altezza del petto, guidandolo nell'affondo successivo sulla gamba opposta.",
+   "Evita: non usare le anche per spingere il sandbag; non controllare il sandbag."
+  ]
+ },
+ "gf-sandbag-shoulder-lunge": {
+  "n": "affondo con sandbag sulla spalla",
+  "st": [
+   "Appoggia il sandbag sulla spalla destra o sinistra con i piedi alla larghezza dei fianchi.",
+   "Fai un ampio passo avanti, appoggiando il piede anteriore a terra con le punte rivolte in avanti.",
+   "Quando il piede è ben appoggiato a terra, abbassa i fianchi verso il pavimento mantenendo il ginocchio anteriore sopra la caviglia.",
+   "Il ginocchio della gamba posteriore si piega a 90 gradi, fermandosi prima di toccare il pavimento.",
+   "Il tallone del piede posteriore si solleva.",
+   "Con un unico movimento dalla posizione bassa, spingi per tornare in piedi con i piedi uniti.",
+   "Evita: non tenere le spalle frontali; non appoggiare bene il piede anteriore; lasciar toccare il pavimento al ginocchio posteriore."
+  ]
+ },
+ "gf-sandbag-shoulder-squat": {
+  "n": "squat con sandbag sulla spalla",
+  "st": [
+   "Appoggia il sandbag sulla spalla destra o sinistra con i piedi alla larghezza dei fianchi.",
+   "Abbassa i fianchi verso il pavimento cercando di ruotare i piedi verso l'esterno durante la discesa, come se volessi «strappare il giornale».",
+   "Mantieni il petto in alto e i piedi ben appoggiati a terra.",
+   "Una volta arrivato in fondo allo squat, spingi contro il pavimento e riporta i fianchi verso l'alto fino alla posizione iniziale.",
+   "Evita: non tenere le spalle frontali; abbassare il petto; non tenere i piedi ben appoggiati a terra; far cedere le ginocchia verso l'interno."
+  ]
+ },
+ "gf-sandbag-single-grip-row": {
+  "n": "rematore a busto piegato a presa singola con sandbag",
+  "st": [
+   "Tieni un sandbag per una maniglia e piegati in avanti dalle anche con la schiena piatta.",
+   "Tira il sandbag verso il fianco.",
+   "Abbassa in modo controllato e resisti alla rotazione.",
+   "Completa la serie, poi cambia mano."
+  ]
+ },
+ "gf-sandbag-single-leg-deadlift": {
+  "n": "stacco a una gamba con sandbag",
+  "st": [
+   "Esegui uno squat corretto, afferra il sandbag con presa neutra (palmi rivolti l'uno verso l'altro) e alzati ben dritto con piedi, fianchi e spalle in linea retta.",
+   "Attiva le spalle portandole in basso e indietro, con il sandbag tenuto a metà coscia.",
+   "Sposta il peso sulla gamba destra o sinistra.",
+   "Sblocca il ginocchio e piegati dalle anche sollevando la gamba opposta fino a renderla parallela al pavimento.",
+   "Mantieni la schiena piatta con spalle e fianchi paralleli al pavimento.",
+   "Quando i fianchi smettono di andare indietro, contrai il gluteo e torna alla posizione iniziale.",
+   "Evita: incurvare la schiena; ruotare spalle o fianchi; piegare troppo il ginocchio della gamba di lavoro."
+  ]
+ },
+ "gf-sandbag-standing-around-world": {
+  "n": "giro del mondo in piedi con sandbag",
+  "st": [
+   "Mettiti in piedi ben dritto tenendo un sandbag davanti al petto.",
+   "Fallo girare attorno alla testa, tenendo i fianchi fermi.",
+   "Riportalo davanti.",
+   "Alterna le direzioni."
+  ]
+ },
+ "gf-sandbag-suitcase-lunge": {
+  "n": "affondo suitcase con sandbag",
+  "st": [
+   "Afferra il sandbag con una mano con presa prona.",
+   "A seconda della marca di sandbag, potrebbe essere necessario tirare entrambe le maniglie verso il centro, piegando il sandbag a metà.",
+   "Fai un ampio passo avanti, appoggiando il piede anteriore a terra con le punte rivolte in avanti.",
+   "Quando il piede è ben appoggiato a terra, abbassa i fianchi verso il pavimento mantenendo il ginocchio anteriore sopra la caviglia.",
+   "Il ginocchio della gamba posteriore si piega a 90 gradi, fermandosi prima di toccare il pavimento.",
+   "Il tallone del piede posteriore si solleva.",
+   "Con un unico movimento dalla posizione bassa, spingi per tornare in piedi con i piedi uniti.",
+   "Evita: non tenere le spalle frontali; non appoggiare bene il piede anteriore; lasciar toccare il pavimento al ginocchio posteriore."
+  ]
+ },
+ "gf-roll-calf": {
+  "n": "automassaggio dei polpacci con rullo",
+  "st": [
+   "Posiziona un foam roller sotto i polpacci.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-roll-forearm": {
+  "n": "automassaggio degli avambracci con rullo",
+  "st": [
+   "Posiziona un rullo doppio o due palline unite con il nastro sotto l'avambraccio.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-roll-glute": {
+  "n": "automassaggio dei glutei con rullo",
+  "st": [
+   "Posiziona un foam roller sotto il gluteo, incrociando quella caviglia sopra l'altro ginocchio.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-roll-hamstring": {
+  "n": "automassaggio dei femorali con rullo",
+  "st": [
+   "Posiziona un foam roller sotto i femorali.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-roll-it-band": {
+  "n": "automassaggio della coscia esterna con rullo",
+  "st": [
+   "Posiziona un foam roller sotto la parte esterna della coscia, sdraiato su un fianco.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-roll-lower-back": {
+  "n": "automassaggio della zona lombare con rullo",
+  "st": [
+   "Posiziona un foam roller sotto la zona lombare, abbracciando le ginocchia.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-roll-quad": {
+  "n": "automassaggio dei quadricipiti con rullo",
+  "st": [
+   "Posiziona un foam roller sotto le cosce, sdraiato a pancia in giù.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-roll-t-spine": {
+  "n": "automassaggio della parte alta della schiena con rullo",
+  "st": [
+   "Posiziona un foam roller sotto la parte alta della schiena, con le mani dietro la testa.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-roll-triceps": {
+  "n": "automassaggio dei tricipiti con rullo",
+  "st": [
+   "Posiziona un foam roller sotto la parte posteriore del braccio, sdraiato su un fianco.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-roll-hip-flexor": {
+  "n": "automassaggio dei flessori dell'anca con rullo",
+  "st": [
+   "Posiziona un foam roller sotto la parte anteriore dell'anca, sdraiato a pancia in giù.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-ball-roll-lats": {
+  "n": "automassaggio dei dorsali con pallina",
+  "st": [
+   "Posiziona una pallina da lacrosse sotto il lato della schiena, appena sotto l'ascella, sdraiato su un fianco.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-ball-roll-glute": {
+  "n": "automassaggio dei glutei con pallina",
+  "st": [
+   "Posiziona una pallina da lacrosse sotto il gluteo da seduto, poi piegati in avanti.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-ball-roll-foot": {
+  "n": "automassaggio dei femorali con pallina",
+  "st": [
+   "Posiziona una pallina da lacrosse sotto la parte posteriore della coscia da seduto.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-stick-quad": {
+  "n": "automassaggio dei quadricipiti con stick",
+  "st": [
+   "Da seduto, appoggia uno stick da massaggio sulla coscia e premilo.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-stick-shin": {
+  "n": "automassaggio degli stinchi con stick",
+  "st": [
+   "Da seduto, appoggia uno stick da massaggio sullo stinco e premilo.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-stick-hamstring": {
+  "n": "automassaggio dei femorali con stick",
+  "st": [
+   "In ginocchio, appoggia uno stick da massaggio sulla parte posteriore della coscia e premilo.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-stick-lower-back": {
+  "n": "automassaggio della zona lombare con stick",
+  "st": [
+   "Da seduto, appoggia uno stick da massaggio sulla zona lombare e premilo.",
+   "Sostieniti con mani e piedi e fai rotolare lentamente la zona avanti e indietro.",
+   "Fermati sui punti tesi e respira per qualche secondo.",
+   "Continua per 30-60 secondi; evita articolazioni e ossa."
+  ]
+ },
+ "gf-suspension-assisted-squat": {
+  "n": "squat assistito in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio e inclinati leggermente indietro con le braccia tese e i piedi alla larghezza dei fianchi.",
+   "Scendi in uno squat profondo, usando le cinghie per restare in equilibrio e con il busto eretto.",
+   "Spingi con i talloni per tornare in piedi.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-squat-to-press": {
+  "n": "squat assistito con distensione in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio tenendo le maniglie al petto.",
+   "Scendi in squat, poi alzati e spingi le maniglie sopra la testa mentre risali.",
+   "Abbassa le mani mentre scendi nello squat successivo.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-balance-lunge": {
+  "n": "affondo in equilibrio in sospensione",
+  "st": [
+   "Mettiti di fronte al punto di ancoraggio con il trainer in sospensione a media lunghezza e le braccia piegate lungo i fianchi.",
+   "Metti in tensione il trainer in sospensione inclinandoti leggermente indietro.",
+   "Fai un passo indietro con una gamba e abbassa i fianchi verso il pavimento.",
+   "Scendi il più possibile, ma non oltre il punto in cui la coscia è parallela al pavimento.",
+   "Il piede posteriore non si appoggia a terra, ma resta sospeso a 2-5 centimetri dal pavimento.",
+   "Spingi dalla posizione bassa per tornare alla posizione iniziale.",
+   "Evita: abbassare il petto; lasciar toccare il pavimento alla punta della gamba posteriore; non abbassare i fianchi."
+  ]
+ },
+ "gf-suspension-crossing-balance-lunge": {
+  "n": "affondo incrociato in equilibrio in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio con le braccia tese.",
+   "Porta una gamba indietro incrociandola dietro l'altra in un affondo incrociato, scendendo in basso.",
+   "Spingi con il piede anteriore per tornare in piedi e ripeti dall'altro lato.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-biceps-curl": {
+  "n": "curl bicipiti in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio e inclinati indietro con le braccia tese davanti a te, palmi verso l'alto.",
+   "Porta le mani verso la fronte, tenendo i gomiti alti e fermi.",
+   "Torna a braccia tese in modo controllato.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-burpee": {
+  "n": "burpee in sospensione",
+  "st": [
+   "Aggancia un piede nell'apposito supporto del trainer in sospensione, dando le spalle all'ancoraggio.",
+   "Scendi in squat, appoggia le mani a terra e porta con un salto la gamba libera indietro in plank.",
+   "Esegui un piegamento, riporta la gamba avanti con un salto e salta verso l'alto sulla gamba d'appoggio.",
+   "Completa la serie, poi cambia gamba."
+  ]
+ },
+ "gf-suspension-chest-press": {
+  "n": "distensione per il petto in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Dai le spalle all'ancoraggio e inclinati in avanti con le braccia tese, il corpo in linea retta.",
+   "Abbassa il petto tra le maniglie piegando i gomiti.",
+   "Spingi di nuovo fino a distendere le braccia.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-clock-press": {
+  "n": "distensione a orologio in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Dai le spalle all'ancoraggio e inclinati in avanti con le braccia tese.",
+   "Apri un braccio lateralmente come la lancetta di un orologio mentre abbassi il corpo, tenendo l'altro braccio teso.",
+   "Spingi per tornare al centro e ripeti dall'altro lato.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-cossack-squat": {
+  "n": "squat cosacco in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio con i piedi molto divaricati.",
+   "Sposta il peso da un lato e scendi in profondità su quella gamba, tenendo l'altra gamba tesa con le punte verso l'alto.",
+   "Spingi per tornare passando dal centro verso l'altro lato.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-curtsy-lunge": {
+  "n": "affondo incrociato dietro in sospensione",
+  "st": [
+   "Mettiti di fronte al punto di ancoraggio con il trainer in sospensione a media lunghezza e le braccia piegate lungo i fianchi.",
+   "Metti in tensione il trainer in sospensione inclinandoti leggermente indietro.",
+   "Fai un passo indietro con una gamba e incrociala dietro la gamba d'appoggio.",
+   "Abbassa i fianchi verso il pavimento, mantenendo il petto in alto.",
+   "Scendi il più possibile, ma non oltre il punto in cui la coscia è parallela al pavimento.",
+   "Il piede posteriore resta sospeso a 2-5 centimetri dal pavimento.",
+   "Spingi dalla posizione bassa per tornare alla posizione iniziale.",
+   "Evita: lasciare che il ginocchio della gamba d'appoggio superi la punta del piede; abbassare il petto; lasciar toccare il pavimento alla punta del piede posteriore."
+  ]
+ },
+ "gf-suspension-forward-lunge-hip-flexor": {
+  "n": "affondo in avanti con stretching dei flessori dell'anca in sospensione",
+  "st": [
+   "Mettiti di spalle al punto di ancoraggio del trainer in sospensione.",
+   "Tieni una maniglia in ciascuna mano con i palmi rivolti in avanti.",
+   "Fai un passo avanti con la gamba destra e scendi in affondo mantenendo il ginocchio anteriore sopra la caviglia.",
+   "Mentre fai il passo, allunga la mano sinistra verso l'alto spingendo contro il trainer in sospensione.",
+   "Attiva il gluteo della gamba sinistra per favorire un allungamento migliore.",
+   "Evita: lasciare le cinghie lente; non tenere il piede anteriore ben appoggiato a terra."
+  ]
+ },
+ "gf-suspension-half-kneeling-rollout": {
+  "n": "rollout in mezza ginocchiata in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti in ginocchio su un ginocchio dando le spalle all'ancoraggio, con le braccia tese davanti a te che tengono le maniglie.",
+   "Inclinati in avanti e lascia salire le braccia sopra la testa, mantenendo il corpo in linea retta dal ginocchio alla testa.",
+   "Torna alla posizione iniziale usando addominali e dorsali.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-half-kneeling-y-fly": {
+  "n": "aperture a Y in mezza ginocchiata in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti in ginocchio su un ginocchio di fronte all'ancoraggio e inclinati indietro con le braccia tese davanti a te.",
+   "Solleva le braccia verso l'alto e verso l'esterno a formare una Y, portando il petto verso l'ancoraggio.",
+   "Torna indietro in modo controllato.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-half-kneeling-split-squat": {
+  "n": "split squat in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio in posizione divaricata con le braccia tese.",
+   "Abbassa il ginocchio posteriore verso il pavimento, mantenendo il petto in alto.",
+   "Spingi con il piede anteriore per tornare in piedi; completa la serie e cambia gamba.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-high-row": {
+  "n": "remata alta in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio e inclinati indietro con le braccia tese davanti a te all'altezza delle spalle, palmi verso il basso.",
+   "Tira le maniglie verso il viso con i gomiti alti e aperti.",
+   "Torna a braccia tese.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-hip-abduction": {
+  "n": "abduzione dell'anca in sospensione",
+  "st": [
+   "Sdraiati sulla schiena con i talloni negli appositi supporti del trainer in sospensione.",
+   "Solleva i fianchi da terra fino a formare una linea retta.",
+   "Apri le gambe, poi riuniscile.",
+   "Tieni i fianchi sollevati per tutto il movimento."
+  ]
+ },
+ "gf-suspension-hip-drop": {
+  "n": "hip drop in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fianco all'ancoraggio tenendo le maniglie sopra la testa.",
+   "Lascia cadere i fianchi lontano dall'ancoraggio, allungando il fianco.",
+   "Riporta i fianchi sotto di te per tornare ben dritto.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-hip-hinge": {
+  "n": "hip hinge in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio con le braccia tese e leggermente sollevate.",
+   "Spingi i fianchi indietro con la schiena piatta, lasciando salire le braccia sopra la testa.",
+   "Spingi i fianchi in avanti per tornare ben dritto.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-single-leg-hip-hinge": {
+  "n": "hip hinge su una gamba in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio in piedi su una gamba con le braccia tese.",
+   "Piegati in avanti dalle anche, portando l'altra gamba indietro, finché il corpo non è quasi parallelo al pavimento.",
+   "Torna in piedi; completa la serie e cambia gamba.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-hip-press": {
+  "n": "ponte glutei in sospensione",
+  "st": [
+   "Sdraiati sulla schiena con i talloni negli appositi supporti e le ginocchia piegate.",
+   "Spingi i talloni verso il basso e solleva i fianchi finché il corpo non è dritto dalle ginocchia alle spalle.",
+   "Abbassa lentamente.",
+   "Tieni le braccia a terra per l'equilibrio."
+  ]
+ },
+ "gf-suspension-hamstring-curl": {
+  "n": "leg curl in sospensione",
+  "st": [
+   "Sdraiati sulla schiena con i talloni negli appositi supporti e le gambe tese.",
+   "Solleva i fianchi, poi tira i talloni verso i glutei.",
+   "Distendi di nuovo le gambe mantenendo i fianchi sollevati.",
+   "Muoviti in modo controllato."
+  ]
+ },
+ "gf-suspension-incline-press": {
+  "n": "distensione inclinata in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Dai le spalle all'ancoraggio e inclinati in avanti tenendo le maniglie in alto.",
+   "Scendi piegando i gomiti, spingendo con un'angolazione verso l'alto.",
+   "Spingi di nuovo fino a distendere le braccia.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-jump-squat": {
+  "n": "squat jump in sospensione",
+  "st": [
+   "Mettiti di fronte al punto di ancoraggio con i piedi alla larghezza dei fianchi e il trainer in sospensione a media lunghezza.",
+   "Tieni le maniglie con i palmi rivolti verso l'interno e i gomiti piegati lungo i fianchi.",
+   "Metti in tensione il trainer in sospensione inclinandoti leggermente indietro.",
+   "Abbassa i fianchi verso il pavimento cercando di ruotare i piedi verso l'esterno durante la discesa, come se volessi «strappare il giornale».",
+   "Mantieni il petto in alto e i piedi ben appoggiati a terra.",
+   "Mentre scendi, le braccia salgono verso l'alto mantenendo i gomiti piegati.",
+   "Una volta arrivato in fondo allo squat, spingi contro il pavimento e salta il più in alto possibile.",
+   "Piegati dalle anche per assorbire la forza dell'atterraggio e cerca di ridurre al minimo il tempo di contatto con il suolo.",
+   "Evita: abbassare il petto; non piegarti dalle anche per assorbire la forza dell'atterraggio."
+  ]
+ },
+ "gf-suspension-long-torso-stretch": {
+  "n": "allungamento laterale del busto in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fianco all'ancoraggio tenendo entrambe le maniglie sopra la testa.",
+   "Incrocia la gamba esterna dietro e spingi i fianchi lontano, formando una lunga curva lungo il fianco.",
+   "Mantieni, poi cambia lato.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-lunge": {
+  "n": "affondo in sospensione",
+  "st": [
+   "Regola il trainer in sospensione a media lunghezza e in modalità a maniglia singola.",
+   "Mettiti di spalle al trainer in sospensione, rivolto dalla parte opposta al punto di ancoraggio.",
+   "Infila un piede nell'apposito supporto in modo che solo un piede sia a terra.",
+   "Mettiti ben dritto con piedi, fianchi e spalle in linea retta.",
+   "Scendi in posizione di affondo spingendo indietro la gamba sospesa.",
+   "Assicurati che il ginocchio della gamba d'appoggio non superi la punta del piede.",
+   "Alterna il movimento delle braccia imitando la tecnica dello sprint.",
+   "Evita: non tenere ben appoggiato il piede d'appoggio; abbassare il petto; non lasciare andare indietro la gamba sospesa."
+  ]
+ },
+ "gf-suspension-lunge-hop": {
+  "n": "affondo con salto in sospensione",
+  "st": [
+   "Regola il trainer in sospensione a media lunghezza e in modalità a maniglia singola.",
+   "Mettiti di spalle al trainer in sospensione, rivolto dalla parte opposta al punto di ancoraggio.",
+   "Infila un piede nell'apposito supporto in modo che solo un piede sia a terra.",
+   "Mettiti ben dritto con piedi, fianchi e spalle in linea retta.",
+   "Scendi in posizione di affondo spingendo indietro la gamba sospesa.",
+   "Assicurati che il ginocchio della gamba d'appoggio non superi la punta del piede.",
+   "Alterna il movimento delle braccia imitando la tecnica dello sprint.",
+   "Dalla posizione bassa spingi con la gamba anteriore cercando di saltare il più in alto possibile.",
+   "Evita: abbassare il petto; non cedere con anca e ginocchio durante l'atterraggio."
+  ]
+ },
+ "gf-suspension-mid-row": {
+  "n": "remata media in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio e inclinati indietro con le braccia tese, palmi rivolti verso l'interno.",
+   "Tira il petto verso le maniglie, stringendo le scapole.",
+   "Torna a braccia tese.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-overhead-back-extension": {
+  "n": "estensione della schiena sopra la testa in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio e inclinati indietro con le braccia tese.",
+   "Porta le braccia sopra la testa mantenendole tese e riporta il corpo in posizione eretta.",
+   "Torna indietro lentamente.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-pendulum": {
+  "n": "pendolo in sospensione",
+  "st": [
+   "Infila i piedi negli appositi supporti e mantieni un plank alto con le mani sotto le spalle.",
+   "Porta le gambe da un lato e riportale al centro, poi verso l'altro lato.",
+   "Tieni i fianchi in linea e le braccia tese.",
+   "Muoviti in modo controllato."
+  ]
+ },
+ "gf-suspension-power-pull": {
+  "n": "power pull in sospensione",
+  "st": [
+   "Mettiti di fronte all'ancoraggio tenendo una maniglia con una mano e inclinati indietro.",
+   "Porta indietro il braccio libero e ruota il corpo aprendolo verso il pavimento.",
+   "Tirati su e ruota di nuovo di fronte all'ancoraggio, allungando in avanti la mano libera.",
+   "Completa la serie, poi cambia mano."
+  ]
+ },
+ "gf-suspension-assisted-pull-up": {
+  "n": "trazioni assistite in sospensione",
+  "st": [
+   "Regola le cinghie in basso e siediti sotto di esse, tenendo le maniglie con le braccia tese.",
+   "Tira il petto verso l'alto tra le maniglie, aiutandoti con le gambe il meno possibile.",
+   "Scendi lentamente fino a distendere le braccia.",
+   "Tieni le spalle basse."
+  ]
+ },
+ "gf-suspension-resisted-torso-rotation": {
+  "n": "rotazione del busto contro resistenza in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fianco all'ancoraggio tenendo entrambe le maniglie con le braccia tese davanti al petto.",
+   "Ruota il busto lontano dall'ancoraggio, poi torna al centro.",
+   "Completa la serie, poi cambia lato.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-reverse-lunge": {
+  "n": "affondo indietro in sospensione",
+  "st": [
+   "Mettiti di fronte al punto di ancoraggio con il trainer in sospensione a media lunghezza e le braccia piegate lungo i fianchi.",
+   "Metti in tensione il trainer in sospensione inclinandoti leggermente indietro.",
+   "Fai un ampio passo indietro, mantenendo il piede anteriore ben appoggiato a terra con le punte rivolte in avanti.",
+   "Quando l'avampiede della gamba che arretra tocca terra, abbassa i fianchi mantenendo il ginocchio anteriore sopra la caviglia.",
+   "Il ginocchio della gamba posteriore si piega a 90 gradi, fermandosi prima di toccare il pavimento.",
+   "Con un unico movimento dalla posizione bassa, spingi per tornare alla posizione iniziale.",
+   "Evita: tirare troppo il trainer in sospensione dalla posizione bassa; non tenere il piede anteriore ben appoggiato."
+  ]
+ },
+ "gf-suspension-single-arm-row": {
+  "n": "remata a un braccio in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio tenendo una maniglia e inclinati indietro con il braccio teso.",
+   "Tira il corpo verso l'alto, mantenendo fianchi e spalle frontali.",
+   "Torna indietro lentamente; completa la serie e cambia mano.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-single-leg-jump-squat": {
+  "n": "squat jump su una gamba in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio in piedi su una gamba.",
+   "Scendi in squat sulla gamba d'appoggio e salta verso l'alto in modo esplosivo.",
+   "Atterra morbidamente sulla stessa gamba; completa la serie e cambia gamba.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-single-leg-squat": {
+  "n": "squat su una gamba in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio in piedi su una gamba, con l'altra tesa davanti a te.",
+   "Scendi lentamente il più in basso possibile sulla gamba d'appoggio.",
+   "Spingi per tornare in piedi; completa la serie e cambia gamba.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-speed-skater": {
+  "n": "pattinatore in sospensione",
+  "st": [
+   "Mettiti di fronte al punto di ancoraggio con il trainer in sospensione a media lunghezza e le braccia piegate lungo i fianchi.",
+   "Metti in tensione il trainer in sospensione inclinandoti leggermente indietro.",
+   "In equilibrio su una gamba, salta lateralmente il più lontano possibile, incrociando la gamba opposta dietro quella di atterraggio e cedendo con anche e ginocchia per assorbire l'impatto.",
+   "Mantieni il petto in alto e, appena atterri, salta nella direzione opposta.",
+   "Evita: abbassare il petto; restare troppo a lungo a terra; non cedere con anche e ginocchia all'impatto."
+  ]
+ },
+ "gf-suspension-spiderman-push-up": {
+  "n": "piegamenti spiderman in sospensione",
+  "st": [
+   "Infila i piedi negli appositi supporti e parti in posizione di piegamento.",
+   "Mentre scendi nel piegamento, porta un ginocchio verso il gomito dello stesso lato.",
+   "Spingi verso l'alto e riporta indietro la gamba, poi ripeti dall'altro lato.",
+   "Tieni i fianchi in linea."
+  ]
+ },
+ "gf-suspension-split-fly": {
+  "n": "aperture alternate in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Dai le spalle all'ancoraggio e inclinati in avanti con le braccia tese.",
+   "Apri un braccio lateralmente mentre l'altro resta in avanti, abbassando il petto.",
+   "Riporta il braccio al centro e ripeti dall'altro lato.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-split-squat-m-fly": {
+  "n": "split squat con aperture a M in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio in posizione divaricata, inclinato indietro con le braccia tese.",
+   "Scendi in split squat tirando i gomiti in basso e indietro a formare una M.",
+   "Alzati e distendi le braccia; completa la serie e cambia gamba.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-split-squat-t-fly": {
+  "n": "split squat con aperture a T in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio in posizione divaricata, inclinato indietro con le braccia tese.",
+   "Scendi in split squat aprendo le braccia tese lateralmente a formare una T.",
+   "Alzati e riunisci le braccia; completa la serie e cambia gamba.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-split-squat-y-fly": {
+  "n": "split squat con aperture a Y in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio in posizione divaricata, inclinato indietro con le braccia tese.",
+   "Scendi in split squat sollevando le braccia tese sopra la testa a formare una Y.",
+   "Alzati e abbassa le braccia; completa la serie e cambia gamba.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-squat": {
+  "n": "squat in sospensione",
+  "st": [
+   "Mettiti di fronte al punto di ancoraggio con i piedi alla larghezza dei fianchi e il trainer in sospensione a media lunghezza.",
+   "Tieni le maniglie con i palmi rivolti verso l'interno e i gomiti piegati lungo i fianchi.",
+   "Metti in tensione il trainer in sospensione inclinandoti leggermente indietro.",
+   "Abbassa i fianchi verso il pavimento cercando di ruotare i piedi verso l'esterno durante la discesa, come se volessi «strappare il giornale».",
+   "Mantieni il petto in alto e i piedi ben appoggiati a terra.",
+   "Mentre scendi, le braccia salgono verso l'alto mantenendo i gomiti piegati.",
+   "Una volta arrivato in fondo allo squat, spingi contro il pavimento e riporta i fianchi verso l'alto fino alla posizione iniziale.",
+   "Evita: abbassare il petto; non tenere i piedi ben appoggiati; lasciare le cinghie lente."
+  ]
+ },
+ "gf-suspension-step-back-lunge": {
+  "n": "affondo con passo indietro in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fronte all'ancoraggio con le braccia tese.",
+   "Porta un piede indietro e scendi in affondo.",
+   "Spingi con il piede anteriore per tornare su; alterna le gambe.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-supine-plank": {
+  "n": "plank supino in sospensione",
+  "st": [
+   "Sdraiati sulla schiena con i talloni negli appositi supporti e le braccia a terra.",
+   "Solleva i fianchi finché il corpo non è dritto dai talloni alle spalle.",
+   "Mantieni la posizione senza lasciar cedere i fianchi.",
+   "Abbassa lentamente."
+  ]
+ },
+ "gf-suspension-t-spine-rotation": {
+  "n": "rotazione toracica in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Mettiti di fianco all'ancoraggio tenendo una maniglia con la mano più vicina, inclinato indietro.",
+   "Porta l'altro braccio sotto e attraverso il corpo, poi ruota aprendoti e allungalo verso l'alto e indietro.",
+   "Segui la mano con lo sguardo; completa la serie e cambia lato.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-triceps-press": {
+  "n": "estensione tricipiti in sospensione",
+  "st": [
+   "Regola le cinghie del trainer in sospensione alla lunghezza giusta e impugna entrambe le maniglie.",
+   "Dai le spalle all'ancoraggio e inclinati in avanti con le braccia tese all'altezza delle spalle.",
+   "Piega solo i gomiti, portando le mani verso la fronte.",
+   "Distendi le braccia per tornare su.",
+   "Tieni le cinghie sempre in tensione; avvicina o allontana i piedi per variare la difficoltà."
+  ]
+ },
+ "gf-suspension-v-sit": {
+  "n": "v-sit in sospensione",
+  "st": [
+   "Sdraiati sulla schiena con i talloni negli appositi supporti.",
+   "Solleva il busto e porta le mani verso i piedi formando una V.",
+   "Torna giù lentamente.",
+   "Tieni le gambe tese."
+  ]
+ },
+ "gf-suspension-abducted-lunge": {
+  "n": "affondo in abduzione in sospensione",
+  "st": [
+   "Regola il trainer in sospensione a media lunghezza e in modalità a maniglia singola.",
+   "Mettiti con la spalla destra o sinistra rivolta verso il punto di ancoraggio.",
+   "Infila il piede interno nell'apposito supporto.",
+   "Stabilizza il busto distendendo le braccia davanti a te e premendo i palmi l'uno contro l'altro in una contrazione isometrica.",
+   "Spingi lateralmente la gamba sospesa e abbassa i fianchi verso il pavimento finché il ginocchio anteriore non è piegato a 90 gradi.",
+   "Dalla posizione bassa spingi i fianchi verso l'alto fino alla posizione iniziale e riporta la gamba sospesa in posizione neutra.",
+   "Evita: non tenere ben appoggiato il piede d'appoggio; abbassare il petto."
+  ]
+ },
+ "gf-suspension-active-straight-leg-raise": {
+  "n": "sollevamento attivo della gamba tesa in sospensione",
+  "st": [
+   "Imposta il trainer in sospensione in modalità a maniglia singola.",
+   "Sdraiati a terra e infila il piede destro nell'apposito supporto del trainer in sospensione.",
+   "Fai scivolare il corpo verso il basso finché la gamba nel trainer in sospensione non è tesa e senti un allungamento nel femorale.",
+   "Premi le mani contro il pavimento e attiva gli addominali.",
+   "Solleva la gamba libera il più in alto possibile mantenendo entrambe le gambe completamente distese e i fianchi a contatto con il pavimento.",
+   "Mantieni per un conteggio di 2 e torna alla posizione iniziale.",
+   "Evita: sollevare i fianchi da terra; lasciar ruotare verso l'esterno la gamba libera."
+  ]
+ },
+ "gf-walking-plank": {
+  "n": "walk-out in plank",
+  "st": [
+   "Mettiti in piedi ben dritto, poi piegati in avanti e appoggia le mani a terra.",
+   "Avanza con le mani finché non sei in plank alto.",
+   "Riportale verso i piedi camminando e alzati in piedi.",
+   "Tieni le gambe il più tese possibile."
+  ]
+ },
+ "gf-wall-ball": {
+  "n": "wall ball",
+  "st": [
+   "Mettiti di fronte a un muro tenendo una palla medica al petto.",
+   "Scendi in squat, poi alzati in modo esplosivo e lancia la palla verso un bersaglio sul muro.",
+   "Riprendila e scendi subito nello squat successivo.",
+   "Mantieni il petto in alto."
+  ]
+ },
+ "gf-warrior-stretch": {
+  "n": "world's greatest stretch",
+  "st": [
+   "Fai un passo avanti in un affondo profondo e appoggia entrambe le mani a terra all'interno del piede anteriore.",
+   "Abbassa il gomito dello stesso lato verso il collo del piede anteriore.",
+   "Ruota e allunga quel braccio verso il soffitto, seguendolo con lo sguardo.",
+   "Torna e passa all'altro lato."
+  ]
+ },
+ "gf-wide-outs": {
+  "n": "squat wide-out",
+  "st": [
+   "Parti in un quarto di squat con i piedi uniti e le mani al petto.",
+   "Salta aprendo i piedi e atterra in uno squat più profondo.",
+   "Salta riunendoli e ripeti rapidamente.",
+   "Resta basso per tutto il movimento."
+  ]
+ }
+}

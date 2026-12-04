@@ -1,5 +1,6 @@
 // Settings that change the profile (views/Settings.jsx), headless.
 import { need } from './actions.js'
+import { t } from './i18n-native.js'
 import { ALL_EQUIPMENT, activeProfile, newProfile, exAvailable } from '../../frontend/src/lib/equipment.js'
 import { EXIDX } from '../../frontend/src/lib/exercises.js'
 import { effortOf } from '../../frontend/src/lib/history.js'
@@ -26,7 +27,7 @@ export function equipment() {
  * Sets what you own. Everything selected turns the filter off, so new equipment in a later
  * catalogue is never hidden by default; anything less keeps one profile and filters by it.
  */
-export function setEquipment(selected, name = 'My equipment') {
+export function setEquipment(selected, name = t('My equipment')) {
   const S = need()
   const choices = ALL_EQUIPMENT.filter(e => e !== ALWAYS)
   const owned = choices.filter(e => selected.includes(e))

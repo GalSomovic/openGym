@@ -1,3 +1,4 @@
+import Foundation
 import Observation
 import OpenGymCore
 
@@ -15,6 +16,10 @@ final class ExerciseCatalog {
     init(store: GymStore) {
         self.store = store
         reload()
+        // Names come back from the engine in its language: read them again when it changes.
+        NotificationCenter.default.addObserver(forName: GymStore.languageDidChange, object: store, queue: .main) { [weak self] _ in
+            MainActor.assumeIsolated { self?.reload() }
+        }
     }
 
     /// Again after custom exercises change.
@@ -22,18 +27,19 @@ final class ExerciseCatalog {
         all = store.catalogue()
         byId = Dictionary(all.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         bodyParts = store.bodyParts()
-        muscleNames = (try? Engine.shared.value("muscles", "MUSCLE_NAME", as: [String: String].self)) ?? [:]
+        // Muscle slugs and catalogue words, translated (library.js labels).
+        muscleNames = store.labels()
     }
 
     subscript(id: String) -> ExerciseBrief? { byId[id] }
 
     func name(_ id: String) -> String { byId[id]?.displayName ?? id }
 
-    /// "chest · barbell": the target muscle (or body part) and the equipment.
+    /// "Chest · Barbell": the target muscle (or body part) and the equipment, translated.
     func subtitle(_ e: ExerciseBrief) -> String {
-        let muscle = e.tg.flatMap { muscleNames[$0] ?? $0 } ?? e.bp
-        return [muscle, e.eq].compactMap { $0 }.map(\.capitalizedWords).joined(separator: " · ")
+        [e.tg ?? e.bp, e.eq].compactMap { $0 }.map(muscleName).joined(separator: " · ")
     }
 
+    /// A muscle slug or a catalogue word (muscle, body part, equipment), translated and capitalised.
     func muscleName(_ key: String) -> String { (muscleNames[key] ?? key).capitalizedWords }
 }

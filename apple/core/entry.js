@@ -33,6 +33,8 @@ export * as actions from './actions.js'
 export * as plan from './plan.js'
 export * as library from './library.js'
 export * as i18n from './i18n-native.js'
+// Which language to load, and switching to it with a pack file (see language.js).
+export * as language from './language.js'
 export * as workout from './workout.js'
 export * as settings from './settings.js'
 export * as data from './data.js'

@@ -3,6 +3,7 @@
 // afterwards, so it is never put before lifting; after the session it is optional and harmless.
 // GymFree only ever offers it as a suggestion at the end of a routine.
 import { EXIDX } from '../../frontend/src/lib/exercises.js'
+import { t } from './i18n-native.js'
 
 // Muscle (the body map's slugs, lib/muscles.js) → stretches for it, best first. The `gf-` ones
 // are DVIDS demo videos (extras-dvids.js) and come first; ExerciseDB stretches fill the gaps.
@@ -53,7 +54,7 @@ const HOLD_BOTH = 45
 export function stretchConfig(id) {
   const side = SIDED.has(id)
   return side
-    ? { sets: 2, mode: 'time', sec: HOLD_SIDE, weight: 0, bodyweight: true, restSec: 10, note: 'One hold per side' }
+    ? { sets: 2, mode: 'time', sec: HOLD_SIDE, weight: 0, bodyweight: true, restSec: 10, note: t('One hold per side') }
     : { sets: 1, mode: 'time', sec: HOLD_BOTH, weight: 0, bodyweight: true, restSec: 10 }
 }
 

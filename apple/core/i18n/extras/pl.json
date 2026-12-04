@@ -1,0 +1,2611 @@
+{
+ "gf-squat": {
+  "n": "przysiad z masą ciała",
+  "st": [
+   "Stań w rozkroku mniej więcej na szerokość barków, z palcami stóp lekko skierowanymi na zewnątrz.",
+   "Wypchnij biodra do tyłu i ugnij kolana, utrzymując uniesioną klatkę piersiową i pięty na podłodze; wyciągnij ręce przed siebie dla równowagi.",
+   "Opuszczaj się, aż uda będą co najmniej równoległe do podłogi, a kolana będą podążać nad palcami stóp.",
+   "Odepchnij się całą stopą, aby wstać, ściskając pośladki w górnej pozycji."
+  ]
+ },
+ "gf-plank": {
+  "n": "deska",
+  "st": [
+   "Oprzyj się na przedramionach, z łokciami dokładnie pod barkami.",
+   "Odstaw stopy do tyłu, tak aby ciało tworzyło prostą linię od głowy do pięt.",
+   "Napnij mięśnie brzucha i ściśnij pośladki; nie pozwól, by biodra opadały ani unosiły się do góry.",
+   "Oddychaj równomiernie i utrzymaj pozycję przez zadany czas."
+  ]
+ },
+ "gf-bulgarian-split-squat": {
+  "n": "przysiad bułgarski",
+  "st": [
+   "Stań jeden duży krok przed ławką i oprzyj na niej grzbiet stopy tylnej nogi.",
+   "Utrzymując uniesioną klatkę piersiową, opuść się pionowo w dół, aż przednie udo będzie mniej więcej równoległe do podłogi.",
+   "Trzymaj przednie kolano nad stopą, a większość ciężaru ciała na przedniej nodze.",
+   "Odepchnij się piętą przedniej nogi, aby wstać. Wykonaj wszystkie powtórzenia, a następnie zmień nogę."
+  ]
+ },
+ "gf-reverse-lunge": {
+  "n": "wykrok w tył",
+  "st": [
+   "Stań prosto, stopy na szerokość bioder.",
+   "Zrób krok jedną nogą do tyłu i opuść się, aż oba kolana będą ugięte pod kątem około 90 stopni, a tylne kolano znajdzie się tuż nad podłogą.",
+   "Utrzymuj tułów w pionie, a przednie kolano nad kostką.",
+   "Odepchnij się piętą przedniej nogi, aby dostawić tylną stopę i wstać. Zmieniaj nogi naprzemiennie."
+  ]
+ },
+ "gf-wall-sit": {
+  "n": "krzesełko przy ścianie",
+  "st": [
+   "Stań plecami do ściany, ze stopami około 60 cm przed sobą.",
+   "Zsuń się po ścianie, aż uda będą równoległe do podłogi, a kolana znajdą się nad kostkami.",
+   "Trzymaj plecy płasko przy ścianie, a ciężar ciała na piętach.",
+   "Utrzymaj pozycję przez zadany czas, oddychając równomiernie, a następnie wysuń się z powrotem do góry."
+  ]
+ },
+ "gf-step-up": {
+  "n": "wejścia na skrzynię",
+  "st": [
+   "Stań przodem do stabilnej skrzyni lub stopnia o wysokości mniej więcej kolana.",
+   "Postaw całą stopę jednej nogi na skrzyni i odepchnij się tą piętą, aby na nią wejść.",
+   "Dostaw drugą stopę i wyprostuj się w górnej pozycji.",
+   "Zejdź najpierw nogą zakroczną, a potem prowadzącą. Powtarzaj, a następnie zmień nogę prowadzącą."
+  ]
+ },
+ "gf-dead-hang": {
+  "n": "zwis na drążku",
+  "st": [
+   "Chwyć drążek nachwytem, dłonie mniej więcej na szerokość barków.",
+   "Zawiśnij z prostymi rękami i stopami nad podłogą.",
+   "Utrzymuj aktywne barki, nie podciągaj ich do uszu, a ciało trzymaj nieruchomo.",
+   "Utrzymaj zwis przez zadany czas, a następnie zejdź."
+  ]
+ },
+ "gf-negative-pull-up": {
+  "n": "podciąganie negatywne",
+  "st": [
+   "Podskocz lub wejdź na podwyższenie tak, aby broda znalazła się nad drążkiem, trzymając go nachwytem.",
+   "Zatrzymaj się na chwilę w górnej pozycji z uniesioną klatką piersiową.",
+   "Opuszczaj się tak wolno, jak potrafisz, przez trzy do pięciu sekund, aż ręce będą proste.",
+   "Zejdź, ustaw się ponownie i powtórz."
+  ]
+ },
+ "gf-toes-to-bar": {
+  "n": "palce do drążka",
+  "st": [
+   "Zawiśnij na drążku z prostymi rękami.",
+   "Napnij mięśnie brzucha i unieś proste nogi, dociskając drążek w dół prostymi rękami.",
+   "Unieś palce stóp tak, aby dotknęły drążka między dłońmi.",
+   "Opuść nogi w kontrolowany sposób, bez bujania się."
+  ]
+ },
+ "gf-jumping-jack": {
+  "n": "pajacyki",
+  "st": [
+   "Stań prosto ze złączonymi stopami i rękami wzdłuż tułowia.",
+   "Podskocz, rozstawiając stopy szerzej niż barki, jednocześnie unosząc ręce bokiem nad głowę.",
+   "Podskokiem wróć do pozycji wyjściowej: stopy złączone, ręce opuszczone.",
+   "Utrzymuj stały rytm i ląduj miękko na przedniej części stóp."
+  ]
+ },
+ "gf-high-knees": {
+  "n": "skip a",
+  "st": [
+   "Stań prosto, stopy na szerokość bioder.",
+   "Biegnij w miejscu, unosząc każde kolano do wysokości bioder.",
+   "Pracuj rękami w rytmie nóg i pozostań na przedniej części stóp.",
+   "Przez zadany czas utrzymuj uniesioną klatkę piersiową i napięty core."
+  ]
+ },
+ "gf-pike-push-up": {
+  "n": "pompki w pozycji odwróconego v",
+  "st": [
+   "Zacznij w pozycji do pompki, a następnie przejdź stopami bliżej dłoni i unieś wysoko biodra, tak aby ciało tworzyło odwróconą literę V.",
+   "Trzymaj nogi tak proste, jak potrafisz, a głowę między ramionami.",
+   "Ugnij łokcie i opuść czubek głowy w kierunku podłogi, nieco przed dłońmi.",
+   "Wypchnij się z powrotem do prostych rąk. Przez cały czas trzymaj biodra wysoko."
+  ]
+ },
+ "gf-lying-leg-raise": {
+  "n": "unoszenie nóg w leżeniu",
+  "st": [
+   "Połóż się na plecach z prostymi nogami, dłonie wzdłuż tułowia lub pod biodrami.",
+   "Dociśnij odcinek lędźwiowy do podłogi i unieś proste nogi, aż będą skierowane w sufit.",
+   "Powoli opuszczaj je, aż zawisną tuż nad podłogą, nie wyginając pleców.",
+   "Powtórz zadaną liczbę razy."
+  ]
+ },
+ "gf-hollow-hold": {
+  "n": "utrzymanie pozycji hollow body",
+  "st": [
+   "Połóż się na plecach z prostymi rękami nad głową i złączonymi nogami.",
+   "Dociśnij odcinek lędźwiowy do podłogi i unieś barki, ręce oraz nogi kilka centymetrów nad nią.",
+   "Ciało tworzy płaski łuk jak banan; przez cały czas trzymaj dolną część pleców przy podłodze.",
+   "Utrzymaj pozycję przez zadany czas, oddychając równomiernie."
+  ]
+ },
+ "gf-bird-dog": {
+  "n": "bird dog",
+  "st": [
+   "Uklęknij na czworakach, dłonie pod barkami, kolana pod biodrami.",
+   "Napnij core i wyciągnij jedną rękę do przodu, jednocześnie prostując przeciwną nogę do tyłu.",
+   "Zatrzymaj się na chwilę z prostymi plecami i biodrami na jednym poziomie.",
+   "Wróć do pozycji na czworakach i zmień stronę."
+  ]
+ },
+ "gf-hand-release-push-up": {
+  "n": "pompki z oderwaniem dłoni",
+  "st": [
+   "Zacznij w wysokiej desce, dłonie pod barkami, ciało w linii prostej.",
+   "Opuść się całkowicie, aż klatka piersiowa, biodra i uda dotkną podłogi.",
+   "Oderwij dłonie od podłogi i rozłóż ręce na boki w literę T, a następnie wróć nimi pod barki.",
+   "Wypchnij się z powrotem do deski, utrzymując ciało w jednej prostej linii. To jedno powtórzenie."
+  ]
+ },
+ "gf-side-plank": {
+  "n": "deska bokiem",
+  "st": [
+   "Połóż się na boku z prostymi nogami ułożonymi jedna na drugiej, opierając się na przedramieniu z łokciem pod barkiem.",
+   "Unieś biodra, tak aby ciało tworzyło prostą linię od głowy do stóp.",
+   "Trzymaj biodra wysoko, a górną dłoń na biodrze lub wyciągniętą w górę.",
+   "Utrzymaj pozycję przez zadany czas, a następnie zmień stronę."
+  ]
+ },
+ "gf-v-up": {
+  "n": "scyzoryk (v-up)",
+  "st": [
+   "Połóż się na plecach z prostymi rękami nad głową i prostymi nogami.",
+   "Jednym ruchem unieś nogi i górną część tułowia, sięgając dłońmi do palców stóp i balansując na pośladkach.",
+   "Opuść się w kontrolowany sposób, nie kładąc stóp ani barków na podłodze.",
+   "Powtórz zadaną liczbę razy."
+  ]
+ },
+ "gf-bicycle-crunch": {
+  "n": "rowerek",
+  "st": [
+   "Połóż się na plecach, dłonie lekko za głową, barki uniesione.",
+   "Przyciągnij jedno kolano do klatki piersiowej, jednocześnie prostując drugą nogę nisko nad podłogą.",
+   "Skręć tułów, przybliżając przeciwny łokieć do ugiętego kolana.",
+   "Zmieniaj strony płynnym ruchem, jak przy pedałowaniu."
+  ]
+ },
+ "gf-superman": {
+  "n": "superman",
+  "st": [
+   "Połóż się na brzuchu z prostymi rękami nad głową i prostymi nogami.",
+   "Ściśnij pośladki i unieś jedną prostą nogę oraz przeciwną rękę kilka centymetrów nad podłogę.",
+   "Zatrzymaj się na chwilę, opuść w kontrolowany sposób, a następnie unieś drugą nogę i rękę; kontynuuj naprzemiennie.",
+   "Trzymaj biodra na podłodze i wydłużaj szyję. Łatwiej: oprzyj czoło na dłoniach i unoś po jednej nodze. Trudniej: unoś jednocześnie obie ręce i obie nogi."
+  ]
+ },
+ "gf-sit-to-stand": {
+  "n": "wstawanie z krzesła",
+  "st": [
+   "Usiądź blisko przedniej krawędzi stabilnego krzesła, stopy płasko na szerokość bioder, ręce skrzyżowane lub wyciągnięte przed siebie.",
+   "Pochyl klatkę piersiową do przodu i wstań, odpychając się całymi stopami, jeśli możesz bez pomocy rąk.",
+   "Wyprostuj się całkowicie, a następnie usiądź powoli i w kontrolowany sposób.",
+   "Na początku w razie potrzeby pomagaj sobie rękami na podłokietnikach; z tygodnia na tydzień staraj się potrzebować ich coraz mniej."
+  ]
+ },
+ "gf-tandem-stance": {
+  "n": "pozycja tandemowa",
+  "st": [
+   "Stań obok blatu lub ściany, których możesz dotknąć dla podparcia.",
+   "Ustaw jedną stopę dokładnie przed drugą, pięta dotyka palców, jak na linie.",
+   "Utrzymaj stabilną pozycję przez zadany czas, patrząc przed siebie i dotykając podparcia tylko w razie potrzeby.",
+   "Zmień stopę z przodu i powtórz."
+  ]
+ },
+ "gf-single-leg-stance": {
+  "n": "stanie na jednej nodze",
+  "st": [
+   "Stań obok blatu lub ściany, których możesz dotknąć dla podparcia.",
+   "Przenieś ciężar ciała na jedną stopę i unieś drugą nieco nad podłogę.",
+   "Utrzymaj stabilną pozycję przez zadany czas; jeśli się chwiejesz, dotknij podparcia czubkiem palca.",
+   "Zmień nogę. Trudniej: puść podparcie albo powoli obracaj głowę na boki."
+  ]
+ },
+ "gf-heel-to-toe-walk": {
+  "n": "chód pięta–palce",
+  "st": [
+   "Stań na końcu korytarza lub obok blatu, tak aby móc sięgnąć do podparcia.",
+   "Idź do przodu, stawiając piętę każdej stopy tuż przed palcami drugiej.",
+   "Patrz przed siebie, a nie na stopy, i utrzymuj równe, wolne tempo.",
+   "Zrób od 10 do 20 kroków, ostrożnie się odwróć i wróć."
+  ]
+ },
+ "gf-walk": {
+  "n": "marsz",
+  "st": [
+   "Idź wyprostowany, z uniesioną głową, rozluźnionymi barkami i swobodnie pracującymi rękami.",
+   "Stawiaj stopę na pięcie i przetaczaj ją, odbijając się palcami.",
+   "Przy szybkim marszu wybierz tempo, w którym możesz mówić, ale nie śpiewać."
+  ]
+ },
+ "gf-cycling": {
+  "n": "jazda na rowerze",
+  "st": [
+   "Ustaw siodełko tak, aby kolano było tylko lekko ugięte w dolnym punkcie obrotu pedału.",
+   "Trzymaj kierownicę lekko, łokcie miękko, plecy wydłużone.",
+   "Pedałuj płynnymi okręgami i zmieniaj biegi, aby utrzymać stałą kadencję na podjazdach.",
+   "Noś kask i przestrzegaj przepisów ruchu drogowego."
+  ]
+ },
+ "gf-half-kneeling-wall-rotation": {
+  "n": "rotacja przy ścianie w półklęku",
+  "st": [
+   "Uklęknij na jedno kolano bokiem do ściany, z prostymi rękami wyciągniętymi przed siebie na wysokości barków.",
+   "Trzymaj biodra prosto i otwórz górną rękę w poprzek ciała w kierunku ściany za sobą, podążając wzrokiem za dłonią.",
+   "Rotuj tylko górną częścią pleców; dolny odcinek pleców i biodra pozostają nieruchome.",
+   "Wróć w kontrolowany sposób i powtórz, a następnie zmień stronę."
+  ]
+ },
+ "gf-knee-to-wall-ankle-mobilization": {
+  "n": "kolano do ściany w 3 kierunkach",
+  "st": [
+   "Stań w krótkim rozkroku wykrocznym przodem do ściany, z palcami przedniej stopy kilka centymetrów od niej.",
+   "Trzymając przednią piętę na podłodze, pchnij przednie kolano do przodu, aby dotknęło ściany dokładnie nad palcami.",
+   "Powtórz w kierunku zewnętrznej, a następnie wewnętrznej krawędzi stopy.",
+   "Odsuwaj stopę dalej, gdy staw skokowy się rozluźnia; zmień nogę."
+  ]
+ },
+ "gf-90-90-active-hamstring": {
+  "n": "aktywne rozciąganie dwugłowych uda 90/90",
+  "st": [
+   "Połóż się na podłodze na plecach.",
+   "Unieś prawą lub lewą nogę tak, aby była zgięta w biodrze pod kątem 90 stopni, a kolano również było zgięte pod kątem 90 stopni.",
+   "Chwyć tył nogi obiema rękami, trzymając barki płasko na podłodze.",
+   "Zegnij stopę grzbietowo i wyprostuj kolano uniesionej nogi tak daleko, jak potrafisz.",
+   "Przytrzymaj na 2 sekundy i ponownie zegnij kolano do 90 stopni.",
+   "Unikaj: zginania kolana drugiej nogi; opuszczania biodra poniżej lub poza 90 stopni."
+  ]
+ },
+ "gf-arm-circles": {
+  "n": "krążenia ramion",
+  "st": [
+   "Stań z rękami wyciągniętymi na boki, dłonie skierowane do góry.",
+   "Krąż rękami zgodnie z ruchem wskazówek zegara, stopniowo zwiększając wielkość okręgu.",
+   "Unikaj: odwracania dłoni w dół."
+  ]
+ },
+ "gf-cat-camel": {
+  "n": "koci grzbiet",
+  "st": [
+   "Zacznij na czworakach, dłonie pod barkami, kolana pod biodrami.",
+   "Zaokrąglij plecy w kierunku sufitu, podwijając brodę i miednicę.",
+   "Następnie pozwól brzuchowi opaść i unieś klatkę piersiową oraz kość ogonową, wyginając plecy.",
+   "Przechodź powoli między obiema pozycjami w rytmie oddechu."
+  ]
+ },
+ "gf-childs-pose": {
+  "n": "pozycja dziecka",
+  "st": [
+   "Uklęknij ze złączonymi dużymi palcami stóp i rozsuniętymi kolanami.",
+   "Przenieś biodra do tyłu w kierunku pięt i przesuwaj dłonie do przodu, aż klatka piersiowa opadnie w stronę podłogi.",
+   "Oprzyj czoło i wydłuż ręce do przodu.",
+   "Oddychaj powoli i utrzymaj pozycję."
+  ]
+ },
+ "gf-90-90-hip-switch": {
+  "n": "zmiana bioder 90/90",
+  "st": [
+   "Usiądź prosto z ugiętymi kolanami i stopami rozstawionymi szerzej niż biodra, w razie potrzeby z dłońmi opartymi za sobą.",
+   "Opuść oba kolana na jedną stronę, tak aby przednia i tylna noga tworzyły kąt 90 stopni.",
+   "Unieś kolana i przenieś je na drugą stronę.",
+   "Utrzymuj uniesioną klatkę piersiową i płynnie przechodź z boku na bok."
+  ]
+ },
+ "gf-couch-stretch": {
+  "n": "rozciąganie przy kanapie",
+  "st": [
+   "Uklęknij tyłem do ściany, ławki lub kanapy i oprzyj o nią goleń jednej nogi, z kolanem na podkładce.",
+   "Wysuń drugą stopę do przodu do pozycji wykroku.",
+   "Ściśnij pośladek tylnej nogi i wyprostuj tułów, unosząc klatkę piersiową, aż poczujesz rozciąganie z przodu biodra i uda.",
+   "Utrzymaj pozycję, a następnie zmień nogę."
+  ]
+ },
+ "gf-cross-body-shoulder-stretch": {
+  "n": "rozciąganie barku przed klatką",
+  "st": [
+   "Przenieś jedną prostą rękę w poprzek klatki piersiowej.",
+   "Chwyć ją powyżej łokcia drugą ręką i delikatnie przyciągnij do siebie.",
+   "Trzymaj bark nisko, z dala od ucha.",
+   "Utrzymaj pozycję, a następnie zmień rękę."
+  ]
+ },
+ "gf-figure-4-stretch": {
+  "n": "rozciąganie w pozycji czwórki",
+  "st": [
+   "Połóż się na plecach z ugiętymi kolanami.",
+   "Załóż kostkę jednej nogi na kolano drugiej.",
+   "Przełóż rękę i chwyć za dolną część uda, a następnie przyciągaj je do klatki piersiowej, aż poczujesz rozciąganie w biodrze.",
+   "Utrzymaj pozycję, a następnie zmień stronę."
+  ]
+ },
+ "gf-half-kneeling-ankle-mobilization": {
+  "n": "mobilizacja stawu skokowego w półklęku",
+  "st": [
+   "Przyjmij pozycję półklęku.",
+   "Trzymaj proste plecy; oba kolana są zgięte pod kątem 90°.",
+   "Ustaw kij PVC po zewnętrznej stronie przedniej stopy, przy małym palcu.",
+   "Wbij kij PVC w podłogę, napinając mięśnie brzucha.",
+   "Trzymaj piętę przedniej stopy płasko na podłodze.",
+   "Prowadź kolano w kierunku zewnętrznej strony kija PVC.",
+   "Unikaj: odrywania pięt od podłogi."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-rotation": {
+  "n": "rozciąganie zginaczy bioder w półklęku z rotacją",
+  "st": [
+   "Przyjmij pozycję klęku z prawą stopą płasko na podłodze i lewym kolanem na podłodze.",
+   "Połóż kij PVC poziomo na barkach z tyłu; przednia i tylna noga są zgięte pod kątem 90 stopni.",
+   "Napnij core, lekko pociągnij kij PVC w dół i wykonaj rotację w stronę przedniej nogi.",
+   "Aktywuj pośladek po stronie rozciąganej i trzymaj kolano przedniej nogi nad kostką.",
+   "Unikaj: pochylania się do przodu zamiast napinania pośladka."
+  ]
+ },
+ "gf-seated-hip-cross-stretch": {
+  "n": "rozciąganie bioder w siadzie z przełożoną nogą",
+  "st": [
+   "Usiądź z obiema nogami wyprostowanymi.",
+   "Przełóż jedną stopę za kolano drugiej nogi i postaw ją na podłodze.",
+   "Obejmij ugięte kolano i przyciągnij je do klatki piersiowej, siedząc prosto i obracając klatkę w stronę ugiętego kolana.",
+   "Utrzymaj pozycję, a następnie zmień stronę."
+  ]
+ },
+ "gf-supine-knee-crossover": {
+  "n": "przełożenie kolana w leżeniu na plecach",
+  "st": [
+   "Połóż się na plecach z rękami rozłożonymi na boki.",
+   "Ugnij jedno kolano i pozwól mu opaść w poprzek ciała w kierunku podłogi.",
+   "Trzymaj oba barki na podłodze i odwróć głowę w przeciwną stronę niż kolano.",
+   "Utrzymaj pozycję, wróć i zmień stronę."
+  ]
+ },
+ "gf-seated-hip-internal-rotation": {
+  "n": "rotacja wewnętrzna bioder w siadzie",
+  "st": [
+   "Usiądź odchylony do tyłu, opierając się na dłoniach, z ugiętymi kolanami i stopami rozstawionymi szerzej niż biodra.",
+   "Pozwól jednemu kolanu opaść do środka w kierunku podłogi, rotując to biodro do wewnątrz.",
+   "Unieś je z powrotem i powtórz drugim kolanem.",
+   "Trzymaj stopy w miejscu i poruszaj się powoli."
+  ]
+ },
+ "gf-passive-strap-hamstring-stretch": {
+  "n": "rozciąganie dwugłowych uda z paskiem w leżeniu",
+  "st": [
+   "Połóż się na plecach i załóż pasek lub ręcznik na jedną stopę.",
+   "Wyprostuj tę nogę w kierunku sufitu, trzymając drugą nogę płasko na podłodze.",
+   "Za pomocą paska delikatnie przyciągaj nogę do siebie, aż poczujesz rozciąganie z tyłu uda.",
+   "Utrzymaj pozycję, a następnie zmień nogę."
+  ]
+ },
+ "gf-seated-tibialis-stretch": {
+  "n": "rozciąganie mięśnia piszczelowego w siadzie",
+  "st": [
+   "Usiądź z jedną nogą wyprostowaną i załóż kostkę drugiej nogi na jej kolano.",
+   "Chwyć grzbiet założonej stopy i pociągnij palce w dół i do środka.",
+   "Poczuj rozciąganie wzdłuż przedniej części goleni.",
+   "Utrzymaj pozycję, a następnie zmień stronę."
+  ]
+ },
+ "gf-kneeling-wrist-stretch": {
+  "n": "rozciąganie nadgarstków w klęku",
+  "st": [
+   "Uklęknij na czworakach i obróć dłonie tak, aby palce wskazywały do tyłu w kierunku kolan.",
+   "Trzymając dłonie płasko, delikatnie przenieś biodra do tyłu, aż poczujesz rozciąganie w przedramionach.",
+   "Powoli kołysz się do przodu i do tyłu, a następnie spróbuj z grzbietami dłoni na podłodze.",
+   "Ćwicz bez bólu."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-stretch": {
+  "n": "rozciąganie zginaczy bioder w półklęku",
+  "st": [
+   "Uklęknij na jedno kolano, trzymając obok siebie pionowo kij od szczotki lub rurkę PVC dla równowagi.",
+   "Podwiń miednicę i ściśnij pośladek nogi klęczącej.",
+   "Przesuń biodra do przodu, aż poczujesz rozciąganie z przodu biodra; unieś rękę po tej samej stronie nad głowę, aby je pogłębić.",
+   "Utrzymaj pozycję, a następnie zmień stronę."
+  ]
+ },
+ "gf-dowel-hip-hinge": {
+  "n": "zawias biodrowy z kijem",
+  "st": [
+   "Stań, trzymając kij od szczotki lub rurkę PVC przed udami nachwytem.",
+   "Lekko ugnij kolana i wypchnij biodra do tyłu, przesuwając kij w dół po udach przy prostych plecach.",
+   "Schodź, aż poczujesz rozciąganie w dwugłowych uda, a następnie pchnij biodra do przodu, aby się wyprostować.",
+   "Przez cały czas trzymaj proste plecy."
+  ]
+ },
+ "gf-standing-quad-stretch": {
+  "n": "rozciąganie czworogłowych uda w staniu",
+  "st": [
+   "Stań prosto i ugnij jedno kolano, przyciągając piętę do pośladków.",
+   "Chwyć kostkę ręką po tej samej stronie.",
+   "Trzymaj kolana razem i lekko wypchnij biodro do przodu, aż poczujesz rozciąganie z przodu uda.",
+   "Utrzymaj pozycję, a następnie zmień nogę."
+  ]
+ },
+ "gf-side-sitting-forward-lean": {
+  "n": "skłon w przód w siadzie bokiem",
+  "st": [
+   "Usiądź z jedną nogą ugiętą przed sobą, a drugą ugiętą z tyłu, obie mniej więcej pod kątem 90 stopni.",
+   "Usiądź prosto nad przednią golenią.",
+   "Pochyl się w biodrach nad przednią nogą z wydłużonymi plecami, aż poczujesz rozciąganie w biodrze.",
+   "Utrzymaj pozycję, a następnie zmień stronę."
+  ]
+ },
+ "gf-slant-board-calf-stretch": {
+  "n": "rozciąganie łydek na skośnej desce",
+  "st": [
+   "Stań na skośnej desce lub stopniu, z piętami niżej niż palce.",
+   "Trzymaj nogi proste, a ciało wyprostowane.",
+   "Lekko przesuń biodra do przodu, aż poczujesz rozciąganie w łydkach.",
+   "Utrzymaj pozycję, a następnie lekko ugnij kolana, aby rozciągnąć niższą część łydki."
+  ]
+ },
+ "gf-star-stretch": {
+  "n": "rozciąganie w gwiazdę",
+  "st": [
+   "Stań w szerokim rozkroku z rękami rozłożonymi na boki.",
+   "Sięgnij jedną dłonią w dół w kierunku przeciwnej stopy, a drugą rękę wyciągnij w górę.",
+   "Wróć do pozycji gwiazdy i powtórz na drugą stronę.",
+   "Trzymaj nogi proste, ale nie blokuj kolan."
+  ]
+ },
+ "gf-overhead-strap-triceps-stretch": {
+  "n": "rozciąganie tricepsa nad głową z paskiem",
+  "st": [
+   "Trzymaj pasek lub ręcznik w jednej dłoni i opuść go za głowę, łokieć skierowany w górę.",
+   "Sięgnij drugą ręką za plecy i chwyć pasek.",
+   "Delikatnie pociągnij dolną ręką w dół, aby rozciągnąć górne ramię.",
+   "Utrzymaj pozycję, a następnie zmień stronę."
+  ]
+ },
+ "gf-sumo-squat-stretch": {
+  "n": "rozciąganie w przysiadzie sumo",
+  "st": [
+   "Stań w rozkroku szerszym niż barki, z palcami stóp skierowanymi na zewnątrz.",
+   "Opuść się do głębokiego przysiadu z uniesioną klatką piersiową.",
+   "Dociśnij łokcie do wewnętrznej strony kolan, aby wypchnąć je na zewnątrz.",
+   "Utrzymaj pozycję, oddychając powoli."
+  ]
+ },
+ "gf-supine-knee-to-chest": {
+  "n": "przyciąganie kolana do klatki w leżeniu",
+  "st": [
+   "Połóż się na plecach z obiema nogami wyprostowanymi.",
+   "Przyciągnij jedno kolano do klatki piersiowej obiema rękami.",
+   "Trzymaj drugą nogę płasko na podłodze.",
+   "Utrzymaj pozycję, a następnie zmień nogę."
+  ]
+ },
+ "gf-supine-leg-over": {
+  "n": "przenoszenie nogi w leżeniu na plecach",
+  "st": [
+   "Zacznij w leżeniu na plecach z głową na podłodze.",
+   "Stopy są złączone, a ręce rozłożone na boki, dłońmi w dół.",
+   "Spróbuj dotknąć stopą przeciwnej dłoni, trzymając barki płasko na podłodze.",
+   "Zmieniaj nogi naprzemiennie.",
+   "Unikaj: odrywania barków od podłogi; zginania kolana."
+  ]
+ },
+ "gf-supine-straight-leg-raise": {
+  "n": "unoszenie prostej nogi w leżeniu na plecach",
+  "st": [
+   "Zacznij w leżeniu na plecach na podłodze.",
+   "Jedna stopa stoi płasko na podłodze, a druga noga jest wyprostowana.",
+   "Ręce są rozłożone na boki, dłońmi w dół, a głowa leży na podłodze.",
+   "Unieś nogę tak wysoko, jak możesz, trzymając pośladki na podłodze, nogę prostą, a stopę zgiętą grzbietowo.",
+   "Szybko opuść nogę w kierunku podłogi, zatrzymując ją około 5 cm przed uderzeniem piętą o podłogę.",
+   "Unikaj: braku zgięcia stopy; uderzania piętą o podłogę; odrywania bioder od podłogi."
+  ]
+ },
+ "gf-t-spine-heel-sit-reach": {
+  "n": "rotacja odcinka piersiowego w siadzie na piętach",
+  "st": [
+   "Uklęknij i usiądź biodrami na piętach, a następnie połóż jedną dłoń na podłodze przed sobą.",
+   "Drugą dłoń połóż za głową.",
+   "Obróć ten łokieć w górę w kierunku sufitu, podążając za nim wzrokiem, a następnie sprowadź go w dół w kierunku ręki opartej o podłogę.",
+   "Powtórz, a następnie zmień stronę."
+  ]
+ },
+ "gf-t-spine-rib-grab": {
+  "n": "rotacja odcinka piersiowego z chwytem żeber",
+  "st": [
+   "Połóż się na boku z kolanami przyciągniętymi do wysokości bioder i prostymi rękami przed sobą.",
+   "Połóż górną dłoń na dolnych żebrach.",
+   "Obróć górny bark do tyłu w kierunku podłogi za sobą, trzymając kolana razem.",
+   "Wróć i powtórz, a następnie zmień stronę."
+  ]
+ },
+ "gf-trunk-circles": {
+  "n": "krążenia tułowia",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany, z dłońmi na biodrach i stopami na szerokość bioder.",
+   "Pochyl się w biodrach, aż klatka piersiowa będzie równoległa do podłogi.",
+   "Wykonuj okrężne ruchy tułowiem, trzymając nogi proste.",
+   "Po wykonaniu zadanej liczby powtórzeń zmień kierunek krążenia.",
+   "Unikaj: zaokrąglania pleców."
+  ]
+ },
+ "gf-trunk-flexion-extension": {
+  "n": "skłony i wyprosty tułowia",
+  "st": [
+   "Stań prosto z dłońmi na biodrach.",
+   "Trzymając nogi proste, pochyl się w biodrach do przodu tak daleko, jak możesz, bez zaokrąglania pleców.",
+   "Wykonaj wyprost w biodrach do tyłu.",
+   "Unikaj: zaokrąglania górnej części pleców."
+  ]
+ },
+ "gf-trunk-twists": {
+  "n": "skręty tułowia",
+  "st": [
+   "Stań prosto, stopy na szerokość bioder, ręce wyciągnięte na boki.",
+   "Trzymając barki nad biodrami, skręć tułów, obracając się na stopie po stronie przeciwnej do kierunku skrętu.",
+   "Wykonaj skręt w przeciwną stronę, obracając się na drugiej stopie.",
+   "Unikaj: wysuwania barków poza linię bioder; braku obrotu pięty."
+  ]
+ },
+ "gf-long-arm-chest-stretch": {
+  "n": "rozciąganie klatki prostym ramieniem",
+  "st": [
+   "Stań obok słupka lub framugi drzwi i oprzyj o nie dłoń na wysokości barku za sobą, z prostą ręką.",
+   "Zrób krok do przodu bliższą nogą.",
+   "Powoli obracaj klatkę piersiową w stronę przeciwną do ręki, aż poczujesz rozciąganie w poprzek klatki i z przodu ramienia.",
+   "Utrzymaj pozycję, a następnie zmień stronę."
+  ]
+ },
+ "gf-4-way-bear-crawl": {
+  "n": "chód niedźwiedzia w 4 kierunkach",
+  "st": [
+   "Oprzyj się na dłoniach i stopach z ugiętymi kolanami zawieszonymi tuż nad podłogą.",
+   "Przejdź kilka kroków do przodu, przesuwając jednocześnie przeciwną rękę i nogę.",
+   "Następnie idź w bok, do tyłu i w drugą stronę.",
+   "Trzymaj proste plecy i nisko kolana."
+  ]
+ },
+ "gf-butt-kicks": {
+  "n": "skip c",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany.",
+   "Ugnij jedną nogę w kolanie do tyłu, starając się przyciągnąć piętę jak najbliżej pośladka, jednocześnie unosząc przeciwną rękę.",
+   "Powtórz drugą stroną i kontynuuj naprzemiennie.",
+   "Unikaj: zbyt wolnej pracy stóp; kopania w kierunku dolnej części pleców zamiast pod biodro."
+  ]
+ },
+ "gf-carioca": {
+  "n": "carioca",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany, z rękami wyciągniętymi na boki i dłońmi skierowanymi w górę.",
+   "Zrób szybki krok lewą stopą za prawą.",
+   "Przenieś prawą stopę tak, aby stanęła równolegle do lewej, a następnie skrzyżuj lewą stopę przed prawą, powtarzając na zadanym dystansie.",
+   "Ruch wychodzi z bioder; górna część ciała nie powinna się obracać.",
+   "Unikaj: obracania górnej części ciała."
+  ]
+ },
+ "gf-carioca-knee-drive": {
+  "n": "carioca z wysokim kolanem",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany, z rękami wyciągniętymi na boki i dłońmi skierowanymi w górę.",
+   "Zrób szybki krok lewą stopą za prawą.",
+   "Przenieś prawą stopę z wysokim uniesieniem kolana tak, aby stanęła równolegle do lewej, a następnie skrzyżuj lewą stopę przed prawą, powtarzając na zadanym dystansie.",
+   "Ruch wychodzi z bioder; górna część ciała nie powinna się obracać.",
+   "Unikaj: nieunoszenia kolana do wysokości biodra."
+  ]
+ },
+ "gf-crab-walk": {
+  "n": "chód kraba",
+  "st": [
+   "Zacznij z dłońmi i stopami na ziemi, plecami skierowanymi do podłogi.",
+   "Staraj się wypychać biodra w kierunku nieba.",
+   "Utrzymując płaski tułów, przesuwaj do przodu prawą rękę i lewą stopę, zmieniając strony naprzemiennie, aż pokonasz zadany dystans.",
+   "Unikaj: opuszczania bioder do podłogi; opuszczania głowy do przodu."
+  ]
+ },
+ "gf-crossover-lunge": {
+  "n": "wykrok skrzyżny",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany, stopy na szerokość barków, ręce wzdłuż tułowia.",
+   "Skrzyżuj lewą stopę przed prawą.",
+   "Zejdź do przysiadu, ustawiając prawe kolano za lewą piętą.",
+   "Lewa stopa powinna stać płasko na podłodze, a lewe kolano nad kostką.",
+   "Wstań z powrotem do pozycji wyjściowej.",
+   "Unikaj: schodzenia z linii przy powrocie; zbyt krótkiego kroku do przodu nogą krzyżującą."
+  ]
+ },
+ "gf-crossover-walk": {
+  "n": "chód skrzyżny w przysiadzie",
+  "st": [
+   "Zacznij w pozycji przysiadu.",
+   "Przełóż jedną nogę przed drugą, a następnie zrób krok w bok.",
+   "Przez cały ruch biodra powinny pozostawać nisko.",
+   "Kontynuuj ruch, aż pokonasz zadany dystans.",
+   "Unikaj: unoszenia bioder."
+  ]
+ },
+ "gf-diagonal-lunge": {
+  "n": "wykrok po skosie",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany, stopy na szerokość bioder.",
+   "Zrób krok jedną nogą pod kątem 45 stopni, utrzymując barki ustawione prosto w kierunku, w którym patrzysz.",
+   "Opuść biodra w kierunku podłogi, trzymając przednią stopę płasko i uniesioną klatkę piersiową.",
+   "Tylne kolano nie powinno dotykać podłogi.",
+   "Odepchnij się przednią nogą i wróć do pozycji wyjściowej, powtarzając na drugą stronę.",
+   "Unikaj: obracania klatki piersiowej w kierunku kroku."
+  ]
+ },
+ "gf-fire-hydrants": {
+  "n": "hydrant",
+  "st": [
+   "Zacznij na czworakach, dłonie pod barkami, kolana pod biodrami.",
+   "Trzymając kolano ugięte, unieś jedną nogę w bok, aż udo będzie mniej więcej na wysokości biodra.",
+   "Zatrzymaj się na chwilę, nie przechylając bioder, a następnie opuść nogę w kontrolowany sposób.",
+   "Dokończ serię, a następnie zmień stronę."
+  ]
+ },
+ "gf-frankenstein-walk": {
+  "n": "chód frankensteina",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany, ręce wzdłuż tułowia.",
+   "Zrób krok do przodu i wykonaj wymach drugą, prostą nogą jak najwyżej, sięgając przeciwną ręką do palców stopy.",
+   "Opuść nogę na podłogę, zrób nią krok do przodu i wykonaj wymach prosto w górę przeciwną nogą, sięgając przeciwną ręką do palców stopy.",
+   "Unikaj: wspinania się na palce tylnej nogi; zginania kolana nogi wykonującej wymach."
+  ]
+ },
+ "gf-lateral-leg-swing": {
+  "n": "wymachy nóg w bok",
+  "st": [
+   "Stań prosto i nieruchomo.",
+   "Możesz podeprzeć się o ścianę.",
+   "Wykonaj wymach nogą na zewnątrz, od ciała.",
+   "Wykonaj wymach nogą w poprzek ciała, trzymając ją prosto, a stopę zgiętą grzbietowo.",
+   "Powtarzaj ten ruch.",
+   "Unikaj: opuszczania klatki piersiowej; nadmiernej rotacji w biodrach."
+  ]
+ },
+ "gf-front-leg-swing": {
+  "n": "wymachy nóg przód–tył",
+  "st": [
+   "Stań prosto, opierając jedną dłoń o ścianę lub stabilną powierzchnię.",
+   "Wykonaj wymach jedną nogą do przodu jak najwyżej, nie odchylając klatki piersiowej do tyłu, i jednym ruchem przenieś ją do tyłu za siebie, nie pochylając klatki do przodu.",
+   "Unikaj: pochylania klatki piersiowej."
+  ]
+ },
+ "gf-groiners": {
+  "n": "stopa do dłoni w podporze",
+  "st": [
+   "Zacznij w pozycji do pompki.",
+   "Postaw jedną stopę na zewnątrz dłoni po tej samej stronie.",
+   "Odstaw tę stopę do tyłu, a następnie przenieś drugą stopę na zewnątrz drugiej dłoni.",
+   "Unikaj: stawiania stopy daleko od dłoni; niestawiania całej stopy płasko w fazie przyciągnięcia."
+  ]
+ },
+ "gf-heel-toe-raises": {
+  "n": "wspięcia na palce i pięty",
+  "st": [
+   "Stań prosto z dłońmi na biodrach i stopami na szerokość bioder.",
+   "Najpierw wespnij się na przednią część stóp, a następnie unieś palce, tak aby stać na piętach.",
+   "Powtarzaj ten ruch.",
+   "Unikaj: wypychania bioder do tyłu przy unoszeniu palców."
+  ]
+ },
+ "gf-highland-flings": {
+  "n": "pajacyki skrzyżne",
+  "st": [
+   "Stań prosto, stopy na szerokość bioder, ręce wyciągnięte na boki.",
+   "Skrzyżuj lewą rękę i lewą nogę przed prawą ręką i prawą nogą.",
+   "Zmieniaj naprzemiennie, krzyżując prawą rękę i prawą nogę przed lewą ręką i lewą nogą.",
+   "Unikaj: zbyt małego rozstawienia rąk i nóg."
+  ]
+ },
+ "gf-lateral-lunge": {
+  "n": "wykrok w bok",
+  "st": [
+   "Stań ze złączonymi stopami i dłońmi przy klatce piersiowej.",
+   "Zrób duży krok w bok, przenosząc biodra do tyłu nad nogą wykroczną, podczas gdy druga noga pozostaje prosta.",
+   "Utrzymuj uniesioną klatkę piersiową, a obie stopy skierowane do przodu.",
+   "Odepchnij się, aby wrócić, i powtórz na drugą stronę."
+  ]
+ },
+ "gf-lateral-shuffle": {
+  "n": "krok dostawny w bok",
+  "st": [
+   "Zacznij w pozycji atletycznej z nisko opuszczonymi biodrami i uniesioną klatką piersiową.",
+   "Utrzymując pozycję atletyczną, przemieszczaj się w bok, odpychając się tylną stopą i starając się przez cały czas zachować ten sam rozstaw stóp.",
+   "Unikaj: obracania stopy nogi prowadzącej na zewnątrz; stukania piętami o siebie."
+  ]
+ },
+ "gf-standing-side-bend": {
+  "n": "skłony boczne w staniu",
+  "st": [
+   "Stań prosto z dłońmi na biodrach i stopami na szerokość bioder.",
+   "Wykonaj skłon w bok, utrzymując stopy, biodra i głowę skierowane do przodu.",
+   "Wróć do pozycji wyjściowej przed skłonem w przeciwną stronę.",
+   "Unikaj: pochylania się do przodu."
+  ]
+ },
+ "gf-lateral-squat-wave": {
+  "n": "przysiad boczny z przenoszeniem ciężaru",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość barków.",
+   "Zrób przysiad, a następnie krok w bok, utrzymując ciężar ciała nad nogą zakroczną.",
+   "Prostując nogę prowadzącą, przenoś ciężar ciała z nogi zakrocznej na nogę prowadzącą.",
+   "Przez cały ruch barki i palce stóp są skierowane do przodu.",
+   "Po przeniesieniu ciężaru dostaw nogę zakroczną do pozycji przysiadu i powtórz ruch.",
+   "Unikaj: opuszczania klatki piersiowej; nieprzenoszenia ciężaru na nogę prowadzącą."
+  ]
+ },
+ "gf-lateral-step-squat": {
+  "n": "przysiad z krokiem w bok",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Zrób krok w bok i zejdź do przysiadu, trzymając stopy płasko i uniesioną klatkę piersiową.",
+   "Wstań, złącz stopy i powtórz ruch.",
+   "Unikaj: niezłączania stóp przed kolejnym krokiem w bok."
+  ]
+ },
+ "gf-long-strider": {
+  "n": "długi krok w miejscu",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany, stopy na szerokość bioder.",
+   "Wysuń do przodu przeciwną rękę i nogę.",
+   "Zmieniaj ręce i nogi naprzemiennie, pozostając w miejscu.",
+   "Unikaj: wysuwania ręki i nogi po tej samej stronie."
+  ]
+ },
+ "gf-lunge-power-skip": {
+  "n": "wykrok z dynamicznym podskokiem",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany.",
+   "Zrób krok do przodu do wykroku, utrzymując uniesioną klatkę piersiową.",
+   "Odbij się przednią nogą, unosząc jednocześnie tylną nogę.",
+   "Wyląduj i wróć do wykroku, w którym uniesiona noga jest teraz nogą przednią.",
+   "Unikaj: opuszczania klatki piersiowej; wybijania się do przodu zamiast w górę."
+  ]
+ },
+ "gf-plank-leg-extension": {
+  "n": "deska z przenoszeniem prostej nogi",
+  "st": [
+   "Zacznij w pozycji do pompki, dłonie pod barkami, stopy na szerokość bioder.",
+   "Przenieś jedną prostą nogę do dłoni po tej samej stronie lub tak wysoko, jak możesz, utrzymując nogę prostą, i dotknij piętą podłogi.",
+   "Wróć nogą do pozycji wyjściowej i powtórz po drugiej stronie.",
+   "Unikaj: zginania kolana nogi wykonującej ruch; braku aktywnej deski."
+  ]
+ },
+ "gf-plank-hand-raise": {
+  "n": "deska z unoszeniem ręki",
+  "st": [
+   "Zacznij w wysokiej desce, dłonie pod barkami, stopy lekko rozstawione.",
+   "Napnij core i unieś jedną prostą rękę przed siebie.",
+   "Trzymaj biodra na jednym poziomie i nieruchomo, a następnie odłóż dłoń.",
+   "Zmieniaj ręce naprzemiennie."
+  ]
+ },
+ "gf-prone-leg-over": {
+  "n": "przenoszenie nogi w leżeniu na brzuchu",
+  "st": [
+   "Połóż się na brzuchu z rękami rozłożonymi na boki.",
+   "Unieś jedną nogę i przenieś ją w poprzek ciała w kierunku przeciwnej dłoni, pozwalając biodru się obrócić.",
+   "Wróć i powtórz drugą nogą.",
+   "Trzymaj klatkę piersiową jak najniżej."
+  ]
+ },
+ "gf-scorpion": {
+  "n": "skorpion",
+  "st": [
+   "Zacznij na czworakach, z dłońmi, kolanami i palcami stóp na podłodze.",
+   "Trzymając barki równolegle do podłogi, unieś jedną nogę jak najwyżej, utrzymując kolano zgięte pod kątem 90 stopni i stopę zgiętą grzbietowo.",
+   "Unikaj: skręcania barków lub bioder; rozluźniania stopy; braku zgięcia kolana pod kątem 90 stopni."
+  ]
+ },
+ "gf-side-slide-arm-swing": {
+  "n": "krok dostawny w bok z wymachami rąk",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Przemieszczaj się krokiem dostawnym w bok, pozwalając rękom swobodnie się kołysać i krzyżować przed sobą oraz nad głową.",
+   "Przez cały ruch trzymaj ręce rozluźnione.",
+   "Unikaj: obracania bioder."
+  ]
+ },
+ "gf-single-leg-balance-reach": {
+  "n": "skłon w równowadze na jednej nodze",
+  "st": [
+   "Zacznij w pozycji stojącej, wyprostowany, ręce wzdłuż tułowia.",
+   "Pochyl się w biodrach do przodu, trzymając jedną stopę na ziemi, a drugą nogę unosząc prosto do tyłu.",
+   "Wyprostowana noga powinna być w linii z biodrami, a barki równolegle do podłogi.",
+   "Opuść nogę, zrób krok do przodu i powtórz na drugą stronę.",
+   "Unikaj: skręcania bioder i/lub barków."
+  ]
+ },
+ "gf-spiderman-crawl": {
+  "n": "chód spidermana",
+  "st": [
+   "Zacznij w pozycji do pompki.",
+   "Wysuń lewą rękę przed siebie, jednocześnie przyciągając prawe kolano do prawego łokcia.",
+   "Wysuń do przodu prawą rękę i przyciągnij lewe kolano do lewego łokcia.",
+   "Kontynuuj naprzemiennie, aż pokonasz zadany dystans.",
+   "Unikaj: wysuwania jednocześnie ręki i nogi po tej samej stronie."
+  ]
+ },
+ "gf-split-jack": {
+  "n": "pajacyki nożycowe",
+  "st": [
+   "Zacznij ze złączonymi stopami i rękami wzdłuż tułowia.",
+   "Przenieś jedną stopę do tyłu, a drugą do przodu, jednocześnie krzyżując ręce nad głową jak w pajacyku.",
+   "Unikaj: zginania łokci; niezmieniania ręki krzyżowanej z przodu."
+  ]
+ },
+ "gf-split-squat-drops": {
+  "n": "opad do wykroku",
+  "st": [
+   "Zacznij w pozycji stojącej ze złączonymi stopami.",
+   "Opadnij do wykroku, trzymając kolano nad kostką, przednią stopę płasko, a tylne kolano nad podłogą.",
+   "Jednym ruchem wyskocz z powrotem do pozycji wyjściowej i powtórz ruch na drugą stronę.",
+   "Unikaj: uderzania tylnym kolanem o podłogę."
+  ]
+ },
+ "gf-squat-to-stand": {
+  "n": "przysiad do wyprostu",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Zejdź do przysiadu i połóż obie dłonie płasko na podłodze między stopami.",
+   "Trzymając dłonie płasko, wyprostuj nogi i unieś biodra jak najwyżej; w górnej pozycji przytrzymaj na 2 sekundy i wróć do pozycji wyjściowej.",
+   "Unikaj: odrywania dłoni od podłogi."
+  ]
+ },
+ "gf-walking-knee-hug": {
+  "n": "przyciąganie kolan do klatki w marszu",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Unieś jedno kolano, chwyć je obiema rękami i przyciągnij do klatki piersiowej, trzymając stopę nogi podporowej płasko na podłodze.",
+   "Opuść uniesioną nogę i zrób na nią krok.",
+   "Następnie przyciągnij do klatki piersiowej drugie kolano.",
+   "Unikaj: opuszczania klatki piersiowej; braku zgięcia grzbietowego stopy; podwijania bioder."
+  ]
+ },
+ "gf-walking-leg-cradle": {
+  "n": "kołyska nogi w marszu",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Unieś jedną nogę, trzymając kostkę jedną ręką, a drugą dłoń kładąc na kolanie.",
+   "Lekko podciągnij kostkę w górę i dociśnij kolano w dół, jednocześnie trzymając stopę nogi podporowej płasko na podłodze.",
+   "Opuść uniesioną nogę i zrób na nią krok.",
+   "Unieś drugą nogę i powtórz ćwiczenie.",
+   "Unikaj: opuszczania klatki piersiowej."
+  ]
+ },
+ "gf-walking-lunge-elbow-to-instep": {
+  "n": "wykroki w marszu z łokciem do stopy",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Zrób krok jedną nogą i opuść biodra w kierunku podłogi, trzymając tylną nogę prosto, przednie kolano za palcami i przednią stopę płasko.",
+   "Połóż płasko na podłodze dłoń po stronie przeciwnej do nogi wykrocznej.",
+   "Wprowadź drugi łokieć po wewnętrznej stronie kolana nogi wykrocznej.",
+   "Wróć do pozycji wyjściowej, a następnie powtórz drugą nogą.",
+   "Unikaj: zaokrąglania górnej części pleców; braku wydłużenia tylnej nogi."
+  ]
+ },
+ "gf-walking-lunge-side-reach": {
+  "n": "wykroki w marszu ze skłonem bocznym",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Zrób krok jedną nogą i opuść biodra w kierunku podłogi, trzymając tylną nogę prosto, przednie kolano za palcami, przednią stopę płasko i uniesioną klatkę piersiową.",
+   "W dolnej fazie wykroku sięgnij ręką po stronie przeciwnej do nogi wykrocznej jak najwyżej, a następnie w bok nad głową.",
+   "Wstań na przednią nogę i powtórz na drugą stronę.",
+   "Unikaj: odrywania przedniej stopy; sięgania w bok bez wcześniejszego sięgnięcia w górę."
+  ]
+ },
+ "gf-walking-quad-stretch": {
+  "n": "rozciąganie czworogłowych uda w marszu",
+  "st": [
+   "Zacznij w pozycji stojącej ze złączonymi stopami.",
+   "Unieś jedną nogę przed sobą, chwyć kostkę i przyciągnij stopę do tyłu za siebie.",
+   "Utrzymuj uniesioną klatkę piersiową, kolana razem i przytrzymaj przez 1 sekundę.",
+   "Opuść stopę, zrób krok do przodu i powtórz na drugą stronę.",
+   "Unikaj: odchylania kolana uniesionej nogi na bok; pochylania klatki piersiowej do przodu."
+  ]
+ },
+ "gf-box-depth-jump": {
+  "n": "skok w głąb",
+  "st": [
+   "Zacznij, stojąc na skrzyni z palcami stóp na jej krawędzi.",
+   "Zejdź ze skrzyni jedną nogą, jakbyś „schodził z deski”.",
+   "Wyląduj na podłodze, uginając biodra i kolana, aby zamortyzować lądowanie.",
+   "Z dolnej pozycji wyskocz prosto w górę tak wysoko, jak potrafisz.",
+   "Unikaj: lądowania nie na obie stopy jednocześnie; zbyt długiego zatrzymania w dolnej fazie lądowania."
+  ]
+ },
+ "gf-box-jump": {
+  "n": "wskoki na skrzynię",
+  "st": [
+   "Stań przodem do skrzyni, stopy na szerokość bioder, palce 10–15 cm od jej przedniej krawędzi.",
+   "Pochyl się w biodrach i jednym mocnym ruchem z dolnej pozycji wymachnij rękami i wyprostuj biodra w górę.",
+   "Wyląduj na skrzyni całymi stopami, ponownie uginając biodra i kolana, aby zamortyzować lądowanie.",
+   "Zejdź ze skrzyni i powtórz zadaną liczbę razy.",
+   "Unikaj: lądowania stopami tylko częściowo na skrzyni; braku amortyzacji przy lądowaniu; pozostawania na palcach."
+  ]
+ },
+ "gf-single-leg-box-tuck-jump": {
+  "n": "wyskok jednonóż ze stopą na skrzyni",
+  "st": [
+   "Stań przodem do skrzyni lub stabilnej powierzchni, stawiając na niej jedną stopę.",
+   "Stopa powinna stać na skrzyni tak, aby pięta całkowicie się na niej mieściła, a kolano i biodro były zgięte pod kątem 90 stopni lub nieco większym.",
+   "Odbij się nogą stojącą na skrzyni, starając się wyskoczyć jak najwyżej, jednocześnie unosząc nogę z podłogi do wysokości biodra.",
+   "Opadnij, stawiając tę samą stopę z powrotem na skrzyni, i wyląduj miękko w pozycji wyjściowej.",
+   "Unikaj: zbyt wysokiej skrzyni; stawiania przedniej stopy tylko częściowo na skrzyni; kołysania ciałem w przód i w tył."
+  ]
+ },
+ "gf-lateral-box-jump": {
+  "n": "wskoki boczne na skrzynię",
+  "st": [
+   "Stań bokiem przy niskiej skrzyni, stopy na szerokość bioder.",
+   "Zejdź do ćwierćprzysiadu i wskocz bokiem na skrzynię, lądując miękko na obie stopy.",
+   "Zejdź lub zeskocz z powrotem i powtórz.",
+   "Ląduj na ugiętych kolanach i zmieniaj stronę w każdej serii."
+  ]
+ },
+ "gf-lateral-squat-jump": {
+  "n": "skoki boczne z przysiadu",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Skocz jak najdalej w prawo lub w lewo, utrzymując biodra i barki ustawione prosto w kierunku, w którym patrzysz.",
+   "Przy lądowaniu amortyzuj siłę, uginając biodra i kolana i utrzymując uniesioną klatkę piersiową.",
+   "Zaraz po wylądowaniu spróbuj odskoczyć z powrotem do pozycji wyjściowej.",
+   "Unikaj: lądowania na zablokowanym kolanie; braku amortyzacji przy lądowaniu; pozostawania na palcach."
+  ]
+ },
+ "gf-pike-jump": {
+  "n": "wyskok w scyzoryk",
+  "st": [
+   "Stań ze złączonymi stopami i rękami wzdłuż tułowia.",
+   "Wyskocz prosto w górę i unieś proste nogi przed sobą, sięgając dłońmi do palców stóp.",
+   "Sprowadź nogi pod siebie i wyląduj miękko.",
+   "Ustaw się ponownie i powtórz."
+  ]
+ },
+ "gf-split-squat-jump-combo": {
+  "n": "kombinacja wyskoków do wykroku i przysiadu",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Wyskocz jak najwyżej i wyląduj w pozycji wykroku, opuszczając biodra w kierunku podłogi i utrzymując uniesioną klatkę piersiową.",
+   "Z dolnej pozycji wyskocz w górę, zmieniając nogę wysuniętą do przodu.",
+   "Przy lądowaniu opuść biodra w kierunku podłogi i utrzymuj uniesioną klatkę piersiową.",
+   "Z dolnej pozycji wyskocz i wyląduj w przysiadzie ze stopami na szerokość bioder, opuszczając biodra w kierunku podłogi i utrzymując uniesioną klatkę piersiową.",
+   "Unikaj: lądowania na zablokowanym kolanie; braku amortyzacji przy lądowaniu; pozostawania na palcach; opuszczania klatki piersiowej."
+  ]
+ },
+ "gf-triple-extension-jump": {
+  "n": "wyskok z potrójnym wyprostem",
+  "st": [
+   "Trzymaj sztangę na wysokości połowy ud nachwytem, dłonie nieco szerzej niż na szerokość barków.",
+   "Stopy rozstaw na szerokość bioder.",
+   "Pochyl się w biodrach, aż sztanga znajdzie się tuż nad rzepkami.",
+   "Jednym ruchem dynamicznie wyprostuj biodra, kolana i stawy skokowe.",
+   "W górnej fazie ruchu unieś barki jak najwyżej.",
+   "Patrząc z boku, biodra, kolana i stawy skokowe powinny być całkowicie wyprostowane i ustawione w linii prostej.",
+   "Ze względu na wybuchowy charakter ruchu tułów może znajdować się nieco za biodrami.",
+   "Unikaj: ciągnięcia rękami; zbyt wolnego ruchu; niepełnego potrójnego wyprostu."
+  ]
+ },
+ "gf-traveling-push-up": {
+  "n": "pompki z przemieszczaniem się",
+  "st": [
+   "Zacznij w pozycji do pompki.",
+   "Zrób pompkę, a następnie przesuń dłonie i stopy o krok w bok.",
+   "Zrób kolejną pompkę i przemieszczaj się dalej.",
+   "Podczas ruchu trzymaj ciało w linii prostej."
+  ]
+ },
+ "gf-depth-push-up": {
+  "n": "pompki głębokie na podwyższeniach",
+  "st": [
+   "Ustaw dwa niskie klocki lub talerze na szerokość barków i zacznij w pozycji do pompki z dłońmi na nich.",
+   "Opuść klatkę piersiową między klockami poniżej poziomu dłoni.",
+   "Mocno się wypchnij, przeskocz dłońmi na podłogę i z powrotem na klocki.",
+   "Trzymaj ciało w linii prostej i ląduj na miękko ugiętych łokciach."
+  ]
+ },
+ "gf-clap-to-chest-push-up": {
+  "n": "pompki z klaśnięciem o klatkę",
+  "st": [
+   "Zacznij w pozycji do pompki.",
+   "Opuść się i wybij dynamicznie w górę, tak aby dłonie oderwały się od podłogi.",
+   "Klepnij dłońmi o klatkę piersiową i zdąż odstawić je przed lądowaniem.",
+   "Ląduj na miękko ugiętych łokciach i od razu przejdź do kolejnego powtórzenia."
+  ]
+ },
+ "gf-single-arm-plyo-push-up": {
+  "n": "pompki plyometryczne z przejściem przez piłkę",
+  "st": [
+   "Zacznij w pozycji do pompki z jedną dłonią na piłce lekarskiej, a drugą na podłodze.",
+   "Opuść się, a następnie wybij dynamicznie i przejdź nad piłką, tak aby druga dłoń wylądowała na niej.",
+   "Ponownie opuść się po nowej stronie.",
+   "Trzymaj biodra prosto i szybko przechodź z boku na bok."
+  ]
+ },
+ "gf-band-bent-over-row": {
+  "n": "wiosłowanie z gumą w opadzie",
+  "st": [
+   "Stań na środku gumy, stopy na szerokość bioder, trzymając po jednym końcu w każdej dłoni.",
+   "Pochyl się w biodrach do przodu z prostymi plecami i pozwól rękom swobodnie zwisać.",
+   "Przyciągnij łokcie do tyłu wzdłuż boków, ściskając łopatki.",
+   "Opuść w kontrolowany sposób."
+  ]
+ },
+ "gf-band-bent-over-lateral-raise": {
+  "n": "odwodzenie ramion z gumą w opadzie",
+  "st": [
+   "Stań na środku gumy, trzymając po jednym końcu w każdej dłoni, i pochyl się w biodrach do przodu z prostymi plecami.",
+   "Z lekko ugiętymi łokciami unieś ręce bokiem, aż znajdą się na wysokości pleców.",
+   "Ściśnij łopatki, a następnie powoli opuść ręce.",
+   "Wydłużaj szyję i unikaj bujania."
+  ]
+ },
+ "gf-band-deadlift": {
+  "n": "martwy ciąg z gumą",
+  "st": [
+   "Zacznij, stojąc na gumie ze stopami na szerokość barków.",
+   "Pochyl się w biodrach tak daleko, jak możesz, a resztę drogi pokonaj przysiadem, aby chwycić gumę na środku.",
+   "Biodra powinny znajdować się niżej niż barki.",
+   "Wstań, trzymając gumę obiema rękami, ściskając pośladki i utrzymując proste plecy, aż biodra będą w pełni wyprostowane.",
+   "W górnej fazie ruchu barki, biodra, kolana i kostki tworzą linię prostą, patrząc z boku.",
+   "Rozpocznij od zgięcia w biodrach i odwróć ruch, aby wrócić do pozycji wyjściowej.",
+   "Unikaj: zaokrąglania pleców; wypychania bioder w górę jako pierwszych; zbyt głębokiego przysiadu zamiast pochylenia w biodrach."
+  ]
+ },
+ "gf-band-good-morning": {
+  "n": "skłon dzień dobry z gumą",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Guma jest pod stopami, a jej drugi koniec przechodzi przez tył barków, nie przez szyję.",
+   "Odblokuj kolana i pochyl się w biodrach.",
+   "Trzymaj proste plecy i napięty core.",
+   "Gdy biodra przestaną cofać się do tyłu, a w dwugłowych uda i pośladkach poczujesz maksymalne obciążenie, wróć do pozycji wyjściowej.",
+   "Unikaj: zaokrąglania pleców; zbyt mocnego uginania kolan; dalszego pochylania się po zatrzymaniu bioder."
+  ]
+ },
+ "gf-band-lat-pulldown": {
+  "n": "ściąganie gumy z góry",
+  "st": [
+   "Zaczep gumę wysoko i uklęknij przodem do niej, trzymając ją prostymi rękami nad głową.",
+   "Ściągnij łokcie w dół do boków, napinając mięśnie najszersze grzbietu i ściskając łopatki.",
+   "Utrzymuj uniesioną klatkę piersiową i nieruchomy tułów.",
+   "Wróć w kontrolowany sposób."
+  ]
+ },
+ "gf-band-overhead-squat": {
+  "n": "przysiad z gumą nad głową",
+  "st": [
+   "Chwyć gumę i unieś ją nad głowę, tak aby ręce były w pełni wyprostowane.",
+   "Rozciągnij gumę, rozsuwając dłonie, aż ręce utworzą nad głową literę „Y”.",
+   "Utrzymując napięcie gumy i trzymając ją dokładnie nad głową, rozpocznij ruch od bioder i zejdź do przysiadu.",
+   "Utrzymuj uniesioną klatkę piersiową, a stopy płasko na podłodze.",
+   "Z dolnej pozycji wstań do pozycji wyjściowej.",
+   "Unikaj: opuszczania klatki piersiowej; opadania rąk do przodu; utraty napięcia gumy."
+  ]
+ },
+ "gf-band-lateral-raise": {
+  "n": "unoszenie ramion bokiem z gumą",
+  "st": [
+   "Stań na środku gumy, trzymając po jednym końcu w każdej dłoni przy bokach.",
+   "Z lekko ugiętymi łokciami unieś ręce bokiem do wysokości barków.",
+   "Zatrzymaj się na chwilę, a następnie powoli opuść ręce.",
+   "Trzymaj barki nisko i unikaj bujania."
+  ]
+ },
+ "gf-band-standing-chest-press": {
+  "n": "wyciskanie gumy przed siebie w staniu",
+  "st": [
+   "Zaczep gumę za sobą na wysokości klatki piersiowej i stań tyłem do punktu zaczepienia w rozkroku wykrocznym, z dłońmi przy klatce.",
+   "Wypchnij obie dłonie prosto przed siebie, aż ręce się wyprostują.",
+   "Powoli wróć, aż dłonie znajdą się z powrotem przy klatce piersiowej.",
+   "Trzymaj napięty core i nie pochylaj się do przodu."
+  ]
+ },
+ "gf-band-biceps-curl": {
+  "n": "uginanie ramion z gumą",
+  "st": [
+   "Stań na środku gumy, trzymając po jednym końcu w każdej dłoni, dłonie skierowane do przodu.",
+   "Trzymaj łokcie przy bokach i uginaj ręce, przyciągając dłonie do barków.",
+   "Napnij mięśnie w górnej pozycji, a następnie powoli opuść.",
+   "Nie bujaj tułowiem."
+  ]
+ },
+ "gf-band-standing-twist": {
+  "n": "skręty tułowia z gumą w staniu",
+  "st": [
+   "Zaczep gumę na wysokości klatki piersiowej i stań bokiem do niej, trzymając ją obiema rękami przy klatce.",
+   "Wyprostuj ręce przed sobą i obróć tułów w stronę przeciwną do punktu zaczepienia.",
+   "Wróć powoli i w kontrolowany sposób.",
+   "Dokończ serię, a następnie obróć się w drugą stronę."
+  ]
+ },
+ "gf-band-triceps-kickback": {
+  "n": "prostowanie ramion z gumą w opadzie",
+  "st": [
+   "Stań na gumie i pochyl się w biodrach do przodu z prostymi plecami, łokcie ugięte i przyciśnięte do boków.",
+   "Wyprostuj ręce do tyłu za siebie.",
+   "Napnij tricepsy, a następnie powoli wróć.",
+   "Trzymaj ramiona nieruchomo."
+  ]
+ },
+ "gf-band-triceps-pushdown": {
+  "n": "prostowanie ramion z gumą zaczepioną wysoko",
+  "st": [
+   "Zaczep gumę wysoko i trzymaj ją obiema rękami, łokcie ugięte przy bokach.",
+   "Wypchnij dłonie w dół, aż ręce się wyprostują.",
+   "Napnij mięśnie, a następnie pozwól dłoniom powoli wrócić w górę.",
+   "Trzymaj łokcie przy tułowiu."
+  ]
+ },
+ "gf-band-wood-chop-high-to-low": {
+  "n": "rąbanie drewna z gumą z góry na dół",
+  "st": [
+   "Zaczep gumę wysoko i stań bokiem do niej, trzymając ją obiema rękami nad bliższym barkiem.",
+   "Pociągnij gumę w dół i w poprzek ciała w kierunku przeciwnego biodra, obracając tułów i tylną stopę.",
+   "Wróć powoli.",
+   "Dokończ serię, a następnie zmień stronę."
+  ]
+ },
+ "gf-band-upright-row": {
+  "n": "podciąganie gumy wzdłuż tułowia",
+  "st": [
+   "Stań na środku gumy, trzymając jej końce przed udami.",
+   "Pociągnij dłonie prosto w górę do wysokości klatki piersiowej, prowadząc ruch łokciami.",
+   "Powoli opuść.",
+   "Trzymaj gumę blisko ciała."
+  ]
+ },
+ "gf-dumbbell-3-way-shoulder-raise": {
+  "n": "unoszenie hantli w 3 kierunkach",
+  "st": [
+   "Stań z lekką hantlą w każdej dłoni.",
+   "Unieś hantle przed siebie, a następnie opuść; unieś je bokiem, a następnie opuść.",
+   "Pochyl się w biodrach do przodu i unieś je bokiem, aby zaangażować tylne części barków.",
+   "To jedno powtórzenie; używaj lekkich ciężarów i kontroluj ruch."
+  ]
+ },
+ "gf-dumbbell-curtsy-lunge": {
+  "n": "wykrok skrzyżny w tył z hantlami",
+  "st": [
+   "Trzymaj po hantli w każdej dłoni na wyprostowanych rękach.",
+   "Stań prosto, z barkami, biodrami i kolanami w linii prostej, stopy na szerokość bioder.",
+   "Zrób krok za prawą nogę, utrzymując barki i biodra ustawione prosto do przodu, a piętę tylnej stopy nad podłogą.",
+   "Utrzymuj uniesioną klatkę piersiową, a przednią stopę płasko na podłodze z palcami skierowanymi do przodu.",
+   "Z dolnej pozycji wypchnij się z powrotem do pozycji wyjściowej.",
+   "Unikaj: opuszczania klatki piersiowej; odrywania przedniej stopy; dotykania tylnym kolanem podłogi."
+  ]
+ },
+ "gf-dumbbell-lateral-lunge": {
+  "n": "wykrok w bok z hantlami",
+  "st": [
+   "Trzymaj po hantli w każdej dłoni na wyprostowanych rękach.",
+   "Stań prosto, z barkami, biodrami i kolanami w linii prostej, stopy na szerokość bioder.",
+   "Zrób krok w bok i opuść biodra w dół nad stopą po stronie, w którą się przemieszczasz.",
+   "Trzymaj obie stopy płasko i uniesioną klatkę piersiową.",
+   "Noga po przeciwnej stronie jest w pełni wyprostowana, stopa płasko na podłodze, palce skierowane do przodu.",
+   "Z dolnej pozycji wypchnij się z powrotem do pozycji wyjściowej.",
+   "Unikaj: opuszczania klatki piersiowej; odrywania stóp od podłogi; zginania nogi po stronie przeciwnej do wykroku."
+  ]
+ },
+ "gf-dumbbell-lateral-squat": {
+  "n": "przysiad boczny z hantlami",
+  "st": [
+   "Chwyć po hantli w każdą dłoń i unieś je, tak aby spoczywały z przodu na barkach.",
+   "Stań w rozkroku szerszym niż barki, z palcami stóp skierowanymi do przodu.",
+   "Przenieś ciężar ciała na jedną nogę i opuść biodra w kierunku podłogi, trzymając drugą nogę prosto.",
+   "Z dolnej pozycji wypchnij biodra z powrotem do pozycji wyjściowej.",
+   "Unikaj: kierowania palców stóp na zewnątrz; opuszczania klatki piersiowej; odrywania stóp od podłogi."
+  ]
+ },
+ "gf-dumbbell-lunge-to-press": {
+  "n": "wykrok z wyciskaniem hantli nad głowę",
+  "st": [
+   "Trzymaj po hantli w każdej dłoni na wyprostowanych rękach.",
+   "Stań prosto, z barkami, biodrami i kolanami w jednej linii, stopy na szerokość bioder.",
+   "Zrób duży krok do tyłu, trzymając przednią stopę płasko na podłodze z palcami skierowanymi do przodu.",
+   "Gdy przednia część stopy cofanej nogi dotknie podłogi, opuść biodra, trzymając przednie kolano nad kostką.",
+   "Kolano tylnej nogi ugina się do 90 stopni i zatrzymuje się tuż nad podłogą.",
+   "Z dolnej pozycji ugnij ręce z hantlami i wyciśnij je nad głowę.",
+   "Opuść hantle z powrotem do barków i wyprostuj ręce w dół.",
+   "Wypchnij się z dolnej pozycji z powrotem do pozycji wyjściowej.",
+   "Unikaj: opuszczania klatki piersiowej; dotykania tylnym kolanem podłogi."
+  ]
+ },
+ "gf-dumbbell-push-up": {
+  "n": "pompki na hantlach",
+  "st": [
+   "Ustaw dwie hantle na szerokość barków i chwyć je w pozycji do pompki.",
+   "Opuść klatkę piersiową między uchwyty.",
+   "Wypchnij się z powrotem do prostych rąk.",
+   "Trzymaj proste nadgarstki, a ciało w jednej linii."
+  ]
+ },
+ "gf-dumbbell-push-up-row": {
+  "n": "pompki z wiosłowaniem hantlami",
+  "st": [
+   "Zacznij w pozycji do pompki, trzymając dwie hantle, stopy nieco szerzej niż zwykle.",
+   "Zrób pompkę.",
+   "W górnej pozycji przyciągnij jedną hantlę do biodra, odłóż ją, a następnie przyciągnij drugą.",
+   "Przez cały czas trzymaj biodra ustawione prosto."
+  ]
+ },
+ "gf-dumbbell-rotational-lunge": {
+  "n": "wykrok z rotacją z hantlą",
+  "st": [
+   "Stań, trzymając jedną hantlę obiema rękami przy klatce piersiowej.",
+   "Zrób krok do tyłu do wykroku i obróć tułów nad przednią nogą.",
+   "Wróć tułowiem do środka i wstań.",
+   "Zmieniaj nogi naprzemiennie."
+  ]
+ },
+ "gf-dumbbell-step-down": {
+  "n": "zejście jednonóż ze skrzyni z hantlami",
+  "st": [
+   "Stań na skrzyni o wysokości 45–60 cm, trzymając po hantli w każdej dłoni, ręce wyprostowane wzdłuż tułowia.",
+   "Zejdź lewą nogą do tyłu ze skrzyni i ugnij się w biodrach, starając się utrzymać uniesioną klatkę piersiową.",
+   "Opuść lewą stopę w kierunku podłogi i lekko dotknij jej przednią częścią podłogi.",
+   "Nie rozluźniając się i nie stawiając całej stopy na podłodze, wypchnij się prawą nogą z powrotem do pozycji wyjściowej.",
+   "Unikaj: opuszczania klatki piersiowej; rozluźniania się w dolnej fazie ruchu."
+  ]
+ },
+ "gf-kettlebell-windmill-curl-press": {
+  "n": "podwójny wiatrak z kettlebell z uginaniem i wyciskaniem",
+  "st": [
+   "Trzymaj jeden kettlebell nad głową w jednej dłoni, a drugi swobodnie zwisający w drugiej.",
+   "Wypchnij biodra w bok, w stronę kettlebella nad głową, i pochyl się w dół, patrząc na górny ciężar.",
+   "W dolnej pozycji ugnij rękę z dolnym kettlebellem, a następnie wyciśnij go, wracając do pozycji stojącej.",
+   "Dokończ serię, a następnie zmień stronę."
+  ]
+ },
+ "gf-kettlebell-lateral-lunge": {
+  "n": "wykrok w bok z kettlebellem",
+  "st": [
+   "Zejdź prosto do przysiadu, stopy na szerokość bioder.",
+   "Trzymając proste plecy, chwyć kettlebell nachwytem za rogi uchwytu i wstań prosto.",
+   "Uchwyt znajduje się pod brodą, a kettlebell na środku klatki piersiowej.",
+   "Gdy kettlebell jest już na miejscu, złącz stopy.",
+   "Zrób duży krok w bok.",
+   "Gdy stopa dotknie podłogi, ugnij się w biodrach, trzymając drugą nogę prosto.",
+   "Opuść biodra, aż kolano będzie zgięte pod kątem 90 stopni, utrzymując wyprostowany tułów.",
+   "Palce obu stóp powinny być skierowane do przodu, a obie stopy płasko na podłodze.",
+   "Z dolnej pozycji wypchnij się jednym ruchem z powrotem do pozycji wyjściowej.",
+   "Unikaj: kierowania palców stóp na zewnątrz; odrywania stóp od podłogi; opuszczania klatki piersiowej."
+  ]
+ },
+ "gf-kettlebell-overhead-lunge": {
+  "n": "wykrok z kettlebellami nad głową",
+  "st": [
+   "Zejdź prosto do przysiadu, stopy na szerokość bioder.",
+   "Trzymając proste plecy, chwyć po kettlebellu w każdą dłoń i wstań prosto.",
+   "Wyciśnij oba kettlebelle nad głowę, aż ręce będą zablokowane w wyproście.",
+   "Zrób duży krok do tyłu, trzymając przednią stopę płasko na podłodze z palcami skierowanymi do przodu.",
+   "Gdy przednia część stopy cofanej nogi dotknie podłogi, opuść biodra, trzymając przednie kolano nad kostką.",
+   "Kolano tylnej nogi ugina się do 90 stopni i zatrzymuje się tuż nad podłogą.",
+   "Przez cały ruch ręce pozostają zablokowane w wyproście, trzymając kettlebelle nad głową.",
+   "Z dolnej pozycji wypchnij się jednym ruchem z powrotem do pozycji wyjściowej.",
+   "Unikaj: opuszczania klatki piersiowej; dotykania tylnym kolanem podłogi; odrywania przedniej stopy."
+  ]
+ },
+ "gf-kettlebell-overhead-split-squat": {
+  "n": "przysiad wykroczny z kettlebellami nad głową",
+  "st": [
+   "Wyciśnij dwa kettlebelle nad głowę, aż łokcie będą zablokowane, a ramiona znajdą się w linii z uszami.",
+   "Ustaw stopy w długim rozkroku wykrocznym, z przednią stopą płasko i piętą tylnej stopy nad podłogą.",
+   "Ściągnij łopatki w dół i do tyłu, aby ustabilizować tułów.",
+   "Opuść biodra pionowo w dół między stopami, trzymając przednią stopę płasko, a kolano przedniej nogi za palcami.",
+   "Z dolnej pozycji wypchnij biodra pionowo w górę do pozycji wyjściowej.",
+   "Unikaj: zginania łokci; odrywania przedniej stopy; opuszczania bioder inaczej niż pionowo w dół."
+  ]
+ },
+ "gf-kettlebell-romanian-deadlift": {
+  "n": "martwy ciąg rumuński z kettlebellem",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder, trzymając uchwyt kettlebella obiema rękami.",
+   "Wyprostuj się, ściągając łopatki w dół i do tyłu, z głową i kręgosłupem w pozycji neutralnej.",
+   "Kettlebell trzymasz na wysokości połowy ud.",
+   "Lekko odblokuj kolana i pochyl się w biodrach, trzymając proste plecy.",
+   "Podczas opuszczania kettlebell powinien pozostawać blisko ciała.",
+   "Gdy biodra nie mogą już cofać się dalej, ściśnij pośladki i wróć do pozycji wyjściowej.",
+   "Unikaj: zaokrąglania pleców; niecofania bioder; trzymania zablokowanych kolan podczas ruchu."
+  ]
+ },
+ "gf-kettlebell-one-arm-swing": {
+  "n": "swing kettlebellem jednorącz",
+  "st": [
+   "Stań z kettlebellem około 30 cm przed sobą, stopy nieco szerzej niż biodra.",
+   "Pochyl się w biodrach, chwyć go jedną ręką i przerzuć do tyłu między nogami.",
+   "Dynamicznie wypchnij biodra do przodu, aby wymachnąć kettlebell do wysokości klatki piersiowej, z prostą ręką.",
+   "Pozwól mu opaść z powrotem do kolejnego pochylenia; dokończ serię i zmień rękę."
+  ]
+ },
+ "gf-kettlebell-upright-row": {
+  "n": "podciąganie kettlebella wzdłuż tułowia",
+  "st": [
+   "Trzymaj kettlebell za rogi uchwytu przed udami.",
+   "Podciągnij go prosto w górę do wysokości klatki piersiowej, prowadząc ruch łokciami.",
+   "Powoli opuść.",
+   "Trzymaj kettlebell blisko ciała."
+  ]
+ },
+ "gf-landmine-rotation": {
+  "n": "rotacja landmine",
+  "st": [
+   "Zaklinuj jeden koniec sztangi w rogu lub w uchwycie landmine, a drugi koniec trzymaj nad głową prostymi rękami.",
+   "Sprowadź sztangę łukiem w dół do jednego biodra, obracając stopy i tułów.",
+   "Unieś ją z powrotem nad głowę i opuść na drugą stronę.",
+   "Trzymaj ręce wyprostowane i poruszaj się w kontrolowany sposób."
+  ]
+ },
+ "gf-overhead-plate-lunge": {
+  "n": "wykrok z talerzem nad głową",
+  "st": [
+   "Wykonaj prawidłowy przysiad, chwyć talerz za zewnętrzne krawędzie i wyprostuj się, ze stopami, biodrami i barkami w linii prostej.",
+   "Stopy są na szerokość bioder; wyciśnij talerz nad głowę.",
+   "Staraj się „rozrywać” talerz na boki, aby wytworzyć napięcie w górnej części pleców i barkach dla stabilności.",
+   "Zrób duży krok do przodu, stawiając przednią stopę płasko na podłodze z palcami skierowanymi do przodu.",
+   "Gdy stopa stoi płasko na podłodze, opuść biodra w kierunku podłogi, trzymając przednie kolano nad kostką.",
+   "Kolano tylnej nogi ugina się do 90 stopni i zatrzymuje się tuż nad podłogą.",
+   "Pięta tylnej stopy unosi się.",
+   "Z dolnej pozycji jednym ruchem wypchnij się z powrotem do pozycji stojącej ze złączonymi stopami.",
+   "Unikaj: opuszczania talerza znad głowy; dotykania tylnym kolanem podłogi; odrywania przedniej stopy."
+  ]
+ },
+ "gf-barbell-diagonal-lunge": {
+  "n": "wykrok po skosie ze sztangą",
+  "st": [
+   "Zdejmij sztangę ze stojaków, opierając ją na tylnej części barków, stopy na szerokość bioder.",
+   "Zrób krok do przodu pod kątem 45 stopni, trzymając przednią część tylnej stopy na podłodze, a barki ustawione prosto do przodu.",
+   "Opuść biodra w kierunku podłogi, trzymając przednią stopę płasko, a kolano nad kostką.",
+   "Palce przedniej stopy są skierowane pod kątem 45 stopni, a barki i biodra pozostają zwrócone do przodu.",
+   "Unikaj: odrywania przedniej stopy; obracania barków zamiast trzymania ich prosto; obracania się na tylnej stopie."
+  ]
+ },
+ "gf-barbell-lateral-squat": {
+  "n": "przysiad boczny ze sztangą",
+  "st": [
+   "Stań pod sztangą tak, aby leżała na tylnej części barków, z lekko ugiętymi kolanami i stopami na szerokość bioder.",
+   "Wyprostuj nogi, zdejmij sztangę ze stojaków, zrób mały krok do tyłu, aby się od nich odsunąć, i złącz stopy.",
+   "Patrząc z boku, barki, biodra, kolana i kostki tworzą linię prostą.",
+   "Zrób krok w bok, rozstawiając stopy na szerokość bioder, i jednocześnie opuść biodra w kierunku podłogi.",
+   "Zejdź do dołu przysiadu i jednym ruchem wypchnij się z powrotem do pozycji wyjściowej.",
+   "Unikaj: zbyt szerokiego kroku; kierowania palców stóp inaczej niż do przodu; pochylania klatki piersiowej do przodu; rozbijania ruchu w dół i w górę na osobne fazy."
+  ]
+ },
+ "gf-barbell-push-press": {
+  "n": "wyciskanie sztangi z podbiciem",
+  "st": [
+   "Trzymaj sztangę w pozycji front rack na barkach, dłonie nieco szerzej niż na szerokość barków.",
+   "Ugnij kolana, opuszczając się o kilka centymetrów, z uniesioną klatką piersiową.",
+   "Wybij się nogami i wyciśnij sztangę nad głowę do zablokowanych rąk.",
+   "Opuść ją z powrotem na barki w kontrolowany sposób."
+  ]
+ },
+ "gf-barbell-shrug-upright-row": {
+  "n": "szrugsy i podciąganie sztangi wzdłuż tułowia",
+  "st": [
+   "Trzymaj sztangę przed udami nachwytem.",
+   "Unieś barki prosto w górę, a następnie je opuść.",
+   "Podciągnij sztangę do wysokości klatki piersiowej, prowadząc ruch łokciami, a następnie opuść.",
+   "To jedno powtórzenie."
+  ]
+ },
+ "gf-barbell-clean-hang-pull": {
+  "n": "ciąg do zarzutu ze zwisu",
+  "st": [
+   "Trzymaj sztangę na wysokości połowy ud nachwytem, dłonie nieco szerzej niż na szerokość barków.",
+   "Stopy rozstaw na szerokość bioder.",
+   "Pochyl się w biodrach, aż sztanga znajdzie się tuż nad rzepkami.",
+   "Jednym ruchem dynamicznie wyprostuj biodra, kolana i stawy skokowe.",
+   "W górnej fazie ruchu unieś barki, a następnie ugnij łokcie, aby sztanga dalej wędrowała w górę blisko ciała.",
+   "Unikaj: zbyt wolnej pracy bioder; niepełnego potrójnego wyprostu; zbyt mocnego ciągnięcia rękami."
+  ]
+ },
+ "gf-barbell-clean-high-pull": {
+  "n": "wysoki ciąg do zarzutu",
+  "st": [
+   "Podejdź do sztangi tak, aby palce stóp znalazły się pod nią, stopy na szerokość bioder.",
+   "Zejdź do przysiadu tak, aby biodra były niżej niż barki, a plecy proste.",
+   "Chwyć sztangę nachwytem, nieco szerzej niż na szerokość barków, na zewnątrz kolan.",
+   "Unieś sztangę z podłogi, dynamicznie prostując biodra i kolana, nie pozwalając biodrom unosić się szybciej niż barki.",
+   "Gdy sztanga minie kolana, lekko pchnij biodra do przodu i ugnij kolana, przesuwając uda do sztangi, a kolana pod nią – to tak zwane „podbicie”.",
+   "Z tej pozycji kontynuuj dynamiczny wyprost bioder, kolan i stawów skokowych.",
+   "W górnej fazie ruchu unieś barki, a następnie ugnij łokcie, aby sztanga dalej wędrowała w górę blisko ciała.",
+   "Unikaj: unoszenia bioder jako pierwszych; zaokrąglania pleców; zbyt wczesnego ciągnięcia rękami."
+  ]
+ },
+ "gf-barbell-hang-clean": {
+  "n": "zarzut ze zwisu",
+  "st": [
+   "Stań, trzymając sztangę przy udach, dłonie tuż na zewnątrz nóg.",
+   "Pochyl się w biodrach, aż sztanga znajdzie się nad kolanami.",
+   "Dynamicznie wypchnij biodra do przodu, unieś barki i wciągnij się pod sztangę, przyjmując ją na barki z wysoko uniesionymi łokciami.",
+   "Wstań, a następnie opuść sztangę do ud."
+  ]
+ },
+ "gf-barbell-hang-snatch": {
+  "n": "rwanie ze zwisu",
+  "st": [
+   "Trzymaj sztangę szerokim chwytem przy udach.",
+   "Pochyl się w biodrach, aż sztanga znajdzie się nad kolanami.",
+   "Dynamicznie wypchnij biodra i wciągnij się pod sztangę, przyjmując ją nad głową na zablokowanych rękach w niepełnym przysiadzie.",
+   "Wstań, a następnie opuść sztangę."
+  ]
+ },
+ "gf-barbell-power-snatch": {
+  "n": "rwanie siłowe",
+  "st": [
+   "Stań nad sztangą, chwyć ją szeroko, biodra niżej niż barki, plecy proste.",
+   "Odepchnij podłogę, aby przeprowadzić sztangę obok kolan, a następnie wybuchowo wyprostuj biodra.",
+   "Wejdź pod sztangę i przyjmij ją nad głową na zablokowanych rękach w niepełnym przysiadzie.",
+   "Wstań i opuść sztangę."
+  ]
+ },
+ "gf-barbell-split-jerk": {
+  "n": "podrzut nożycami",
+  "st": [
+   "Trzymaj sztangę w pozycji front rack na barkach.",
+   "Wykonaj ugięcie i wybij sztangę w górę, rozstawiając stopy do wykroku w momencie wejścia pod nią.",
+   "Przyjmij ją nad głową na zablokowanych rękach.",
+   "Cofnij przednią stopę, następnie dostaw tylną do przodu i opuść sztangę."
+  ]
+ },
+ "gf-snatch-press-under": {
+  "n": "wyciskanie pod sztangę w chwycie rwaniowym",
+  "st": [
+   "Stań z lekką sztangą lub rurką PVC na plecach, w szerokim chwycie rwaniowym, stopy w rozstawie do przysiadu.",
+   "Wciśnij się w dół pod sztangę do przysiadu ze sztangą nad głową, jednocześnie wypychając ją w górę.",
+   "Wstań ze sztangą nad głową.",
+   "Używaj tego ćwiczenia do nauki fazy odbioru w rwaniu."
+  ]
+ },
+ "gf-snatch-quick-drop": {
+  "n": "szybki opad w chwycie rwaniowym",
+  "st": [
+   "Stań z lekką sztangą lub rurką PVC na plecach, w szerokim chwycie rwaniowym.",
+   "Szybko opadnij do przysiadu ze sztangą nad głową, wybijając ją w górę do zablokowanych rąk.",
+   "Przytrzymaj chwilę dolną pozycję, a następnie wstań.",
+   "Ćwicz szybkość wchodzenia pod sztangę."
+  ]
+ },
+ "gf-scarecrow": {
+  "n": "strach na wróble",
+  "st": [
+   "Trzymaj kij od szczotki lub rurkę PVC z łokciami odwiedzionymi na wysokość barków i zgiętymi pod kątem 90 stopni, przedramiona skierowane w dół.",
+   "Obróć przedramiona w górę, aż będą wskazywać sufit.",
+   "Powoli obróć je z powrotem w dół.",
+   "Trzymaj łokcie na wysokości barków."
+  ]
+ },
+ "gf-hanging-flutter-kicks": {
+  "n": "nożyce w zwisie",
+  "st": [
+   "Zawiśnij na drążku z prostymi rękami.",
+   "Unieś proste nogi nieco przed siebie.",
+   "Wykonuj nimi małe, szybkie, naprzemienne ruchy w górę i w dół.",
+   "Nie pozwól, by ciało się bujało."
+  ]
+ },
+ "gf-hanging-leg-lowers": {
+  "n": "opuszczanie nóg w zwisie",
+  "st": [
+   "Zawiśnij na drążku i unieś nogi do wysokości bioder lub wyżej.",
+   "Powoli opuść je do samego dołu.",
+   "Unieś je ponownie bez bujania.",
+   "Kontroluj fazę opuszczania."
+  ]
+ },
+ "gf-hanging-windmill": {
+  "n": "wycieraczki w zwisie",
+  "st": [
+   "Zawiśnij na drążku i unieś nogi.",
+   "Opuść je łukiem na jedną stronę i wróć do góry.",
+   "Następnie wykonaj ruch na drugą stronę.",
+   "Trzymaj barki stabilnie."
+  ]
+ },
+ "gf-med-ball-arch-chop": {
+  "n": "rąbanie łukiem z piłką lekarską",
+  "st": [
+   "Trzymaj piłkę lekarską nad głową prostymi rękami.",
+   "Wykonaj ruch rąbania po przekątnej w dół, w kierunku zewnętrznej strony jednej stopy, uginając kolana.",
+   "Unieś ją łukiem z powrotem nad przeciwny bark.",
+   "Zmieniaj strony naprzemiennie."
+  ]
+ },
+ "gf-med-ball-crunch": {
+  "n": "spięcia brzucha z piłką lekarską",
+  "st": [
+   "Połóż się na plecach z ugiętymi kolanami, trzymając piłkę lekarską prosto w górze nad klatką piersiową.",
+   "Wykonaj spięcie brzucha, sięgając piłką w kierunku sufitu.",
+   "Powoli opuść się.",
+   "Trzymaj szyję rozluźnioną."
+  ]
+ },
+ "gf-med-ball-figure-8": {
+  "n": "ósemki z piłką lekarską",
+  "st": [
+   "Usiądź odchylony do tyłu ze stopami nad podłogą, trzymając piłkę lekarską.",
+   "Przekładaj piłkę pod jedną nogą i nad drugą, kreśląc ósemkę.",
+   "Utrzymuj nogi w ruchu i uniesioną klatkę piersiową.",
+   "W połowie zmień kierunek."
+  ]
+ },
+ "gf-med-ball-single-leg-v-up": {
+  "n": "scyzoryk jednonóż z piłką lekarską",
+  "st": [
+   "Połóż się na plecach, trzymając piłkę lekarską nad głową.",
+   "Unieś jedną prostą nogę i górną część tułowia, przybliżając piłkę do stopy.",
+   "Opuść się z powrotem.",
+   "Zmieniaj nogi naprzemiennie."
+  ]
+ },
+ "gf-med-ball-toe-touches": {
+  "n": "sięganie piłką lekarską do palców",
+  "st": [
+   "Połóż się na plecach z nogami uniesionymi prosto w kierunku sufitu.",
+   "Trzymaj piłkę lekarską prostymi rękami nad klatką piersiową.",
+   "Wykonaj spięcie brzucha i dotknij piłką palców stóp.",
+   "Powoli opuść się."
+  ]
+ },
+ "gf-med-ball-v-up": {
+  "n": "scyzoryk z piłką lekarską",
+  "st": [
+   "Połóż się płasko, trzymając piłkę lekarską nad głową.",
+   "Unieś jednocześnie nogi i górną część tułowia i przekaż piłkę do stóp.",
+   "Opuść się, a następnie unieś ponownie, aby odebrać piłkę z powrotem do rąk.",
+   "Poruszaj się w kontrolowany sposób."
+  ]
+ },
+ "gf-med-ball-wood-chop": {
+  "n": "rąbanie drewna z piłką lekarską",
+  "st": [
+   "Trzymaj piłkę lekarską nad jednym barkiem.",
+   "Zejdź do przysiadu i wykonaj ruch rąbania w dół, w poprzek ciała, na zewnątrz przeciwnego kolana.",
+   "Wypchnij się z powrotem do pozycji wyjściowej.",
+   "Dokończ serię, a następnie zmień stronę."
+  ]
+ },
+ "gf-split-squat-med-ball-slam": {
+  "n": "wyskoki w wykroku z rzutem piłką lekarską",
+  "st": [
+   "Zacznij w pozycji stojącej w rozkroku wykrocznym, trzymając piłkę lekarską obiema rękami na środku klatki piersiowej.",
+   "Ugnij się w biodrach, utrzymując uniesioną klatkę piersiową, i wyskocz jak najwyżej.",
+   "W powietrzu zmień stopę wysuniętą do przodu.",
+   "Przy lądowaniu ugnij biodra i kolana i rzuć piłkę lekarską o podłogę po zewnętrznej stronie przedniej nogi.",
+   "Złap piłkę po odbiciu, jednocześnie wyskocz i w powietrzu ponownie zmień nogę wysuniętą do przodu.",
+   "Ugnij biodra i kolana i rzuć piłkę o podłogę po zewnętrznej stronie tej nogi.",
+   "Unikaj: braku ugięcia w biodrach; opuszczania klatki piersiowej podczas rzutu."
+  ]
+ },
+ "gf-rope-wave-lateral-lunge": {
+  "n": "fale liną treningową z wykrokiem w bok",
+  "st": [
+   "Zacznij w pozycji stojącej przodem do punktu zaczepienia liny.",
+   "Zrób krok do przodu z dłońmi przy bokach, tak aby lina biegła wzdłuż zewnętrznej strony nóg.",
+   "Wytwarzaj małe, naprzemienne fale, które docierają aż do punktu zaczepienia liny.",
+   "Rób to, unosząc jedną rękę do wysokości barku i energicznie opuszczając ją w kierunku podłogi, gdy druga ręka unosi się do wysokości barku.",
+   "Zrób duży krok w bok.",
+   "Gdy stopa dotknie podłogi, ugnij się w biodrach, trzymając drugą nogę prosto.",
+   "Opuść biodra, aż kolano będzie zgięte pod kątem 90 stopni, utrzymując wyprostowany tułów.",
+   "Palce obu stóp powinny być skierowane do przodu, a obie stopy płasko na podłodze.",
+   "Z dolnej pozycji wypchnij się jednym ruchem z powrotem do pozycji wyjściowej.",
+   "Częsty błąd: - Przerywanie fal podczas wykroku - Opuszczanie klatki piersiowej podczas wykroku."
+  ]
+ },
+ "gf-rope-wave-lunge": {
+  "n": "fale liną treningową z wykrokiem",
+  "st": [
+   "Zacznij w pozycji stojącej przodem do punktu zaczepienia liny.",
+   "Zrób krok do przodu z dłońmi przy bokach, tak aby lina biegła wzdłuż zewnętrznej strony nóg.",
+   "Wytwarzaj małe, naprzemienne fale, które docierają aż do punktu zaczepienia liny.",
+   "Rób to, unosząc jedną rękę do wysokości barku i energicznie opuszczając ją w kierunku podłogi, gdy druga ręka unosi się do wysokości barku.",
+   "Gdy złapiesz rytm fal, zrób krok do tyłu i zejdź do wykroku, utrzymując uniesioną klatkę piersiową.",
+   "Wyprostuj się całkowicie i powtórz drugą nogą.",
+   "Częsty błąd: - Przerywanie fal podczas wykroku.",
+   "- Opuszczanie klatki piersiowej podczas wykroku."
+  ]
+ },
+ "gf-rope-wave-split-squat": {
+  "n": "fale liną treningową z przysiadem wykrocznym",
+  "st": [
+   "Zacznij w pozycji stojącej przodem do punktu zaczepienia liny.",
+   "Zrób krok do przodu z dłońmi przy bokach, tak aby lina biegła wzdłuż zewnętrznej strony nóg.",
+   "Ustaw się w szerokim rozkroku wykrocznym.",
+   "Wytwarzaj małe, naprzemienne fale, które docierają aż do punktu zaczepienia liny.",
+   "Rób to, unosząc jedną rękę do wysokości barku i energicznie opuszczając ją w kierunku podłogi, gdy druga ręka unosi się do wysokości barku.",
+   "Gdy złapiesz rytm fal, opuść biodra w kierunku podłogi, aż biodra i przednie kolano będą zgięte pod kątem 90 stopni.",
+   "Z dolnej pozycji wypchnij biodra z powrotem do pozycji wyjściowej, utrzymując to samo tempo fal.",
+   "Częsty błąd: - Przerywanie fal podczas przysiadu.",
+   "- Opuszczanie klatki piersiowej podczas wykroku."
+  ]
+ },
+ "gf-rope-side-plank-spiral": {
+  "n": "spirale liną treningową w desce bokiem",
+  "st": [
+   "Trzymaj jeden koniec liny treningowej i ustaw się w desce bokiem, opierając się na drugim przedramieniu.",
+   "Kreśl liną okręgi, utrzymując uniesione biodra.",
+   "Trzymaj ciało w jednej linii prostej.",
+   "Dokończ serię, a następnie zmień stronę."
+  ]
+ },
+ "gf-rope-side-plank-waves": {
+  "n": "fale liną treningową w desce bokiem",
+  "st": [
+   "Trzymaj jeden koniec liny treningowej i ustaw się w desce bokiem, opierając się na drugim przedramieniu.",
+   "Wykonuj liną szybkie fale w górę i w dół.",
+   "Trzymaj biodra uniesione i nieruchome.",
+   "Dokończ serię, a następnie zmień stronę."
+  ]
+ },
+ "gf-rope-kneeling-slam": {
+  "n": "uderzenia liną treningową w klęku",
+  "st": [
+   "Uklęknij przodem do punktu zaczepienia liny, trzymając po jednym końcu w każdej dłoni.",
+   "Unieś oba końce nad głowę.",
+   "Uderz nimi w dół najmocniej, jak potrafisz.",
+   "Powtarzaj szybko, nie odchylając się do tyłu."
+  ]
+ },
+ "gf-rope-standing-slam": {
+  "n": "uderzenia liną treningową",
+  "st": [
+   "Stań przodem do punktu zaczepienia, trzymając po jednym końcu liny w każdej dłoni, kolana lekko ugięte.",
+   "Unieś oba końce nad głowę.",
+   "Mocno uderz nimi w dół, schodząc do ćwierćprzysiadu.",
+   "Powtarzaj szybko."
+  ]
+ },
+ "gf-sandbag-bent-over-row": {
+  "n": "wiosłowanie z sandbagiem w opadzie",
+  "st": [
+   "Trzymaj sandbag za uchwyty i pochyl się w biodrach do przodu z prostymi plecami.",
+   "Przyciągnij sandbag do brzucha, ściskając łopatki.",
+   "Opuść w kontrolowany sposób.",
+   "Przez cały czas trzymaj proste plecy."
+  ]
+ },
+ "gf-sandbag-balance-step-lunge": {
+  "n": "wykrok z sandbagiem z utrzymaniem równowagi",
+  "st": [
+   "Połóż sandbag na prawym lub lewym barku, stopy na szerokość bioder.",
+   "Zrób wykrok do przodu nogą po tej samej stronie co sandbag, z przednią stopą płasko na podłodze i tylnym kolanem nad podłogą.",
+   "Z dolnej fazy wykroku odepchnij się przednią stopą, aby wrócić do pozycji wyjściowej, ale przy tym unieś przednie kolano do wysokości biodra i przytrzymaj na dwie sekundy w górnej pozycji.",
+   "Z tej pozycji rozpocznij kolejny wykrok.",
+   "Unikaj: wychodzenia barkami z linii; utraty równowagi przy uniesionym kolanie; dotykania tylnym kolanem podłogi."
+  ]
+ },
+ "gf-sandbag-bear-hug-squat": {
+  "n": "przysiad z sandbagiem w objęciu",
+  "st": [
+   "Podnieś sandbag tak, aby był ustawiony pionowo.",
+   "Obejmij sandbag rękami w połowie, tak aby połowa piasku została uwięziona w górnej części, a połowa w dolnej.",
+   "Ściągnij barki w dół i do tyłu, przyciągając łokcie do żeber.",
+   "Opuszczaj biodra w kierunku podłogi, starając się podczas schodzenia rotować stopy na zewnątrz – to tak zwane „rozrywanie gazety”.",
+   "Utrzymuj uniesioną klatkę piersiową i stopy płasko na podłodze.",
+   "Musisz utrzymywać napięcie w górnej części pleców i w rękach, aby piasek nie przesypywał się z górnej do dolnej części.",
+   "Gdy dojdziesz do dołu przysiadu, wciśnij stopy w podłogę i wypchnij biodra z powrotem do pozycji wyjściowej.",
+   "Unikaj: przesypywania się piasku z góry na dół; opuszczania klatki piersiowej; odrywania stóp od podłogi; schodzenia kolan do środka."
+  ]
+ },
+ "gf-sandbag-biceps-curl": {
+  "n": "uginanie ramion z sandbagiem",
+  "st": [
+   "Trzymaj sandbag za uchwyty, dłonie skierowane do przodu, ręce wyprostowane.",
+   "Uginaj ręce, unosząc sandbag do klatki piersiowej, z łokciami przy bokach.",
+   "Powoli opuść.",
+   "Nie bujaj się."
+  ]
+ },
+ "gf-sandbag-clean": {
+  "n": "zarzut sandbaga",
+  "st": [
+   "Zacznij w pozycji stojącej, stopy na szerokość bioder.",
+   "Zejdź do przysiadu, chwyć sandbag za wewnętrzne uchwyty i wstań tak, aby trzymać go na wysokości połowy ud.",
+   "Pochyl się w biodrach do przodu, trzymając sandbag blisko ciała, aż poczujesz maksymalne obciążenie w pośladkach i dwugłowych uda.",
+   "Z dolnego punktu pochylenia wybuchowo wyprostuj biodra i unieś barki.",
+   "Gdy sandbag stanie się na moment nieważki, opuść łokcie i przełóż przedramiona pod niego, tak aby trzymać go pod brodą.",
+   "Unikaj: braku pracy bioder; ciągnięcia samymi rękami."
+  ]
+ },
+ "gf-sandbag-cyclone": {
+  "n": "cyklon z sandbagiem",
+  "st": [
+   "Stań w szerokim rozkroku z sandbagiem na podłodze między stopami.",
+   "Chwyć go, unieś i przeprowadź okrężnym ruchem wokół głowy.",
+   "Opuść go po drugiej stronie.",
+   "Zmieniaj kierunki naprzemiennie."
+  ]
+ },
+ "gf-sandbag-front-lunge": {
+  "n": "wykrok z sandbagiem z przodu",
+  "st": [
+   "Zarzuć sandbag do pozycji front rack, tak aby spoczywał z przodu na barkach.",
+   "Ramiona są równoległe do podłogi.",
+   "Stań prosto, z barkami, biodrami, kolanami i kostkami w linii prostej.",
+   "Zrób duży krok do przodu, stawiając przednią stopę płasko na podłodze z palcami skierowanymi do przodu.",
+   "Gdy stopa stoi płasko na podłodze, opuść biodra w kierunku podłogi, trzymając przednie kolano nad kostką.",
+   "Kolano tylnej nogi ugina się do 90 stopni i zatrzymuje się tuż nad podłogą.",
+   "Pięta tylnej stopy unosi się.",
+   "Z dolnej pozycji jednym ruchem wypchnij się z powrotem do pozycji stojącej ze złączonymi stopami.",
+   "Unikaj: odrywania przedniej stopy; opuszczania klatki piersiowej; stawiania stóp w jednej linii."
+  ]
+ },
+ "gf-sandbag-front-squat": {
+  "n": "przysiad przedni z sandbagiem",
+  "st": [
+   "Zarzuć sandbag do pozycji front rack, tak aby spoczywał z przodu na barkach.",
+   "Ramiona są równoległe do podłogi.",
+   "Stań prosto, z barkami, biodrami, kolanami i kostkami w linii prostej.",
+   "Opuszczaj biodra w kierunku podłogi, starając się podczas schodzenia rotować stopy na zewnątrz – to tak zwane „rozrywanie gazety”.",
+   "Trzymaj łokcie równolegle do podłogi, klatkę piersiową uniesioną, a stopy płasko na podłodze.",
+   "Ciężar ciała powinien rozkładać się równomiernie na całe stopy.",
+   "Gdy dojdziesz do dołu przysiadu, wciśnij stopy w podłogę i wypchnij biodra z powrotem do pozycji wyjściowej, pilnując, by stopy pozostały płasko na podłodze, a kolana nie schodziły do środka.",
+   "Unikaj: opuszczania klatki piersiowej; opuszczania łokci; odrywania stóp od podłogi; schodzenia kolan do środka."
+  ]
+ },
+ "gf-sandbag-good-morning": {
+  "n": "skłon dzień dobry z sandbagiem",
+  "st": [
+   "Wykonaj prawidłowy przysiad, chwyć sandbag chwytem neutralnym (dłonie zwrócone do siebie) i wyprostuj się, ze stopami, biodrami i barkami w linii prostej.",
+   "Zarzuć sandbag i wyciśnij go nad głowę, a następnie ułóż go za głową na mięśniach czworobocznych i barkach.",
+   "Łokcie są skierowane prosto w dół, a barki lekko ściągnięte do tyłu i w dół.",
+   "Zacznij od wypchnięcia bioder do tyłu, utrzymując głowę i kręgosłup w pozycji neutralnej.",
+   "Sandbag powinien być mocno dociśnięty do mięśni czworobocznych, a nie do szyi.",
+   "Gdy biodra dojdą do naturalnego punktu zatrzymania, pchnij je do przodu i wróć do pozycji wyjściowej.",
+   "Unikaj: zaokrąglania pleców; zbyt mocnego uginania kolan; dalszego pochylania się po zatrzymaniu bioder."
+  ]
+ },
+ "gf-sandbag-kneeling-around-world": {
+  "n": "krążenie sandbaga wokół głowy w klęku",
+  "st": [
+   "Uklęknij wyprostowany, trzymając sandbag przed klatką piersiową.",
+   "Przeprowadź go okrężnym ruchem wokół głowy, trzymając biodra nieruchomo.",
+   "Wróć nim do przodu.",
+   "Zmieniaj kierunki naprzemiennie."
+  ]
+ },
+ "gf-sandbag-lateral-drag": {
+  "n": "przeciąganie sandbaga w desce",
+  "st": [
+   "Ustaw się w wysokiej desce z sandbagiem obok jednej dłoni.",
+   "Sięgnij drugą ręką pod ciałem i przeciągnij sandbag na przeciwną stronę.",
+   "Powtórz drugą ręką.",
+   "Trzymaj biodra nieruchomo i na jednym poziomie."
+  ]
+ },
+ "gf-sandbag-lateral-lunge": {
+  "n": "wykrok w bok z sandbagiem",
+  "st": [
+   "Zarzuć sandbag do pozycji front rack, tak aby spoczywał z przodu na barkach.",
+   "Ramiona są równoległe do podłogi.",
+   "Stań prosto, z barkami, biodrami, kolanami i kostkami w linii prostej.",
+   "Zrób duży krok w bok.",
+   "Gdy stopa dotknie podłogi, ugnij się w biodrach, trzymając drugą nogę prosto.",
+   "Opuść biodra, aż kolano będzie zgięte pod kątem 90 stopni, utrzymując wyprostowany tułów.",
+   "Palce obu stóp powinny być skierowane do przodu, a obie stopy płasko na podłodze.",
+   "Z dolnej pozycji wypchnij się jednym ruchem z powrotem do pozycji wyjściowej.",
+   "Unikaj: kierowania palców stóp na zewnątrz; odrywania stóp od podłogi; opuszczania klatki piersiowej."
+  ]
+ },
+ "gf-sandbag-overhead-lateral-lunge": {
+  "n": "wykrok w bok z sandbagiem nad głową",
+  "st": [
+   "Wykonaj prawidłowy przysiad, chwyć sandbag za zewnętrzne uchwyty na końcach i wyprostuj się, ze stopami, biodrami i barkami w linii prostej.",
+   "Stopy są na szerokość bioder; wyciśnij sandbag nad głowę.",
+   "Staraj się rozciągać uchwyty na boki, aby wytworzyć napięcie i ograniczyć uginanie się sandbaga.",
+   "Zrób duży krok w bok.",
+   "Gdy stopa dotknie podłogi, ugnij się w biodrach, trzymając drugą nogę prosto.",
+   "Opuść biodra, aż kolano będzie zgięte pod kątem 90 stopni, utrzymując wyprostowany tułów.",
+   "Palce obu stóp powinny być skierowane do przodu, a obie stopy płasko na podłodze.",
+   "Z dolnej pozycji wypchnij się jednym ruchem z powrotem do pozycji wyjściowej.",
+   "Unikaj: uginania się sandbaga na środku; odrywania stóp od podłogi; opuszczania klatki piersiowej."
+  ]
+ },
+ "gf-sandbag-overhead-squat": {
+  "n": "przysiad z sandbagiem nad głową",
+  "st": [
+   "Zarzuć sandbag tak, aby spoczywał na kostkach palców.",
+   "Wyciśnij sandbag nad głowę, aż łokcie będą zablokowane, a ramiona znajdą się na wysokości uszu.",
+   "Opuszczaj biodra w kierunku podłogi, starając się podczas schodzenia rotować stopy na zewnątrz – to tak zwane „rozrywanie gazety”.",
+   "Utrzymuj uniesioną klatkę piersiową, stopy płasko na podłodze, a sandbag dokładnie nad głową.",
+   "Gdy dojdziesz do dołu przysiadu, wciśnij stopy w podłogę i wypchnij biodra z powrotem do pozycji wyjściowej.",
+   "Unikaj: odblokowywania łokci; opuszczania klatki piersiowej; odrywania stóp od podłogi; schodzenia kolan do środka; zapadania się stóp do środka."
+  ]
+ },
+ "gf-sandbag-romanian-deadlift": {
+  "n": "martwy ciąg rumuński z sandbagiem",
+  "st": [
+   "Wykonaj prawidłowy przysiad, chwyć sandbag chwytem neutralnym (dłonie zwrócone do siebie) i wyprostuj się, ze stopami, biodrami i barkami w linii prostej.",
+   "Stopy są na szerokość bioder, a sandbag trzymasz na wysokości połowy ud.",
+   "Powoli wypychaj biodra do tyłu, opuszczając sandbag w kierunku podłogi.",
+   "Barki znajdują się nieco nad sandbagiem, a głowa i kręgosłup w pozycji neutralnej.",
+   "Kontynuuj pochylenie, aż biodra dojdą do naturalnego punktu zatrzymania.",
+   "Dynamicznie pchnij biodra do przodu, wracając do pozycji wyjściowej.",
+   "Unikaj: zaokrąglania pleców; skręcania barków lub bioder; unoszenia bioder przed sandbagiem zamiast poruszania się jako całość."
+  ]
+ },
+ "gf-sandbag-rotational-lunge": {
+  "n": "wykrok z rotacją z sandbagiem",
+  "st": [
+   "Wykonaj prawidłowy przysiad, chwyć sandbag chwytem neutralnym (dłonie zwrócone do siebie) i wyprostuj się, ze stopami, biodrami i barkami w linii prostej.",
+   "Stopy są na szerokość bioder, a sandbag trzymasz na wysokości połowy ud.",
+   "Zrób krok do tyłu do wykroku, trzymając przednią stopę płasko i nie pozwalając, by tylne kolano dotknęło podłogi.",
+   "Cofając się, przenieś sandbag wymachem na zewnątrz przedniej nogi.",
+   "Jednym ruchem wypchnij się z powrotem do pozycji wyjściowej i unieś sandbag wymachem do wysokości klatki piersiowej, prowadząc go do kolejnego wykroku na drugą nogę.",
+   "Unikaj: braku pracy bioder przy prowadzeniu sandbaga; braku kontroli nad sandbagiem."
+  ]
+ },
+ "gf-sandbag-shoulder-lunge": {
+  "n": "wykrok z sandbagiem na barku",
+  "st": [
+   "Połóż sandbag na prawym lub lewym barku, stopy na szerokość bioder.",
+   "Zrób duży krok do przodu, stawiając przednią stopę płasko na podłodze z palcami skierowanymi do przodu.",
+   "Gdy stopa stoi płasko na podłodze, opuść biodra w kierunku podłogi, trzymając przednie kolano nad kostką.",
+   "Kolano tylnej nogi ugina się do 90 stopni i zatrzymuje się tuż nad podłogą.",
+   "Pięta tylnej stopy unosi się.",
+   "Z dolnej pozycji jednym ruchem wypchnij się z powrotem do pozycji stojącej ze złączonymi stopami.",
+   "Unikaj: wychodzenia barkami z linii; odrywania przedniej stopy; dotykania tylnym kolanem podłogi."
+  ]
+ },
+ "gf-sandbag-shoulder-squat": {
+  "n": "przysiad z sandbagiem na barku",
+  "st": [
+   "Połóż sandbag na prawym lub lewym barku, stopy na szerokość bioder.",
+   "Opuszczaj biodra w kierunku podłogi, starając się podczas schodzenia rotować stopy na zewnątrz – to tak zwane „rozrywanie gazety”.",
+   "Utrzymuj uniesioną klatkę piersiową i stopy płasko na podłodze.",
+   "Gdy dojdziesz do dołu przysiadu, wciśnij stopy w podłogę i wypchnij biodra z powrotem do pozycji wyjściowej.",
+   "Unikaj: wychodzenia barkami z linii; opuszczania klatki piersiowej; odrywania stóp od podłogi; schodzenia kolan do środka."
+  ]
+ },
+ "gf-sandbag-single-grip-row": {
+  "n": "wiosłowanie sandbagiem jednorącz w opadzie",
+  "st": [
+   "Trzymaj sandbag za jeden uchwyt i pochyl się w biodrach do przodu z prostymi plecami.",
+   "Przyciągnij sandbag do biodra.",
+   "Opuść w kontrolowany sposób, nie pozwalając tułowiowi się skręcić.",
+   "Dokończ serię, a następnie zmień rękę."
+  ]
+ },
+ "gf-sandbag-single-leg-deadlift": {
+  "n": "martwy ciąg jednonóż z sandbagiem",
+  "st": [
+   "Wykonaj prawidłowy przysiad, chwyć sandbag chwytem neutralnym (dłonie zwrócone do siebie) i wyprostuj się, ze stopami, biodrami i barkami w linii prostej.",
+   "Zaangażuj barki, ściągając je w dół i do tyłu, a sandbag trzymaj na wysokości połowy ud.",
+   "Przenieś ciężar ciała na prawą lub lewą nogę.",
+   "Odblokuj kolano i pochyl się w biodrach, unosząc drugą nogę poziomo do podłogi.",
+   "Utrzymuj proste plecy, a barki i biodra równolegle do podłogi.",
+   "Gdy biodra przestaną cofać się do tyłu, ściśnij pośladek i wróć do pozycji wyjściowej.",
+   "Unikaj: zaokrąglania pleców; skręcania barków lub bioder; zbyt mocnego ugięcia kolana nogi pracującej."
+  ]
+ },
+ "gf-sandbag-standing-around-world": {
+  "n": "krążenie sandbaga wokół głowy w staniu",
+  "st": [
+   "Stań prosto, trzymając sandbag przed klatką piersiową.",
+   "Przeprowadź go okrężnym ruchem wokół głowy, trzymając biodra nieruchomo.",
+   "Wróć nim do przodu.",
+   "Zmieniaj kierunki naprzemiennie."
+  ]
+ },
+ "gf-sandbag-suitcase-lunge": {
+  "n": "wykrok walizkowy z sandbagiem",
+  "st": [
+   "Chwyć sandbag jedną ręką nachwytem.",
+   "W zależności od modelu sandbaga może być konieczne przyciągnięcie obu uchwytów do środka, zginając sandbag na pół.",
+   "Zrób duży krok do przodu, stawiając przednią stopę płasko na podłodze z palcami skierowanymi do przodu.",
+   "Gdy stopa stoi płasko na podłodze, opuść biodra w kierunku podłogi, trzymając przednie kolano nad kostką.",
+   "Kolano tylnej nogi ugina się do 90 stopni i zatrzymuje się tuż nad podłogą.",
+   "Pięta tylnej stopy unosi się.",
+   "Z dolnej pozycji jednym ruchem wypchnij się z powrotem do pozycji stojącej ze złączonymi stopami.",
+   "Unikaj: wychodzenia barkami z linii; odrywania przedniej stopy; dotykania tylnym kolanem podłogi."
+  ]
+ },
+ "gf-roll-calf": {
+  "n": "rolowanie łydek",
+  "st": [
+   "Połóż wałek pod łydkami.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-roll-forearm": {
+  "n": "rolowanie przedramion",
+  "st": [
+   "Połóż pod przedramieniem podwójną piłkę (peanut) lub dwie piłki sklejone taśmą.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-roll-glute": {
+  "n": "rolowanie pośladków",
+  "st": [
+   "Połóż wałek pod pośladkiem i załóż kostkę tej nogi na kolano drugiej.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-roll-hamstring": {
+  "n": "rolowanie dwugłowych uda",
+  "st": [
+   "Połóż wałek pod tylną częścią ud.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-roll-it-band": {
+  "n": "rolowanie zewnętrznej strony uda",
+  "st": [
+   "Połóż się na boku z wałkiem pod zewnętrzną stroną uda.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-roll-lower-back": {
+  "n": "rolowanie dolnej części pleców",
+  "st": [
+   "Połóż wałek pod dolną częścią pleców, obejmując kolana.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-roll-quad": {
+  "n": "rolowanie czworogłowych uda",
+  "st": [
+   "Połóż się na brzuchu z wałkiem pod udami.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-roll-t-spine": {
+  "n": "rolowanie górnej części pleców",
+  "st": [
+   "Połóż wałek pod górną częścią pleców, dłonie za głową.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-roll-triceps": {
+  "n": "rolowanie tricepsa",
+  "st": [
+   "Połóż się na boku z wałkiem pod tylną częścią ramienia.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-roll-hip-flexor": {
+  "n": "rolowanie zginaczy bioder",
+  "st": [
+   "Połóż się na brzuchu z wałkiem pod przednią częścią biodra.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-ball-roll-lats": {
+  "n": "rolowanie najszerszych grzbietu piłką",
+  "st": [
+   "Połóż się na boku z piłką do lacrosse pod boczną częścią pleców, poniżej pachy.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-ball-roll-glute": {
+  "n": "rolowanie pośladków piłką",
+  "st": [
+   "Usiądź z piłką do lacrosse pod pośladkiem, a następnie pochyl się do przodu.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-ball-roll-foot": {
+  "n": "rolowanie dwugłowych uda piłką",
+  "st": [
+   "Usiądź z piłką do lacrosse pod tylną częścią uda.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-stick-quad": {
+  "n": "rolowanie czworogłowych uda kijem do masażu",
+  "st": [
+   "W siadzie przyłóż kij do masażu do uda i dociśnij go.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-stick-shin": {
+  "n": "rolowanie goleni kijem do masażu",
+  "st": [
+   "W siadzie przyłóż kij do masażu do goleni i dociśnij go.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-stick-hamstring": {
+  "n": "rolowanie dwugłowych uda kijem do masażu",
+  "st": [
+   "W klęku przyłóż kij do masażu do tylnej części uda i dociśnij go.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-stick-lower-back": {
+  "n": "rolowanie dolnej części pleców kijem do masażu",
+  "st": [
+   "W siadzie przyłóż kij do masażu do dolnej części pleców i dociśnij go.",
+   "Podpieraj się dłońmi i stopami i powoli roluj obszar w górę i w dół.",
+   "Zatrzymuj się na napiętych miejscach i oddychaj przez kilka sekund.",
+   "Roluj przez 30 do 60 sekund; omijaj stawy i kości."
+  ]
+ },
+ "gf-suspension-assisted-squat": {
+  "n": "przysiad na taśmach z asystą",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia, odchyl się lekko do tyłu z prostymi rękami, stopy na szerokość bioder.",
+   "Zejdź do głębokiego przysiadu, używając taśm, aby utrzymać równowagę i wyprostowaną sylwetkę.",
+   "Odepchnij się piętami, aby wstać.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-squat-to-press": {
+  "n": "przysiad na taśmach z asystą i wyciskaniem",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia, trzymając uchwyty przy klatce piersiowej.",
+   "Zejdź do przysiadu, a następnie wstań, wyciskając uchwyty nad głowę podczas wstawania.",
+   "Opuść dłonie, schodząc do kolejnego przysiadu.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-balance-lunge": {
+  "n": "wykrok równoważny na taśmach",
+  "st": [
+   "Stań przodem do punktu zaczepienia, z taśmami ustawionymi na średnią długość i rękami ugiętymi przy bokach.",
+   "Napnij taśmy, lekko odchylając się do tyłu.",
+   "Zrób krok jedną nogą do tyłu i opuść biodra w kierunku podłogi.",
+   "Zejdź tak nisko, jak możesz, ale nie głębiej niż do ustawienia uda równolegle do podłogi.",
+   "Tylnej stopy nie stawiasz na podłodze – utrzymujesz ją 2–5 cm nad nią.",
+   "Wypchnij się z dolnej pozycji z powrotem do pozycji wyjściowej.",
+   "Unikaj: opuszczania klatki piersiowej; dotykania palcami tylnej stopy podłogi; zbyt płytkiego opuszczenia bioder."
+  ]
+ },
+ "gf-suspension-crossing-balance-lunge": {
+  "n": "wykrok skrzyżny na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia z prostymi rękami.",
+   "Zrób krok jedną nogą do tyłu i skrzyżnie za drugą nogę, schodząc nisko do wykroku skrzyżnego.",
+   "Odepchnij się przednią stopą, aby wstać, i powtórz na drugą stronę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-biceps-curl": {
+  "n": "uginanie ramion na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia i odchyl się do tyłu z rękami wyprostowanymi przed sobą, dłonie skierowane w górę.",
+   "Uginaj ręce, przyciągając dłonie do czoła, z łokciami wysoko i nieruchomo.",
+   "Wróć do prostych rąk w kontrolowany sposób.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-burpee": {
+  "n": "burpee na taśmach",
+  "st": [
+   "Załóż jedną stopę w pętlę na stopę taśm podwieszanych, stojąc tyłem do punktu zaczepienia.",
+   "Zejdź do przysiadu, połóż dłonie na podłodze i wyskocz wolną nogą do tyłu do deski.",
+   "Zrób pompkę, przeskocz nogą z powrotem do przodu i wyskocz w górę na nodze podporowej.",
+   "Dokończ serię, a następnie zmień nogę."
+  ]
+ },
+ "gf-suspension-chest-press": {
+  "n": "wyciskanie klatki na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań tyłem do punktu zaczepienia i pochyl się do przodu z prostymi rękami, ciało w jednej linii.",
+   "Opuść klatkę piersiową między uchwyty, uginając łokcie.",
+   "Wypchnij się z powrotem do prostych rąk.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-clock-press": {
+  "n": "wyciskanie zegarowe na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań tyłem do punktu zaczepienia i pochyl się do przodu z prostymi rękami.",
+   "Opuszczając ciało, otwórz jedną rękę w bok jak wskazówkę zegara, trzymając drugą rękę prosto.",
+   "Wypchnij się z powrotem do środka i powtórz na drugą stronę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-cossack-squat": {
+  "n": "przysiad kozacki na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia w szerokim rozkroku.",
+   "Przenieś ciężar ciała na jedną stronę i usiądź głęboko na tej nodze, trzymając drugą nogę prosto z palcami skierowanymi w górę.",
+   "Przejdź przez środek na drugą stronę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-curtsy-lunge": {
+  "n": "wykrok skrzyżny w tył na taśmach",
+  "st": [
+   "Stań przodem do punktu zaczepienia, z taśmami ustawionymi na średnią długość i rękami ugiętymi przy bokach.",
+   "Napnij taśmy, lekko odchylając się do tyłu.",
+   "Zrób krok jedną nogą do tyłu i skrzyżuj ją za nogą podporową.",
+   "Opuść biodra w kierunku podłogi, utrzymując uniesioną klatkę piersiową.",
+   "Zejdź tak nisko, jak możesz, ale nie głębiej niż do ustawienia uda równolegle do podłogi.",
+   "Tylna stopa pozostaje 2–5 cm nad podłogą.",
+   "Wypchnij się z dolnej pozycji z powrotem do pozycji wyjściowej.",
+   "Unikaj: wysuwania kolana nogi podporowej przed palce; opuszczania klatki piersiowej; dotykania palcami tylnej stopy podłogi."
+  ]
+ },
+ "gf-suspension-forward-lunge-hip-flexor": {
+  "n": "wykrok w przód na taśmach z rozciąganiem zginaczy bioder",
+  "st": [
+   "Stań tyłem do punktu zaczepienia taśm podwieszanych.",
+   "Trzymaj po uchwycie w każdej dłoni, dłonie skierowane do przodu.",
+   "Zrób krok do przodu prawą nogą i zejdź do wykroku, trzymając przednie kolano nad kostką.",
+   "Robiąc krok, sięgnij lewą ręką w górę, napierając na taśmy.",
+   "Napnij pośladek lewej nogi, aby pogłębić rozciąganie.",
+   "Unikaj: luzu na taśmach; odrywania przedniej stopy od podłogi."
+  ]
+ },
+ "gf-suspension-half-kneeling-rollout": {
+  "n": "rollout na taśmach w półklęku",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Uklęknij na jedno kolano tyłem do punktu zaczepienia, z prostymi rękami przed sobą trzymającymi uchwyty.",
+   "Pochyl się do przodu i pozwól rękom unieść się nad głowę, utrzymując ciało w jednej linii od kolana do głowy.",
+   "Wróć do pozycji wyjściowej, angażując mięśnie brzucha i najszersze grzbietu.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-half-kneeling-y-fly": {
+  "n": "unoszenie ramion w literę y na taśmach w półklęku",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Uklęknij na jedno kolano przodem do punktu zaczepienia i odchyl się do tyłu z prostymi rękami przed sobą.",
+   "Unieś ręce w górę i na boki w kształt litery Y, przyciągając klatkę piersiową w kierunku punktu zaczepienia.",
+   "Wróć w kontrolowany sposób.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-half-kneeling-split-squat": {
+  "n": "przysiad wykroczny na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia w rozkroku wykrocznym, z prostymi rękami.",
+   "Opuść tylne kolano w kierunku podłogi, utrzymując uniesioną klatkę piersiową.",
+   "Odepchnij się przednią stopą, aby wstać; dokończ serię i zmień nogę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-high-row": {
+  "n": "wiosłowanie wysokie na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia i odchyl się do tyłu z rękami wyprostowanymi przed sobą na wysokości barków, dłonie skierowane w dół.",
+   "Przyciągnij uchwyty do twarzy, z łokciami wysoko i na zewnątrz.",
+   "Wróć do prostych rąk.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-hip-abduction": {
+  "n": "odwodzenie nóg na taśmach",
+  "st": [
+   "Połóż się na plecach z piętami w pętlach na stopy taśm podwieszanych.",
+   "Unieś biodra nad podłogę, tak aby ciało tworzyło linię prostą.",
+   "Rozsuń szeroko nogi, a następnie je złącz.",
+   "Przez cały czas trzymaj biodra w górze."
+  ]
+ },
+ "gf-suspension-hip-drop": {
+  "n": "opad bioder w bok na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań bokiem do punktu zaczepienia, trzymając uchwyty nad głową.",
+   "Pozwól biodrom opaść w bok, od punktu zaczepienia, rozciągając boczną część ciała.",
+   "Przyciągnij biodra z powrotem pod siebie i wyprostuj się.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-hip-hinge": {
+  "n": "zawias biodrowy na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia z prostymi, lekko uniesionymi rękami.",
+   "Wypchnij biodra do tyłu przy prostych plecach, pozwalając rękom unieść się nad głowę.",
+   "Pchnij biodra do przodu i wyprostuj się.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-single-leg-hip-hinge": {
+  "n": "zawias biodrowy jednonóż na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia na jednej nodze, z prostymi rękami.",
+   "Pochyl się w biodrach do przodu, wyciągając drugą nogę do tyłu, aż ciało będzie prawie poziomo.",
+   "Wróć do pozycji stojącej; dokończ serię i zmień nogę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-hip-press": {
+  "n": "unoszenie bioder na taśmach",
+  "st": [
+   "Połóż się na plecach z piętami w pętlach na stopy i ugiętymi kolanami.",
+   "Dociśnij pięty w dół i unieś biodra, aż ciało będzie w linii prostej od kolan do barków.",
+   "Powoli opuść biodra.",
+   "Trzymaj ręce na podłodze dla równowagi."
+  ]
+ },
+ "gf-suspension-hamstring-curl": {
+  "n": "uginanie nóg na taśmach",
+  "st": [
+   "Połóż się na plecach z piętami w pętlach na stopy i prostymi nogami.",
+   "Unieś biodra, a następnie przyciągnij pięty do pośladków.",
+   "Ponownie wyprostuj nogi, trzymając biodra w górze.",
+   "Poruszaj się w kontrolowany sposób."
+  ]
+ },
+ "gf-suspension-incline-press": {
+  "n": "wyciskanie skośne na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań tyłem do punktu zaczepienia i pochyl się do przodu, trzymając uchwyty wysoko.",
+   "Opuść się, uginając łokcie, i wyciskaj ukośnie w górę.",
+   "Wypchnij się z powrotem do prostych rąk.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-jump-squat": {
+  "n": "przysiad z wyskokiem na taśmach",
+  "st": [
+   "Stań przodem do punktu zaczepienia, stopy na szerokość bioder, taśmy ustawione na średnią długość.",
+   "Trzymaj uchwyty dłońmi zwróconymi do siebie, z łokciami ugiętymi przy bokach.",
+   "Napnij taśmy, lekko odchylając się do tyłu.",
+   "Opuszczaj biodra w kierunku podłogi, starając się podczas schodzenia rotować stopy na zewnątrz – to tak zwane „rozrywanie gazety”.",
+   "Utrzymuj uniesioną klatkę piersiową i stopy płasko na podłodze.",
+   "Podczas schodzenia ręce unoszą się w górę, a łokcie pozostają ugięte.",
+   "Gdy dojdziesz do dołu przysiadu, odepchnij się od podłogi i wyskocz jak najwyżej.",
+   "Ugnij biodra, aby zamortyzować lądowanie, i staraj się jak najkrócej pozostawać w kontakcie z podłożem.",
+   "Unikaj: opuszczania klatki piersiowej; braku ugięcia w biodrach przy amortyzacji lądowania."
+  ]
+ },
+ "gf-suspension-long-torso-stretch": {
+  "n": "rozciąganie boczne tułowia na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań bokiem do punktu zaczepienia, trzymając oba uchwyty nad głową.",
+   "Skrzyżuj zewnętrzną nogę z tyłu i odsuń biodra od punktu zaczepienia, tworząc długi łuk wzdłuż boku ciała.",
+   "Utrzymaj pozycję, a następnie zmień stronę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-lunge": {
+  "n": "wykrok z nogą w taśmie",
+  "st": [
+   "Ustaw taśmy na średnią długość w trybie jednego uchwytu.",
+   "Stań plecami do taśm, tyłem do punktu zaczepienia.",
+   "Załóż jedną stopę w pętlę na stopę, tak aby tylko jedna stopa stała na ziemi.",
+   "Stań prosto, ze stopami, biodrami i barkami w linii prostej.",
+   "Opuść ciało do pozycji wykroku, jednocześnie wypychając podwieszoną nogę do tyłu.",
+   "Pilnuj, aby kolano nogi podporowej nie wychodziło przed palce.",
+   "Pracuj rękami naprzemiennie, naśladując technikę sprintu.",
+   "Unikaj: odrywania stopy nogi podporowej; opuszczania klatki piersiowej; niecofania podwieszonej nogi."
+  ]
+ },
+ "gf-suspension-lunge-hop": {
+  "n": "wykrok z nogą w taśmie z wyskokiem",
+  "st": [
+   "Ustaw taśmy na średnią długość w trybie jednego uchwytu.",
+   "Stań plecami do taśm, tyłem do punktu zaczepienia.",
+   "Załóż jedną stopę w pętlę na stopę, tak aby tylko jedna stopa stała na ziemi.",
+   "Stań prosto, ze stopami, biodrami i barkami w linii prostej.",
+   "Opuść ciało do pozycji wykroku, jednocześnie wypychając podwieszoną nogę do tyłu.",
+   "Pilnuj, aby kolano nogi podporowej nie wychodziło przed palce.",
+   "Pracuj rękami naprzemiennie, naśladując technikę sprintu.",
+   "Z dolnej pozycji odbij się przednią nogą, starając się wyskoczyć jak najwyżej.",
+   "Unikaj: opuszczania klatki piersiowej; braku ugięcia bioder i kolana przy lądowaniu."
+  ]
+ },
+ "gf-suspension-mid-row": {
+  "n": "wiosłowanie na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia i odchyl się do tyłu z prostymi rękami, dłonie zwrócone do siebie.",
+   "Przyciągnij klatkę piersiową do uchwytów, ściskając łopatki.",
+   "Wróć do prostych rąk.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-overhead-back-extension": {
+  "n": "wyprost tułowia z rękami nad głową na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia i odchyl się do tyłu z prostymi rękami.",
+   "Unieś proste ręce nad głowę i wyprostuj ciało do pionu.",
+   "Powoli wróć do odchylenia.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-pendulum": {
+  "n": "wahadło na taśmach",
+  "st": [
+   "Załóż stopy w pętle na stopy i utrzymuj wysoką deskę z dłońmi pod barkami.",
+   "Przenieś nogi wahadłowo na jedną stronę i z powrotem, a następnie na drugą stronę.",
+   "Trzymaj biodra na jednym poziomie i proste ręce.",
+   "Poruszaj się w kontrolowany sposób."
+  ]
+ },
+ "gf-suspension-power-pull": {
+  "n": "dynamiczne przyciąganie z rotacją na taśmach",
+  "st": [
+   "Stań przodem do punktu zaczepienia, trzymając jeden uchwyt jedną ręką, i odchyl się do tyłu.",
+   "Sięgnij wolną ręką do tyłu i otwórz tułów, obracając go w kierunku podłogi.",
+   "Podciągnij się i obróć z powrotem przodem do punktu zaczepienia, wyciągając wolną rękę do przodu.",
+   "Dokończ serię, a następnie zmień rękę."
+  ]
+ },
+ "gf-suspension-assisted-pull-up": {
+  "n": "podciąganie na taśmach z asystą",
+  "st": [
+   "Ustaw taśmy nisko i usiądź pod nimi, trzymając uchwyty prostymi rękami.",
+   "Podciągnij klatkę piersiową między uchwyty, pomagając sobie nogami jak najmniej.",
+   "Powoli opuść się do prostych rąk.",
+   "Trzymaj barki nisko."
+  ]
+ },
+ "gf-suspension-resisted-torso-rotation": {
+  "n": "rotacja tułowia z oporem na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań bokiem do punktu zaczepienia, trzymając oba uchwyty prostymi rękami przed klatką piersiową.",
+   "Obróć tułów od punktu zaczepienia, a następnie wróć do środka.",
+   "Dokończ serię, a następnie zmień stronę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-reverse-lunge": {
+  "n": "wykrok w tył na taśmach",
+  "st": [
+   "Stań przodem do punktu zaczepienia, z taśmami ustawionymi na średnią długość i rękami ugiętymi przy bokach.",
+   "Napnij taśmy, lekko odchylając się do tyłu.",
+   "Zrób duży krok do tyłu, trzymając przednią stopę płasko na podłodze z palcami skierowanymi do przodu.",
+   "Gdy przednia część stopy cofanej nogi dotknie podłogi, opuść biodra, trzymając przednie kolano nad kostką.",
+   "Kolano tylnej nogi ugina się do 90 stopni i zatrzymuje się tuż nad podłogą.",
+   "Z dolnej pozycji jednym ruchem wypchnij się z powrotem do pozycji wyjściowej.",
+   "Unikaj: zbyt mocnego podciągania się na taśmach z dolnej pozycji; odrywania przedniej stopy."
+  ]
+ },
+ "gf-suspension-single-arm-row": {
+  "n": "wiosłowanie jednorącz na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia, trzymając jeden uchwyt, i odchyl się do tyłu z prostą ręką.",
+   "Podciągnij ciało, utrzymując biodra i barki ustawione prosto.",
+   "Powoli wróć; dokończ serię i zmień rękę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-single-leg-jump-squat": {
+  "n": "przysiad jednonóż z wyskokiem na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia na jednej nodze.",
+   "Zejdź do przysiadu na nodze podporowej i dynamicznie wyskocz w górę.",
+   "Wyląduj miękko na tej samej nodze; dokończ serię i zmień nogę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-single-leg-squat": {
+  "n": "przysiad jednonóż na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia na jednej nodze, z drugą nogą wyciągniętą przed siebie.",
+   "Powoli zejdź jak najgłębiej na nodze podporowej.",
+   "Wypchnij się, aby wstać; dokończ serię i zmień nogę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-speed-skater": {
+  "n": "łyżwiarz na taśmach",
+  "st": [
+   "Stań przodem do punktu zaczepienia, z taśmami ustawionymi na średnią długość i rękami ugiętymi przy bokach.",
+   "Napnij taśmy, lekko odchylając się do tyłu.",
+   "Stań na jednej nodze i skocz w bok jak najdalej, krzyżując drugą nogę za nogą lądującą i uginając biodra oraz kolana, aby zamortyzować lądowanie.",
+   "Utrzymuj uniesioną klatkę piersiową i zaraz po wylądowaniu skocz w przeciwnym kierunku.",
+   "Unikaj: opuszczania klatki piersiowej; zbyt długiego kontaktu z podłogą; braku ugięcia bioder i kolan przy lądowaniu."
+  ]
+ },
+ "gf-suspension-spiderman-push-up": {
+  "n": "pompki spidermana na taśmach",
+  "st": [
+   "Załóż stopy w pętle na stopy i przyjmij pozycję do pompki.",
+   "Opuszczając się do pompki, przyciągnij jedno kolano do łokcia po tej samej stronie.",
+   "Wypchnij się w górę i odstaw nogę, a następnie powtórz na drugą stronę.",
+   "Trzymaj biodra na jednym poziomie."
+  ]
+ },
+ "gf-suspension-split-fly": {
+  "n": "rozpiętki naprzemienne na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań tyłem do punktu zaczepienia i pochyl się do przodu z prostymi rękami.",
+   "Otwórz jedną rękę w bok, a drugą trzymaj z przodu, opuszczając klatkę piersiową.",
+   "Sprowadź rękę z powrotem i powtórz na drugą stronę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-split-squat-m-fly": {
+  "n": "przysiad wykroczny z rozpiętkami w literę m na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia w rozkroku wykrocznym, odchylając się do tyłu z prostymi rękami.",
+   "Zejdź do przysiadu wykrocznego, jednocześnie przyciągając łokcie w dół i do tyłu w kształt litery M.",
+   "Wstań i wyprostuj ręce; dokończ serię i zmień nogę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-split-squat-t-fly": {
+  "n": "przysiad wykroczny z rozpiętkami w literę t na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia w rozkroku wykrocznym, odchylając się do tyłu z prostymi rękami.",
+   "Zejdź do przysiadu wykrocznego, jednocześnie rozkładając proste ręce na boki w kształt litery T.",
+   "Wstań i złącz ręce z powrotem; dokończ serię i zmień nogę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-split-squat-y-fly": {
+  "n": "przysiad wykroczny z rozpiętkami w literę y na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia w rozkroku wykrocznym, odchylając się do tyłu z prostymi rękami.",
+   "Zejdź do przysiadu wykrocznego, jednocześnie unosząc proste ręce nad głowę w kształt litery Y.",
+   "Wstań i opuść ręce; dokończ serię i zmień nogę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-squat": {
+  "n": "przysiad na taśmach",
+  "st": [
+   "Stań przodem do punktu zaczepienia, stopy na szerokość bioder, taśmy ustawione na średnią długość.",
+   "Trzymaj uchwyty dłońmi zwróconymi do siebie, z łokciami ugiętymi przy bokach.",
+   "Napnij taśmy, lekko odchylając się do tyłu.",
+   "Opuszczaj biodra w kierunku podłogi, starając się podczas schodzenia rotować stopy na zewnątrz – to tak zwane „rozrywanie gazety”.",
+   "Utrzymuj uniesioną klatkę piersiową i stopy płasko na podłodze.",
+   "Podczas schodzenia ręce unoszą się w górę, a łokcie pozostają ugięte.",
+   "Gdy dojdziesz do dołu przysiadu, wciśnij stopy w podłogę i wypchnij biodra z powrotem do pozycji wyjściowej.",
+   "Unikaj: opuszczania klatki piersiowej; odrywania stóp od podłogi; luzu na taśmach."
+  ]
+ },
+ "gf-suspension-step-back-lunge": {
+  "n": "wykrok wsteczny na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań przodem do punktu zaczepienia z prostymi rękami.",
+   "Zrób krok jedną stopą do tyłu i zejdź do wykroku.",
+   "Odepchnij się przednią stopą, aby wrócić; zmieniaj nogi naprzemiennie.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-supine-plank": {
+  "n": "deska tyłem na taśmach",
+  "st": [
+   "Połóż się na plecach z piętami w pętlach na stopy i rękami na podłodze.",
+   "Unieś biodra, aż ciało będzie w linii prostej od pięt do barków.",
+   "Utrzymaj pozycję, nie pozwalając biodrom opadać.",
+   "Powoli opuść biodra."
+  ]
+ },
+ "gf-suspension-t-spine-rotation": {
+  "n": "rotacja odcinka piersiowego na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań bokiem do punktu zaczepienia, trzymając jeden uchwyt bliższą ręką, i odchyl się do tyłu.",
+   "Sięgnij drugą ręką pod spodem i w poprzek ciała, a następnie otwórz tułów i wyciągnij rękę w górę i do tyłu.",
+   "Podążaj wzrokiem za dłonią; dokończ serię i zmień stronę.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-triceps-press": {
+  "n": "prostowanie ramion na taśmach",
+  "st": [
+   "Ustaw taśmy podwieszane na odpowiednią długość i chwyć oba uchwyty.",
+   "Stań tyłem do punktu zaczepienia i pochyl się do przodu z prostymi rękami na wysokości barków.",
+   "Uginaj tylko łokcie, przybliżając dłonie do czoła.",
+   "Wyprostuj ręce, aby się wypchnąć z powrotem.",
+   "Przez cały czas utrzymuj taśmy napięte; aby zmienić trudność, przesuń stopy bliżej punktu zaczepienia lub dalej od niego."
+  ]
+ },
+ "gf-suspension-v-sit": {
+  "n": "siad w literę v na taśmach",
+  "st": [
+   "Połóż się na plecach z piętami w pętlach na stopy.",
+   "Unieś górną część tułowia i sięgnij dłońmi do stóp, tworząc literę V.",
+   "Powoli opuść się z powrotem.",
+   "Trzymaj nogi proste."
+  ]
+ },
+ "gf-suspension-abducted-lunge": {
+  "n": "wykrok z odwiedzioną nogą w taśmie",
+  "st": [
+   "Ustaw taśmy na średnią długość w trybie jednego uchwytu.",
+   "Stań prawym lub lewym barkiem do punktu zaczepienia.",
+   "Załóż wewnętrzną stopę w pętlę na stopę.",
+   "Ustabilizuj tułów, wyciągając ręce przed siebie i dociskając do siebie dłonie w skurczu izometrycznym.",
+   "Wypchnij podwieszoną nogę w bok i opuść biodra w kierunku podłogi, aż przednie kolano będzie zgięte pod kątem 90 stopni.",
+   "Z dolnej pozycji wypchnij biodra z powrotem do pozycji wyjściowej i sprowadź podwieszoną nogę do pozycji neutralnej.",
+   "Unikaj: odrywania stopy nogi podporowej; opuszczania klatki piersiowej."
+  ]
+ },
+ "gf-suspension-active-straight-leg-raise": {
+  "n": "aktywne unoszenie prostej nogi na taśmach",
+  "st": [
+   "Ustaw taśmy w trybie jednego uchwytu.",
+   "Połóż się płasko na podłodze i załóż prawą stopę w pętlę na stopę.",
+   "Przesuń ciało w dół, aż noga w taśmie będzie prosta i poczujesz rozciąganie w dwugłowym uda.",
+   "Dociśnij dłonie do podłogi i napnij mięśnie brzucha.",
+   "Unieś nogę, która nie jest w taśmie, jak najwyżej, utrzymując obie nogi w pełnym wyproście i biodra w kontakcie z podłogą.",
+   "Przytrzymaj na 2 sekundy i wróć do pozycji wyjściowej.",
+   "Unikaj: odrywania bioder od podłogi; rotowania wolnej nogi na zewnątrz."
+  ]
+ },
+ "gf-walking-plank": {
+  "n": "przejście dłońmi do deski",
+  "st": [
+   "Stań prosto, a następnie pochyl się i połóż dłonie na podłodze.",
+   "Przechodź dłońmi do przodu, aż znajdziesz się w wysokiej desce.",
+   "Wróć dłońmi do stóp i wstań.",
+   "Trzymaj nogi tak proste, jak potrafisz."
+  ]
+ },
+ "gf-wall-ball": {
+  "n": "wall ball",
+  "st": [
+   "Stań przodem do ściany, trzymając piłkę lekarską przy klatce piersiowej.",
+   "Zejdź do przysiadu, a następnie dynamicznie wstań i rzuć piłkę w górę do celu na ścianie.",
+   "Złap ją i od razu zejdź do kolejnego przysiadu.",
+   "Utrzymuj uniesioną klatkę piersiową."
+  ]
+ },
+ "gf-warrior-stretch": {
+  "n": "najlepsze rozciąganie świata",
+  "st": [
+   "Zrób krok do przodu do głębokiego wykroku i połóż obie dłonie na podłodze po wewnętrznej stronie przedniej stopy.",
+   "Opuść łokieć po tej samej stronie w kierunku wewnętrznej krawędzi przedniej stopy.",
+   "Wykonaj rotację i wyciągnij tę rękę w górę w kierunku sufitu, podążając za nią wzrokiem.",
+   "Wróć i przejdź do wykroku na drugą stronę."
+  ]
+ },
+ "gf-wide-outs": {
+  "n": "wyskoki do szerokiego przysiadu",
+  "st": [
+   "Zacznij w ćwierćprzysiadzie ze złączonymi stopami i dłońmi przy klatce piersiowej.",
+   "Wyskocz, rozstawiając szeroko stopy, i wyląduj w głębszym przysiadzie.",
+   "Podskokiem złącz stopy z powrotem i szybko powtarzaj.",
+   "Przez cały czas pozostań nisko."
+  ]
+ }
+}

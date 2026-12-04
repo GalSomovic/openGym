@@ -1,0 +1,2611 @@
+{
+ "gf-squat": {
+  "n": "Vücut Ağırlığıyla Squat",
+  "st": [
+   "Ayaklarınız yaklaşık omuz genişliğinde açık, ayak uçlarınız hafifçe dışa dönük olacak şekilde durun.",
+   "Göğsünüzü dik, topuklarınızı yerde tutarak kalçanızı geriye itin ve dizlerinizi bükün; denge için kollarınızı öne uzatın.",
+   "Uyluklarınız en az yere paralel olana kadar alçalın, dizleriniz ayak parmaklarınızla aynı doğrultuda ilerlesin.",
+   "Tüm ayak tabanınızla yeri iterek tekrar ayağa kalkın ve tepe noktasında kalça kaslarınızı sıkın."
+  ]
+ },
+ "gf-plank": {
+  "n": "Plank",
+  "st": [
+   "Dirsekleriniz tam omuzlarınızın altında olacak şekilde ön kollarınızın üzerine yerleşin.",
+   "Ayaklarınızı geriye atarak vücudunuzun baştan topuklara kadar düz bir çizgi oluşturmasını sağlayın.",
+   "Karın kaslarınızı kasın ve kalça kaslarınızı sıkın; kalçanızın aşağı sarkmasına ya da yukarı kalkmasına izin vermeyin.",
+   "Düzenli nefes alın ve belirlenen süre boyunca pozisyonu koruyun."
+  ]
+ },
+ "gf-bulgarian-split-squat": {
+  "n": "Bulgar Split Squat",
+  "st": [
+   "Bir sehpanın bir adım önünde durun ve arka ayağınızın üst kısmını sehpaya yerleştirin.",
+   "Göğsünüzü dik tutun ve ön uyluğunuz yere yaklaşık paralel olana kadar dümdüz aşağı inin.",
+   "Ön dizinizi ayağınızın üzerinde, ağırlığınızın büyük kısmını ön bacağınızda tutun.",
+   "Ön topuğunuzdan iterek tekrar ayağa kalkın. Tüm tekrarları bitirin, ardından bacak değiştirin."
+  ]
+ },
+ "gf-reverse-lunge": {
+  "n": "Geri Lunge",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde dik durun.",
+   "Bir ayağınızla geriye adım atın ve iki diziniz de yaklaşık 90 derece bükülene kadar alçalın; arka diziniz yerin hemen üzerinde olsun.",
+   "Gövdenizi dik, ön dizinizi ayak bileğinizin üzerinde tutun.",
+   "Ön topuğunuzdan iterek arka ayağınızı öne getirin ve ayağa kalkın. Bacakları dönüşümlü çalıştırın."
+  ]
+ },
+ "gf-wall-sit": {
+  "n": "Duvarda Oturma",
+  "st": [
+   "Sırtınızı bir duvara dayayın ve ayaklarınızı yaklaşık 60 cm önünüze koyun.",
+   "Uyluklarınız yere paralel ve dizleriniz ayak bileklerinizin üzerinde olana kadar duvar boyunca aşağı kayın.",
+   "Sırtınızı duvara düz bir şekilde yaslı, ağırlığınızı topuklarınızda tutun.",
+   "Düzenli nefes alarak belirlenen süre boyunca bekleyin, ardından duvar boyunca yukarı kayın."
+  ]
+ },
+ "gf-step-up": {
+  "n": "Step-up",
+  "st": [
+   "Yaklaşık diz yüksekliğinde sağlam bir kutuya veya basamağa bakacak şekilde durun.",
+   "Bir ayağınızı tamamen kutunun üzerine koyun ve o topuktan iterek kutunun üzerine çıkın.",
+   "Diğer ayağınızı da yukarı getirin ve tepede dik durun.",
+   "Önce arkadaki bacakla, sonra öndeki bacakla aşağı inin. Tekrarlayın, ardından öndeki bacağı değiştirin."
+  ]
+ },
+ "gf-dead-hang": {
+  "n": "Barda Asılı Durma",
+  "st": [
+   "Barfiks barını, elleriniz yaklaşık omuz genişliğinde olacak şekilde üstten tutuşla kavrayın.",
+   "Kollarınız düz ve ayaklarınız yerden kesik şekilde asılı kalın.",
+   "Omuzlarınızı aktif tutun, kulaklarınıza doğru büzmeyin ve vücudunuzu sabit tutun.",
+   "Belirlenen süre boyunca bekleyin, ardından aşağı inin."
+  ]
+ },
+ "gf-negative-pull-up": {
+  "n": "Negatif Barfiks",
+  "st": [
+   "Barı üstten tutuşla kavrayarak, çeneniz barın üzerinde olacak şekilde zıplayın ya da bir basamakla yukarı çıkın.",
+   "Göğsünüz yukarıda, üst pozisyonda bir an bekleyin.",
+   "Kollarınız düzleşene kadar, üç ila beş saniye sürecek şekilde kendinizi olabildiğince yavaş indirin.",
+   "Aşağı inin, pozisyonunuzu toparlayın ve tekrarlayın."
+  ]
+ },
+ "gf-toes-to-bar": {
+  "n": "Toes to Bar",
+  "st": [
+   "Kollarınız düz şekilde barfiks barına asılın.",
+   "Karın kaslarınızı kasın ve düz kollarla barı aşağı doğru bastırarak düz bacaklarınızı kaldırın.",
+   "Ayak parmaklarınızı yukarı getirip ellerinizin arasından bara dokundurun.",
+   "Bacaklarınızı sallanmadan, kontrollü bir şekilde indirin."
+  ]
+ },
+ "gf-jumping-jack": {
+  "n": "Jumping Jack",
+  "st": [
+   "Ayaklarınız bitişik ve kollarınız yanlarınızda olacak şekilde dik durun.",
+   "Kollarınızı yanlardan baş üstüne doğru savururken ayaklarınızı omuz genişliğinden daha fazla açarak zıplayın.",
+   "Ayaklar bitişik ve kollar aşağıda olacak şekilde zıplayarak başlangıca dönün.",
+   "Düzenli bir ritim tutturun ve ayak tabanınızın ön kısmına yumuşakça inin."
+  ]
+ },
+ "gf-high-knees": {
+  "n": "Yüksek Diz Koşusu",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde dik durun.",
+   "Her dizinizi kalça yüksekliğine kadar kaldırarak yerinizde koşun.",
+   "Kollarınızı bacaklarınızla uyumlu şekilde sallayın ve ayak tabanınızın ön kısmında kalın.",
+   "Belirlenen süre boyunca göğsünüzü dik, core bölgenizi sıkı tutun."
+  ]
+ },
+ "gf-pike-push-up": {
+  "n": "Pike Şınav",
+  "st": [
+   "Şınav pozisyonunda başlayın, ardından ayaklarınızı ellerinize doğru yürütün ve kalçanızı yükseğe kaldırarak vücudunuzla ters bir V oluşturun.",
+   "Bacaklarınızı olabildiğince düz, başınızı kollarınızın arasında tutun.",
+   "Dirseklerinizi bükerek başınızın tepesini ellerinizin biraz önüne, yere doğru indirin.",
+   "Kollarınız düzleşene kadar tekrar yukarı itin. Hareket boyunca kalçanızı yüksekte tutun."
+  ]
+ },
+ "gf-lying-leg-raise": {
+  "n": "Yatarak Bacak Kaldırma",
+  "st": [
+   "Bacaklarınız düz, elleriniz yanlarınızda ya da kalçanızın altında olacak şekilde sırt üstü uzanın.",
+   "Belinizi yere bastırın ve düz bacaklarınızı tavanı gösterene kadar kaldırın.",
+   "Belinizi kavislendirmeden, bacaklarınızı yerin hemen üzerinde duracak şekilde yavaşça indirin.",
+   "Belirlenen tekrar sayısı kadar tekrarlayın."
+  ]
+ },
+ "gf-hollow-hold": {
+  "n": "Hollow Body Tutuşu",
+  "st": [
+   "Kollarınız baş üstünde düz, bacaklarınız bitişik olacak şekilde sırt üstü uzanın.",
+   "Belinizi yere bastırın ve omuzlarınızı, kollarınızı ve bacaklarınızı yerden birkaç santimetre kaldırın.",
+   "Vücudunuz muz gibi hafif bir kavis oluşturur; beliniz tüm süre boyunca yerde kalsın.",
+   "Düzenli nefes alarak belirlenen süre boyunca pozisyonu koruyun."
+  ]
+ },
+ "gf-bird-dog": {
+  "n": "Bird Dog",
+  "st": [
+   "Elleriniz omuzlarınızın, dizleriniz kalçanızın altında olacak şekilde dört ayak üstüne gelin.",
+   "Core bölgenizi sıkın ve bir kolunuzu öne uzatırken karşı bacağınızı dümdüz geriye uzatın.",
+   "Sırtınız düz ve kalçanız dengede olacak şekilde bir an bekleyin.",
+   "Dört ayak pozisyonuna dönün ve taraf değiştirin."
+  ]
+ },
+ "gf-hand-release-push-up": {
+  "n": "El Kaldırmalı Şınav",
+  "st": [
+   "Elleriniz omuzlarınızın altında ve vücudunuz düz bir çizgide olacak şekilde yüksek plank pozisyonunda başlayın.",
+   "Göğsünüz, kalçanız ve uyluklarınız yere değene kadar tamamen alçalın.",
+   "Ellerinizi yerden kaldırın ve kollarınızı yanlara açarak T şekli oluşturun, ardından tekrar omuzlarınızın altına getirin.",
+   "Vücudunuzu tek bir düz çizgi halinde tutarak plank pozisyonuna geri itin. Bu bir tekrardır."
+  ]
+ },
+ "gf-side-plank": {
+  "n": "Yan Plank",
+  "st": [
+   "Bacaklarınız düz ve üst üste, dirseğiniz omzunuzun altında olacak şekilde ön kolunuza dayanarak yan yatın.",
+   "Vücudunuz baştan ayaklara kadar düz bir çizgi oluşturacak şekilde kalçanızı kaldırın.",
+   "Kalçanızı yukarıda tutun; üstteki eliniz kalçanızda olsun ya da yukarı uzansın.",
+   "Belirlenen süre boyunca bekleyin, ardından taraf değiştirin."
+  ]
+ },
+ "gf-v-up": {
+  "n": "V-up",
+  "st": [
+   "Kollarınız baş üstünde düz ve bacaklarınız düz olacak şekilde sırt üstü uzanın.",
+   "Tek bir hareketle bacaklarınızı ve üst gövdenizi kaldırın, oturma kemiklerinizin üzerinde dengede kalarak ellerinizi ayak parmaklarınıza doğru uzatın.",
+   "Ayaklarınızın veya omuzlarınızın yere değmesine izin vermeden kontrollü bir şekilde geri alçalın.",
+   "Belirlenen tekrar sayısı kadar tekrarlayın."
+  ]
+ },
+ "gf-bicycle-crunch": {
+  "n": "Bisiklet Crunch",
+  "st": [
+   "Elleriniz hafifçe başınızın arkasında ve omuzlarınız yerden kalkık olacak şekilde sırt üstü uzanın.",
+   "Bir dizinizi göğsünüze doğru çekerken diğer bacağınızı alçakta uzatın.",
+   "Gövdenizi döndürerek karşı dirseğinizi bükülü dizinize doğru getirin.",
+   "Akıcı bir pedal çevirme hareketiyle taraf değiştirin."
+  ]
+ },
+ "gf-superman": {
+  "n": "Superman",
+  "st": [
+   "Kollarınız baş üstünde düz ve bacaklarınız düz olacak şekilde yüzüstü uzanın.",
+   "Kalça kaslarınızı sıkın ve düz bir bacağınızı ve karşı kolunuzu yerden birkaç santimetre kaldırın.",
+   "Bir an bekleyin, kontrollü şekilde indirin, ardından diğer bacağı ve kolu kaldırın; dönüşümlü devam edin.",
+   "Kalçanızı yerde tutun ve boynunuzu uzun tutun. Daha kolay: alnınızı ellerinizin üzerine koyun ve her seferinde tek bacak kaldırın. Daha zor: iki kolu ve iki bacağı birlikte kaldırın."
+  ]
+ },
+ "gf-sit-to-stand": {
+  "n": "Oturup Kalkma",
+  "st": [
+   "Sağlam bir sandalyenin ön kısmına oturun; ayaklarınız yere düz bassın ve kalça genişliğinde açık olsun, kollarınızı çaprazlayın ya da öne uzatın.",
+   "Göğsünüzü öne eğin ve mümkünse ellerinizi kullanmadan, tüm ayak tabanınızla iterek ayağa kalkın.",
+   "Tamamen dik durun, ardından yavaşça ve kontrollü bir şekilde tekrar oturun.",
+   "Gerekirse başta ellerinizi kolçaklardan destek alarak kullanın; haftalar içinde onlara daha az ihtiyaç duymayı hedefleyin."
+  ]
+ },
+ "gf-tandem-stance": {
+  "n": "Tandem Duruş",
+  "st": [
+   "Destek için dokunabileceğiniz bir tezgahın veya duvarın yanında durun.",
+   "Bir ayağınızı diğerinin tam önüne, topuk ayak parmaklarına değecek şekilde, ip üzerindeymiş gibi yerleştirin.",
+   "İleriye bakarak belirlenen süre boyunca dengede durun; desteğe yalnızca gerekirse dokunun.",
+   "Öndeki ayağı değiştirin ve tekrarlayın."
+  ]
+ },
+ "gf-single-leg-stance": {
+  "n": "Tek Ayak Üzerinde Durma",
+  "st": [
+   "Destek için dokunabileceğiniz bir tezgahın veya duvarın yanında durun.",
+   "Ağırlığınızı bir ayağınıza verin ve diğer ayağınızı yerden biraz kaldırın.",
+   "Belirlenen süre boyunca dengede durun; sallanırsanız bir parmak ucuyla desteğe dokunun.",
+   "Bacak değiştirin. Daha zor: desteği bırakın ya da başınızı yavaşça bir yandan diğer yana çevirin."
+  ]
+ },
+ "gf-heel-to-toe-walk": {
+  "n": "Topuk-Parmak Yürüyüşü",
+  "st": [
+   "Bir desteğe uzanabilecek şekilde bir koridorun bir ucunda ya da bir tezgahın yanında durun.",
+   "Her ayağınızın topuğunu diğer ayağınızın parmaklarının tam önüne koyarak ileri yürüyün.",
+   "Ayaklarınıza değil ileriye bakın ve sabit, yavaş bir tempo koruyun.",
+   "10 ila 20 adım yürüyün, dikkatlice dönün ve geri yürüyün."
+  ]
+ },
+ "gf-walk": {
+  "n": "Yürüyüş",
+  "st": [
+   "Başınız dik, omuzlarınız gevşek ve kollarınız doğal şekilde sallanarak dik yürüyün.",
+   "Topuğunuzun üzerine basın ve ayağınızı yuvarlayarak ayak parmaklarınızdan itin.",
+   "Tempolu bir yürüyüş için konuşabildiğiniz ama şarkı söyleyemediğiniz bir hız seçin."
+  ]
+ },
+ "gf-cycling": {
+  "n": "Bisiklet Sürme",
+  "st": [
+   "Seleyi, her pedal turunun en alt noktasında dizinizin yalnızca hafifçe bükülü kalacağı şekilde ayarlayın.",
+   "Gidonu hafifçe kavrayın, dirseklerinizi gevşek ve sırtınızı uzun tutun.",
+   "Pedalları akıcı daireler çizerek çevirin ve yokuşlarda sabit bir kadansı korumak için vites değiştirin.",
+   "Kask takın ve trafik kurallarına uyun."
+  ]
+ },
+ "gf-half-kneeling-wall-rotation": {
+  "n": "Yarım Diz Çökerek Duvar Rotasyonu",
+  "st": [
+   "Yanınız duvara dönük olacak şekilde tek dizinizin üzerine çökün ve kollarınızı omuz yüksekliğinde önünüze düz uzatın.",
+   "Kalçanızı önde sabit tutun ve üstteki kolunuzu vücudunuzun üzerinden arkanızdaki duvara doğru açın, gözlerinizle elinizi takip edin.",
+   "Yalnızca üst sırtınızdan dönün; belinizi ve kalçanızı sabit tutun.",
+   "Kontrollü bir şekilde geri dönün ve tekrarlayın, ardından taraf değiştirin."
+  ]
+ },
+ "gf-knee-to-wall-ankle-mobilization": {
+  "n": "3 Yönlü Dizi Duvara Değdirme",
+  "st": [
+   "Duvara bakacak şekilde kısa bir split duruşunda durun; öndeki ayağınızın parmakları duvardan birkaç santimetre uzakta olsun.",
+   "Ön topuğunuzu yerde tutarak ön dizinizi öne doğru sürün ve ayak parmaklarınızın tam üzerinden duvara değdirin.",
+   "Aynı hareketi ayağınızın dış tarafına, ardından iç tarafına doğru tekrarlayın.",
+   "Ayak bileğiniz açıldıkça ayağınızı geriye alın; bacak değiştirin."
+  ]
+ },
+ "gf-90-90-active-hamstring": {
+  "n": "90/90 Aktif Arka Bacak Esnetme",
+  "st": [
+   "Yere sırt üstü uzanın.",
+   "Sağ veya sol bacağınızı kalçadan 90 derece bükülü, dizi de 90 derece bükülü olacak şekilde yukarı kaldırın.",
+   "Omuzlarınızı yerde düz tutarken bacağınızın arkasını iki elinizle kavrayın.",
+   "Ayağınızı kendinize doğru çekin (dorsifleksiyon) ve yukarıdaki bacağın dizini olabildiğince uzatın.",
+   "2 sayı boyunca bekleyin ve dizi tekrar 90 dereceye bükün.",
+   "Kaçının: karşı dizin bükülmesine izin vermekten; kalçayı 90 derecenin altına ya da ötesine götürmekten."
+  ]
+ },
+ "gf-arm-circles": {
+  "n": "Kol Çevirme",
+  "st": [
+   "Kollarınız yanlara uzatılmış ve avuç içleriniz yukarı bakacak şekilde durun.",
+   "Kollarınızı saat yönünde çevirin ve çemberin boyutunu giderek büyütün.",
+   "Kaçının: avuç içlerini yukarıda tutmamaktan."
+  ]
+ },
+ "gf-cat-camel": {
+  "n": "Kedi-Deve",
+  "st": [
+   "Elleriniz omuzlarınızın, dizleriniz kalçanızın altında olacak şekilde dört ayak üstünde başlayın.",
+   "Çenenizi ve leğeninizi içe alarak sırtınızı tavana doğru yuvarlayın.",
+   "Ardından karnınızı aşağı bırakın, göğsünüzü ve kuyruk sokumunuzu kaldırarak sırtınızı kavislendirin.",
+   "Nefesinize eşlik ederek iki pozisyon arasında yavaşça hareket edin."
+  ]
+ },
+ "gf-childs-pose": {
+  "n": "Çocuk Pozu",
+  "st": [
+   "Ayak başparmaklarınız bitişik, dizleriniz açık olacak şekilde diz çökün.",
+   "Kalçanızı topuklarınıza doğru geriye oturtun ve göğsünüz yere doğru inene kadar ellerinizi öne yürütün.",
+   "Alnınızı yere bırakın ve kollarınızla uzağa uzanın.",
+   "Yavaşça nefes alın ve pozisyonu koruyun."
+  ]
+ },
+ "gf-90-90-hip-switch": {
+  "n": "90/90 Kalça Geçişi",
+  "st": [
+   "Dizleriniz bükülü ve ayaklarınız kalça genişliğinden daha açık olacak şekilde dik oturun; gerekirse ellerinizi arkanıza koyun.",
+   "İki dizinizi de bir yana indirin; öndeki ve arkadaki bacak her biri 90 derecelik bir açı oluştursun.",
+   "Dizlerinizi kaldırın ve diğer tarafa çevirin.",
+   "Göğsünüzü dik tutun ve akıcı bir şekilde bir yandan diğer yana hareket edin."
+  ]
+ },
+ "gf-couch-stretch": {
+  "n": "Kanepe Esnetmesi",
+  "st": [
+   "Sırtınız bir duvara, sehpaya veya kanepeye dönük olacak şekilde diz çökün ve bir kaval kemiğinizi ona dayayın, diziniz bir minderin üzerinde olsun.",
+   "Diğer ayağınızı öne atarak lunge pozisyonuna gelin.",
+   "Arka bacağınızın kalça kasını sıkın ve kalçanızın ve uyluğunuzun ön kısmında gerilme hissedene kadar göğsünüzü dikleştirin.",
+   "Pozisyonu koruyun, ardından bacak değiştirin."
+  ]
+ },
+ "gf-cross-body-shoulder-stretch": {
+  "n": "Göğüs Önünden Omuz Esnetme",
+  "st": [
+   "Bir kolunuzu göğsünüzün önünden dümdüz karşıya getirin.",
+   "Diğer elinizle dirseğin üst kısmından tutun ve kendinize doğru nazikçe çekin.",
+   "Omzunuzu aşağıda, kulağınızdan uzakta tutun.",
+   "Pozisyonu koruyun, ardından kol değiştirin."
+  ]
+ },
+ "gf-figure-4-stretch": {
+  "n": "4 Figürü Esnetme",
+  "st": [
+   "Dizleriniz bükülü olacak şekilde sırt üstü uzanın.",
+   "Bir ayak bileğinizi karşı dizinizin üzerine çaprazlayın.",
+   "Ellerinizi aradan geçirerek alttaki uyluğun arkasından tutun, ardından kalçanızda gerilme hissedene kadar göğsünüze doğru çekin.",
+   "Pozisyonu koruyun, ardından taraf değiştirin."
+  ]
+ },
+ "gf-half-kneeling-ankle-mobilization": {
+  "n": "Yarım Diz Çökerek Ayak Bileği Mobilizasyonu",
+  "st": [
+   "Yarım diz çökme pozisyonuna geçin.",
+   "Sırtınızı düz tutun; iki diziniz de 90° bükülü olacak.",
+   "Öndeki ayağınızın dış tarafına, serçe parmağın yakınına bir PVC çubuk yerleştirin.",
+   "PVC çubuğu yere doğru bastırın ve karın kaslarınızı devreye sokun.",
+   "Öndeki ayağınızın topuğunu yere düz basılı tutun.",
+   "Dizinizi PVC çubuğun dış tarafına doğru sürün.",
+   "Kaçının: topukların yerden kalkmasından."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-rotation": {
+  "n": "Yarım Diz Çökerek Rotasyonlu Kalça Fleksör Esnetme",
+  "st": [
+   "Sağ ayağınız yere düz basılı ve sol diziniz yerde olacak şekilde diz çökme pozisyonunda olun.",
+   "Bir PVC çubuğu omuzlarınızın arkasına yatay olarak yerleştirin; öndeki ve arkadaki bacağınız 90 derece bükülü olsun.",
+   "Core bölgenizi sıkın, PVC çubuğu hafifçe aşağı çekin ve öndeki bacağınıza doğru dönün.",
+   "Esnetilen taraftaki kalça kasını aktive edin ve öndeki bacağınızın dizini ayak bileğinizin üzerinde tutun.",
+   "Kaçının: kalça kasını sıkmak yerine öne eğilmekten."
+  ]
+ },
+ "gf-seated-hip-cross-stretch": {
+  "n": "Oturarak Çapraz Kalça Esnetme",
+  "st": [
+   "İki bacağınız düz olacak şekilde oturun.",
+   "Bir ayağınızı diğer dizinizin üzerinden çaprazlayın ve yere basın.",
+   "Bükülü dizinizi göğsünüze doğru sarın ve dik oturarak göğsünüzü bükülü dizinize doğru çevirin.",
+   "Pozisyonu koruyun, ardından taraf değiştirin."
+  ]
+ },
+ "gf-supine-knee-crossover": {
+  "n": "Sırt Üstü Diz Çaprazlama",
+  "st": [
+   "Kollarınız yanlara açık olacak şekilde sırt üstü uzanın.",
+   "Bir dizinizi bükün ve vücudunuzun üzerinden yere doğru düşmesine izin verin.",
+   "İki omzunuzu da yerde tutun ve başınızı dizinizin tersine çevirin.",
+   "Pozisyonu koruyun, geri dönün ve taraf değiştirin."
+  ]
+ },
+ "gf-seated-hip-internal-rotation": {
+  "n": "Oturarak Kalça İç Rotasyonu",
+  "st": [
+   "Dizleriniz bükülü ve ayaklarınız kalça genişliğinden daha açık olacak şekilde, ellerinize yaslanarak geriye doğru oturun.",
+   "Bir dizinizin içeriye, yere doğru düşmesine izin vererek o kalçanızı içe döndürün.",
+   "Dizinizi tekrar yukarı getirin ve diğer dizinizle tekrarlayın.",
+   "Ayaklarınızı yerinde tutun ve yavaşça hareket edin."
+  ]
+ },
+ "gf-passive-strap-hamstring-stretch": {
+  "n": "Kayış ile Yatarak Arka Bacak Esnetme",
+  "st": [
+   "Sırt üstü uzanın ve bir ayağınızın etrafına bir kayış ya da havlu geçirin.",
+   "Diğer bacağınızı yerde düz tutarak o bacağınızı tavana doğru uzatın.",
+   "Uyluğunuzun arkasında gerilme hissedene kadar kayışla bacağınızı kendinize doğru nazikçe çekin.",
+   "Pozisyonu koruyun, ardından bacak değiştirin."
+  ]
+ },
+ "gf-seated-tibialis-stretch": {
+  "n": "Oturarak Kaval Kası Esnetme",
+  "st": [
+   "Bir bacağınız düz olacak şekilde oturun ve diğer ayak bileğinizi o dizin üzerine çaprazlayın.",
+   "Çaprazlanan ayağın üst kısmını tutun ve ayak parmaklarını aşağı ve içe doğru çekin.",
+   "Kaval kemiğinizin ön kısmı boyunca gerilmeyi hissedin.",
+   "Pozisyonu koruyun, ardından taraf değiştirin."
+  ]
+ },
+ "gf-kneeling-wrist-stretch": {
+  "n": "Diz Çökerek Bilek Esnetme",
+  "st": [
+   "Dört ayak üstüne gelin ve ellerinizi parmaklarınız dizlerinize doğru bakacak şekilde çevirin.",
+   "Avuç içlerinizi yerde düz tutarak, ön kollarınızda gerilme hissedene kadar kalçanızı nazikçe geriye oturtun.",
+   "Yavaşça öne ve arkaya sallanın, ardından ellerinizin sırtı yerde olacak şekilde deneyin.",
+   "Ağrı hissetmeyecek şekilde çalışın."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-stretch": {
+  "n": "Yarım Diz Çökerek Kalça Fleksör Esnetme",
+  "st": [
+   "Denge için yanınızda dik tuttuğunuz bir süpürge sapı ya da PVC çubukla tek dizinizin üzerine çökün.",
+   "Leğeninizi içe alın ve yerdeki bacağınızın kalça kasını sıkın.",
+   "Kalçanızın ön kısmında gerilme hissedene kadar kalçanızı öne kaydırın; gerilmeyi derinleştirmek için aynı taraftaki kolunuzu baş üstüne uzatın.",
+   "Pozisyonu koruyun, ardından taraf değiştirin."
+  ]
+ },
+ "gf-dowel-hip-hinge": {
+  "n": "Çubuk ile Hip Hinge",
+  "st": [
+   "Bir süpürge sapını ya da PVC çubuğu üstten tutuşla uyluklarınızın önünde tutarak durun.",
+   "Dizlerinizi hafifçe gevşetin ve kalçanızı geriye itin; sırtınız düz şekilde çubuğu uyluklarınız boyunca aşağı kaydırın.",
+   "Arka bacak kaslarınızda gerilme hissedene kadar inin, ardından kalçanızı öne sürerek doğrulun.",
+   "Hareket boyunca sırtınızı düz tutun."
+  ]
+ },
+ "gf-standing-quad-stretch": {
+  "n": "Ayakta Ön Bacak Esnetme",
+  "st": [
+   "Dik durun ve bir dizinizi bükerek topuğunuzu kalçanıza doğru getirin.",
+   "Ayak bileğinizi aynı taraftaki elinizle tutun.",
+   "Dizlerinizi bitişik tutun ve uyluğunuzun ön kısmında gerilme hissedene kadar kalçanızı hafifçe öne itin.",
+   "Pozisyonu koruyun, ardından bacak değiştirin."
+  ]
+ },
+ "gf-side-sitting-forward-lean": {
+  "n": "Yan Oturuşta Öne Eğilme",
+  "st": [
+   "Bir bacağınız önünüzde, diğeri arkanızda, ikisi de yaklaşık 90 derece bükülü olacak şekilde oturun.",
+   "Ön kaval kemiğinizin üzerinde dik oturun.",
+   "Kalçanızda gerilme hissedene kadar sırtınızı uzun tutarak kalçadan öne, ön bacağınızın üzerine eğilin.",
+   "Pozisyonu koruyun, ardından taraf değiştirin."
+  ]
+ },
+ "gf-slant-board-calf-stretch": {
+  "n": "Eğimli Tahtada Baldır Esnetme",
+  "st": [
+   "Topuklarınız ayak parmaklarınızdan daha alçakta olacak şekilde eğimli bir tahtaya ya da basamağa çıkın.",
+   "Bacaklarınızı düz ve vücudunuzu dik tutun.",
+   "Baldırlarınızda gerilme hissedene kadar kalçanızı hafifçe öne eğin.",
+   "Pozisyonu koruyun, ardından baldırın alt kısmını esnetmek için dizlerinizi biraz bükün."
+  ]
+ },
+ "gf-star-stretch": {
+  "n": "Yıldız Esnetmesi",
+  "st": [
+   "Ayaklarınız geniş açık ve kollarınız yanlara uzatılmış şekilde durun.",
+   "Bir elinizi karşı ayağınıza doğru indirirken diğer kolunuzu yukarı uzatın.",
+   "Yıldız pozisyonuna dönün ve diğer tarafa tekrarlayın.",
+   "Bacaklarınızı düz tutun ama dizlerinizi kilitlemeyin."
+  ]
+ },
+ "gf-overhead-strap-triceps-stretch": {
+  "n": "Kayış ile Baş Üstü Triseps Esnetme",
+  "st": [
+   "Bir elinizde bir kayış ya da havlu tutun ve dirseğiniz yukarıyı gösterecek şekilde başınızın arkasına sarkıtın.",
+   "Diğer elinizi sırtınızın arkasına uzatın ve kayışı yakalayın.",
+   "Üstteki kolu esnetmek için alttaki elinizle nazikçe aşağı çekin.",
+   "Pozisyonu koruyun, ardından taraf değiştirin."
+  ]
+ },
+ "gf-sumo-squat-stretch": {
+  "n": "Sumo Squat Esnetmesi",
+  "st": [
+   "Ayaklarınız omuz genişliğinden daha açık ve ayak uçlarınız dışa dönük olacak şekilde durun.",
+   "Göğsünüz dik şekilde derin bir squat pozisyonuna inin.",
+   "Dizlerinizi dışa itmek için dirseklerinizi dizlerinizin iç tarafına bastırın.",
+   "Yavaşça nefes alarak pozisyonu koruyun."
+  ]
+ },
+ "gf-supine-knee-to-chest": {
+  "n": "Sırt Üstü Dizi Göğse Çekme",
+  "st": [
+   "İki bacağınız düz olacak şekilde sırt üstü uzanın.",
+   "Bir dizinizi iki elinizle göğsünüze çekin.",
+   "Diğer bacağınızı yerde düz tutun.",
+   "Pozisyonu koruyun, ardından bacak değiştirin."
+  ]
+ },
+ "gf-supine-leg-over": {
+  "n": "Sırt Üstü Bacak Aşırma",
+  "st": [
+   "Başınız yerde olacak şekilde sırt üstü uzanarak başlayın.",
+   "Ayaklarınız bitişik, kollarınız yanlara uzatılmış ve avuç içleriniz aşağı bakıyor olacak.",
+   "Omuzlarınızı yerde düz tutarken ayağınızı karşı elinize değdirmeye çalışın.",
+   "Bacakları dönüşümlü çalıştırın.",
+   "Kaçının: omuzların yerden kalkmasına izin vermekten; dizi bükmekten."
+  ]
+ },
+ "gf-supine-straight-leg-raise": {
+  "n": "Sırt Üstü Düz Bacak Kaldırma",
+  "st": [
+   "Yerde sırt üstü uzanarak başlayın.",
+   "Bir ayağınız yere düz basılı, diğer bacağınız uzatılmış olacak.",
+   "Kollarınız yanlara uzatılmış, avuç içleriniz aşağı bakıyor ve başınız yerde olacak.",
+   "Kalçanızı yerde, bacağınızı düz ve ayak parmaklarınızı kendinize doğru çekili tutarak bacağınızı olabildiğince yükseğe kaldırın.",
+   "Bacağınızı hızla yere doğru bırakın ve topuğunuz yere çarpmadan yaklaşık 5 cm önce durdurun.",
+   "Kaçının: ayak parmaklarını kendinize doğru çekmemekten; topuğu yere vurmaktan; kalçanın yerden kalkmasına izin vermekten."
+  ]
+ },
+ "gf-t-spine-heel-sit-reach": {
+  "n": "Topuklar Üzerinde Oturarak Göğüs Omurgası Rotasyonu",
+  "st": [
+   "Diz çökün ve kalçanızı topuklarınızın üzerine oturtun, ardından bir elinizi önünüzde yere koyun.",
+   "Diğer elinizi başınızın arkasına koyun.",
+   "Gözlerinizle takip ederek o dirseğinizi tavana doğru döndürün, ardından yerdeki kolunuza doğru indirin.",
+   "Tekrarlayın, ardından taraf değiştirin."
+  ]
+ },
+ "gf-t-spine-rib-grab": {
+  "n": "Kaburga Tutarak Göğüs Omurgası Rotasyonu",
+  "st": [
+   "Dizleriniz kalça yüksekliğine kadar bükülü ve kollarınız önünüzde düz olacak şekilde yan yatın.",
+   "Üstteki elinizi alt kaburgalarınızın üzerinde tutun.",
+   "Dizlerinizi bitişik tutarak üstteki omzunuzu arkanızdaki yere doğru döndürün.",
+   "Geri dönün ve tekrarlayın, ardından taraf değiştirin."
+  ]
+ },
+ "gf-trunk-circles": {
+  "n": "Gövde Çevirme",
+  "st": [
+   "Elleriniz kalçanızda ve ayaklarınız kalça genişliğinde açık olacak şekilde dik durarak başlayın.",
+   "Göğsünüz yere paralel olana kadar kalçadan öne eğilin.",
+   "Bacaklarınızı düz tutarak gövdenizi dairesel bir hareketle döndürün.",
+   "Belirlenen tekrar sayısına ulaştıktan sonra dönüş yönünü tersine çevirin.",
+   "Kaçının: sırtı yuvarlamaktan."
+  ]
+ },
+ "gf-trunk-flexion-extension": {
+  "n": "Gövde Fleksiyon ve Ekstansiyonu",
+  "st": [
+   "Elleriniz kalçanızda olacak şekilde dik durun.",
+   "Bacaklarınızı düz tutarak, sırtınızı yuvarlamadan kalçadan olabildiğince öne eğilin.",
+   "Kalçadan geriye doğru uzanın.",
+   "Kaçının: üst sırtı yuvarlamaktan."
+  ]
+ },
+ "gf-trunk-twists": {
+  "n": "Gövde Döndürme",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık ve kollarınız vücudunuzun yanlarına uzatılmış şekilde dik durun.",
+   "Omuzlarınızı kalçanızın üzerinde tutarak, döndüğünüz yönün tersindeki ayağınızın üzerinde pivot yaparak gövdenizi döndürün.",
+   "Karşı ayağınızın üzerinde pivot yaparak ters yöne dönün.",
+   "Kaçının: omuzları kalçanın üzerinde tutmamaktan; topuğu dışa açmamaktan."
+  ]
+ },
+ "gf-long-arm-chest-stretch": {
+  "n": "Düz Kol ile Göğüs Esnetme",
+  "st": [
+   "Bir direğin ya da kapı pervazının yanında durun ve kolunuz düz şekilde elinizi arkanızda omuz yüksekliğinde ona yerleştirin.",
+   "Yakın taraftaki ayağınızla öne adım atın.",
+   "Göğsünüzde ve kolunuzun ön kısmında gerilme hissedene kadar göğsünüzü yavaşça koldan uzağa çevirin.",
+   "Pozisyonu koruyun, ardından taraf değiştirin."
+  ]
+ },
+ "gf-4-way-bear-crawl": {
+  "n": "4 Yönlü Ayı Yürüyüşü",
+  "st": [
+   "Dizleriniz bükülü ve yerin hemen üzerinde havada olacak şekilde eller ve ayaklar üzerine gelin.",
+   "Karşı el ve ayağı birlikte hareket ettirerek birkaç adım öne doğru emekleyin.",
+   "Ardından yana, geriye ve diğer tarafa doğru emekleyin.",
+   "Sırtınızı düz ve dizlerinizi alçakta tutun."
+  ]
+ },
+ "gf-butt-kicks": {
+  "n": "Topukları Kalçaya Vurma",
+  "st": [
+   "Dik durarak başlayın.",
+   "Bir bacağınızı dizden geriye bükün, topuğunuzu kalçanıza olabildiğince yaklaştırmaya çalışırken aynı anda karşı kolunuzu kaldırın.",
+   "Diğer tarafta tekrarlayın ve dönüşümlü devam edin.",
+   "Kaçının: ayakları çok yavaş hareket ettirmekten; topuğu kalçanın altı yerine bele doğru savurmaktan."
+  ]
+ },
+ "gf-carioca": {
+  "n": "Karyoka",
+  "st": [
+   "Kollarınız yanlara uzatılmış ve avuç içleriniz yukarı bakacak şekilde dik durarak başlayın.",
+   "Sol ayağınızla sağ ayağınızın arkasına hızlı bir adım atın.",
+   "Sağ ayağınızı sol ayağınıza paralel olacak şekilde getirin, ardından sol ayağınızı sağ ayağınızın önünden çaprazlayın ve belirlenen mesafe boyunca tekrarlayın.",
+   "Hareket kalçadan gelir; üst gövde dönmemelidir.",
+   "Kaçının: üst gövdeyi döndürmekten."
+  ]
+ },
+ "gf-carioca-knee-drive": {
+  "n": "Diz Kaldırmalı Karyoka",
+  "st": [
+   "Kollarınız yanlara uzatılmış ve avuç içleriniz yukarı bakacak şekilde dik durarak başlayın.",
+   "Sol ayağınızla sağ ayağınızın arkasına hızlı bir adım atın.",
+   "Sağ ayağınızı dizinizi yükseğe kaldırarak sol ayağınıza paralel olacak şekilde getirin, ardından sol ayağınızı sağ ayağınızın önünden çaprazlayın ve belirlenen mesafe boyunca tekrarlayın.",
+   "Hareket kalçadan gelir; üst gövde dönmemelidir.",
+   "Kaçının: dizi kalça yüksekliğine kadar kaldırmamaktan."
+  ]
+ },
+ "gf-crab-walk": {
+  "n": "Yengeç Yürüyüşü",
+  "st": [
+   "Elleriniz ve ayaklarınız yerde, sırtınız yere dönük olacak şekilde başlayın.",
+   "Kalçanızı gökyüzüne doğru itmeye çalışın.",
+   "Gövdenizi düz tutarak sağ kolunuzu ve sol ayağınızı öne getirin ve belirlenen mesafeye ulaşana kadar hareketi dönüşümlü sürdürün.",
+   "Kaçının: kalçayı yere düşürmekten; başı geride tutmamaktan."
+  ]
+ },
+ "gf-crossover-lunge": {
+  "n": "Çapraz Lunge",
+  "st": [
+   "Ayaklarınız omuz genişliğinde açık ve elleriniz yanlarınızda olacak şekilde dik durarak başlayın.",
+   "Sol ayağınızı sağ ayağınızın önünden çaprazlayın.",
+   "Sağ dizinizi sol topuğunuzun arkasına getirerek aşağı çömelin.",
+   "Sol ayağınız yere düz basmalı ve sol diziniz ayak bileğinizin üzerinde olmalıdır.",
+   "Başlangıç pozisyonuna geri kalkın.",
+   "Kaçının: aynı çizgiye geri basmamaktan; çaprazlanan bacakla öne yeterince uzun adım atmamaktan."
+  ]
+ },
+ "gf-crossover-walk": {
+  "n": "Çapraz Adım Yürüyüşü",
+  "st": [
+   "Çömelmiş bir pozisyonda başlayın.",
+   "Bir bacağınızı diğerinin önünden çaprazlayın, ardından yana doğru adım atın.",
+   "Hareket boyunca kalçanız alçakta kalmalıdır.",
+   "Belirlenen mesafeyi tamamlayana kadar harekete devam edin.",
+   "Kaçının: kalçanın yükselmesine izin vermekten."
+  ]
+ },
+ "gf-diagonal-lunge": {
+  "n": "Çapraz Lunge (45°)",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde dik durarak başlayın.",
+   "Omuzlarınızı baktığınız yöne dönük tutarak bir bacağınızla 45 derecelik açıyla adım atın.",
+   "Ön ayağınızı yere düz basılı ve göğsünüzü dik tutarken kalçanızı yere doğru indirin.",
+   "Arka diziniz yere değmemelidir.",
+   "Ön bacağınızdan iterek başlangıç pozisyonuna dönün ve diğer tarafta tekrarlayın.",
+   "Kaçının: göğsü hareket yönüne doğru çevirmekten."
+  ]
+ },
+ "gf-fire-hydrants": {
+  "n": "Fire Hydrant",
+  "st": [
+   "Elleriniz omuzlarınızın, dizleriniz kalçanızın altında olacak şekilde dört ayak üstünde başlayın.",
+   "Dizinizi bükülü tutarak bir bacağınızı uyluğunuz yaklaşık kalça seviyesine gelene kadar yana kaldırın.",
+   "Kalçanızı yana yatırmadan kısa bir süre bekleyin, ardından kontrollü şekilde indirin.",
+   "Seti bitirin, ardından taraf değiştirin."
+  ]
+ },
+ "gf-frankenstein-walk": {
+  "n": "Frankenstein Yürüyüşü",
+  "st": [
+   "Elleriniz yanlarınızda olacak şekilde dik durarak başlayın.",
+   "Öne bir adım atın ve adım atmayan bacağınızı olabildiğince yükseğe dümdüz savururken karşı kolunuzla ayak ucuna uzanın.",
+   "Bacağınızı yere indirin, o bacakla öne adım atın ve diğer bacağınızı dümdüz yukarı savurarak karşı kolunuzla ayak ucuna uzanın.",
+   "Kaçının: arka bacakta parmak ucuna yükselmekten; savrulan bacağın dizini bükmekten."
+  ]
+ },
+ "gf-lateral-leg-swing": {
+  "n": "Yana Bacak Savurma",
+  "st": [
+   "Dik ve sabit durun.",
+   "Destek için bir duvardan yararlanabilirsiniz.",
+   "Bacağınızı vücudunuzdan uzağa doğru savurun.",
+   "Bacağınızı düz ve ayağınızı kendinize doğru çekili tutarak vücudunuzun önünden karşı tarafa savurun.",
+   "Bu hareketi tekrarlayın.",
+   "Kaçının: göğsü düşürmekten; kalçayı aşırı döndürmekten."
+  ]
+ },
+ "gf-front-leg-swing": {
+  "n": "Öne-Arkaya Bacak Savurma",
+  "st": [
+   "Bir eliniz duvarda ya da sabit bir yüzeyde olacak şekilde dik durabilirsiniz.",
+   "Göğsünüzün geriye düşmesine izin vermeden bir bacağınızı olabildiğince yükseğe öne savurun ve tek bir hareketle göğsünüz öne düşmeden arkanıza doğru savurun.",
+   "Kaçının: göğsün düşmesine izin vermekten."
+  ]
+ },
+ "gf-groiners": {
+  "n": "Groiner",
+  "st": [
+   "Şınav pozisyonunda başlayın.",
+   "Bir ayağınızı aynı taraftaki elinizin dış yanına getirin.",
+   "O ayağınızı geriye atın, ardından diğer ayağınızı karşı elinizin dış yanına getirin.",
+   "Kaçının: ayağı elin tam yanına getirmemekten; öne gelen ayağı yere düz basmamaktan."
+  ]
+ },
+ "gf-heel-toe-raises": {
+  "n": "Topuk ve Parmak Ucu Kaldırma",
+  "st": [
+   "Elleriniz kalçanızda ve ayaklarınız kalça genişliğinde açık olacak şekilde dik durun.",
+   "Önce ayak tabanınızın ön kısmına yükselin, ardından ayak parmaklarınızı yukarı çekerek topuklarınızın üzerine gelin.",
+   "Bu hareketi tekrarlayın.",
+   "Kaçının: ayak parmaklarını yukarı çekerken kalçayı geriye çıkarmaktan."
+  ]
+ },
+ "gf-highland-flings": {
+  "n": "Highland Fling",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık ve kollarınız vücudunuzun yanlarına uzatılmış şekilde dik durun.",
+   "Sol kolunuzu ve sol bacağınızı sağ kolunuzun ve sağ bacağınızın önünden çaprazlayın.",
+   "Hareketi dönüşümlü yaparak sağ kolunuzu ve sağ bacağınızı sol kolunuzun ve sol bacağınızın önünden çaprazlayın.",
+   "Kaçının: kolları ve bacakları yeterince açmamaktan."
+  ]
+ },
+ "gf-lateral-lunge": {
+  "n": "Yan Lunge",
+  "st": [
+   "Ayaklarınız bitişik ve elleriniz göğsünüzde olacak şekilde durun.",
+   "Yana doğru büyük bir adım atın; diğer bacağınız düz kalırken kalçanızı adım atan bacağınızın üzerine geriye oturtun.",
+   "Göğsünüzü dik, iki ayağınızı da öne dönük tutun.",
+   "İterek geri dönün ve diğer tarafa tekrarlayın."
+  ]
+ },
+ "gf-lateral-shuffle": {
+  "n": "Yana Kayma",
+  "st": [
+   "Kalçanız alçakta ve göğsünüz dik olacak şekilde atletik bir pozisyonda başlayın.",
+   "Atletik pozisyonu koruyarak yana doğru ilerleyin; arka ayağınızdan itin ve ayaklarınız arasındaki mesafeyi tüm süre boyunca aynı tutmaya çalışın.",
+   "Kaçının: öndeki bacağın ayağını dışa çevirmekten; topukları birbirine çarpmaktan."
+  ]
+ },
+ "gf-standing-side-bend": {
+  "n": "Ayakta Yana Eğilme",
+  "st": [
+   "Elleriniz kalçanızda ve ayaklarınız kalça genişliğinde açık olacak şekilde dik durun.",
+   "Yana eğilirken ayaklarınızı, kalçanızı ve başınızı öne dönük tutun.",
+   "Karşı tarafa eğilmeden önce başlangıç pozisyonuna dönün.",
+   "Kaçının: öne eğilmekten."
+  ]
+ },
+ "gf-lateral-squat-wave": {
+  "n": "Yana Squat Dalgası",
+  "st": [
+   "Ayaklarınız omuz genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Çömelin, ardından vücut ağırlığınızı arkadaki bacağınızın üzerinde tutarak yana adım atın.",
+   "Öndeki bacak uzandıkça vücut ağırlığınızı arkadaki bacaktan öndeki bacağa aktarın.",
+   "Hareket boyunca omuzlarınız ve ayak parmaklarınız öne dönük olacak.",
+   "Oraya ulaştığınızda arkadaki bacağınızı tekrar squat pozisyonuna getirin ve hareketi tekrarlayın.",
+   "Kaçının: göğsü düşürmekten; yükü bir bacaktan öndeki bacağa aktarmamaktan."
+  ]
+ },
+ "gf-lateral-step-squat": {
+  "n": "Yana Adımlı Squat",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Yana adım atın ve ayaklarınızı yere düz basılı, göğsünüzü dik tutarak squat pozisyonuna inin.",
+   "Tekrar ayağa kalkın, ayaklarınızı birleştirin ve hareketi tekrarlayın.",
+   "Kaçının: tekrar yana adım atmadan önce ayakları birleştirmemekten."
+  ]
+ },
+ "gf-long-strider": {
+  "n": "Uzun Adım",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde dik durarak başlayın.",
+   "Karşı kolunuzu ve bacağınızı öne uzatın.",
+   "Yerinizde kalarak kolları ve bacakları dönüşümlü çalıştırın.",
+   "Kaçının: aynı taraftaki kolu ve bacağı kullanmaktan."
+  ]
+ },
+ "gf-lunge-power-skip": {
+  "n": "Güçlü Sekmeli Lunge",
+  "st": [
+   "Dik durarak başlayın.",
+   "Göğsünüzü dik tutarak öne doğru bir adım atıp lunge pozisyonuna gelin.",
+   "Arka bacağınızı kaldırırken ön bacağınızdan güçlü bir şekilde itin.",
+   "Yere inin ve kaldırdığınız bacak bu kez öndeki bacak olacak şekilde lunge pozisyonuna dönün.",
+   "Kaçının: göğsü düşürmekten; yukarı yerine öne doğru itmekten."
+  ]
+ },
+ "gf-plank-leg-extension": {
+  "n": "Plankta Bacak Uzatma",
+  "st": [
+   "Elleriniz omuzlarınızın altında ve ayaklarınız kalça genişliğinde açık olacak şekilde şınav pozisyonunda başlayın.",
+   "Düz bir bacağınızı aynı taraftaki elinize doğru ya da bacağınızı düz tutabildiğiniz kadar yükseğe getirin ve topuğunuzu yere değdirin.",
+   "Bacağınızı başlangıç pozisyonuna geri getirin ve karşı tarafta tekrarlayın.",
+   "Kaçının: hareket eden bacağın dizini bükmekten; aktif plank pozisyonunu korumamaktan."
+  ]
+ },
+ "gf-plank-hand-raise": {
+  "n": "Plankta Kol Kaldırma",
+  "st": [
+   "Elleriniz omuzlarınızın altında ve ayaklarınız hafifçe açık olacak şekilde yüksek plank pozisyonunda başlayın.",
+   "Core bölgenizi sıkın ve bir kolunuzu önünüze dümdüz kaldırın.",
+   "Kalçanızı dengede ve sabit tutun, ardından elinizi yere koyun.",
+   "Kolları dönüşümlü çalıştırın."
+  ]
+ },
+ "gf-prone-leg-over": {
+  "n": "Yüzüstü Bacak Aşırma",
+  "st": [
+   "Kollarınız yanlara açık olacak şekilde yüzüstü uzanın.",
+   "Bir bacağınızı kaldırın ve kalçanızın dönmesine izin vererek vücudunuzun üzerinden karşı elinize doğru savurun.",
+   "Geri dönün ve diğer bacağınızla tekrarlayın.",
+   "Göğsünüzü olabildiğince alçakta tutun."
+  ]
+ },
+ "gf-scorpion": {
+  "n": "Akrep",
+  "st": [
+   "Elleriniz, dizleriniz ve ayak parmaklarınız yere temas edecek şekilde dört ayak üstünde başlayın.",
+   "Omuzlarınızı yere paralel tutarak, dizinizdeki 90 derecelik bükülmeyi ve ayağınızın kendinize doğru çekili halini koruyarak bir bacağınızı olabildiğince yükseğe kaldırın.",
+   "Kaçının: omuzları ya da kalçayı döndürmekten; ayak ucunu gevşetmekten; dizdeki 90 derecelik bükülmeyi korumamaktan."
+  ]
+ },
+ "gf-side-slide-arm-swing": {
+  "n": "Kol Savurmalı Yana Kayma",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Yana doğru kayarak ilerleyin; kollarınızın serbestçe sallanmasına, önünüzde ve baş üstünde çaprazlanmasına izin verin.",
+   "Hareket boyunca kollarınızı gevşek tutun.",
+   "Kaçının: kalçayı döndürmekten."
+  ]
+ },
+ "gf-single-leg-balance-reach": {
+  "n": "Tek Bacak Denge ve Uzanma",
+  "st": [
+   "Elleriniz yanlarınızda olacak şekilde dik durarak başlayın.",
+   "Bir ayağınızı yerde tutarak kalçadan öne eğilin ve diğer bacağınızın dümdüz geriye yükselmesine izin verin.",
+   "Uzatılan bacak kalçanızla aynı hizada, omuzlarınız yere paralel olmalıdır.",
+   "Bacağınızı indirin, öne adım atın ve diğer tarafta tekrarlayın.",
+   "Kaçının: kalçayı ve/veya omuzları döndürmekten."
+  ]
+ },
+ "gf-spiderman-crawl": {
+  "n": "Spiderman Emeklemesi",
+  "st": [
+   "Şınav pozisyonunda başlayın.",
+   "Sağ dizinizi sağ dirseğinize doğru getirirken sol kolunuzu öne uzatın.",
+   "Sağ kolunuzla öne uzanın ve sol dizinizi sol dirseğinize doğru getirin.",
+   "Belirlenen mesafeyi tamamlayana kadar hareketi dönüşümlü sürdürün.",
+   "Kaçının: aynı taraftaki kol ve bacakla aynı anda uzanmaktan."
+  ]
+ },
+ "gf-split-jack": {
+  "n": "Öne Açılan Split Jack",
+  "st": [
+   "Ayaklarınız bitişik ve elleriniz yanlarınızda olacak şekilde başlayın.",
+   "Jumping jack'teki gibi kollarınızı başınızın üzerinde çaprazlarken bir ayağınızı geriye, diğerini öne alın.",
+   "Kaçının: dirsekleri bükmekten; öne çaprazlanan eli dönüşümlü değiştirmemekten."
+  ]
+ },
+ "gf-split-squat-drops": {
+  "n": "Split Squat Düşüşü",
+  "st": [
+   "Ayaklarınız bitişik olacak şekilde ayakta başlayın.",
+   "Dizinizi ayak bileğinizin üzerinde, ön ayağınızı yere düz basılı ve arka dizinizi yerden yukarıda tutarak lunge pozisyonuna inin.",
+   "Tek bir hareketle zıplayarak başlangıç pozisyonuna dönün ve hareketi diğer tarafta tekrarlayın.",
+   "Kaçının: arka dizin yere çarpmasına izin vermekten."
+  ]
+ },
+ "gf-squat-to-stand": {
+  "n": "Squat'tan Ayağa Kalkma",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Aşağı çömelin ve iki elinizi ayaklarınızın arasında yere düz koyun.",
+   "Ellerinizi yerde düz tutarken ayağa doğru kalkın ve kalçanızı olabildiğince yukarı itin; tepede 2 sayı bekleyin ve başlangıç pozisyonuna dönün.",
+   "Kaçının: ellerin yerden kalkmasından."
+  ]
+ },
+ "gf-walking-knee-hug": {
+  "n": "Yürürken Dizi Göğse Çekme",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Bir dizinizi yukarı kaldırın ve iki elinizle kavrayın; destek bacağınızın ayağını yere düz basılı tutarken dizinizi göğsünüze çekin.",
+   "Kaldırdığınız bacağı indirin ve o bacağın üzerine adım atın.",
+   "Ardından diğer dizinizi göğsünüze doğru getirin.",
+   "Kaçının: göğsü düşürmekten; ayağı kendinize doğru çekmemekten; kalçanın içe doğru yuvarlanmasına izin vermekten."
+  ]
+ },
+ "gf-walking-leg-cradle": {
+  "n": "Yürürken Bacak Beşiği",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Bir bacağınızı yukarı kaldırın; bir elinizle ayak bileğinizi tutun, diğer elinizi dizinize koyun.",
+   "Destek bacağınızın ayağını yere düz basılı tutarken ayak bileğinizi hafifçe yukarı çekin ve dizinizi aşağı bastırın.",
+   "Kaldırdığınız bacağı indirin ve o bacağın üzerine adım atın.",
+   "Diğer bacağınızı yukarı kaldırın ve egzersizi tekrarlayın.",
+   "Kaçının: göğsü düşürmekten."
+  ]
+ },
+ "gf-walking-lunge-elbow-to-instep": {
+  "n": "Dirseği Ayak İçine Getirmeli Yürüyen Lunge",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Bir bacağınızla adım atın ve arka bacağınızı düz, ön dizinizi ayak parmaklarınızın gerisinde ve ön ayağınızı yere düz basılı tutarak kalçanızı yere doğru indirin.",
+   "Öne giden bacağın karşı taraftaki elini yere düz koyun.",
+   "Diğer dirseğinizi lunge yapan dizinizin iç tarafına getirin.",
+   "Başlangıç pozisyonuna dönün, ardından diğer bacakla tekrarlayın.",
+   "Kaçının: üst sırttan içe dönmekten; arka bacağı uzun tutmamaktan."
+  ]
+ },
+ "gf-walking-lunge-side-reach": {
+  "n": "Yana Uzanmalı Yürüyen Lunge",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Bir bacağınızla adım atın ve arka bacağınızı düz, ön dizinizi ayak parmaklarınızın gerisinde, ön ayağınızı yere düz basılı ve göğsünüzü dik tutarak kalçanızı yere doğru indirin.",
+   "Lunge'un en alt noktasında, öndeki bacağın karşı taraftaki eliyle olabildiğince yukarı, ardından yana doğru uzanın.",
+   "Öndeki bacağınızın üzerine kalkın ve diğer tarafta tekrarlayın.",
+   "Kaçının: ön ayağı yere düz basılı tutmamaktan; yana uzanmadan önce yukarı uzanmamaktan."
+  ]
+ },
+ "gf-walking-quad-stretch": {
+  "n": "Yürürken Ön Bacak Esnetme",
+  "st": [
+   "Ayaklarınız bitişik olacak şekilde ayakta başlayın.",
+   "Bir bacağınızı önünüzde kaldırın, ayak bileğinizi kavrayın ve ayağınızı arkanıza doğru çekin.",
+   "Göğsünüzü dik, dizlerinizi bitişik tutun ve 1 sayı bekleyin.",
+   "Ayağınızı indirin, öne adım atın ve diğer tarafta tekrarlayın.",
+   "Kaçının: kaldırılan bacağın dizini yana açmaktan; göğsün öne düşmesine izin vermekten."
+  ]
+ },
+ "gf-box-depth-jump": {
+  "n": "Derinlik Sıçraması",
+  "st": [
+   "Ayak parmaklarınız kenarda olacak şekilde kutunun üzerinde durarak başlayın.",
+   "Bir bacağınızla, sanki bir tahtanın ucundan yürüyüp iniyormuş gibi kutudan aşağı adım atın.",
+   "İnişin etkisini sönümlemek için kalçanızı ve dizlerinizi bükerek yere inin.",
+   "Alt pozisyondan olabildiğince yükseğe dümdüz zıplayın.",
+   "Kaçının: iki ayakla aynı anda yere inmemekten; inişin alt noktasında çok uzun kalmaktan."
+  ]
+ },
+ "gf-box-jump": {
+  "n": "Kutuya Sıçrama",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık ve ayak parmaklarınız ön kenardan 10 ila 15 cm uzakta olacak şekilde bir kutuya bakarak durun.",
+   "Kalçadan eğilin ve alt noktadan tek bir güçlü hareketle kollarınızı savurarak kalçanızı yukarı doğru uzatın.",
+   "Tüm ayak tabanınızla kutunun üzerine inin ve inişin kuvvetini sönümlemek için yine kalçanızı ve dizlerinizi bükün.",
+   "Kutudan adım atarak inin ve belirlenen tekrar sayısı kadar tekrarlayın.",
+   "Kaçının: ayakları tamamen kutunun üzerine indirmemekten; inişte kuvveti sönümlememekten; parmak uçlarında kalmaktan."
+  ]
+ },
+ "gf-single-leg-box-tuck-jump": {
+  "n": "Tek Bacakla Kutudan Dizleri Çekerek Sıçrama",
+  "st": [
+   "Bir ayağınız üzerinde olacak şekilde bir kutuya ya da sabit bir yüzeye bakarak durun.",
+   "Ayağınızı topuğunuz tamamen kutunun üzerinde ve diziniz ile kalçanız 90 derecede ya da biraz altında olacak şekilde yerleştirin.",
+   "Kutunun üzerindeki bacağınızdan iterek olabildiğince yükseğe zıplamaya çalışın ve yerdeki bacağınızı kalça yüksekliğine kadar kaldırın.",
+   "Aynı ayağınızı başladığınız kutunun üzerine geri koyarak inin ve yumuşakça başlangıç pozisyonuna dönün.",
+   "Kaçının: kutunun çok yüksek olmasından; ön ayağı tamamen kutunun üzerine koymamaktan; vücudu öne arkaya sallamaktan."
+  ]
+ },
+ "gf-lateral-box-jump": {
+  "n": "Yana Kutu Sıçraması",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde alçak bir kutunun yanında durun.",
+   "Çeyrek squat pozisyonuna inin ve yana doğru kutunun üzerine zıplayarak iki ayağınızla yumuşakça inin.",
+   "Adım atarak ya da zıplayarak aşağı inin ve tekrarlayın.",
+   "Dizleriniz bükülü şekilde inin ve her sette taraf değiştirin."
+  ]
+ },
+ "gf-lateral-squat-jump": {
+  "n": "Yana Squat Sıçraması",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Kalçanızı ve omuzlarınızı baktığınız yöne dönük tutarak sağa ya da sola olabildiğince uzağa zıplayın.",
+   "Yere indiğinizde göğsünüzü dik tutarak kalçanızı ve dizlerinizi bükün ve kuvveti sönümleyin.",
+   "Yere iner inmez başlangıç pozisyonunuza geri zıplamaya çalışın.",
+   "Kaçının: kilitli dizle yere inmekten; inişin kuvvetini sönümlememekten; parmak uçlarında kalmaktan."
+  ]
+ },
+ "gf-pike-jump": {
+  "n": "Pike Sıçraması",
+  "st": [
+   "Ayaklarınız bitişik ve kollarınız yanlarınızda olacak şekilde durun.",
+   "Dümdüz yukarı zıplayın ve düz bacaklarınızı önünüzde kaldırarak ellerinizi ayak parmaklarınıza doğru uzatın.",
+   "Bacaklarınızı altınıza geri getirin ve yumuşakça inin.",
+   "Pozisyonunuzu toparlayın ve tekrarlayın."
+  ]
+ },
+ "gf-split-squat-jump-combo": {
+  "n": "Split Squat Sıçrama Kombinasyonu",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Olabildiğince yükseğe zıplayın ve göğsünüzü dik tutarak, kalçanızı yere doğru indirip split squat pozisyonuna inin.",
+   "Alt pozisyondan öndeki ayağı değiştirerek yukarı zıplayın.",
+   "İnerken kalçanızı yere doğru indirin ve göğsünüzü dik tutun.",
+   "Alt pozisyondan zıplayın ve ayaklarınız kalça genişliğinde açık şekilde squat pozisyonuna inin; kalçanızı yere doğru indirip göğsünüzü dik tutun.",
+   "Kaçının: kilitli dizle yere inmekten; inişin kuvvetini sönümlememekten; parmak uçlarında kalmaktan; göğsü düşürmekten."
+  ]
+ },
+ "gf-triple-extension-jump": {
+  "n": "Üçlü Ekstansiyon Sıçraması",
+  "st": [
+   "Barı, elleriniz omuz genişliğinden biraz daha açık ve üstten tutuşla, uyluk ortası hizasında tutun.",
+   "Ayaklarınız kalça genişliğinde açık olacak.",
+   "Bar diz kapağınızın hemen üzerine gelene kadar kalçadan eğilin.",
+   "Tek bir hareketle kalçanızı, dizlerinizi ve ayak bileklerinizi güçlü bir şekilde uzatın.",
+   "Hareketin en üst noktasında omuzlarınızı olabildiğince yukarı kaldırın.",
+   "Yandan bakıldığında kalçanız, dizleriniz ve ayak bilekleriniz tamamen uzanmış ve düz bir çizgide olmalıdır.",
+   "Hareketin patlayıcı doğası nedeniyle gövdeniz kalçanızın biraz gerisinde kalabilir.",
+   "Kaçının: kollarla çekmekten; çok yavaş hareket etmekten; üçlü ekstansiyonu tamamlamamaktan."
+  ]
+ },
+ "gf-traveling-push-up": {
+  "n": "Yürüyen Şınav",
+  "st": [
+   "Şınav pozisyonunda başlayın.",
+   "Bir şınav çekin, ardından ellerinizi ve ayaklarınızı bir adım yana yürütün.",
+   "Bir şınav daha çekin ve ilerlemeye devam edin.",
+   "Hareket ederken vücudunuzu düz tutun."
+  ]
+ },
+ "gf-depth-push-up": {
+  "n": "Derinlik Şınavı",
+  "st": [
+   "İki alçak bloğu ya da diski omuz genişliğinde yerleştirin ve elleriniz üzerlerinde olacak şekilde şınav pozisyonunda başlayın.",
+   "Göğsünüzü blokların arasına, el seviyesinin altına indirin.",
+   "Güçlü bir şekilde yukarı itin, ellerinizi sıçratarak yere indirin ve tekrar blokların üzerine geri getirin.",
+   "Vücudunuzu düz tutun ve dirsekleriniz yumuşak şekilde inin."
+  ]
+ },
+ "gf-clap-to-chest-push-up": {
+  "n": "Göğse Alkışlı Şınav",
+  "st": [
+   "Şınav pozisyonunda başlayın.",
+   "Alçalın ve elleriniz yerden kalkacak şekilde patlayıcı bir güçle yukarı itin.",
+   "Ellerinizi göğsünüze vurarak alkışlayın ve yere inmeden önce tekrar yere koyun.",
+   "Dirsekleriniz yumuşak şekilde inin ve doğrudan bir sonraki tekrara geçin."
+  ]
+ },
+ "gf-single-arm-plyo-push-up": {
+  "n": "Tek Kol Pliometrik Şınav",
+  "st": [
+   "Bir eliniz sağlık topunun üzerinde, diğeri yerde olacak şekilde şınav pozisyonunda başlayın.",
+   "Alçalın, ardından patlayıcı bir güçle yukarı itin ve diğer eliniz topun üzerine gelecek şekilde topun üzerinden geçin.",
+   "Yeni tarafta tekrar alçalın.",
+   "Kalçanızı düz tutun ve bir yandan diğer yana hızlıca hareket edin."
+  ]
+ },
+ "gf-band-bent-over-row": {
+  "n": "Bant ile Öne Eğilerek Kürek Çekme",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık şekilde bandın ortasına basın ve her elinizde bir ucunu tutun.",
+   "Sırtınız düz şekilde öne eğilin ve kollarınızı sarkıtın.",
+   "Kürek kemiklerinizi sıkarak dirseklerinizi yanlarınıza doğru geriye çekin.",
+   "Kontrollü şekilde indirin."
+  ]
+ },
+ "gf-band-bent-over-lateral-raise": {
+  "n": "Bant ile Öne Eğilerek Yana Açış",
+  "st": [
+   "Bandın ortasına basın, her elinizde bir ucunu tutun ve sırtınız düz şekilde öne eğilin.",
+   "Dirsekleriniz hafifçe bükülü şekilde kollarınızı sırtınızla aynı seviyeye gelene kadar yanlara kaldırın.",
+   "Kürek kemiklerinizi birbirine doğru sıkın, ardından yavaşça indirin.",
+   "Boynunuzu uzun tutun ve sallanmaktan kaçının."
+  ]
+ },
+ "gf-band-deadlift": {
+  "n": "Bant ile Deadlift",
+  "st": [
+   "Ayaklarınız omuz genişliğinde açık şekilde bandın üzerine basarak başlayın.",
+   "Kalçadan olabildiğince eğilin, ardından bandın ortasını kavrayabilmek için kalan mesafeyi çömelerek tamamlayın.",
+   "Kalçanız omuzlarınızdan daha alçakta olmalıdır.",
+   "Bandı iki elinizle kavrayarak, kalça kaslarınızı sıkıp sırtınızı düz tutarak kalçanız tamamen kilitlenene kadar doğrulun.",
+   "Hareketin en üst noktasında yandan bakıldığında omuzlarınız, kalçanız, dizleriniz ve ayak bilekleriniz düz bir çizgide olacaktır.",
+   "Önce kalçadan kırılın ve hareketi tersine çevirerek başlangıç pozisyonuna dönün.",
+   "Kaçının: sırtı yuvarlamaktan; kalçayı önce yukarı fırlatmaktan; kalçadan eğilmek yerine fazla çömelmekten."
+  ]
+ },
+ "gf-band-good-morning": {
+  "n": "Bant ile Good Morning",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Bandı ayaklarınızın altından geçirin, diğer ucunu boynunuza değil omuzlarınızın arkasına yerleştirin.",
+   "Dizlerinizi kilitlemeyin ve kalçadan eğilin.",
+   "Sırtınızı düz ve core bölgenizi aktif tutun.",
+   "Kalçanızın geriye gitmesi durduğunda ve arka bacak ile kalça kaslarınızda en yüksek yükü hissettiğinizde başlangıç pozisyonuna dönün.",
+   "Kaçının: sırtı yuvarlamaktan; dizleri fazla bükmekten; kalça hareketi durduktan sonra da eğilmeye devam etmekten."
+  ]
+ },
+ "gf-band-lat-pulldown": {
+  "n": "Bant ile Lat Pulldown",
+  "st": [
+   "Bandı yükseğe sabitleyin ve ona bakacak şekilde diz çökün; bandı kollarınız baş üstünde düz şekilde tutun.",
+   "Kanat kaslarınızı ve kürek kemiklerinizi sıkarak dirseklerinizi yanlarınıza doğru aşağı çekin.",
+   "Göğsünüzü dik ve gövdenizi sabit tutun.",
+   "Kontrollü şekilde geri dönün."
+  ]
+ },
+ "gf-band-overhead-squat": {
+  "n": "Bant ile Baş Üstü Squat",
+  "st": [
+   "Bandı kavrayın ve kollarınız tamamen uzanacak şekilde başınızın üzerine kaldırın.",
+   "Kollarınız başınızın üzerinde bir Y oluşturana kadar ellerinizi birbirinden uzaklaştırın.",
+   "Bandı tam başınızın üzerinde tutarken gerginliğini koruyun, hareketi kalçadan başlatın ve squat pozisyonuna inin.",
+   "Göğsünüzü dik, ayaklarınızı yere düz basılı tutun.",
+   "Alt noktadan tekrar başlangıç pozisyonuna kalkın.",
+   "Kaçının: göğsü düşürmekten; kolların öne düşmesine izin vermekten; banttaki gerginliği korumamaktan."
+  ]
+ },
+ "gf-band-lateral-raise": {
+  "n": "Bant ile Yana Açış",
+  "st": [
+   "Bandın ortasına basın ve her elinizde bir ucunu yanlarınızda tutun.",
+   "Dirsekleriniz hafifçe bükülü şekilde kollarınızı omuz yüksekliğine kadar yanlara kaldırın.",
+   "Bir an bekleyin, ardından yavaşça indirin.",
+   "Omuzlarınızı aşağıda tutun ve sallanmaktan kaçının."
+  ]
+ },
+ "gf-band-standing-chest-press": {
+  "n": "Bant ile Ayakta Göğüs Pres",
+  "st": [
+   "Bandı arkanızda göğüs yüksekliğinde sabitleyin ve ona sırtınızı dönerek split duruşunda durun, elleriniz göğsünüzde olsun.",
+   "Kollarınız uzanana kadar iki elinizi dümdüz öne doğru itin.",
+   "Elleriniz tekrar göğsünüze gelene kadar yavaşça geri dönün.",
+   "Core bölgenizi sıkı tutun ve öne eğilmeyin."
+  ]
+ },
+ "gf-band-biceps-curl": {
+  "n": "Bant ile Biceps Curl",
+  "st": [
+   "Bandın ortasına basın ve avuç içleriniz öne bakacak şekilde her elinizde bir ucunu tutun.",
+   "Dirseklerinizi yanlarınızda tutun ve ellerinizi omuzlarınıza doğru bükün.",
+   "Tepe noktasında sıkın, ardından yavaşça indirin.",
+   "Vücudunuzu sallamayın."
+  ]
+ },
+ "gf-band-standing-twist": {
+  "n": "Bant ile Ayakta Gövde Çevirme",
+  "st": [
+   "Bandı göğüs yüksekliğinde sabitleyin ve yanınız ona dönük şekilde durun, bandı iki elinizle göğsünüzde tutun.",
+   "Kollarınızı düz şekilde öne itin ve gövdenizi sabitleme noktasından uzağa döndürün.",
+   "Kontrollü şekilde yavaşça geri dönün.",
+   "Seti bitirin, ardından diğer yöne dönün."
+  ]
+ },
+ "gf-band-triceps-kickback": {
+  "n": "Bant ile Triseps Kickback",
+  "st": [
+   "Bandın üzerine basın ve sırtınız düz şekilde öne eğilin; dirsekleriniz bükülü ve yanlarınıza sabit olsun.",
+   "Kollarınızı arkanıza doğru düzleştirin.",
+   "Triseps kaslarınızı sıkın, ardından yavaşça geri dönün.",
+   "Üst kollarınızı sabit tutun."
+  ]
+ },
+ "gf-band-triceps-pushdown": {
+  "n": "Bant ile Triseps Pushdown",
+  "st": [
+   "Bandı yükseğe sabitleyin ve dirsekleriniz yanlarınızda ve bükülü şekilde iki elinizle tutun.",
+   "Kollarınız düzleşene kadar ellerinizi aşağı itin.",
+   "Sıkın, ardından ellerinizin yavaşça yukarı gelmesine izin verin.",
+   "Dirseklerinizi vücudunuza yakın tutun."
+  ]
+ },
+ "gf-band-wood-chop-high-to-low": {
+  "n": "Bant ile Yukarıdan Aşağı Odun Kesme",
+  "st": [
+   "Bandı yükseğe sabitleyin ve yanınız ona dönük şekilde durun; bandı iki elinizle yakın omzunuzun üzerinde tutun.",
+   "Gövdenizi döndürüp arka ayağınızın üzerinde pivot yaparak bandı vücudunuzun önünden karşı kalçanıza doğru aşağı çekin.",
+   "Yavaşça geri dönün.",
+   "Seti bitirin, ardından taraf değiştirin."
+  ]
+ },
+ "gf-band-upright-row": {
+  "n": "Bant ile Dik Kürek Çekme",
+  "st": [
+   "Bandın ortasına basın ve uçlarını uyluklarınızın önünde tutun.",
+   "Hareketi dirseklerinizle yönlendirerek ellerinizi göğüs yüksekliğine kadar dümdüz yukarı çekin.",
+   "Yavaşça indirin.",
+   "Bandı vücudunuza yakın tutun."
+  ]
+ },
+ "gf-dumbbell-3-way-shoulder-raise": {
+  "n": "Dambıl ile 3 Yönlü Omuz Kaldırma",
+  "st": [
+   "Her elinizde hafif bir dambıl tutarak durun.",
+   "Dambılları öne kaldırın, ardından indirin; yanlara kaldırın, ardından indirin.",
+   "Arka omuzlar için öne eğilin ve dambılları yanlara kaldırın.",
+   "Bu bir tekrardır; ağırlıkları hafif ve hareketi kontrollü tutun."
+  ]
+ },
+ "gf-dumbbell-curtsy-lunge": {
+  "n": "Dambıl ile Curtsy Lunge",
+  "st": [
+   "Her elinizde bir dambılı kollarınız aşağıda uzanmış şekilde tutun.",
+   "Omuzlarınız, kalçanız ve dizleriniz düz bir çizgide ve ayaklarınız kalça genişliğinde açık olacak şekilde dik durun.",
+   "Omuzlarınızı ve kalçanızı öne dönük, arka ayağınızın topuğunu yerden kalkık tutarak sağ bacağınızın arkasına adım atın.",
+   "Göğsünüzü dik tutun; ön ayağınız yere düz basılı ve parmakları öne dönük olsun.",
+   "Alt noktadan güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: göğsü düşürmekten; ön ayağı yere düz basılı tutmamaktan; arka dizi yere değdirmekten."
+  ]
+ },
+ "gf-dumbbell-lateral-lunge": {
+  "n": "Dambıl ile Yan Lunge",
+  "st": [
+   "Her elinizde bir dambılı kollarınız aşağıda uzanmış şekilde tutun.",
+   "Omuzlarınız, kalçanız ve dizleriniz düz bir çizgide ve ayaklarınız kalça genişliğinde açık olacak şekilde dik durun.",
+   "Bir yana adım atın ve kalçanızı hareket ettiğiniz taraftaki ayağınızın üzerine doğru indirin.",
+   "İki ayağınızı da yere düz basılı ve göğsünüzü dik tutun.",
+   "Karşı taraftaki bacak tamamen uzanmış olacak; ayağı yere düz basılı ve parmakları öne dönük olsun.",
+   "Alt noktadan güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: göğsü düşürmekten; iki ayağı da yere düz basılı tutmamaktan; uzaklaştığınız taraftaki bacağı düz tutmamaktan."
+  ]
+ },
+ "gf-dumbbell-lateral-squat": {
+  "n": "Dambıl ile Yana Squat",
+  "st": [
+   "Her elinizde bir dambıl kavrayın ve dambıllar omuzlarınızın önüne yaslanacak şekilde yukarı kaldırın.",
+   "Ayak parmaklarınız öne dönük şekilde omuz genişliğinden daha geniş bir duruş alın.",
+   "Ağırlığınızı bir bacağınızın üzerine aktarın ve karşı bacağınızı düz tutarken kalçanızı yere doğru indirin.",
+   "Alt noktadan kalçanızı iterek başlangıç pozisyonuna kalkın.",
+   "Kaçının: ayak parmaklarının dışa dönmesine izin vermekten; göğsü düşürmekten; iki ayağı da yere düz basılı tutmamaktan."
+  ]
+ },
+ "gf-dumbbell-lunge-to-press": {
+  "n": "Dambıl ile Lunge ve Baş Üstü Pres",
+  "st": [
+   "Her elinizde bir dambılı kollarınız aşağıda uzanmış şekilde tutun.",
+   "Omuzlarınız, kalçanız ve dizleriniz aynı hizada ve ayaklarınız kalça genişliğinde açık olacak şekilde dik durun.",
+   "Ön ayağınızı yere düz basılı ve parmakları öne dönük tutarak geriye doğru büyük bir adım atın.",
+   "Geriye adım atan bacağın ayak tabanının ön kısmı yere değdiğinde ön dizinizi ayak bileğinizin üzerinde tutarak kalçanızı indirin.",
+   "Arka bacağınızın dizi 90 dereceye kadar bükülecek ve yere değmeden duracak.",
+   "Alt pozisyondan dambılları omuzlarınıza doğru bükün ve baş üstüne itin.",
+   "Dambılları tekrar omuzlarınıza indirin ve kollarınızı yeniden tamamen uzatın.",
+   "Alt noktadan güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: göğsü düşürmekten; arka dizi yere değdirmekten."
+  ]
+ },
+ "gf-dumbbell-push-up": {
+  "n": "Dambıl ile Şınav",
+  "st": [
+   "İki dambılı omuz genişliğinde yerleştirin ve şınav pozisyonunda onları kavrayın.",
+   "Göğsünüzü tutamakların arasına indirin.",
+   "Kollarınız düzleşene kadar tekrar yukarı itin.",
+   "Bileklerinizi düz, vücudunuzu tek bir çizgide tutun."
+  ]
+ },
+ "gf-dumbbell-push-up-row": {
+  "n": "Dambıl ile Şınav ve Kürek Çekme",
+  "st": [
+   "İki dambılı tutarak, ayaklarınız normalden biraz daha açık şekilde şınav pozisyonunda başlayın.",
+   "Bir şınav çekin.",
+   "Üst noktada bir dambılı kalçanıza doğru çekin, indirin, ardından diğerini çekin.",
+   "Hareket boyunca kalçanızı yere paralel tutun."
+  ]
+ },
+ "gf-dumbbell-rotational-lunge": {
+  "n": "Dambıl ile Rotasyonlu Lunge",
+  "st": [
+   "Tek bir dambılı iki elinizle göğsünüzde tutarak durun.",
+   "Geriye adım atıp lunge pozisyonuna gelin ve gövdenizi ön bacağınızın üzerine doğru döndürün.",
+   "Tekrar merkeze dönün ve ayağa kalkın.",
+   "Bacakları dönüşümlü çalıştırın."
+  ]
+ },
+ "gf-dumbbell-step-down": {
+  "n": "Dambıl ile Tek Bacak Step-down",
+  "st": [
+   "Her elinizde bir dambıl, kollarınız yanlarınızda uzanmış şekilde 18 ila 24 inç (45–60 cm) yüksekliğindeki bir kutunun üzerinde durun.",
+   "Sol bacağınızla kutudan geriye doğru adım atın ve göğsünüzü dik tutmaya çalışarak kalçadan kırılın.",
+   "Sol ayağınızı yere doğru indirin ve o ayağın ön kısmını hafifçe yere değdirin.",
+   "Gevşemeden ve tüm ayağınızı yere basmadan, sağ bacağınızdan iterek başlangıç pozisyonuna dönün.",
+   "Kaçının: göğsü düşürmekten; hareketin alt noktasında gevşemekten."
+  ]
+ },
+ "gf-kettlebell-windmill-curl-press": {
+  "n": "Kettlebell ile Çift Windmill, Curl ve Pres",
+  "st": [
+   "Bir elinizde kettlebell'i baş üstünde, diğer elinizde başka bir kettlebell'i aşağıda sarkık şekilde tutun.",
+   "Kalçanızı baş üstündeki kettlebell tarafına doğru itin ve gözleriniz üstteki kettlebell'de olacak şekilde aşağı eğilin.",
+   "Alt noktada aşağıdaki kettlebell ile curl yapın, ardından doğrulurken onu yukarı itin.",
+   "Seti bitirin, ardından taraf değiştirin."
+  ]
+ },
+ "gf-kettlebell-lateral-lunge": {
+  "n": "Kettlebell ile Yan Lunge",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık şekilde dümdüz aşağı çömelin.",
+   "Sırtınızı düz tutarak kettlebell'i boynuzlarından üstten tutuşla kavrayın ve dümdüz ayağa kalkın.",
+   "Tutamak çenenizin altında olacak, kettlebell göğsünüzün ortasında kalacak.",
+   "Kettlebell yerine oturduğunda ayaklarınızı birleştirin.",
+   "Bir yana doğru büyük bir adım atın.",
+   "Ayağınız yere temas ettiğinde karşı bacağınızı düz tutarak kalçadan kırılın.",
+   "Gövdenizi dik tutarken diziniz 90 derece bükülene kadar kalçanızı aşağı indirin.",
+   "İki ayağınızın parmakları da öne dönük ve iki ayağınız da yere düz basılı olmalıdır.",
+   "Alt pozisyondan tek bir hareketle güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: ayak parmaklarını dışa çevirmekten; iki ayağı da yere düz basılı tutmamaktan; göğsü düşürmekten."
+  ]
+ },
+ "gf-kettlebell-overhead-lunge": {
+  "n": "Kettlebell ile Baş Üstü Lunge",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık şekilde dümdüz aşağı çömelin.",
+   "Sırtınızı düz tutarak her elinize bir kettlebell alın ve dümdüz ayağa kalkın.",
+   "Kollarınız kilitlenene kadar iki kettlebell'i de baş üstüne itin.",
+   "Ön ayağınızı yere düz basılı ve parmakları öne dönük tutarak geriye doğru büyük bir adım atın.",
+   "Geriye adım atan bacağın ayak tabanının ön kısmı yere değdiğinde ön dizinizi ayak bileğinizin üzerinde tutarak kalçanızı indirin.",
+   "Arka bacağınızın dizi 90 dereceye kadar bükülecek ve yere değmeden duracak.",
+   "Hareket boyunca kollarınız kilitli kalmalı ve kettlebell'leri baş üstünde tutmalıdır.",
+   "Alt pozisyondan tek bir hareketle güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: göğsü düşürmekten; arka dizin yere değmesine izin vermekten; ön ayağı yere düz basılı tutmamaktan."
+  ]
+ },
+ "gf-kettlebell-overhead-split-squat": {
+  "n": "Kettlebell ile Baş Üstü Split Squat",
+  "st": [
+   "İki kettlebell'i dirsekleriniz kilitlenene ve biseps kaslarınız kulaklarınızla aynı hizaya gelene kadar baş üstüne itin.",
+   "Ön ayağınızı yere düz basılı ve arka ayağınızın topuğunu yerden kalkık tutarak ayaklarınızı uzun, önlü arkalı bir duruşta konumlandırın.",
+   "Gövdenizi sabitlemek için kürek kemiklerinizi aşağı ve geriye çekin.",
+   "Ön ayağınızı yere düz basılı ve öndeki bacağınızın dizini ayak parmaklarınızın gerisinde tutarak kalçanızı ayaklarınızın arasına dümdüz indirin.",
+   "Alt pozisyondan kalçanızı dümdüz yukarı iterek başlangıç pozisyonuna dönün.",
+   "Kaçının: dirsekleri bükmekten; ön ayağı yere düz basılı tutmamaktan; kalçayı dümdüz aşağı indirmemekten."
+  ]
+ },
+ "gf-kettlebell-romanian-deadlift": {
+  "n": "Kettlebell ile Romen Deadlift",
+  "st": [
+   "Kettlebell'in tutamağını iki elinizle kavrayarak, ayaklarınız kalça genişliğinde açık şekilde ayakta başlayın.",
+   "Kürek kemikleriniz aşağıda ve geride, başınız ve omurganız nötr pozisyonda olacak şekilde dik durun.",
+   "Kettlebell uyluk ortası hizasında tutulacak.",
+   "Dizlerinizi hafifçe gevşetin ve sırtınızı düz tutarak kalçadan eğilin.",
+   "Kettlebell aşağı inerken vücudunuza yakın kalmalıdır.",
+   "Kalçanız daha fazla geriye gidemeyeceği noktaya ulaştığında kalça kaslarınızı sıkın ve başlangıç pozisyonuna dönün.",
+   "Kaçının: sırtı yuvarlamaktan; kalçanın geriye gitmesine izin vermemekten; hareket boyunca dizleri kilitli tutmaktan."
+  ]
+ },
+ "gf-kettlebell-one-arm-swing": {
+  "n": "Kettlebell ile Tek Kol Swing",
+  "st": [
+   "Kettlebell yaklaşık 30 cm önünüzde, ayaklarınız kalça genişliğinden biraz daha açık olacak şekilde durun.",
+   "Kalçadan eğilin ve kettlebell'i tek elinizle kavrayın, bacaklarınızın arasından geriye doğru savurun.",
+   "Kolunuz düz şekilde kettlebell'i göğüs yüksekliğine savurmak için kalçanızı hızla öne itin.",
+   "Kettlebell'in bir sonraki eğilmeye doğru geri düşmesine izin verin; seti bitirin ve el değiştirin."
+  ]
+ },
+ "gf-kettlebell-upright-row": {
+  "n": "Kettlebell ile Dik Kürek Çekme",
+  "st": [
+   "Kettlebell'i boynuzlarından tutarak uyluklarınızın önünde tutun.",
+   "Hareketi dirseklerinizle yönlendirerek kettlebell'i göğüs yüksekliğine kadar dümdüz yukarı çekin.",
+   "Yavaşça indirin.",
+   "Kettlebell'i vücudunuza yakın tutun."
+  ]
+ },
+ "gf-landmine-rotation": {
+  "n": "Landmine Rotasyonu",
+  "st": [
+   "Halterin bir ucunu bir köşeye ya da landmine aparatına sabitleyin ve diğer ucunu kollarınız düz şekilde baş üstünde tutun.",
+   "Ayaklarınızın üzerinde pivot yapıp gövdenizi döndürerek barı bir kalçanıza doğru indirin.",
+   "Barı tekrar başınızın üzerine kaldırın ve diğer tarafa indirin.",
+   "Kollarınızı uzun tutun ve kontrollü hareket edin."
+  ]
+ },
+ "gf-overhead-plate-lunge": {
+  "n": "Baş Üstü Disk ile Lunge",
+  "st": [
+   "Doğru bir squat yapın, ağırlık diskini dış kenarlarından kavrayın ve ayaklarınız, kalçanız ve omuzlarınız düz bir çizgide olacak şekilde dik durun.",
+   "Ayaklarınız kalça genişliğinde açık olacak ve ağırlık diskini baş üstüne iteceksiniz.",
+   "Denge için üst sırtınızda ve omuzlarınızda gerilim oluşturmak üzere diski iki yana doğru çekmeye çalışın.",
+   "Ön ayağınızı yere düz ve parmakları öne dönük basarak öne doğru büyük bir adım atın.",
+   "Ayağınız yere düz bastığında ön dizinizi ayak bileğinizin üzerinde tutarak kalçanızı yere doğru indirin.",
+   "Arka bacağınızın dizi 90 dereceye kadar bükülecek ve yere değmeden duracak.",
+   "Arka ayağınızın topuğu yerden kalkacak.",
+   "Alt pozisyondan tek bir hareketle ağırlığınızı yukarı iterek ayaklarınız bitişik şekilde ayakta durma pozisyonuna dönün.",
+   "Kaçının: diski baş üstünde tutmamaktan; arka dizin yere değmesine izin vermekten; ön ayağı yere düz basılı tutmamaktan."
+  ]
+ },
+ "gf-barbell-diagonal-lunge": {
+  "n": "Halter ile Çapraz Lunge (45°)",
+  "st": [
+   "Bar omuzlarınızın arkasında ve ayaklarınız kalça genişliğinde açık olacak şekilde ağırlığı sehpadan alın.",
+   "Arka ayağınızın ön kısmını yere sabit, omuzlarınızı öne dönük tutarak 45 derecelik açıyla öne adım atın.",
+   "Ön ayağınızı yere düz basılı ve dizinizi ayak bileğinizin üzerinde tutarak kalçanızı yere doğru indirin.",
+   "Omuzlarınız ve kalçanız öne dönükken ön ayağınızın parmakları 45 derecelik açıyı gösterecek.",
+   "Kaçının: ön ayağı yere düz basılı tutmamaktan; omuzları döndürüp önde düz tutmamaktan; arka ayağın üzerinde pivot yapmaktan."
+  ]
+ },
+ "gf-barbell-lateral-squat": {
+  "n": "Halter ile Yana Squat",
+  "st": [
+   "Bar omuzlarınızın arkasından geçecek şekilde barın altına girin; dizleriniz hafifçe bükülü ve ayaklarınız kalça genişliğinde açık olsun.",
+   "Bacaklarınızı uzatın, barı sehpadan kaldırın, sehpadan uzaklaşmak için küçük bir adım geri atın ve ayaklarınızı birleştirin.",
+   "Yandan bakıldığında omuzlarınız, kalçanız, dizleriniz ve ayak bilekleriniz düz bir çizgi oluşturacak.",
+   "Ayaklarınız kalça genişliğinde açılacak şekilde bir yana adım atın ve aynı anda kalçanızı yere doğru indirin.",
+   "Squat'ın en alt noktasına inin ve tek bir hareketle güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: çok geniş adım atmaktan; iki ayağın parmaklarını öne dönük tutmamaktan; göğsü öne düşürmekten; hem iniş hem çıkışı tek bir hareket halinde yapmamaktan."
+  ]
+ },
+ "gf-barbell-push-press": {
+  "n": "Halter ile Push Press",
+  "st": [
+   "Halteri ön raf pozisyonunda omuzlarınızda tutun; elleriniz omuz genişliğinden biraz daha açık olsun.",
+   "Göğsünüz dik şekilde dizlerinizi bükerek birkaç santimetre aşağı inin.",
+   "Bacaklarınızla güçlü bir şekilde iterek barı kollarınız kilitlenene kadar baş üstüne itin.",
+   "Barı kontrollü şekilde omuzlarınıza geri indirin."
+  ]
+ },
+ "gf-barbell-shrug-upright-row": {
+  "n": "Halter ile Shrug ve Dik Kürek Çekme",
+  "st": [
+   "Halteri üstten tutuşla uyluklarınızın önünde tutun.",
+   "Omuzlarınızı dümdüz yukarı kaldırın, ardından indirin.",
+   "Hareketi dirseklerinizle yönlendirerek barı göğüs yüksekliğine çekin, ardından indirin.",
+   "Bu bir tekrardır."
+  ]
+ },
+ "gf-barbell-clean-hang-pull": {
+  "n": "Halter ile Hang Clean Pull",
+  "st": [
+   "Barı, elleriniz omuz genişliğinden biraz daha açık ve üstten tutuşla, uyluk ortası hizasında tutun.",
+   "Ayaklarınız kalça genişliğinde açık olacak.",
+   "Bar diz kapaklarınızın hemen üzerine gelene kadar kalçadan eğilin.",
+   "Tek bir hareketle kalçanızı, dizlerinizi ve ayak bileklerinizi güçlü bir şekilde uzatın.",
+   "Hareketin en üst noktasında omuzlarınızı yukarı kaldırın, ardından barın yukarı ve vücudunuza yakın ilerlemesi için dirseklerinizi bükün.",
+   "Kaçının: kalçayı çok yavaş hareket ettirmekten; üçlü ekstansiyonu tamamlamamaktan; kollarla fazla çekmekten."
+  ]
+ },
+ "gf-barbell-clean-high-pull": {
+  "n": "Halter ile Clean High Pull",
+  "st": [
+   "Ayak parmaklarınız barın altında ve ayaklarınız kalça genişliğinde açık olacak şekilde bara yaklaşın.",
+   "Kalçanız omuzlarınızdan daha alçakta ve sırtınız düz olacak şekilde çömelin.",
+   "Barı omuz genişliğinden biraz daha açık ve dizlerinizin dışından üstten tutuşla kavrayın.",
+   "Kalçanızın omuzlarınızdan daha hızlı yükselmesine izin vermeden kalçanızı ve dizlerinizi güçlü bir şekilde uzatarak barı yerden kaldırın.",
+   "Bar dizinizin hemen üzerine çıktığında kalçanızı hafifçe öne itin ve dizlerinizi bükerek uyluklarınızı bara yaslayın, dizlerinizi barın altına getirin; bu hareket \"scoop\" olarak da bilinir.",
+   "Bu pozisyondan kalçanızı, dizlerinizi ve ayak bileklerinizi güçlü bir şekilde uzatmaya devam edin.",
+   "Hareketin en üst noktasında omuzlarınızı yukarı kaldırın, ardından barın yukarı ve vücudunuza yakın ilerlemesi için dirseklerinizi bükün.",
+   "Kaçının: kalçanın önce yükselmesine izin vermekten; sırtı yuvarlamaktan; kollarla erken çekmekten."
+  ]
+ },
+ "gf-barbell-hang-clean": {
+  "n": "Halter ile Hang Clean",
+  "st": [
+   "Elleriniz bacaklarınızın hemen dışında olacak şekilde halteri uyluklarınızda tutarak durun.",
+   "Bar dizlerinizin üzerine gelene kadar kalçadan eğilin.",
+   "Kalçanızı güçlü bir şekilde öne itin, omuzlarınızı kaldırın ve kendinizi barın altına çekerek barı dirsekleriniz yukarıda olacak şekilde omuzlarınızda karşılayın.",
+   "Ayağa kalkın, ardından barı uyluklarınıza indirin."
+  ]
+ },
+ "gf-barbell-hang-snatch": {
+  "n": "Halter ile Hang Snatch",
+  "st": [
+   "Halteri geniş tutuşla uyluklarınızda tutun.",
+   "Bar dizlerinizin üzerine gelene kadar kalçadan eğilin.",
+   "Kalçanızı güçlü bir şekilde öne itin ve kendinizi barın altına çekerek barı yarım squat pozisyonunda, kollarınız kilitli şekilde baş üstünde karşılayın.",
+   "Ayağa kalkın, ardından barı indirin."
+  ]
+ },
+ "gf-barbell-power-snatch": {
+  "n": "Halter ile Power Snatch",
+  "st": [
+   "Kalçanız omuzlarınızdan daha alçakta ve sırtınız düz olacak şekilde, geniş tutuşla halterin üzerinde durun.",
+   "Barı dizlerinizin üzerine kaldırmak için yeri itin, ardından kalçanızı patlayıcı bir güçle uzatın.",
+   "Barın altına girin ve barı yarım squat pozisyonunda, kollarınız kilitli şekilde baş üstünde karşılayın.",
+   "Ayağa kalkın ve barı indirin."
+  ]
+ },
+ "gf-barbell-split-jerk": {
+  "n": "Halter ile Split Jerk",
+  "st": [
+   "Halteri ön raf pozisyonunda omuzlarınızda tutun.",
+   "Hafifçe çökün ve barı yukarı sürün; barın altına girerken ayaklarınızı lunge pozisyonuna açın.",
+   "Barı kollarınız kilitli şekilde baş üstünde karşılayın.",
+   "Ön ayağınızı geri, ardından arka ayağınızı öne alın ve barı indirin."
+  ]
+ },
+ "gf-snatch-press-under": {
+  "n": "Snatch Press Under",
+  "st": [
+   "Hafif bir barı ya da PVC çubuğu geniş snatch tutuşuyla sırtınızda tutarak, ayaklarınız squat duruşunda olacak şekilde durun.",
+   "Bara doğru yukarı iterken kendinizi barın altına bastırarak baş üstü squat pozisyonuna inin.",
+   "Bar baş üstündeyken ayağa kalkın.",
+   "Bu hareketi snatch'teki karşılama pozisyonunu çalışmak için kullanın."
+  ]
+ },
+ "gf-snatch-quick-drop": {
+  "n": "Snatch Hızlı Düşüş",
+  "st": [
+   "Hafif bir barı ya da PVC çubuğu geniş snatch tutuşuyla sırtınızda tutarak durun.",
+   "Barı kollarınız kilitlenene kadar yukarı iterek hızla baş üstü squat pozisyonuna inin.",
+   "Alt noktada kısa bir süre bekleyin, ardından ayağa kalkın.",
+   "Barın altına girme hızınızı çalışın."
+  ]
+ },
+ "gf-scarecrow": {
+  "n": "Korkuluk",
+  "st": [
+   "Bir süpürge sapını ya da PVC çubuğu, dirsekleriniz omuz yüksekliğinde yanlara açık ve 90 derece bükülü, ön kollarınız aşağı sarkık şekilde tutun.",
+   "Ön kollarınızı tavanı gösterene kadar yukarı döndürün.",
+   "Yavaşça aşağı geri döndürün.",
+   "Dirseklerinizi omuz yüksekliğinde tutun."
+  ]
+ },
+ "gf-hanging-flutter-kicks": {
+  "n": "Asılı Flutter Kick",
+  "st": [
+   "Kollarınız düz şekilde barfiks barına asılın.",
+   "Düz bacaklarınızı önünüzde biraz kaldırın.",
+   "Bacaklarınızı küçük, hızlı ve dönüşümlü hareketlerle yukarı aşağı tekmeleyin.",
+   "Vücudunuzun sallanmasını engelleyin."
+  ]
+ },
+ "gf-hanging-leg-lowers": {
+  "n": "Asılı Bacak İndirme",
+  "st": [
+   "Barfiks barına asılın ve bacaklarınızı kalça seviyesine ya da daha yukarıya kaldırın.",
+   "Bacaklarınızı yavaşça en alt noktaya indirin.",
+   "Sallanmadan tekrar kaldırın.",
+   "İndirme aşamasını kontrollü yapın."
+  ]
+ },
+ "gf-hanging-windmill": {
+  "n": "Asılı Silecek",
+  "st": [
+   "Barfiks barına asılın ve bacaklarınızı kaldırın.",
+   "Bacaklarınızı bir yana doğru aşağı döndürün ve tekrar yukarı getirin.",
+   "Ardından diğer tarafa döndürün.",
+   "Omuzlarınızı sabit tutun."
+  ]
+ },
+ "gf-med-ball-arch-chop": {
+  "n": "Sağlık Topu ile Yay Çizerek Odun Kesme",
+  "st": [
+   "Sağlık topunu kollarınız düz şekilde baş üstünde tutun.",
+   "Dizlerinizi bükerek topu çapraz şekilde bir ayağınızın dış yanına doğru indirin.",
+   "Topu bir yay çizerek karşı omzunuzun üzerine geri kaldırın.",
+   "Tarafları dönüşümlü çalıştırın."
+  ]
+ },
+ "gf-med-ball-crunch": {
+  "n": "Sağlık Topu ile Crunch",
+  "st": [
+   "Dizleriniz bükülü şekilde sırt üstü uzanın ve sağlık topunu göğsünüzün üzerinde dümdüz yukarıda tutun.",
+   "Topu tavana doğru uzatarak crunch yapın.",
+   "Yavaşça indirin.",
+   "Boynunuzu gevşek tutun."
+  ]
+ },
+ "gf-med-ball-figure-8": {
+  "n": "Sağlık Topu ile 8 Çizme",
+  "st": [
+   "Ayaklarınız yerden kalkık şekilde geriye yaslanarak oturun ve bir sağlık topu tutun.",
+   "Topu bir bacağınızın altından ve diğerinin üzerinden geçirerek 8 çizin.",
+   "Bacaklarınızı hareket halinde ve göğsünüzü dik tutun.",
+   "Yarı yolda yön değiştirin."
+  ]
+ },
+ "gf-med-ball-single-leg-v-up": {
+  "n": "Sağlık Topu ile Tek Bacak V-up",
+  "st": [
+   "Sağlık topunu baş üstünde tutarak sırt üstü uzanın.",
+   "Düz bir bacağınızı ve üst gövdenizi kaldırarak topu ayağınıza getirin.",
+   "Tekrar aşağı inin.",
+   "Bacakları dönüşümlü çalıştırın."
+  ]
+ },
+ "gf-med-ball-toe-touches": {
+  "n": "Sağlık Topu ile Ayak Ucuna Dokunma",
+  "st": [
+   "Bacaklarınız tavana doğru dümdüz yukarıda olacak şekilde sırt üstü uzanın.",
+   "Sağlık topunu kollarınız düz şekilde göğsünüzün üzerinde tutun.",
+   "Crunch yaparak topu ayak parmaklarınıza değdirin.",
+   "Yavaşça indirin."
+  ]
+ },
+ "gf-med-ball-v-up": {
+  "n": "Sağlık Topu ile V-up",
+  "st": [
+   "Sağlık topunu baş üstünde tutarak düz bir şekilde uzanın.",
+   "Bacaklarınızı ve üst gövdenizi birlikte kaldırın ve topu ayaklarınıza geçirin.",
+   "Aşağı inin, ardından topu tekrar ellerinize almak için yukarı kalkın.",
+   "Kontrollü hareket edin."
+  ]
+ },
+ "gf-med-ball-wood-chop": {
+  "n": "Sağlık Topu ile Odun Kesme",
+  "st": [
+   "Sağlık topunu bir omzunuzun üzerinde tutun.",
+   "Çömelin ve topu vücudunuzun önünden karşı dizinizin dış yanına doğru indirin.",
+   "Güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Seti bitirin, ardından taraf değiştirin."
+  ]
+ },
+ "gf-split-squat-med-ball-slam": {
+  "n": "Sağlık Topu Slam ile Split Squat",
+  "st": [
+   "Ayaklarınız önlü arkalı duruşta ve sağlık topu iki elinizle göğsünüzün ortasında tutulmuş şekilde ayakta başlayın.",
+   "Göğsünüzü dik tutarak kalçadan hafifçe çökün ve olabildiğince yükseğe zıplayın.",
+   "Havadayken öndeki ayağınızı değiştirin.",
+   "Yere indiğinizde kalçanızı ve dizlerinizi bükün ve sağlık topunu öndeki bacağınızın dış yanına sertçe vurun.",
+   "Sekerek gelen topu yakalayın, aynı anda zıplayın ve havadayken öndeki bacağı yeniden değiştirin.",
+   "Kalçanızı ve dizlerinizi bükün ve sağlık topunu o bacağın dış yanına sertçe vurun.",
+   "Kaçının: kalçadan çökmemekten; topu vururken göğsü düşürmekten."
+  ]
+ },
+ "gf-rope-wave-lateral-lunge": {
+  "n": "Battle Rope Dalgası ile Yan Lunge",
+  "st": [
+   "İpin sabitleme noktasına bakacak şekilde ayakta başlayın.",
+   "İp bacaklarınızın dış yanından aşağı inecek şekilde elleriniz yanlarınızda öne bir adım atın.",
+   "İpte sabitleme noktasına kadar ulaşan küçük, dönüşümlü dalgalar oluşturun.",
+   "Bunu, bir kolunuzu omuz yüksekliğine kaldırıp yere doğru hızla indirirken diğer kolunuzu omuz yüksekliğine getirerek yapın.",
+   "Bir yana doğru büyük bir adım atın.",
+   "Ayağınız yere temas ettiğinde karşı bacağınızı düz tutarak kalçadan kırılın.",
+   "Gövdenizi dik tutarken diziniz 90 derece bükülene kadar kalçanızı aşağı indirin.",
+   "İki ayağınızın parmakları da öne dönük ve iki ayağınız da yere düz basılı olmalıdır.",
+   "Alt pozisyondan tek bir hareketle güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Yaygın Hata: - Lunge yaparken dalgaları sürdürmemek - Lunge sırasında göğsü düşürmek."
+  ]
+ },
+ "gf-rope-wave-lunge": {
+  "n": "Battle Rope Dalgası ile Lunge",
+  "st": [
+   "İpin sabitleme noktasına bakacak şekilde ayakta başlayın.",
+   "İp bacaklarınızın dış yanından aşağı inecek şekilde elleriniz yanlarınızda öne bir adım atın.",
+   "İpte sabitleme noktasına kadar ulaşan küçük, dönüşümlü dalgalar oluşturun.",
+   "Bunu, bir kolunuzu omuz yüksekliğine kaldırıp yere doğru hızla indirirken diğer kolunuzu omuz yüksekliğine getirerek yapın.",
+   "Dalgaların temposu oturduğunda göğsünüzü dik tutarak geriye adım atın ve lunge pozisyonuna inin.",
+   "Tamamen ayağa kalkın ve diğer bacakla tekrarlayın.",
+   "Yaygın Hata: - Lunge yaparken dalgaları sürdürmemek.",
+   "- Lunge sırasında göğsü düşürmek."
+  ]
+ },
+ "gf-rope-wave-split-squat": {
+  "n": "Battle Rope Dalgası ile Split Squat",
+  "st": [
+   "İpin sabitleme noktasına bakacak şekilde ayakta başlayın.",
+   "İp bacaklarınızın dış yanından aşağı inecek şekilde elleriniz yanlarınızda öne bir adım atın.",
+   "Geniş, önlü arkalı bir duruş alın.",
+   "İpte sabitleme noktasına kadar ulaşan küçük, dönüşümlü dalgalar oluşturun.",
+   "Bunu, bir kolunuzu omuz yüksekliğine kaldırıp yere doğru hızla indirirken diğer kolunuzu omuz yüksekliğine getirerek yapın.",
+   "Dalgaların temposu oturduğunda kalçanız ve ön diziniz 90 derece bükülene kadar kalçanızı yere doğru indirin.",
+   "İpteki dalgaların temposunu korurken alt noktadan kalçanızı iterek başlangıç pozisyonuna dönün.",
+   "Yaygın Hata: - Squat yaparken dalgaları sürdürmemek.",
+   "- Lunge sırasında göğsü düşürmek."
+  ]
+ },
+ "gf-rope-side-plank-spiral": {
+  "n": "Battle Rope ile Yan Plankta Spiral",
+  "st": [
+   "Battle rope'un bir ucunu tutun ve diğer ön kolunuzun üzerinde yan plank pozisyonuna geçin.",
+   "Kalçanızı yukarıda tutarak iple daireler çizin.",
+   "Vücudunuzu tek bir düz çizgide tutun.",
+   "Seti bitirin, ardından taraf değiştirin."
+  ]
+ },
+ "gf-rope-side-plank-waves": {
+  "n": "Battle Rope ile Yan Plankta Dalga",
+  "st": [
+   "Battle rope'un bir ucunu tutun ve diğer ön kolunuzun üzerinde yan plank pozisyonuna geçin.",
+   "İple hızlı, yukarı aşağı dalgalar oluşturun.",
+   "Kalçanızı yukarıda ve sabit tutun.",
+   "Seti bitirin, ardından taraf değiştirin."
+  ]
+ },
+ "gf-rope-kneeling-slam": {
+  "n": "Battle Rope ile Diz Çökerek Slam",
+  "st": [
+   "İpin sabitleme noktasına bakacak şekilde diz çökün ve her elinizde bir ucunu tutun.",
+   "İki ucu da baş üstüne kaldırın.",
+   "Uçları olabildiğince sert bir şekilde aşağı vurun.",
+   "Geriye yaslanmadan hızlıca tekrarlayın."
+  ]
+ },
+ "gf-rope-standing-slam": {
+  "n": "Battle Rope Slam",
+  "st": [
+   "Dizleriniz hafifçe bükülü, her elinizde ipin bir ucu olacak şekilde sabitleme noktasına bakarak durun.",
+   "İki ucu da baş üstüne kaldırın.",
+   "Çeyrek squat pozisyonuna inerek uçları sertçe aşağı vurun.",
+   "Hızlıca tekrarlayın."
+  ]
+ },
+ "gf-sandbag-bent-over-row": {
+  "n": "Kum Torbası ile Öne Eğilerek Kürek Çekme",
+  "st": [
+   "Kum torbasını tutamaklarından tutun ve sırtınız düz şekilde öne eğilin.",
+   "Kürek kemiklerinizi sıkarak torbayı karnınıza doğru çekin.",
+   "Kontrollü şekilde indirin.",
+   "Hareket boyunca sırtınızı düz tutun."
+  ]
+ },
+ "gf-sandbag-balance-step-lunge": {
+  "n": "Kum Torbası ile Dengeli Adım Lunge",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık şekilde kum torbasını sağ ya da sol omzunuza yerleştirin.",
+   "Kum torbasının olduğu taraftaki bacakla öne adım atıp lunge pozisyonuna gelin; ön ayağınız yere düz basılı, arka diziniz yerden yukarıda olsun.",
+   "Lunge'un en alt noktasından ön ayağınızla iterek başlangıç pozisyonuna dönün, ancak bunu yaparken öndeki dizinizi kalça yüksekliğine kaldırın ve hareketin tepesinde iki sayı bekleyin.",
+   "Bir sonraki lunge'a bu pozisyondan başlayın.",
+   "Kaçının: omuzları önde düz tutmamaktan; diz yukarıdayken dengeyi korumamaktan; arka dizin yere değmesine izin vermekten."
+  ]
+ },
+ "gf-sandbag-bear-hug-squat": {
+  "n": "Kum Torbasına Sarılarak Squat",
+  "st": [
+   "Kum torbasını dikey duracak şekilde yerden kaldırın.",
+   "Kumun yarısı üst yarıda, yarısı alt yarıda kalacak şekilde kollarınızı torbanın ortasına sarın.",
+   "Dirseklerinizi kaburgalarınıza doğru çekerken omuzlarınızı aşağı ve geriye çekin.",
+   "İnerken ayaklarınızı dışa doğru döndürmeye çalışarak (\"gazeteyi yırtmak\" olarak bilinir) kalçanızı yere doğru indirin.",
+   "Göğsünüzü dik, ayaklarınızı yere düz basılı tutun.",
+   "Kumun üst yarıdan alt yarıya kaymaması için üst sırtınızda ve kollarınızda gerilimi korumalısınız.",
+   "Squat'ın en alt noktasına ulaştığınızda yere bastırın ve kalçanızı iterek başlangıç pozisyonuna kalkın.",
+   "Kaçının: kumun yukarıdan aşağı kaymasına izin vermekten; göğsü düşürmekten; ayakları yere düz basılı tutmamaktan; dizlerin içe çökmesinden."
+  ]
+ },
+ "gf-sandbag-biceps-curl": {
+  "n": "Kum Torbası ile Biceps Curl",
+  "st": [
+   "Kum torbasını avuç içleriniz öne bakacak ve kollarınız düz olacak şekilde tutamaklarından tutun.",
+   "Dirseklerinizi yanlarınızda tutarak torbayı göğsünüze doğru bükün.",
+   "Yavaşça indirin.",
+   "Sallanmayın."
+  ]
+ },
+ "gf-sandbag-clean": {
+  "n": "Kum Torbası ile Clean",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık olacak şekilde ayakta başlayın.",
+   "Çömelin, kum torbasını iç tutamaklarından kavrayın ve torba uyluk ortası hizasında olacak şekilde ayağa kalkın.",
+   "Kum torbasını vücudunuza yakın tutarak, kalça ve arka bacak kaslarınızda en yüksek yükü hissedene kadar öne eğilin.",
+   "Eğilmenin en alt noktasından kalçanızı patlayıcı bir güçle uzatın ve omuzlarınızı yukarı kaldırın.",
+   "Torba ağırlıksız hale geldiğinde dirseklerinizi indirin ve ön kollarınızı torbanın altına çevirerek torbayı çenenizin altında tutun.",
+   "Kaçının: kalçayı kullanmamaktan; yalnızca kollarla çekmekten."
+  ]
+ },
+ "gf-sandbag-cyclone": {
+  "n": "Kum Torbası ile Kasırga",
+  "st": [
+   "Kum torbası ayaklarınızın arasında yerde olacak şekilde, ayaklarınız geniş açık durun.",
+   "Torbayı kavrayın, kaldırın ve başınızın etrafında bir daire çizecek şekilde savurun.",
+   "Torbayı diğer tarafa indirin.",
+   "Yönleri dönüşümlü değiştirin."
+  ]
+ },
+ "gf-sandbag-front-lunge": {
+  "n": "Kum Torbası ile Önde Lunge",
+  "st": [
+   "Kum torbasını clean ile ön raf pozisyonuna getirin; torba omuzlarınızın önüne yaslanmış olsun.",
+   "Üst kollarınız yere paraleldir.",
+   "Omuzlarınız, kalçanız, dizleriniz ve ayak bilekleriniz düz bir çizgide olacak şekilde dik durun.",
+   "Ön ayağınızı yere düz ve parmakları öne dönük basarak öne doğru büyük bir adım atın.",
+   "Ayağınız yere düz bastığında ön dizinizi ayak bileğinizin üzerinde tutarak kalçanızı yere doğru indirin.",
+   "Arka bacağınızın dizi 90 dereceye kadar bükülecek ve yere değmeden duracak.",
+   "Arka ayağınızın topuğu yerden kalkacak.",
+   "Alt pozisyondan tek bir hareketle ağırlığınızı yukarı iterek ayaklarınız bitişik şekilde ayakta durma pozisyonuna dönün.",
+   "Kaçının: ön ayağı yere düz basılı tutmamaktan; göğsü düşürmekten; tek bir çizgi üzerine adım atmaktan."
+  ]
+ },
+ "gf-sandbag-front-squat": {
+  "n": "Kum Torbası ile Front Squat",
+  "st": [
+   "Kum torbasını clean ile ön raf pozisyonuna getirin; torba omuzlarınızın önüne yaslanmış olsun.",
+   "Üst kollarınız yere paraleldir.",
+   "Omuzlarınız, kalçanız, dizleriniz ve ayak bilekleriniz düz bir çizgide olacak şekilde dik durun.",
+   "İnerken ayaklarınızı dışa doğru döndürmeye çalışarak (\"gazeteyi yırtmak\" olarak bilinir) kalçanızı yere doğru indirin.",
+   "Dirseklerinizi yere paralel, göğsünüzü dik ve ayaklarınızı yere düz basılı tutun.",
+   "Ağırlığınız ayak tabanlarınıza eşit şekilde dağılmalıdır.",
+   "Squat'ın en alt noktasına ulaştığınızda yere bastırın ve ayaklarınızın yere düz basılı kalmasını ve dizlerinizin içe çökmemesini sağlayarak kalçanızı iterek başlangıç pozisyonuna kalkın.",
+   "Kaçının: göğsü düşürmekten; dirsekleri düşürmekten; ayakları yere düz basılı tutmamaktan; dizlerin içe çökmesinden."
+  ]
+ },
+ "gf-sandbag-good-morning": {
+  "n": "Kum Torbası ile Good Morning",
+  "st": [
+   "Doğru bir squat yapın, kum torbasını nötr tutuşla (avuç içleri birbirine bakacak şekilde) kavrayın ve ayaklarınız, kalçanız ve omuzlarınız düz bir çizgide olacak şekilde dik durun.",
+   "Kum torbasını clean ile kaldırın ve omuz presiyle başınızın arkasına, trapez ve omuzlarınızın üzerine yerleştirin.",
+   "Dirsekleriniz dümdüz yere doğru bakacak, omuzlarınız hafifçe geride ve aşağıda olacak.",
+   "Başınızı ve omurganızı nötr tutarak kalçanızı geriye iterek başlayın.",
+   "Kum torbası boynunuza değil, trapez kaslarınıza sıkıca çekilmiş olmalıdır.",
+   "Kalçanız doğal durma noktasına ulaştığında kalçanızı öne sürerek başlangıç pozisyonuna dönün.",
+   "Kaçının: sırtı yuvarlamaktan; dizleri fazla bükmekten; kalçanın geriye hareketi durduktan sonra da eğilmeye devam etmekten."
+  ]
+ },
+ "gf-sandbag-kneeling-around-world": {
+  "n": "Kum Torbası ile Diz Çökerek Baş Etrafında Çevirme",
+  "st": [
+   "Kum torbasını göğsünüzün önünde tutarak dik şekilde diz çökün.",
+   "Kalçanızı sabit tutarak torbayı başınızın etrafında döndürün.",
+   "Torbayı tekrar öne getirin.",
+   "Yönleri dönüşümlü değiştirin."
+  ]
+ },
+ "gf-sandbag-lateral-drag": {
+  "n": "Kum Torbası ile Yana Sürükleme",
+  "st": [
+   "Kum torbası bir elinizin yanında olacak şekilde yüksek plank pozisyonuna geçin.",
+   "Diğer elinizle vücudunuzun altından uzanın ve torbayı karşı tarafa sürükleyin.",
+   "Diğer elinizle tekrarlayın.",
+   "Kalçanızı sabit ve düz tutun."
+  ]
+ },
+ "gf-sandbag-lateral-lunge": {
+  "n": "Kum Torbası ile Yan Lunge",
+  "st": [
+   "Kum torbasını clean ile ön raf pozisyonuna getirin; torba omuzlarınızın önüne yaslanmış olsun.",
+   "Üst kollarınız yere paraleldir.",
+   "Omuzlarınız, kalçanız, dizleriniz ve ayak bilekleriniz düz bir çizgide olacak şekilde dik durun.",
+   "Bir yana doğru büyük bir adım atın.",
+   "Ayağınız yere temas ettiğinde karşı bacağınızı düz tutarak kalçadan kırılın.",
+   "Gövdenizi dik tutarken diziniz 90 derece bükülene kadar kalçanızı aşağı indirin.",
+   "İki ayağınızın parmakları da öne dönük ve iki ayağınız da yere düz basılı olmalıdır.",
+   "Alt pozisyondan tek bir hareketle güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: ayak parmaklarını dışa çevirmekten; iki ayağı da yere düz basılı tutmamaktan; göğsü düşürmekten."
+  ]
+ },
+ "gf-sandbag-overhead-lateral-lunge": {
+  "n": "Kum Torbası ile Baş Üstü Yan Lunge",
+  "st": [
+   "Doğru bir squat yapın, kum torbasını uçlarındaki dış tutamaklardan kavrayın ve ayaklarınız, kalçanız ve omuzlarınız düz bir çizgide olacak şekilde dik durun.",
+   "Ayaklarınız kalça genişliğinde açık olacak ve kum torbasını baş üstüne iteceksiniz.",
+   "Torbanın sarkmasını sınırlamak için tutamakları iki yana çekerek kum torbasında gerilim oluşturmaya çalışın.",
+   "Bir yana doğru büyük bir adım atın.",
+   "Ayağınız yere temas ettiğinde karşı bacağınızı düz tutarak kalçadan kırılın.",
+   "Gövdenizi dik tutarken diziniz 90 derece bükülene kadar kalçanızı aşağı indirin.",
+   "İki ayağınızın parmakları da öne dönük ve iki ayağınız da yere düz basılı olmalıdır.",
+   "Alt pozisyondan tek bir hareketle güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: kum torbasının ortadan sarkmasına izin vermekten; iki ayağı da yere düz basılı tutmamaktan; göğsü düşürmekten."
+  ]
+ },
+ "gf-sandbag-overhead-squat": {
+  "n": "Kum Torbası ile Baş Üstü Squat",
+  "st": [
+   "Kum torbasını clean ile kaldırın; torba parmak eklemlerinizin üzerine yaslansın.",
+   "Dirsekleriniz kilitlenene ve biseps kaslarınız kulaklarınızla aynı hizaya gelene kadar torbayı baş üstüne itin.",
+   "İnerken ayaklarınızı dışa doğru döndürmeye çalışarak (\"gazeteyi yırtmak\" olarak bilinir) kalçanızı yere doğru indirin.",
+   "Göğsünüzü dik, ayaklarınızı yere düz basılı ve kum torbasını tam başınızın üzerinde tutun.",
+   "Squat'ın en alt noktasına ulaştığınızda yere bastırın ve kalçanızı iterek başlangıç pozisyonuna kalkın.",
+   "Kaçının: dirsekleri kilitli tutmamaktan; göğsü düşürmekten; ayakları yere düz basılı tutmamaktan; dizlerin içe çökmesinden; ayakların içe basmasından."
+  ]
+ },
+ "gf-sandbag-romanian-deadlift": {
+  "n": "Kum Torbası ile Romen Deadlift",
+  "st": [
+   "Doğru bir squat yapın, kum torbasını nötr tutuşla (avuç içleri birbirine bakacak şekilde) kavrayın ve ayaklarınız, kalçanız ve omuzlarınız düz bir çizgide olacak şekilde dik durun.",
+   "Ayaklarınız kalça genişliğinde açık olacak ve kum torbası uyluk ortası hizasında tutulacak.",
+   "Kum torbasını yere doğru indirirken kalçanızı yavaşça geriye itin.",
+   "Başınız ve omurganız nötr pozisyondayken omuzlarınız kum torbasının biraz önünde olacak.",
+   "Eğilme, kalçanız doğal durma noktasına ulaşana kadar devam edecek.",
+   "Kalçanızı hızla öne iterek başlangıç pozisyonuna dönün.",
+   "Kaçının: sırtı yuvarlamaktan; omuzları ya da kalçayı döndürmekten; kalçayı torbadan önce kaldırıp vücudu tek parça halinde hareket ettirmemekten."
+  ]
+ },
+ "gf-sandbag-rotational-lunge": {
+  "n": "Kum Torbası ile Rotasyonlu Lunge",
+  "st": [
+   "Doğru bir squat yapın, kum torbasını nötr tutuşla (avuç içleri birbirine bakacak şekilde) kavrayın ve ayaklarınız, kalçanız ve omuzlarınız düz bir çizgide olacak şekilde dik durun.",
+   "Ayaklarınız kalça genişliğinde açık olacak ve kum torbası uyluk ortası hizasında tutulacak.",
+   "Ön ayağınızı yere düz basılı tutarak ve arka dizinizin yere değmesine izin vermeden geriye adım atıp lunge pozisyonuna gelin.",
+   "Geriye adım atarken torbayı öndeki bacağınızın dış yanına doğru savurun.",
+   "Tek bir hareketle güçlü bir şekilde başlangıç pozisyonuna kalkın ve torbayı göğüs yüksekliğine savurarak diğer bacakla yapılacak bir sonraki lunge'a yönlendirin.",
+   "Kaçının: kum torbasını kalçayla sürmemekten; kum torbasını kontrol altında tutmamaktan."
+  ]
+ },
+ "gf-sandbag-shoulder-lunge": {
+  "n": "Kum Torbası Omuzda Lunge",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık şekilde kum torbasını sağ ya da sol omzunuza yerleştirin.",
+   "Ön ayağınızı yere düz ve parmakları öne dönük basarak öne doğru büyük bir adım atın.",
+   "Ayağınız yere düz bastığında ön dizinizi ayak bileğinizin üzerinde tutarak kalçanızı yere doğru indirin.",
+   "Arka bacağınızın dizi 90 dereceye kadar bükülecek ve yere değmeden duracak.",
+   "Arka ayağınızın topuğu yerden kalkacak.",
+   "Alt pozisyondan tek bir hareketle ağırlığınızı yukarı iterek ayaklarınız bitişik şekilde ayakta durma pozisyonuna dönün.",
+   "Kaçının: omuzları önde düz tutmamaktan; ön ayağı yere düz basmamaktan; arka dizin yere değmesine izin vermekten."
+  ]
+ },
+ "gf-sandbag-shoulder-squat": {
+  "n": "Kum Torbası Omuzda Squat",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık şekilde kum torbasını sağ ya da sol omzunuza yerleştirin.",
+   "İnerken ayaklarınızı dışa doğru döndürmeye çalışarak (\"gazeteyi yırtmak\" olarak bilinir) kalçanızı yere doğru indirin.",
+   "Göğsünüzü dik, ayaklarınızı yere düz basılı tutun.",
+   "Squat'ın en alt noktasına ulaştığınızda yere bastırın ve kalçanızı iterek başlangıç pozisyonuna kalkın.",
+   "Kaçının: omuzları önde düz tutmamaktan; göğsü düşürmekten; ayakları yere düz basılı tutmamaktan; dizlerin içe çökmesinden."
+  ]
+ },
+ "gf-sandbag-single-grip-row": {
+  "n": "Kum Torbası ile Tek Tutamaktan Öne Eğilerek Kürek Çekme",
+  "st": [
+   "Kum torbasını tek tutamağından tutun ve sırtınız düz şekilde öne eğilin.",
+   "Torbayı kalçanıza doğru çekin.",
+   "Kontrollü şekilde indirin ve gövdenizin dönmesine direnin.",
+   "Seti bitirin, ardından el değiştirin."
+  ]
+ },
+ "gf-sandbag-single-leg-deadlift": {
+  "n": "Kum Torbası ile Tek Bacak Deadlift",
+  "st": [
+   "Doğru bir squat yapın, kum torbasını nötr tutuşla (avuç içleri birbirine bakacak şekilde) kavrayın ve ayaklarınız, kalçanız ve omuzlarınız düz bir çizgide olacak şekilde dik durun.",
+   "Kum torbası uyluk ortası hizasındayken omuzlarınızı aşağı ve geriye çekerek aktif hale getirin.",
+   "Ağırlığınızı sağ ya da sol bacağınıza aktarın.",
+   "Dizinizi gevşetin ve karşı bacağınızı yere paralel olacak şekilde kaldırırken kalçadan eğilin.",
+   "Omuzlarınız ve kalçanız yere paralel olacak şekilde sırtınızı düz tutun.",
+   "Kalçanızın geriye hareketi durduğunda kalça kasınızı sıkın ve başlangıç pozisyonuna dönün.",
+   "Kaçının: sırtı yuvarlamaktan; omuzları ya da kalçayı döndürmekten; çalışan bacağın dizini fazla bükmekten."
+  ]
+ },
+ "gf-sandbag-standing-around-world": {
+  "n": "Kum Torbası ile Ayakta Baş Etrafında Çevirme",
+  "st": [
+   "Kum torbasını göğsünüzün önünde tutarak dik durun.",
+   "Kalçanızı sabit tutarak torbayı başınızın etrafında döndürün.",
+   "Torbayı tekrar öne getirin.",
+   "Yönleri dönüşümlü değiştirin."
+  ]
+ },
+ "gf-sandbag-suitcase-lunge": {
+  "n": "Kum Torbası ile Bavul Lunge",
+  "st": [
+   "Kum torbasını tek elinizle üstten tutuşla kavrayın.",
+   "Kullanılan kum torbasının markasına bağlı olarak, torbayı ikiye katlayıp iki tutamağı ortaya doğru çekmeniz gerekebilir.",
+   "Ön ayağınızı yere düz ve parmakları öne dönük basarak öne doğru büyük bir adım atın.",
+   "Ayağınız yere düz bastığında ön dizinizi ayak bileğinizin üzerinde tutarak kalçanızı yere doğru indirin.",
+   "Arka bacağınızın dizi 90 dereceye kadar bükülecek ve yere değmeden duracak.",
+   "Arka ayağınızın topuğu yerden kalkacak.",
+   "Alt pozisyondan tek bir hareketle ağırlığınızı yukarı iterek ayaklarınız bitişik şekilde ayakta durma pozisyonuna dönün.",
+   "Kaçının: omuzları önde düz tutmamaktan; ön ayağı yere düz basmamaktan; arka dizin yere değmesine izin vermekten."
+  ]
+ },
+ "gf-roll-calf": {
+  "n": "Foam Roller ile Baldır Gevşetme",
+  "st": [
+   "Baldırlarınızın altına bir foam roller yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-roll-forearm": {
+  "n": "Ön Kol Gevşetme",
+  "st": [
+   "Ön kolunuzun altına fıstık şeklinde bir masaj topu ya da bantla birbirine sabitlenmiş iki top yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-roll-glute": {
+  "n": "Foam Roller ile Kalça Gevşetme",
+  "st": [
+   "Kalçanızın altına bir foam roller yerleştirin ve o taraftaki ayak bileğinizi diğer dizinizin üzerine çaprazlayın.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-roll-hamstring": {
+  "n": "Foam Roller ile Arka Bacak Gevşetme",
+  "st": [
+   "Arka bacak kaslarınızın altına bir foam roller yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-roll-it-band": {
+  "n": "Foam Roller ile Dış Uyluk Gevşetme",
+  "st": [
+   "Yan yatarak dış uyluğunuzun altına bir foam roller yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-roll-lower-back": {
+  "n": "Foam Roller ile Bel Gevşetme",
+  "st": [
+   "Dizlerinizi kucaklayarak belinizin altına bir foam roller yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-roll-quad": {
+  "n": "Foam Roller ile Ön Bacak Gevşetme",
+  "st": [
+   "Yüzüstü uzanarak uyluklarınızın altına bir foam roller yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-roll-t-spine": {
+  "n": "Foam Roller ile Üst Sırt Gevşetme",
+  "st": [
+   "Elleriniz başınızın arkasında olacak şekilde üst sırtınızın altına bir foam roller yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-roll-triceps": {
+  "n": "Foam Roller ile Triseps Gevşetme",
+  "st": [
+   "Yan yatarak üst kolunuzun arka kısmının altına bir foam roller yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-roll-hip-flexor": {
+  "n": "Kalça Fleksörü Gevşetme",
+  "st": [
+   "Yüzüstü uzanarak kalçanızın ön kısmının altına bir foam roller yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-ball-roll-lats": {
+  "n": "Top ile Kanat Kası Gevşetme",
+  "st": [
+   "Yan yatarak sırtınızın yan kısmına, koltuk altınızın hemen altına bir lakros topu yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-ball-roll-glute": {
+  "n": "Top ile Kalça Gevşetme",
+  "st": [
+   "Otururken kalçanızın altına bir lakros topu yerleştirin, ardından öne doğru eğilin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-ball-roll-foot": {
+  "n": "Top ile Arka Bacak Gevşetme",
+  "st": [
+   "Otururken uyluğunuzun arka kısmının altına bir lakros topu yerleştirin.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlanın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlanın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-stick-quad": {
+  "n": "Masaj Çubuğu ile Ön Bacak Gevşetme",
+  "st": [
+   "Otururken masaj çubuğunu uyluğunuza yerleştirin ve bastırın.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlayın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlayın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-stick-shin": {
+  "n": "Masaj Çubuğu ile Kaval Kemiği Gevşetme",
+  "st": [
+   "Otururken masaj çubuğunu kaval kemiğinizin üzerine yerleştirin ve bastırın.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlayın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlayın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-stick-hamstring": {
+  "n": "Masaj Çubuğu ile Arka Bacak Gevşetme",
+  "st": [
+   "Diz çökmüşken masaj çubuğunu uyluğunuzun arka kısmına yerleştirin ve bastırın.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlayın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlayın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-stick-lower-back": {
+  "n": "Masaj Çubuğu ile Bel Gevşetme",
+  "st": [
+   "Otururken masaj çubuğunu belinize yerleştirin ve bastırın.",
+   "Ellerinizle ve ayaklarınızla destek alın ve bölge boyunca yavaşça ileri geri yuvarlayın.",
+   "Gergin noktalarda durun ve birkaç saniye nefes alın.",
+   "30 ila 60 saniye boyunca yuvarlayın; eklemlerden ve kemiklerden kaçının."
+  ]
+ },
+ "gf-suspension-assisted-squat": {
+  "n": "Süspansiyon Kayışı ile Destekli Squat",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sabitleme noktasına bakın; kollarınız düz ve ayaklarınız kalça genişliğinde açık şekilde hafifçe geriye yaslanın.",
+   "Dengede ve dik kalmak için kayışlardan yararlanarak derin bir squat pozisyonuna oturun.",
+   "Topuklarınızdan iterek ayağa kalkın.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-squat-to-press": {
+  "n": "Süspansiyon Kayışı ile Destekli Squat ve Pres",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Tutamakları göğsünüzde tutarak sabitleme noktasına bakın.",
+   "Çömelin, ardından kalkarken tutamakları baş üstüne doğru itin.",
+   "Bir sonraki squat'a inerken ellerinizi indirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-balance-lunge": {
+  "n": "Süspansiyon Kayışı ile Denge Lunge",
+  "st": [
+   "Süspansiyon kayışı orta uzunlukta, kollarınız yanlarınızda bükülü şekilde sabitleme noktasına bakarak durun.",
+   "Hafifçe geriye yaslanarak süspansiyon kayışını gerin.",
+   "Bir bacağınızla geriye adım atın ve kalçanızı yere doğru indirin.",
+   "Olabildiğince derine inin, ancak uyluğunuz yere paralel olduğu noktadan daha aşağı inmeyin.",
+   "Arka ayağınız yere konmayacak, yerden 2–5 cm yukarıda havada duracak.",
+   "Alt noktadan güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: göğsü düşürmekten; arka bacağın ayak ucunun yere değmesine izin vermekten; kalçayı aşağı indirmemekten."
+  ]
+ },
+ "gf-suspension-crossing-balance-lunge": {
+  "n": "Süspansiyon Kayışı ile Çapraz Denge Lunge",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Kollarınız düz şekilde sabitleme noktasına bakın.",
+   "Bir bacağınızı geriye ve diğer bacağınızın arkasından çaprazlayarak curtsy lunge pozisyonuna gelin ve iyice alçalın.",
+   "Ön ayağınızdan iterek ayağa kalkın ve diğer tarafta tekrarlayın.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-biceps-curl": {
+  "n": "Süspansiyon Kayışı ile Biceps Curl",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sabitleme noktasına bakın ve kollarınız önünüzde düz, avuç içleriniz yukarı bakacak şekilde geriye yaslanın.",
+   "Dirseklerinizi yüksekte ve sabit tutarak ellerinizi alnınıza doğru bükün.",
+   "Kontrollü şekilde kollarınız düzleşene kadar geri inin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-burpee": {
+  "n": "Süspansiyon Kayışı ile Burpee",
+  "st": [
+   "Sırtınız sabitleme noktasına dönük şekilde bir ayağınızı süspansiyon kayışının ayak yuvasına takın.",
+   "Çömelin, ellerinizi yere koyun ve serbest bacağınızı sıçratarak geriye atıp plank pozisyonuna gelin.",
+   "Bir şınav çekin, bacağınızı sıçratarak geri getirin ve destek bacağınızın üzerinde yukarı zıplayın.",
+   "Seti bitirin, ardından bacak değiştirin."
+  ]
+ },
+ "gf-suspension-chest-press": {
+  "n": "Süspansiyon Kayışı ile Göğüs Pres",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sırtınızı sabitleme noktasına dönün ve kollarınız düz, vücudunuz tek bir çizgide olacak şekilde öne eğilin.",
+   "Dirseklerinizi bükerek göğsünüzü tutamakların arasına indirin.",
+   "Kollarınız düzleşene kadar tekrar yukarı itin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-clock-press": {
+  "n": "Süspansiyon Kayışı ile Saat Pres",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sırtınızı sabitleme noktasına dönün ve kollarınız düz şekilde öne eğilin.",
+   "Vücudunuzu indirirken diğer kolunuzu düz tutarak bir kolunuzu saat ibresi gibi yana açın.",
+   "Tekrar merkeze itin ve diğer tarafa tekrarlayın.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-cossack-squat": {
+  "n": "Süspansiyon Kayışı ile Kazak Squat",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Ayaklarınız geniş açık şekilde sabitleme noktasına bakın.",
+   "Ağırlığınızı bir yana aktarın ve o bacağın üzerine derin şekilde oturun; diğer bacağınız düz, ayak parmakları yukarı bakıyor olsun.",
+   "Ortadan geçerek diğer tarafa itin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-curtsy-lunge": {
+  "n": "Süspansiyon Kayışı ile Curtsy Lunge",
+  "st": [
+   "Süspansiyon kayışı orta uzunlukta ve kollarınız yanlarınızda bükülü şekilde sabitleme noktasına bakarak durun.",
+   "Hafifçe geriye yaslanarak süspansiyon kayışını gerin.",
+   "Bir bacağınızla geriye adım atın ve onu ağırlık taşıyan bacağınızın arkasından çaprazlayın.",
+   "Göğsünüzü dik tutarak kalçanızı yere doğru indirin.",
+   "Olabildiğince derine inin, ancak uyluğunuz yere paralel olduğu noktadan daha aşağı inmeyin.",
+   "Arka ayağınız yerden 2–5 cm yukarıda havada duracak.",
+   "Alt noktadan güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: ağırlık taşıyan bacağın dizinin ayak ucunu geçmesine izin vermekten; göğsü düşürmekten; arka ayağın ucunun yere değmesine izin vermekten."
+  ]
+ },
+ "gf-suspension-forward-lunge-hip-flexor": {
+  "n": "Süspansiyon Kayışı ile Kalça Fleksör Esnetmeli Öne Lunge",
+  "st": [
+   "Sırtınız süspansiyon kayışının sabitleme noktasına dönük şekilde durun.",
+   "Avuç içleriniz öne bakacak şekilde her elinizde bir tutamak olsun.",
+   "Sağ bacağınızla öne adım atın ve ön dizinizi ayak bileğinizin üzerinde tutarak lunge pozisyonuna inin.",
+   "Adım atarken sol elinizle yukarı uzanarak süspansiyon kayışına karşı itin.",
+   "Daha iyi bir esneme için sol bacağınızın kalça kasını aktive edin.",
+   "Kaçının: süspansiyon kayışında gevşeklikten; ön ayağı yere düz basılı tutmamaktan."
+  ]
+ },
+ "gf-suspension-half-kneeling-rollout": {
+  "n": "Süspansiyon Kayışı ile Yarım Diz Çökerek Rollout",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sırtınız sabitleme noktasına dönük şekilde tek dizinizin üzerine çökün; kollarınız önünüzde düz, tutamakları tutun.",
+   "Vücudunuzu dizden başa kadar tek bir çizgide tutarak öne eğilin ve kollarınızın baş üstüne yükselmesine izin verin.",
+   "Karın ve kanat kaslarınızı kullanarak başlangıca geri çekin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-half-kneeling-y-fly": {
+  "n": "Süspansiyon Kayışı ile Yarım Diz Çökerek Y Fly",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sabitleme noktasına bakarak tek dizinizin üzerine çökün ve kollarınız önünüzde düz şekilde geriye yaslanın.",
+   "Göğsünüzü sabitleme noktasına doğru çekerek kollarınızı yukarı ve yanlara Y şeklinde kaldırın.",
+   "Kontrollü şekilde geri inin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-half-kneeling-split-squat": {
+  "n": "Süspansiyon Kayışı ile Split Squat",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Kollarınız düz şekilde split duruşunda sabitleme noktasına bakın.",
+   "Göğsünüzü dik tutarak arka dizinizi yere doğru indirin.",
+   "Ön ayağınızdan iterek ayağa kalkın; seti bitirin ve bacak değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-high-row": {
+  "n": "Süspansiyon Kayışı ile Yüksek Kürek Çekme",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sabitleme noktasına bakın ve kollarınız önünüzde omuz yüksekliğinde düz, avuç içleriniz aşağı bakacak şekilde geriye yaslanın.",
+   "Dirsekleriniz yukarıda ve yanlara açık şekilde tutamakları yüzünüze doğru çekin.",
+   "Kollarınız düzleşene kadar geri inin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-hip-abduction": {
+  "n": "Süspansiyon Kayışı ile Kalça Abdüksiyonu",
+  "st": [
+   "Topuklarınız süspansiyon kayışının ayak yuvalarında olacak şekilde sırt üstü uzanın.",
+   "Kalçanızı yerden kaldırarak vücudunuzu düz bir çizgiye getirin.",
+   "Bacaklarınızı iyice açın, ardından tekrar birleştirin.",
+   "Hareket boyunca kalçanızı yukarıda tutun."
+  ]
+ },
+ "gf-suspension-hip-drop": {
+  "n": "Süspansiyon Kayışı ile Kalça Düşürme",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Tutamakları başınızın üzerinde tutarak yanınız sabitleme noktasına dönük şekilde durun.",
+   "Vücudunuzun yan tarafını esneterek kalçanızın sabitleme noktasından uzağa doğru düşmesine izin verin.",
+   "Kalçanızı tekrar altınıza çekerek dik durun.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-hip-hinge": {
+  "n": "Süspansiyon Kayışı ile Hip Hinge",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Kollarınız düz ve hafifçe yukarıda şekilde sabitleme noktasına bakın.",
+   "Kollarınızın baş üstüne yükselmesine izin vererek, sırtınız düz şekilde kalçanızı geriye itin.",
+   "Kalçanızı öne sürerek dik durun.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-single-leg-hip-hinge": {
+  "n": "Süspansiyon Kayışı ile Tek Bacak Hip Hinge",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sabitleme noktasına bakın ve kollarınız düz şekilde tek bacak üzerinde durun.",
+   "Vücudunuz yere neredeyse paralel olana kadar diğer bacağınızı geriye uzatarak öne eğilin.",
+   "Ayakta durma pozisyonuna dönün; seti bitirin ve bacak değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-hip-press": {
+  "n": "Süspansiyon Kayışı ile Kalça Kaldırma",
+  "st": [
+   "Topuklarınız ayak yuvalarında ve dizleriniz bükülü şekilde sırt üstü uzanın.",
+   "Topuklarınızı aşağı bastırın ve vücudunuz dizlerden omuzlara kadar düz olana kadar kalçanızı kaldırın.",
+   "Yavaşça indirin.",
+   "Denge için kollarınızı yerde tutun."
+  ]
+ },
+ "gf-suspension-hamstring-curl": {
+  "n": "Süspansiyon Kayışı ile Arka Bacak Curl",
+  "st": [
+   "Topuklarınız ayak yuvalarında ve bacaklarınız düz şekilde sırt üstü uzanın.",
+   "Kalçanızı kaldırın, ardından topuklarınızı kalçanıza doğru çekin.",
+   "Kalçanız yukarıdayken bacaklarınızı yeniden düzleştirin.",
+   "Kontrollü hareket edin."
+  ]
+ },
+ "gf-suspension-incline-press": {
+  "n": "Süspansiyon Kayışı ile Eğimli Pres",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sırtınızı sabitleme noktasına dönün ve tutamakları yüksekte tutarak öne eğilin.",
+   "Dirseklerinizi bükerek alçalın ve yukarı doğru bir açıyla itin.",
+   "Kollarınız düzleşene kadar geri itin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-jump-squat": {
+  "n": "Süspansiyon Kayışı ile Sıçramalı Squat",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık ve süspansiyon kayışı orta uzunlukta olacak şekilde sabitleme noktasına bakarak durun.",
+   "Tutamakları avuç içleriniz birbirine bakacak ve dirsekleriniz yanlarınızda bükülü olacak şekilde tutun.",
+   "Hafifçe geriye yaslanarak süspansiyon kayışını gerin.",
+   "İnerken ayaklarınızı dışa doğru döndürmeye çalışarak (\"gazeteyi yırtmak\" olarak bilinir) kalçanızı yere doğru indirin.",
+   "Göğsünüzü dik, ayaklarınızı yere düz basılı tutun.",
+   "İnerken dirsekleriniz bükülü kalarak kollarınız yukarı doğru yükselecek.",
+   "Squat'ın en alt noktasına ulaştığınızda yere bastırın ve olabildiğince yükseğe zıplayın.",
+   "İnişin kuvvetini sönümlemek için kalçadan bükülün ve yerle temas süresini en aza indirmeye çalışın.",
+   "Kaçının: göğsü düşürmekten; inişin kuvvetini sönümlemek için kalçadan bükülmemekten."
+  ]
+ },
+ "gf-suspension-long-torso-stretch": {
+  "n": "Süspansiyon Kayışı ile Uzun Gövde Esnetme",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "İki tutamağı başınızın üzerinde tutarak yanınız sabitleme noktasına dönük şekilde durun.",
+   "Dıştaki bacağınızı arkadan çaprazlayın ve kalçanızı uzağa doğru yaslayarak vücudunuzun yanı boyunca uzun bir kavis oluşturun.",
+   "Pozisyonu koruyun, ardından taraf değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-lunge": {
+  "n": "Süspansiyon Kayışı ile Lunge",
+  "st": [
+   "Süspansiyon kayışını orta uzunluğa ve tek tutamak moduna ayarlayın.",
+   "Sırtınız süspansiyon kayışına dönük, yüzünüz sabitleme noktasının tersine bakacak şekilde durun.",
+   "Bir ayağınızı ayak yuvasına yerleştirin; yalnızca bir ayağınız yerde olsun.",
+   "Ayaklarınız, kalçanız ve omuzlarınız düz bir çizgide olacak şekilde dik durun.",
+   "Askıdaki bacağınızı geriye doğru iterken vücudunuzu lunge pozisyonuna indirin.",
+   "Ağırlık taşıyan bacağın dizinin ayak ucunu geçmediğinden emin olun.",
+   "Sprint tekniğini taklit ederek kollarınızı dönüşümlü sallayın.",
+   "Kaçının: ağırlık taşıyan ayağı yere düz basılı tutmamaktan; göğsü düşürmekten; askıdaki bacağın geriye gitmesine izin vermemekten."
+  ]
+ },
+ "gf-suspension-lunge-hop": {
+  "n": "Süspansiyon Kayışı ile Sıçramalı Lunge",
+  "st": [
+   "Süspansiyon kayışını orta uzunluğa ve tek tutamak moduna ayarlayın.",
+   "Sırtınız süspansiyon kayışına dönük, yüzünüz sabitleme noktasının tersine bakacak şekilde durun.",
+   "Bir ayağınızı ayak yuvasına yerleştirin; yalnızca bir ayağınız yerde olsun.",
+   "Ayaklarınız, kalçanız ve omuzlarınız düz bir çizgide olacak şekilde dik durun.",
+   "Askıdaki bacağınızı geriye doğru iterken vücudunuzu lunge pozisyonuna indirin.",
+   "Ağırlık taşıyan bacağın dizinin ayak ucunu geçmediğinden emin olun.",
+   "Sprint tekniğini taklit ederek kollarınızı dönüşümlü sallayın.",
+   "Alt noktadan öndeki bacağınızla iterek olabildiğince yükseğe zıplamaya çalışın.",
+   "Kaçının: göğsü düşürmekten; inişte kalçadan ve dizden bükülmemekten."
+  ]
+ },
+ "gf-suspension-mid-row": {
+  "n": "Süspansiyon Kayışı ile Orta Kürek Çekme",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sabitleme noktasına bakın ve kollarınız düz, avuç içleriniz birbirine bakacak şekilde geriye yaslanın.",
+   "Kürek kemiklerinizi sıkarak göğsünüzü tutamaklara doğru çekin.",
+   "Kollarınız düzleşene kadar geri inin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-overhead-back-extension": {
+  "n": "Süspansiyon Kayışı ile Baş Üstü Sırt Ekstansiyonu",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sabitleme noktasına bakın ve kollarınız düz şekilde geriye yaslanın.",
+   "Kollarınızı düz tutarak baş üstüne çekin ve vücudunuzu dik konuma getirin.",
+   "Yavaşça geri inin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-pendulum": {
+  "n": "Süspansiyon Kayışı ile Sarkaç",
+  "st": [
+   "Ayaklarınızı ayak yuvalarına yerleştirin ve elleriniz omuzlarınızın altında olacak şekilde yüksek plank pozisyonunda durun.",
+   "Bacaklarınızı bir yana savurun ve geri getirin, ardından diğer yana savurun.",
+   "Kalçanızı düz, kollarınızı gergin tutun.",
+   "Kontrollü hareket edin."
+  ]
+ },
+ "gf-suspension-power-pull": {
+  "n": "Süspansiyon Kayışı ile Power Pull",
+  "st": [
+   "Bir tutamağı tek elinizle tutarak sabitleme noktasına bakın ve geriye yaslanın.",
+   "Serbest kolunuzu geriye uzatın ve vücudunuzu yere doğru açarak döndürün.",
+   "Kendinizi yukarı çekin ve serbest elinizi öne uzatarak tekrar sabitleme noktasına dönün.",
+   "Seti bitirin, ardından el değiştirin."
+  ]
+ },
+ "gf-suspension-assisted-pull-up": {
+  "n": "Süspansiyon Kayışı ile Destekli Barfiks",
+  "st": [
+   "Kayışları alçağa ayarlayın ve altlarına oturun; tutamakları kollarınız düz şekilde tutun.",
+   "Bacaklarınızdan olabildiğince az yardım alarak göğsünüzü tutamakların arasına çekin.",
+   "Kollarınız düzleşene kadar yavaşça inin.",
+   "Omuzlarınızı aşağıda tutun."
+  ]
+ },
+ "gf-suspension-resisted-torso-rotation": {
+  "n": "Süspansiyon Kayışı ile Dirençli Gövde Rotasyonu",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "İki tutamağı kollarınız düz şekilde göğsünüzün önünde tutarak yanınız sabitleme noktasına dönük şekilde durun.",
+   "Gövdenizi sabitleme noktasından uzağa döndürün, ardından tekrar ortaya çekin.",
+   "Seti bitirin, ardından taraf değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-reverse-lunge": {
+  "n": "Süspansiyon Kayışı ile Geri Lunge",
+  "st": [
+   "Süspansiyon kayışı orta uzunlukta, kollarınız yanlarınızda bükülü şekilde sabitleme noktasına bakarak durun.",
+   "Hafifçe geriye yaslanarak süspansiyon kayışını gerin.",
+   "Ön ayağınızı yere düz basılı ve parmakları öne dönük tutarak geriye doğru büyük bir adım atın.",
+   "Geriye adım atan bacağın ayak tabanının ön kısmı yere değdiğinde ön dizinizi ayak bileğinizin üzerinde tutarak kalçanızı indirin.",
+   "Arka bacağınızın dizi 90 dereceye kadar bükülecek ve yere değmeden duracak.",
+   "Alt pozisyondan tek bir hareketle güçlü bir şekilde başlangıç pozisyonuna kalkın.",
+   "Kaçının: alt noktadan süspansiyon kayışını fazla çekmekten; ön ayağı yere düz basılı tutmamaktan."
+  ]
+ },
+ "gf-suspension-single-arm-row": {
+  "n": "Süspansiyon Kayışı ile Tek Kol Kürek Çekme",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Bir tutamağı tutarak sabitleme noktasına bakın ve kolunuz düz şekilde geriye yaslanın.",
+   "Kalçanızı ve omuzlarınızı düz tutarak vücudunuzu yukarı çekin.",
+   "Yavaşça geri inin; seti bitirin ve el değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-single-leg-jump-squat": {
+  "n": "Süspansiyon Kayışı ile Tek Bacak Sıçramalı Squat",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sabitleme noktasına bakın ve tek bacak üzerinde durun.",
+   "Destek bacağınızın üzerinde çömelin ve patlayıcı bir güçle yukarı zıplayın.",
+   "Aynı bacağın üzerine yumuşakça inin; seti bitirin ve bacak değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-single-leg-squat": {
+  "n": "Süspansiyon Kayışı ile Tek Bacak Squat",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sabitleme noktasına bakın ve diğer bacağınızı önünüzde tutarak tek bacak üzerinde durun.",
+   "Destek bacağınızın üzerine olabildiğince derine yavaşça oturun.",
+   "Güçlü bir şekilde iterek ayağa kalkın; seti bitirin ve bacak değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-speed-skater": {
+  "n": "Süspansiyon Kayışı ile Patenci Sıçraması",
+  "st": [
+   "Süspansiyon kayışı orta uzunlukta ve kollarınız yanlarınızda bükülü şekilde sabitleme noktasına bakarak durun.",
+   "Hafifçe geriye yaslanarak süspansiyon kayışını gerin.",
+   "Tek bacak üzerinde dengede durun ve yana doğru olabildiğince uzağa zıplayın; karşı bacağınızı iniş bacağınızın arkasından çaprazlayın ve darbeyi sönümlemek için kalçanızı ve dizlerinizi bükün.",
+   "Göğsünüzü dik tutun ve yere iner inmez ters yöne zıplayın.",
+   "Kaçının: göğsü düşürmekten; yerde çok uzun kalmaktan; inişte kalçadan ve dizlerden bükülmemekten."
+  ]
+ },
+ "gf-suspension-spiderman-push-up": {
+  "n": "Süspansiyon Kayışı ile Spiderman Şınav",
+  "st": [
+   "Ayaklarınızı ayak yuvalarına yerleştirin ve şınav pozisyonunda başlayın.",
+   "Şınavda alçalırken bir dizinizi aynı taraftaki dirseğinize doğru getirin.",
+   "Yukarı itin ve bacağınızı geri götürün, ardından diğer tarafta tekrarlayın.",
+   "Kalçanızı düz tutun."
+  ]
+ },
+ "gf-suspension-split-fly": {
+  "n": "Süspansiyon Kayışı ile Split Fly",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sırtınızı sabitleme noktasına dönün ve kollarınız düz şekilde öne eğilin.",
+   "Diğer kolunuz önde kalırken bir kolunuzu yana açın ve göğsünüzü indirin.",
+   "Kolunuzu geri getirin ve diğer tarafa tekrarlayın.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-split-squat-m-fly": {
+  "n": "Süspansiyon Kayışı ile M Fly'lı Split Squat",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Kollarınız düz şekilde geriye yaslanarak split duruşunda sabitleme noktasına bakın.",
+   "Dirseklerinizi aşağı ve geriye çekerek M şekli oluştururken split squat pozisyonuna inin.",
+   "Ayağa kalkın ve kollarınızı düzleştirin; seti bitirin ve bacak değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-split-squat-t-fly": {
+  "n": "Süspansiyon Kayışı ile T Fly'lı Split Squat",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Kollarınız düz şekilde geriye yaslanarak split duruşunda sabitleme noktasına bakın.",
+   "Düz kollarınızı yanlara T şeklinde açarken split squat pozisyonuna inin.",
+   "Ayağa kalkın ve kollarınızı tekrar birleştirin; seti bitirin ve bacak değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-split-squat-y-fly": {
+  "n": "Süspansiyon Kayışı ile Y Fly'lı Split Squat",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Kollarınız düz şekilde geriye yaslanarak split duruşunda sabitleme noktasına bakın.",
+   "Düz kollarınızı baş üstüne Y şeklinde kaldırırken split squat pozisyonuna inin.",
+   "Ayağa kalkın ve kollarınızı indirin; seti bitirin ve bacak değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-squat": {
+  "n": "Süspansiyon Kayışı ile Squat",
+  "st": [
+   "Ayaklarınız kalça genişliğinde açık ve süspansiyon kayışı orta uzunlukta olacak şekilde sabitleme noktasına bakarak durun.",
+   "Tutamakları avuç içleriniz birbirine bakacak ve dirsekleriniz yanlarınızda bükülü olacak şekilde tutun.",
+   "Hafifçe geriye yaslanarak süspansiyon kayışını gerin.",
+   "İnerken ayaklarınızı dışa doğru döndürmeye çalışarak (\"gazeteyi yırtmak\" olarak bilinir) kalçanızı yere doğru indirin.",
+   "Göğsünüzü dik, ayaklarınızı yere düz basılı tutun.",
+   "İnerken dirsekleriniz bükülü kalarak kollarınız yukarı doğru yükselecek.",
+   "Squat'ın en alt noktasına ulaştığınızda yere bastırın ve kalçanızı iterek başlangıç pozisyonuna kalkın.",
+   "Kaçının: göğsü düşürmekten; ayakları yere düz basılı tutmamaktan; süspansiyon kayışında gevşeklikten."
+  ]
+ },
+ "gf-suspension-step-back-lunge": {
+  "n": "Süspansiyon Kayışı ile Geri Adım Lunge",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Kollarınız düz şekilde sabitleme noktasına bakın.",
+   "Bir ayağınızla geriye adım atın ve lunge pozisyonuna inin.",
+   "Ön ayağınızdan iterek geri kalkın; bacakları dönüşümlü çalıştırın.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-supine-plank": {
+  "n": "Süspansiyon Kayışı ile Ters Plank",
+  "st": [
+   "Topuklarınız ayak yuvalarında ve kollarınız yerde olacak şekilde sırt üstü uzanın.",
+   "Vücudunuz topuklardan omuzlara kadar düz olana kadar kalçanızı kaldırın.",
+   "Kalçanızın sarkmasına izin vermeden pozisyonu koruyun.",
+   "Yavaşça indirin."
+  ]
+ },
+ "gf-suspension-t-spine-rotation": {
+  "n": "Süspansiyon Kayışı ile Göğüs Omurgası Rotasyonu",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Yanınız sabitleme noktasına dönük şekilde durun, yakın taraftaki elinizle bir tutamağı tutun ve geriye yaslanın.",
+   "Diğer kolunuzu aşağıdan ve çapraz şekilde uzatın, ardından açılarak dönün ve kolunuzu yukarı ve geriye uzatın.",
+   "Gözlerinizle elinizi takip edin; seti bitirin ve taraf değiştirin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-triceps-press": {
+  "n": "Süspansiyon Kayışı ile Triseps Pres",
+  "st": [
+   "Süspansiyon kayışlarını uygun uzunluğa ayarlayın ve iki tutamağı da kavrayın.",
+   "Sırtınızı sabitleme noktasına dönün ve kollarınız omuz yüksekliğinde düz şekilde öne eğilin.",
+   "Yalnızca dirseklerinizi bükerek ellerinizi alnınıza doğru getirin.",
+   "Kollarınızı düzleştirerek tekrar yukarı itin.",
+   "Kayışları tüm süre boyunca gergin tutun; zorluğu değiştirmek için ayaklarınızı sabitleme noktasına yaklaştırın ya da uzaklaştırın."
+  ]
+ },
+ "gf-suspension-v-sit": {
+  "n": "Süspansiyon Kayışı ile V Oturuşu",
+  "st": [
+   "Topuklarınız ayak yuvalarında olacak şekilde sırt üstü uzanın.",
+   "Üst gövdenizi kaldırın ve ellerinizi ayaklarınıza doğru uzatarak V şekli oluşturun.",
+   "Yavaşça geri inin.",
+   "Bacaklarınızı düz tutun."
+  ]
+ },
+ "gf-suspension-abducted-lunge": {
+  "n": "Süspansiyon Kayışı ile Yana Açılan Lunge",
+  "st": [
+   "Süspansiyon kayışını orta uzunluğa ve tek tutamak moduna ayarlayın.",
+   "Sağ ya da sol omzunuz sabitleme noktasına dönük şekilde durun.",
+   "İçteki ayağınızı ayak yuvasına yerleştirin.",
+   "Kollarınızı önünüze uzatıp avuç içlerinizi izometrik bir kasılmayla birbirine bastırarak gövdenizde denge oluşturun.",
+   "Askıdaki bacağınızı yana doğru sürün ve ön diziniz 90 derece bükülene kadar kalçanızı yere doğru indirin.",
+   "Alt noktadan kalçanızı iterek başlangıç pozisyonuna kalkın ve askıdaki bacağınızı nötr pozisyona geri getirin.",
+   "Kaçının: ağırlık taşıyan ayağı yere düz basılı tutmamaktan; göğsü düşürmekten."
+  ]
+ },
+ "gf-suspension-active-straight-leg-raise": {
+  "n": "Süspansiyon Kayışı ile Aktif Düz Bacak Kaldırma",
+  "st": [
+   "Süspansiyon kayışını tek tutamak moduna ayarlayın.",
+   "Yere düz uzanın ve sağ ayağınızı süspansiyon kayışının ayak yuvasına yerleştirin.",
+   "Süspansiyon kayışındaki bacak düzleşene ve arka bacak kasında gerilme hissedilene kadar vücudunuzu aşağı kaydırın.",
+   "Ellerinizi yere bastırın ve karın kaslarınızı devreye sokun.",
+   "İki bacağınızı da tamamen uzanmış ve kalçanızı yerle temas halinde tutarak, süspansiyon kayışında olmayan bacağınızı olabildiğince yükseğe kaldırın.",
+   "2 sayı bekleyin ve başlangıç pozisyonuna dönün.",
+   "Kaçının: kalçanın yerden kalkmasına izin vermekten; serbest bacağın dışa dönmesine izin vermekten."
+  ]
+ },
+ "gf-walking-plank": {
+  "n": "Plank Walk-out",
+  "st": [
+   "Dik durun, ardından öne eğilin ve ellerinizi yere koyun.",
+   "Yüksek plank pozisyonuna gelene kadar ellerinizi öne yürütün.",
+   "Ellerinizi tekrar ayaklarınıza doğru yürütün ve ayağa kalkın.",
+   "Bacaklarınızı olabildiğince düz tutun."
+  ]
+ },
+ "gf-wall-ball": {
+  "n": "Wall Ball",
+  "st": [
+   "Sağlık topunu göğsünüzde tutarak bir duvara bakacak şekilde durun.",
+   "Çömelin, ardından patlayıcı bir güçle kalkın ve topu duvardaki bir hedefe doğru yukarı fırlatın.",
+   "Topu yakalayın ve doğrudan bir sonraki squat'a inin.",
+   "Göğsünüzü dik tutun."
+  ]
+ },
+ "gf-warrior-stretch": {
+  "n": "Dünyanın En İyi Esnetmesi",
+  "st": [
+   "Öne doğru derin bir lunge adımı atın ve iki elinizi ön ayağınızın iç tarafında yere koyun.",
+   "Aynı taraftaki dirseğinizi ön ayağınızın iç kısmına doğru indirin.",
+   "Gözlerinizle takip ederek o kolu döndürün ve tavana doğru uzatın.",
+   "Geri dönün ve diğer tarafa adım atarak geçin."
+  ]
+ },
+ "gf-wide-outs": {
+  "n": "Squat Wide-out",
+  "st": [
+   "Ayaklarınız bitişik ve elleriniz göğsünüzde olacak şekilde çeyrek squat pozisyonunda başlayın.",
+   "Ayaklarınızı zıplayarak geniş açın ve daha derin bir squat pozisyonuna inin.",
+   "Zıplayarak ayaklarınızı tekrar birleştirin ve hızlıca tekrarlayın.",
+   "Hareket boyunca alçakta kalın."
+  ]
+ }
+}

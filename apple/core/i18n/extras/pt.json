@@ -1,0 +1,2611 @@
+{
+ "gf-squat": {
+  "n": "agachamento com peso corporal",
+  "st": [
+   "Coloque-se de pé com os pés afastados aproximadamente à largura dos ombros e as pontas dos pés ligeiramente viradas para fora.",
+   "Leve a anca para trás e dobre os joelhos, mantendo o peito erguido e os calcanhares no chão; estique os braços à frente para manter o equilíbrio.",
+   "Desça até as coxas ficarem pelo menos paralelas ao chão, com os joelhos alinhados com as pontas dos pés.",
+   "Empurre o chão com o pé inteiro para voltar a subir, contraindo os glúteos no topo."
+  ]
+ },
+ "gf-plank": {
+  "n": "prancha",
+  "st": [
+   "Apoie-se nos antebraços com os cotovelos diretamente por baixo dos ombros.",
+   "Leve os pés para trás de modo que o corpo forme uma linha reta da cabeça aos calcanhares.",
+   "Contraia os abdominais e os glúteos; não deixe a anca descair nem subir.",
+   "Respire de forma constante e mantenha a posição durante o tempo definido."
+  ]
+ },
+ "gf-bulgarian-split-squat": {
+  "n": "agachamento búlgaro",
+  "st": [
+   "Coloque-se de pé a uma passada à frente de um banco e apoie nele o peito do pé de trás.",
+   "Mantenha o peito erguido e desça na vertical até a coxa da frente ficar aproximadamente paralela ao chão.",
+   "Mantenha o joelho da frente alinhado com o pé e a maior parte do peso na perna da frente.",
+   "Empurre com o calcanhar da frente para voltar a subir. Complete todas as repetições e depois troque de perna."
+  ]
+ },
+ "gf-reverse-lunge": {
+  "n": "afundo para trás",
+  "st": [
+   "Coloque-se de pé, bem direito, com os pés afastados à largura da anca.",
+   "Dê um passo atrás com um pé e desça até ambos os joelhos dobrarem a cerca de 90 graus, com o joelho de trás logo acima do chão.",
+   "Mantenha o tronco direito e o joelho da frente por cima do tornozelo.",
+   "Empurre com o calcanhar da frente para trazer o pé de trás para a frente e ficar de pé. Alterne as pernas."
+  ]
+ },
+ "gf-wall-sit": {
+  "n": "cadeira na parede",
+  "st": [
+   "Coloque-se de pé com as costas encostadas a uma parede e os pés cerca de 60 cm à sua frente.",
+   "Deslize pela parede abaixo até as coxas ficarem paralelas ao chão e os joelhos por cima dos tornozelos.",
+   "Mantenha as costas bem encostadas à parede e o peso nos calcanhares.",
+   "Mantenha a posição durante o tempo definido, respirando de forma constante, e depois deslize de volta para cima."
+  ]
+ },
+ "gf-step-up": {
+  "n": "subida ao step",
+  "st": [
+   "Coloque-se de pé de frente para uma caixa ou degrau firme, aproximadamente à altura do joelho.",
+   "Apoie o pé inteiro na caixa e empurre com esse calcanhar para subir.",
+   "Traga o outro pé para cima e fique bem direito no topo.",
+   "Desça primeiro com a perna de trás e depois com a da frente. Repita e depois troque a perna que sobe primeiro."
+  ]
+ },
+ "gf-dead-hang": {
+  "n": "suspensão na barra",
+  "st": [
+   "Agarre uma barra de elevações em pega pronada, com as mãos aproximadamente à largura dos ombros.",
+   "Fique suspenso com os braços esticados e os pés fora do chão.",
+   "Mantenha os ombros ativos, sem os encolher até às orelhas, e o corpo imóvel.",
+   "Mantenha a posição durante o tempo definido e depois desça."
+  ]
+ },
+ "gf-negative-pull-up": {
+  "n": "elevação negativa",
+  "st": [
+   "Salte ou suba para um apoio de modo a ficar com o queixo acima da barra, agarrando-a em pega pronada.",
+   "Mantenha a posição no topo por um momento, com o peito erguido.",
+   "Desça o mais lentamente possível, durante três a cinco segundos, até os braços ficarem esticados.",
+   "Desça para o chão, reposicione-se e repita."
+  ]
+ },
+ "gf-toes-to-bar": {
+  "n": "pés à barra",
+  "st": [
+   "Fique suspenso numa barra de elevações com os braços esticados.",
+   "Contraia os abdominais e eleve as pernas esticadas, empurrando a barra para baixo com os braços esticados.",
+   "Leve as pontas dos pés a tocar na barra entre as mãos.",
+   "Desça as pernas de forma controlada, sem balançar."
+  ]
+ },
+ "gf-jumping-jack": {
+  "n": "polichinelo",
+  "st": [
+   "Coloque-se de pé, bem direito, com os pés juntos e os braços ao lado do corpo.",
+   "Salte afastando os pés para além da largura dos ombros enquanto leva os braços para os lados e acima da cabeça.",
+   "Salte de volta à posição inicial, com os pés juntos e os braços em baixo.",
+   "Mantenha um ritmo constante e aterre suavemente na parte da frente dos pés."
+  ]
+ },
+ "gf-high-knees": {
+  "n": "skipping alto",
+  "st": [
+   "Coloque-se de pé, bem direito, com os pés afastados à largura da anca.",
+   "Corra no mesmo sítio, elevando cada joelho até à altura da anca.",
+   "Mova os braços ao ritmo das pernas e mantenha-se na parte da frente dos pés.",
+   "Mantenha o peito erguido e o core contraído durante o tempo definido."
+  ]
+ },
+ "gf-pike-push-up": {
+  "n": "flexão em pike",
+  "st": [
+   "Comece na posição de flexão, depois aproxime os pés das mãos e eleve bem a anca de modo que o corpo forme um V invertido.",
+   "Mantenha as pernas o mais esticadas possível e a cabeça entre os braços.",
+   "Dobre os cotovelos para baixar o topo da cabeça em direção ao chão, um pouco à frente das mãos.",
+   "Empurre de volta até os braços ficarem esticados. Mantenha a anca elevada durante todo o movimento."
+  ]
+ },
+ "gf-lying-leg-raise": {
+  "n": "elevação de pernas deitado",
+  "st": [
+   "Deite-se de costas com as pernas esticadas e as mãos ao lado do corpo ou por baixo da anca.",
+   "Pressione a zona lombar contra o chão e eleve as pernas esticadas até apontarem para o teto.",
+   "Desça-as lentamente até ficarem logo acima do chão, sem arquear as costas.",
+   "Repita o número de repetições definido."
+  ]
+ },
+ "gf-hollow-hold": {
+  "n": "hollow hold",
+  "st": [
+   "Deite-se de costas com os braços esticados acima da cabeça e as pernas juntas.",
+   "Pressione a zona lombar contra o chão e eleve os ombros, os braços e as pernas alguns centímetros do chão.",
+   "O corpo forma uma curva suave, como uma banana; mantenha a zona lombar no chão durante todo o tempo.",
+   "Mantenha a posição durante o tempo definido, respirando de forma constante."
+  ]
+ },
+ "gf-bird-dog": {
+  "n": "bird dog",
+  "st": [
+   "Coloque-se de quatro, com as mãos por baixo dos ombros e os joelhos por baixo da anca.",
+   "Contraia o core e estique um braço para a frente enquanto estende a perna oposta para trás.",
+   "Mantenha a posição por um momento, com as costas direitas e a anca nivelada.",
+   "Volte à posição de quatro apoios e troque de lado."
+  ]
+ },
+ "gf-hand-release-push-up": {
+  "n": "flexão com libertação das mãos",
+  "st": [
+   "Comece em prancha alta, com as mãos por baixo dos ombros e o corpo em linha reta.",
+   "Desça por completo até o peito, a anca e as coxas tocarem no chão.",
+   "Levante as mãos do chão e abra os braços para os lados em forma de T; depois volte a colocá-las por baixo dos ombros.",
+   "Empurre de volta para a prancha, mantendo o corpo em linha reta. Isto conta como uma repetição."
+  ]
+ },
+ "gf-side-plank": {
+  "n": "prancha lateral",
+  "st": [
+   "Deite-se de lado com as pernas esticadas e sobrepostas, apoiado no antebraço com o cotovelo por baixo do ombro.",
+   "Eleve a anca de modo que o corpo forme uma linha reta da cabeça aos pés.",
+   "Mantenha a anca elevada e a mão de cima na anca ou esticada para cima.",
+   "Mantenha a posição durante o tempo definido e depois troque de lado."
+  ]
+ },
+ "gf-v-up": {
+  "n": "v-up",
+  "st": [
+   "Deite-se de costas com os braços esticados acima da cabeça e as pernas esticadas.",
+   "Num só movimento, eleve as pernas e o tronco e leve as mãos em direção às pontas dos pés, equilibrando-se sobre os glúteos.",
+   "Desça de forma controlada sem deixar que os pés ou os ombros assentem no chão.",
+   "Repita o número de repetições definido."
+  ]
+ },
+ "gf-bicycle-crunch": {
+  "n": "abdominal bicicleta",
+  "st": [
+   "Deite-se de costas com as mãos ligeiramente atrás da cabeça e os ombros elevados.",
+   "Leve um joelho em direção ao peito enquanto estende a outra perna junto ao chão.",
+   "Rode o tronco para levar o cotovelo oposto em direção ao joelho dobrado.",
+   "Troque de lado num movimento fluido de pedalar."
+  ]
+ },
+ "gf-superman": {
+  "n": "super-homem",
+  "st": [
+   "Deite-se de barriga para baixo com os braços esticados acima da cabeça e as pernas esticadas.",
+   "Contraia os glúteos e eleve uma perna esticada e o braço oposto alguns centímetros do chão.",
+   "Mantenha por um momento, desça de forma controlada e depois eleve a outra perna e o outro braço; continue a alternar.",
+   "Mantenha a anca no chão e o pescoço alongado. Mais fácil: apoie a testa nas mãos e eleve uma perna de cada vez. Mais difícil: eleve os dois braços e as duas pernas ao mesmo tempo."
+  ]
+ },
+ "gf-sit-to-stand": {
+  "n": "sentar e levantar",
+  "st": [
+   "Sente-se na parte da frente de uma cadeira firme com os pés assentes e afastados à largura da anca, os braços cruzados ou esticados à frente.",
+   "Incline o peito para a frente e levante-se empurrando o chão com os pés inteiros, sem usar as mãos se conseguir.",
+   "Fique completamente de pé e depois volte a sentar-se devagar e de forma controlada.",
+   "No início, apoie as mãos nos braços da cadeira se precisar; procure precisar menos delas ao longo das semanas."
+  ]
+ },
+ "gf-tandem-stance": {
+  "n": "posição em tandem",
+  "st": [
+   "Coloque-se de pé junto a uma bancada ou parede em que possa tocar para se apoiar.",
+   "Coloque um pé diretamente à frente do outro, com o calcanhar a tocar nos dedos, como numa corda bamba.",
+   "Mantenha-se estável durante o tempo definido, a olhar em frente, tocando no apoio apenas se precisar.",
+   "Troque o pé que fica à frente e repita."
+  ]
+ },
+ "gf-single-leg-stance": {
+  "n": "apoio unipodal",
+  "st": [
+   "Coloque-se de pé junto a uma bancada ou parede em que possa tocar para se apoiar.",
+   "Passe o peso para um pé e levante o outro um pouco do chão.",
+   "Mantenha-se estável durante o tempo definido; apoie a ponta de um dedo no apoio se se desequilibrar.",
+   "Troque de perna. Mais difícil: largue o apoio ou rode a cabeça lentamente de um lado para o outro."
+  ]
+ },
+ "gf-heel-to-toe-walk": {
+  "n": "marcha calcanhar-ponta",
+  "st": [
+   "Coloque-se de pé numa extremidade de um corredor ou junto a uma bancada, para poder alcançar um apoio.",
+   "Caminhe para a frente colocando o calcanhar de cada pé diretamente à frente dos dedos do outro.",
+   "Olhe em frente em vez de para os pés e mantenha um ritmo lento e constante.",
+   "Dê 10 a 20 passos, vire-se com cuidado e volte para trás."
+  ]
+ },
+ "gf-walk": {
+  "n": "caminhada",
+  "st": [
+   "Caminhe bem direito, com a cabeça erguida, os ombros relaxados e os braços a balançar naturalmente.",
+   "Apoie primeiro o calcanhar e role o pé até dar impulso com os dedos.",
+   "Para uma caminhada rápida, escolha um ritmo em que consiga falar mas não cantar."
+  ]
+ },
+ "gf-cycling": {
+  "n": "ciclismo",
+  "st": [
+   "Ajuste o selim de modo que o joelho fique apenas ligeiramente dobrado no ponto mais baixo de cada pedalada.",
+   "Segure o guiador sem apertar, com os cotovelos soltos e as costas alongadas.",
+   "Pedale em círculos fluidos e mude de mudança para manter uma cadência constante nas subidas.",
+   "Use capacete e cumpra as regras de trânsito."
+  ]
+ },
+ "gf-half-kneeling-wall-rotation": {
+  "n": "rotação na parede em semiajoelhado",
+  "st": [
+   "Ajoelhe-se sobre um joelho de lado para uma parede, com os braços esticados à sua frente à altura dos ombros.",
+   "Mantenha a anca virada para a frente e abra o braço de cima através do corpo em direção à parede atrás de si, seguindo a mão com o olhar.",
+   "Rode apenas a parte superior das costas; mantenha a zona lombar e a anca imóveis.",
+   "Volte de forma controlada e repita; depois troque de lado."
+  ]
+ },
+ "gf-knee-to-wall-ankle-mobilization": {
+  "n": "joelho à parede em 3 direções",
+  "st": [
+   "Coloque-se numa posição de passada curta de frente para uma parede, com as pontas do pé da frente a poucos centímetros dela.",
+   "Mantendo o calcanhar da frente no chão, leve o joelho da frente para a frente até tocar na parede, alinhado com os dedos.",
+   "Repita em direção ao lado de fora do pé e depois em direção ao lado de dentro.",
+   "Afaste o pé à medida que o tornozelo ganha mobilidade; troque de perna."
+  ]
+ },
+ "gf-90-90-active-hamstring": {
+  "n": "alongamento ativo dos isquiotibiais 90/90",
+  "st": [
+   "Deite-se no chão de barriga para cima.",
+   "Eleve a perna direita ou esquerda de modo a ficar com a anca fletida a 90 graus e o joelho também dobrado a 90 graus.",
+   "Agarre a parte de trás da perna com as duas mãos, mantendo os ombros assentes no chão.",
+   "Faça a dorsiflexão do pé e estenda o joelho da perna elevada o máximo que conseguir.",
+   "Mantenha durante 2 tempos e volte a dobrar o joelho a 90 graus.",
+   "Evite: deixar dobrar o joelho oposto; levar a anca abaixo ou além dos 90 graus."
+  ]
+ },
+ "gf-arm-circles": {
+  "n": "círculos com os braços",
+  "st": [
+   "Coloque-se de pé com os braços estendidos para os lados e as palmas viradas para cima.",
+   "Rode os braços no sentido dos ponteiros do relógio, aumentando o tamanho do círculo.",
+   "Evite: não manter as palmas viradas para cima."
+  ]
+ },
+ "gf-cat-camel": {
+  "n": "gato-camelo",
+  "st": [
+   "Comece de quatro, com as mãos por baixo dos ombros e os joelhos por baixo da anca.",
+   "Arredonde as costas em direção ao teto, recolhendo o queixo e a pélvis.",
+   "Depois deixe a barriga descer e eleve o peito e o cóccix, arqueando as costas.",
+   "Passe lentamente de uma posição para a outra, ao ritmo da respiração."
+  ]
+ },
+ "gf-childs-pose": {
+  "n": "postura da criança",
+  "st": [
+   "Ajoelhe-se com os dedos grandes dos pés juntos e os joelhos afastados.",
+   "Leve a anca para trás em direção aos calcanhares e avance as mãos até o peito descer em direção ao chão.",
+   "Apoie a testa no chão e estique bem os braços.",
+   "Respire devagar e mantenha a posição."
+  ]
+ },
+ "gf-90-90-hip-switch": {
+  "n": "troca de anca 90/90",
+  "st": [
+   "Sente-se bem direito com os joelhos dobrados e os pés mais afastados do que a anca, com as mãos atrás de si se necessário.",
+   "Deixe cair os dois joelhos para um lado de modo que a perna da frente e a de trás formem, cada uma, um ângulo de 90 graus.",
+   "Eleve os joelhos e rode-os para o outro lado.",
+   "Mantenha o peito erguido e mova-se de forma fluida de um lado para o outro."
+  ]
+ },
+ "gf-couch-stretch": {
+  "n": "alongamento no sofá",
+  "st": [
+   "Ajoelhe-se de costas para uma parede, banco ou sofá e apoie uma canela contra ele, com o joelho sobre uma almofada.",
+   "Leve o outro pé à frente para uma posição de afundo.",
+   "Contraia o glúteo da perna de trás e erga bem o peito até sentir alongamento na parte da frente da anca e da coxa.",
+   "Mantenha e depois troque de perna."
+  ]
+ },
+ "gf-cross-body-shoulder-stretch": {
+  "n": "alongamento do ombro com braço cruzado",
+  "st": [
+   "Leve um braço esticado através do peito.",
+   "Segure-o acima do cotovelo com a outra mão e puxe-o suavemente em sua direção.",
+   "Mantenha o ombro em baixo, afastado da orelha.",
+   "Mantenha e depois troque de braço."
+  ]
+ },
+ "gf-figure-4-stretch": {
+  "n": "alongamento em 4",
+  "st": [
+   "Deite-se de costas com os joelhos dobrados.",
+   "Cruze um tornozelo sobre o joelho oposto.",
+   "Passe as mãos e segure por trás da parte de baixo da coxa; depois puxe-a em direção ao peito até sentir alongamento na anca.",
+   "Mantenha e depois troque de lado."
+  ]
+ },
+ "gf-half-kneeling-ankle-mobilization": {
+  "n": "mobilização do tornozelo em semiajoelhado",
+  "st": [
+   "Coloque-se na posição de semiajoelhado.",
+   "Mantenha as costas direitas, com ambos os joelhos dobrados a 90°.",
+   "Coloque um bastão de PVC do lado de fora do pé da frente, junto ao dedo mais pequeno.",
+   "Pressione o bastão de PVC contra o chão, contraindo os abdominais.",
+   "Mantenha o calcanhar do pé da frente assente no chão.",
+   "Leve o joelho para a frente, em direção ao lado de fora do bastão de PVC.",
+   "Evite: levantar os calcanhares do chão."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-rotation": {
+  "n": "alongamento dos flexores da anca em semiajoelhado com rotação",
+  "st": [
+   "Coloque-se ajoelhado com o pé direito assente e o joelho esquerdo no chão.",
+   "Coloque um bastão de PVC na horizontal atrás dos ombros e mantenha a perna da frente e a de trás dobradas a 90 graus.",
+   "Contraia o core, puxe ligeiramente o bastão de PVC para baixo e rode em direção à perna da frente.",
+   "Ative o glúteo do lado que está a ser alongado e mantenha o joelho da perna da frente por cima do tornozelo.",
+   "Evite: inclinar-se para a frente em vez de contrair o glúteo."
+  ]
+ },
+ "gf-seated-hip-cross-stretch": {
+  "n": "alongamento da anca sentado com perna cruzada",
+  "st": [
+   "Sente-se com as duas pernas esticadas.",
+   "Cruze um pé por cima do outro joelho e assente-o no chão.",
+   "Abrace o joelho dobrado em direção ao peito e sente-se bem direito, rodando o peito em direção ao joelho dobrado.",
+   "Mantenha e depois troque de lado."
+  ]
+ },
+ "gf-supine-knee-crossover": {
+  "n": "joelho cruzado em decúbito dorsal",
+  "st": [
+   "Deite-se de costas com os braços abertos para os lados.",
+   "Dobre um joelho e deixe-o cair através do corpo em direção ao chão.",
+   "Mantenha os dois ombros no chão e rode a cabeça para o lado oposto ao joelho.",
+   "Mantenha, volte e troque de lado."
+  ]
+ },
+ "gf-seated-hip-internal-rotation": {
+  "n": "rotação interna da anca sentado",
+  "st": [
+   "Sente-se inclinado para trás, apoiado nas mãos, com os joelhos dobrados e os pés mais afastados do que a anca.",
+   "Deixe um joelho cair para dentro em direção ao chão, rodando essa anca para dentro.",
+   "Volte a levantá-lo e repita com o outro joelho.",
+   "Mantenha os pés no lugar e mova-se devagar."
+  ]
+ },
+ "gf-passive-strap-hamstring-stretch": {
+  "n": "alongamento dos isquiotibiais deitado com faixa",
+  "st": [
+   "Deite-se de costas e passe uma faixa ou toalha à volta de um pé.",
+   "Estique essa perna em direção ao teto, mantendo a outra perna assente no chão.",
+   "Use a faixa para puxar a perna suavemente em sua direção até sentir alongamento na parte de trás da coxa.",
+   "Mantenha e depois troque de perna."
+  ]
+ },
+ "gf-seated-tibialis-stretch": {
+  "n": "alongamento do tibial sentado",
+  "st": [
+   "Sente-se com uma perna esticada e cruze o outro tornozelo sobre esse joelho.",
+   "Segure o peito do pé cruzado e puxe os dedos para baixo e para dentro.",
+   "Sinta o alongamento ao longo da parte da frente da canela.",
+   "Mantenha e depois troque de lado."
+  ]
+ },
+ "gf-kneeling-wrist-stretch": {
+  "n": "alongamento dos punhos ajoelhado",
+  "st": [
+   "Coloque-se de quatro e rode as mãos de modo que os dedos apontem para trás, em direção aos joelhos.",
+   "Mantendo as palmas assentes, leve suavemente a anca para trás até sentir alongamento nos antebraços.",
+   "Balance lentamente para a frente e para trás; depois experimente com as costas das mãos no chão.",
+   "Não deve sentir dor."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-stretch": {
+  "n": "alongamento dos flexores da anca em semiajoelhado",
+  "st": [
+   "Ajoelhe-se sobre um joelho, segurando um cabo de vassoura ou bastão de PVC na vertical ao seu lado para manter o equilíbrio.",
+   "Encaixe a pélvis por baixo e contraia o glúteo da perna ajoelhada.",
+   "Leve a anca para a frente até sentir alongamento na parte da frente da anca; estique o braço do mesmo lado acima da cabeça para o intensificar.",
+   "Mantenha e depois troque de lado."
+  ]
+ },
+ "gf-dowel-hip-hinge": {
+  "n": "dobradiça da anca com bastão",
+  "st": [
+   "Coloque-se de pé segurando um cabo de vassoura ou bastão de PVC à frente das coxas em pega pronada.",
+   "Desbloqueie os joelhos e leve a anca para trás, deslizando o bastão pelas coxas abaixo com as costas direitas.",
+   "Desça até sentir alongamento nos isquiotibiais; depois empurre a anca para a frente para subir.",
+   "Mantenha as costas direitas durante todo o movimento."
+  ]
+ },
+ "gf-standing-quad-stretch": {
+  "n": "alongamento dos quadríceps de pé",
+  "st": [
+   "Coloque-se de pé, bem direito, e dobre um joelho, levando o calcanhar em direção aos glúteos.",
+   "Segure o tornozelo com a mão do mesmo lado.",
+   "Mantenha os joelhos juntos e empurre ligeiramente a anca para a frente até sentir alongamento na parte da frente da coxa.",
+   "Mantenha e depois troque de perna."
+  ]
+ },
+ "gf-side-sitting-forward-lean": {
+  "n": "inclinação à frente sentado de lado",
+  "st": [
+   "Sente-se com uma perna dobrada à sua frente e a outra dobrada atrás, ambas a cerca de 90 graus.",
+   "Sente-se bem direito por cima da canela da frente.",
+   "Incline-se a partir da anca por cima da perna da frente, com as costas alongadas, até sentir alongamento na anca.",
+   "Mantenha e depois troque de lado."
+  ]
+ },
+ "gf-slant-board-calf-stretch": {
+  "n": "alongamento dos gémeos na prancha inclinada",
+  "st": [
+   "Coloque-se de pé numa prancha inclinada ou num degrau com os calcanhares mais baixos do que as pontas dos pés.",
+   "Mantenha as pernas esticadas e o corpo bem direito.",
+   "Incline ligeiramente a anca para a frente até sentir alongamento nos gémeos.",
+   "Mantenha e depois dobre um pouco os joelhos para alongar a parte inferior dos gémeos."
+  ]
+ },
+ "gf-star-stretch": {
+  "n": "alongamento em estrela",
+  "st": [
+   "Coloque-se de pé com os pés bem afastados e os braços abertos para os lados.",
+   "Leve uma mão em direção ao pé oposto enquanto o outro braço se estica para cima.",
+   "Volte à posição de estrela e repita para o outro lado.",
+   "Mantenha as pernas esticadas, mas sem bloquear os joelhos."
+  ]
+ },
+ "gf-overhead-strap-triceps-stretch": {
+  "n": "alongamento dos tríceps acima da cabeça com faixa",
+  "st": [
+   "Segure uma faixa ou toalha numa mão e deixe-a cair atrás da cabeça, com o cotovelo a apontar para cima.",
+   "Leve a outra mão atrás das costas e agarre a faixa.",
+   "Puxe suavemente para baixo com a mão de baixo para alongar o braço de cima.",
+   "Mantenha e depois troque de lado."
+  ]
+ },
+ "gf-sumo-squat-stretch": {
+  "n": "alongamento em agachamento sumo",
+  "st": [
+   "Coloque-se de pé com os pés mais afastados do que os ombros e as pontas dos pés viradas para fora.",
+   "Desça para um agachamento profundo com o peito erguido.",
+   "Pressione os cotovelos contra a parte interior dos joelhos para os empurrar para fora.",
+   "Mantenha a posição, respirando devagar."
+  ]
+ },
+ "gf-supine-knee-to-chest": {
+  "n": "alongamento joelho ao peito deitado",
+  "st": [
+   "Deite-se de costas com as duas pernas esticadas.",
+   "Puxe um joelho até ao peito com as duas mãos.",
+   "Mantenha a outra perna assente no chão.",
+   "Mantenha e depois troque de perna."
+  ]
+ },
+ "gf-supine-leg-over": {
+  "n": "perna cruzada em decúbito dorsal",
+  "st": [
+   "Comece deitado de costas com a cabeça no chão.",
+   "Mantenha os pés juntos e os braços estendidos para os lados, com as palmas para baixo.",
+   "Tente tocar com o pé na mão oposta, mantendo os ombros assentes no chão.",
+   "Alterne as pernas.",
+   "Evite: deixar os ombros levantarem do chão; dobrar o joelho."
+  ]
+ },
+ "gf-supine-straight-leg-raise": {
+  "n": "elevação da perna esticada em decúbito dorsal",
+  "st": [
+   "Comece deitado de costas no chão.",
+   "Mantenha um pé assente no chão e a outra perna estendida.",
+   "Mantenha os braços estendidos para os lados, com as palmas para baixo, e a cabeça no chão.",
+   "Eleve a perna o mais alto que conseguir, mantendo os glúteos no chão, a perna esticada e os dedos do pé em dorsiflexão.",
+   "Baixe a perna rapidamente em direção ao chão, parando cerca de 5 cm antes de o calcanhar bater no chão.",
+   "Evite: não fletir os dedos do pé; bater com o calcanhar no chão; deixar a anca levantar do chão."
+  ]
+ },
+ "gf-t-spine-heel-sit-reach": {
+  "n": "rotação torácica sentado nos calcanhares",
+  "st": [
+   "Ajoelhe-se e sente a anca sobre os calcanhares; depois apoie uma mão no chão à sua frente.",
+   "Coloque a outra mão atrás da cabeça.",
+   "Rode esse cotovelo para cima em direção ao teto, seguindo-o com o olhar; depois leve-o para baixo em direção ao braço apoiado no chão.",
+   "Repita e depois troque de lado."
+  ]
+ },
+ "gf-t-spine-rib-grab": {
+  "n": "rotação torácica com mão nas costelas",
+  "st": [
+   "Deite-se de lado com os joelhos dobrados à altura da anca e os braços esticados à sua frente.",
+   "Coloque a mão de cima sobre as costelas inferiores.",
+   "Rode o ombro de cima para trás em direção ao chão atrás de si, mantendo os joelhos juntos.",
+   "Volte e repita; depois troque de lado."
+  ]
+ },
+ "gf-trunk-circles": {
+  "n": "círculos com o tronco",
+  "st": [
+   "Comece de pé, bem direito, com as mãos na anca e os pés afastados à largura da anca.",
+   "Incline-se a partir da anca até o peito ficar paralelo ao chão.",
+   "Rode o tronco num movimento circular, mantendo as pernas esticadas.",
+   "Depois de atingir o número de repetições definido, inverta o sentido da rotação.",
+   "Evite: arredondar as costas."
+  ]
+ },
+ "gf-trunk-flexion-extension": {
+  "n": "flexão e extensão do tronco",
+  "st": [
+   "Coloque-se de pé, bem direito, com as mãos na anca.",
+   "Mantenha as pernas esticadas enquanto se inclina a partir da anca o mais à frente que conseguir sem arredondar as costas.",
+   "Faça a extensão para trás a partir da anca.",
+   "Evite: arredondar a parte superior das costas."
+  ]
+ },
+ "gf-trunk-twists": {
+  "n": "rotações do tronco",
+  "st": [
+   "Coloque-se de pé, bem direito, com os pés afastados à largura da anca e os braços estendidos para os lados do corpo.",
+   "Mantendo os ombros por cima da anca, rode o tronco, girando sobre o pé do lado oposto ao da rotação.",
+   "Rode para o lado contrário, girando sobre o outro pé.",
+   "Evite: não manter os ombros por cima da anca; não rodar o calcanhar para fora."
+  ]
+ },
+ "gf-long-arm-chest-stretch": {
+  "n": "alongamento do peito com braço esticado",
+  "st": [
+   "Coloque-se de pé junto a um poste ou ombreira de porta e apoie nele a mão, à altura do ombro e atrás de si, com o braço esticado.",
+   "Dê um passo à frente com o pé mais próximo.",
+   "Rode lentamente o peito para o lado oposto ao braço até sentir alongamento no peito e na parte da frente do braço.",
+   "Mantenha e depois troque de lado."
+  ]
+ },
+ "gf-4-way-bear-crawl": {
+  "n": "marcha do urso em 4 direções",
+  "st": [
+   "Coloque-se apoiado nas mãos e nos pés, com os joelhos dobrados e suspensos logo acima do chão.",
+   "Avance alguns passos, movendo em simultâneo a mão e o pé opostos.",
+   "Depois desloque-se para o lado, para trás e para o outro lado.",
+   "Mantenha as costas direitas e os joelhos baixos."
+  ]
+ },
+ "gf-butt-kicks": {
+  "n": "calcanhares aos glúteos",
+  "st": [
+   "Comece de pé, bem direito.",
+   "Dobre uma perna para trás pelo joelho, tentando levar o calcanhar o mais perto possível dos glúteos, enquanto eleva ao mesmo tempo o braço oposto.",
+   "Repita do outro lado e vá alternando.",
+   "Evite: mover os pés demasiado devagar; bater na zona lombar em vez de por baixo da anca."
+  ]
+ },
+ "gf-carioca": {
+  "n": "carioca",
+  "st": [
+   "Comece de pé, bem direito, com os braços estendidos para os lados e as palmas viradas para cima.",
+   "Dê um passo rápido com o pé esquerdo por trás do pé direito.",
+   "Leve o pé direito para o lado, paralelo ao esquerdo, e depois cruze o pé esquerdo por cima do direito, repetindo ao longo da distância definida.",
+   "O movimento vem da anca; a parte superior do corpo não deve rodar.",
+   "Evite: rodar a parte superior do corpo."
+  ]
+ },
+ "gf-carioca-knee-drive": {
+  "n": "carioca com elevação do joelho",
+  "st": [
+   "Comece de pé, bem direito, com os braços estendidos para os lados e as palmas viradas para cima.",
+   "Dê um passo rápido com o pé esquerdo por trás do pé direito.",
+   "Leve o pé direito para o lado, com o joelho bem elevado, paralelo ao esquerdo, e depois cruze o pé esquerdo por cima do direito, repetindo ao longo da distância definida.",
+   "O movimento vem da anca; a parte superior do corpo não deve rodar.",
+   "Evite: não levar o joelho à altura da anca."
+  ]
+ },
+ "gf-crab-walk": {
+  "n": "marcha do caranguejo",
+  "st": [
+   "Comece com as mãos e os pés no chão e as costas viradas para o chão.",
+   "Tente empurrar a anca em direção ao teto.",
+   "Mantenha o tronco direito enquanto leva o braço direito e o pé esquerdo para a frente, alternando o movimento até percorrer a distância definida.",
+   "Evite: deixar cair a anca para o chão; não manter a cabeça para trás."
+  ]
+ },
+ "gf-crossover-lunge": {
+  "n": "afundo cruzado",
+  "st": [
+   "Comece de pé, bem direito, com os pés afastados à largura dos ombros e as mãos ao lado do corpo.",
+   "Cruze o pé esquerdo por cima do direito.",
+   "Agache-se, levando o joelho direito para trás do calcanhar esquerdo.",
+   "O pé esquerdo deve ficar assente no chão e o joelho esquerdo por cima do tornozelo.",
+   "Volte a subir para a posição inicial.",
+   "Evite: não voltar à linha inicial; não avançar o suficiente com a perna que cruza."
+  ]
+ },
+ "gf-crossover-walk": {
+  "n": "marcha cruzada",
+  "st": [
+   "Comece numa posição de agachamento.",
+   "Cruze uma perna por cima da outra e depois dê um passo para o lado.",
+   "A anca deve manter-se baixa durante todo o movimento.",
+   "Continue o movimento até completar a distância definida.",
+   "Evite: deixar a anca subir."
+  ]
+ },
+ "gf-diagonal-lunge": {
+  "n": "afundo diagonal",
+  "st": [
+   "Comece de pé, bem direito, com os pés afastados à largura da anca.",
+   "Dê um passo com uma perna num ângulo de 45 graus, mantendo os ombros virados para a frente.",
+   "Baixe a anca em direção ao chão, mantendo o pé da frente assente e o peito erguido.",
+   "O joelho de trás não deve tocar no chão.",
+   "Empurre com a perna da frente e volte à posição inicial, repetindo do outro lado.",
+   "Evite: rodar o peito na direção do passo."
+  ]
+ },
+ "gf-fire-hydrants": {
+  "n": "hidrante",
+  "st": [
+   "Comece de quatro, com as mãos por baixo dos ombros e os joelhos por baixo da anca.",
+   "Mantendo o joelho dobrado, eleve uma perna para o lado até a coxa ficar aproximadamente à altura da anca.",
+   "Mantenha brevemente sem inclinar a anca e depois desça de forma controlada.",
+   "Termine a série e depois troque de lado."
+  ]
+ },
+ "gf-frankenstein-walk": {
+  "n": "marcha frankenstein",
+  "st": [
+   "Comece de pé, bem direito, com as mãos ao lado do corpo.",
+   "Dê um passo em frente e eleve a outra perna esticada o mais alto que conseguir, estendendo o braço oposto para tocar na ponta do pé.",
+   "Baixe a perna até ao chão, dê um passo em frente com essa perna e eleve a perna oposta esticada, estendendo o braço oposto para tocar na ponta do pé.",
+   "Evite: subir para a ponta do pé da perna de trás; dobrar o joelho da perna que sobe."
+  ]
+ },
+ "gf-lateral-leg-swing": {
+  "n": "balanço lateral da perna",
+  "st": [
+   "Coloque-se de pé, bem direito e parado.",
+   "Pode apoiar-se numa parede.",
+   "Balance a perna para fora, afastando-a do corpo.",
+   "Balance a perna à frente do corpo para o lado oposto, mantendo-a esticada e o pé em dorsiflexão.",
+   "Repita este movimento.",
+   "Evite: baixar o peito; rodar demasiado a anca."
+  ]
+ },
+ "gf-front-leg-swing": {
+  "n": "balanço da perna para a frente e para trás",
+  "st": [
+   "Coloque-se de pé, bem direito, com uma mão numa parede ou superfície estável.",
+   "Balance uma perna para a frente o mais alto que conseguir sem deixar o peito cair para trás e, no mesmo movimento, balance-a para trás sem deixar o peito cair para a frente.",
+   "Evite: deixar o peito descair."
+  ]
+ },
+ "gf-groiners": {
+  "n": "groiner",
+  "st": [
+   "Comece na posição de flexão.",
+   "Leve um pé para o lado de fora da mão do mesmo lado.",
+   "Leve esse pé de volta para trás e depois traga o outro pé para o lado de fora da mão oposta.",
+   "Evite: não colocar o pé mesmo ao lado da mão; não assentar o pé por completo na fase de avanço."
+  ]
+ },
+ "gf-heel-toe-raises": {
+  "n": "elevações de calcanhares e pontas dos pés",
+  "st": [
+   "Coloque-se de pé, bem direito, com as mãos na anca e os pés afastados à largura da anca.",
+   "Primeiro suba para a parte da frente dos pés e depois puxe as pontas dos pés para cima, ficando apoiado nos calcanhares.",
+   "Repita este movimento.",
+   "Evite: projetar a anca para trás ao puxar as pontas dos pés para cima."
+  ]
+ },
+ "gf-highland-flings": {
+  "n": "highland fling",
+  "st": [
+   "Coloque-se de pé, bem direito, com os pés afastados à largura da anca e os braços estendidos para os lados do corpo.",
+   "Cruze o braço esquerdo e a perna esquerda por cima do braço direito e da perna direita.",
+   "Alterne o movimento, cruzando o braço direito e a perna direita por cima do braço esquerdo e da perna esquerda.",
+   "Evite: não afastar o suficiente os braços e as pernas."
+  ]
+ },
+ "gf-lateral-lunge": {
+  "n": "afundo lateral",
+  "st": [
+   "Coloque-se de pé com os pés juntos e as mãos à altura do peito.",
+   "Dê um passo largo para o lado, levando a anca para trás por cima da perna que avança, enquanto a outra perna fica esticada.",
+   "Mantenha o peito erguido e os dois pés virados para a frente.",
+   "Empurre para voltar e repita para o outro lado."
+  ]
+ },
+ "gf-lateral-shuffle": {
+  "n": "deslocamento lateral",
+  "st": [
+   "Comece numa posição atlética, com a anca baixa e o peito erguido.",
+   "Mantenha a posição atlética enquanto se desloca para o lado, dando impulso com o pé de trás e tentando manter sempre a mesma distância entre os pés.",
+   "Evite: rodar para fora o pé da perna que lidera; bater com os calcanhares um no outro."
+  ]
+ },
+ "gf-standing-side-bend": {
+  "n": "inclinação lateral de pé",
+  "st": [
+   "Coloque-se de pé, bem direito, com as mãos na anca e os pés afastados à largura da anca.",
+   "Mantenha os pés, a anca e a cabeça virados para a frente enquanto se inclina para o lado.",
+   "Volte à posição inicial antes de se inclinar para o lado oposto.",
+   "Evite: inclinar-se para a frente."
+  ]
+ },
+ "gf-lateral-squat-wave": {
+  "n": "onda de agachamento lateral",
+  "st": [
+   "Comece de pé com os pés afastados à largura dos ombros.",
+   "Agache-se e depois dê um passo para o lado, mantendo o peso do corpo sobre a perna de trás.",
+   "À medida que a perna que lidera se estende, transfira o peso do corpo da perna de trás para a perna que lidera.",
+   "Os ombros e as pontas dos pés ficam virados para a frente durante todo o movimento.",
+   "Chegado aí, traga a perna de trás de volta para a posição de agachamento e repita o movimento.",
+   "Evite: baixar o peito; não transferir a carga de uma perna para a perna que lidera."
+  ]
+ },
+ "gf-lateral-step-squat": {
+  "n": "agachamento com passo lateral",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Dê um passo para o lado e desça para a posição de agachamento, mantendo os pés assentes e o peito erguido.",
+   "Volte a subir, junte os pés e repita o movimento.",
+   "Evite: não juntar os pés antes de voltar a dar o passo."
+  ]
+ },
+ "gf-long-strider": {
+  "n": "passada longa no sítio",
+  "st": [
+   "Comece de pé, bem direito, com os pés afastados à largura da anca.",
+   "Estenda para a frente o braço e a perna opostos.",
+   "Alterne braços e pernas sem sair do lugar.",
+   "Evite: usar o braço e a perna do mesmo lado."
+  ]
+ },
+ "gf-lunge-power-skip": {
+  "n": "afundo com skip explosivo",
+  "st": [
+   "Comece de pé, bem direito.",
+   "Dê um passo em frente para um afundo, mantendo o peito erguido.",
+   "Dê impulso com a perna da frente enquanto eleva a perna de trás.",
+   "Aterre e volte à posição de afundo, com a perna que elevou a passar a ser a perna da frente.",
+   "Evite: baixar o peito; impulsionar-se para a frente em vez de para cima."
+  ]
+ },
+ "gf-plank-leg-extension": {
+  "n": "prancha com extensão da perna",
+  "st": [
+   "Comece na posição de flexão, com as mãos por baixo dos ombros e os pés afastados à largura da anca.",
+   "Leve uma perna esticada até à mão do mesmo lado, ou o mais alto que conseguir mantendo-a esticada, e toque com o calcanhar no chão.",
+   "Volte a perna à posição inicial e repita do lado oposto.",
+   "Evite: dobrar o joelho da perna que se move; não manter a prancha ativa."
+  ]
+ },
+ "gf-plank-hand-raise": {
+  "n": "prancha com elevação do braço",
+  "st": [
+   "Comece em prancha alta, com as mãos por baixo dos ombros e os pés ligeiramente afastados.",
+   "Contraia o core e eleve um braço esticado à sua frente.",
+   "Mantenha a anca nivelada e imóvel; depois volte a apoiar a mão.",
+   "Alterne os braços."
+  ]
+ },
+ "gf-prone-leg-over": {
+  "n": "perna cruzada em decúbito ventral",
+  "st": [
+   "Deite-se de barriga para baixo com os braços abertos para os lados.",
+   "Eleve uma perna e leve-a por cima do corpo em direção à mão oposta, deixando a anca rodar.",
+   "Volte e repita com a outra perna.",
+   "Mantenha o peito o mais baixo possível."
+  ]
+ },
+ "gf-scorpion": {
+  "n": "escorpião",
+  "st": [
+   "Comece de quatro, com as mãos, os joelhos e as pontas dos pés em contacto com o chão.",
+   "Mantendo os ombros paralelos ao chão, eleve uma perna o mais alto que conseguir, mantendo o joelho dobrado a 90 graus e o pé em dorsiflexão.",
+   "Evite: rodar os ombros ou a anca; relaxar o pé; não manter o joelho dobrado a 90 graus."
+  ]
+ },
+ "gf-side-slide-arm-swing": {
+  "n": "deslocamento lateral com balanço dos braços",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Desloque-se para o lado, deixando os braços balançar livremente e cruzar-se à sua frente e acima da cabeça.",
+   "Mantenha os braços soltos durante todo o movimento.",
+   "Evite: rodar a anca."
+  ]
+ },
+ "gf-single-leg-balance-reach": {
+  "n": "equilíbrio unipodal com alcance",
+  "st": [
+   "Comece de pé, bem direito, com as mãos ao lado do corpo.",
+   "Incline-se para a frente a partir da anca, mantendo um pé no chão e deixando a outra perna subir esticada para trás.",
+   "A perna estendida deve ficar alinhada com a anca e os ombros paralelos ao chão.",
+   "Baixe a perna, dê um passo em frente e repita do outro lado.",
+   "Evite: rodar a anca e/ou os ombros."
+  ]
+ },
+ "gf-spiderman-crawl": {
+  "n": "rastejar homem-aranha",
+  "st": [
+   "Comece na posição de flexão.",
+   "Estique o braço esquerdo à frente enquanto leva o joelho direito até ao cotovelo direito.",
+   "Estique o braço direito à frente e leve o joelho esquerdo até ao cotovelo esquerdo.",
+   "Continue a alternar o movimento até completar a distância definida.",
+   "Evite: avançar o braço e a perna do mesmo lado ao mesmo tempo."
+  ]
+ },
+ "gf-split-jack": {
+  "n": "polichinelo em passada",
+  "st": [
+   "Comece com os pés juntos e as mãos ao lado do corpo.",
+   "Leve um pé para trás e o outro para a frente enquanto cruza os braços acima da cabeça, como num polichinelo.",
+   "Evite: dobrar os cotovelos; não alternar a mão que cruza à frente."
+  ]
+ },
+ "gf-split-squat-drops": {
+  "n": "queda em afundo",
+  "st": [
+   "Comece de pé com os pés juntos.",
+   "Desça para um afundo, mantendo o joelho por cima do tornozelo, o pé da frente assente e o joelho de trás fora do chão.",
+   "Num só movimento, salte de volta à posição inicial e repita o movimento do outro lado.",
+   "Evite: deixar o joelho de trás bater no chão."
+  ]
+ },
+ "gf-squat-to-stand": {
+  "n": "agachamento até de pé",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Agache-se e coloque as duas mãos assentes no chão entre os pés.",
+   "Mantendo as mãos assentes, estique as pernas e eleve a anca o mais alto que conseguir; no topo, mantenha durante 2 tempos e volte à posição inicial.",
+   "Evite: tirar as mãos do chão."
+  ]
+ },
+ "gf-walking-knee-hug": {
+  "n": "abraço ao joelho em marcha",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Eleve um joelho e agarre-o com as duas mãos, puxando-o até ao peito, mantendo o pé da perna de apoio assente no chão.",
+   "Baixe a perna elevada e dê um passo apoiando-se nela.",
+   "Depois leve o joelho oposto até ao peito.",
+   "Evite: baixar o peito; não fazer a dorsiflexão do pé; deixar a anca rodar para baixo."
+  ]
+ },
+ "gf-walking-leg-cradle": {
+  "n": "berço da perna em marcha",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Eleve uma perna, segurando o tornozelo com uma mão e colocando a outra no joelho.",
+   "Puxe ligeiramente o tornozelo para cima e empurre o joelho para baixo, mantendo ao mesmo tempo o pé da perna de apoio assente no chão.",
+   "Baixe a perna elevada e dê um passo apoiando-se nela.",
+   "Eleve a outra perna e repita o exercício.",
+   "Evite: baixar o peito."
+  ]
+ },
+ "gf-walking-lunge-elbow-to-instep": {
+  "n": "afundo em marcha com cotovelo ao peito do pé",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Dê um passo com uma perna e baixe a anca em direção ao chão, mantendo a perna de trás esticada, o joelho da frente atrás da ponta do pé e o pé da frente assente.",
+   "Apoie no chão, bem assente, a mão do lado oposto ao da perna que avança.",
+   "Leve o outro cotovelo para o lado de dentro do joelho da frente.",
+   "Volte à posição inicial e depois repita com a perna oposta.",
+   "Evite: rodar a parte superior das costas; não manter a perna de trás alongada."
+  ]
+ },
+ "gf-walking-lunge-side-reach": {
+  "n": "afundo em marcha com alcance lateral",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Dê um passo com uma perna e baixe a anca em direção ao chão, mantendo a perna de trás esticada, o joelho da frente atrás da ponta do pé, o pé da frente assente e o peito erguido.",
+   "No ponto mais baixo do afundo, estique para cima o mais alto que conseguir a mão do lado oposto ao da perna da frente e depois incline-a para o lado.",
+   "Suba apoiando-se na perna da frente e repita do outro lado.",
+   "Evite: não manter o pé da frente assente; não esticar para cima antes de inclinar para o lado."
+  ]
+ },
+ "gf-walking-quad-stretch": {
+  "n": "alongamento dos quadríceps em marcha",
+  "st": [
+   "Comece de pé com os pés juntos.",
+   "Eleve uma perna à sua frente, agarre o tornozelo e puxe o pé para trás de si.",
+   "Mantenha o peito erguido e os joelhos juntos, e mantenha durante 1 tempo.",
+   "Baixe o pé, dê um passo em frente e repita do lado oposto.",
+   "Evite: abrir para o lado o joelho da perna elevada; deixar o peito cair para a frente."
+  ]
+ },
+ "gf-box-depth-jump": {
+  "n": "salto em profundidade",
+  "st": [
+   "Comece de pé em cima da caixa com as pontas dos pés na borda.",
+   "Saia da caixa com uma perna, como se estivesse a «dar um passo para fora de uma prancha».",
+   "Aterre no chão cedendo na anca e nos joelhos para absorver o impacto da aterragem.",
+   "A partir da posição mais baixa, salte na vertical o mais alto que conseguir.",
+   "Evite: não aterrar com os dois pés ao mesmo tempo; ficar demasiado tempo em baixo após a aterragem."
+  ]
+ },
+ "gf-box-jump": {
+  "n": "salto à caixa",
+  "st": [
+   "Coloque-se de pé de frente para uma caixa, com os pés afastados à largura da anca e as pontas dos pés a 10 a 15 cm da borda da frente.",
+   "Incline-se a partir da anca e, num só movimento explosivo a partir de baixo, lance os braços e estenda a anca para cima.",
+   "Aterre em cima da caixa com o pé inteiro e volte a ceder na anca e nos joelhos para absorver a força da aterragem.",
+   "Desça da caixa e repita o número de repetições indicado.",
+   "Evite: não aterrar com os pés totalmente em cima da caixa; não absorver a força na aterragem; ficar nas pontas dos pés."
+  ]
+ },
+ "gf-single-leg-box-tuck-jump": {
+  "n": "salto grupado unipodal na caixa",
+  "st": [
+   "Coloque-se de pé de frente para uma caixa ou superfície estável, com um pé apoiado em cima.",
+   "O pé deve ficar na caixa de modo que o calcanhar fique totalmente apoiado e o joelho e a anca fiquem a 90 graus ou ligeiramente abaixo.",
+   "Dê impulso com a perna que está na caixa, tentando saltar o mais alto possível enquanto leva a perna que está no chão até à altura da anca.",
+   "Desça colocando o mesmo pé de volta em cima da caixa e aterre suavemente na posição inicial.",
+   "Evite: usar uma caixa demasiado alta; não apoiar o pé da frente totalmente na caixa; balançar o corpo para a frente e para trás."
+  ]
+ },
+ "gf-lateral-box-jump": {
+  "n": "salto lateral à caixa",
+  "st": [
+   "Coloque-se de pé ao lado de uma caixa baixa, com os pés afastados à largura da anca.",
+   "Desça para um quarto de agachamento e salte para o lado para cima da caixa, aterrando suavemente com os dois pés.",
+   "Desça a pé ou a saltar e repita.",
+   "Aterre com os joelhos dobrados e troque de lado a cada série."
+  ]
+ },
+ "gf-lateral-squat-jump": {
+  "n": "salto lateral com agachamento",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Salte o mais longe que conseguir para a direita ou para a esquerda, mantendo a anca e os ombros virados para a frente.",
+   "Ao aterrar, absorva a força cedendo na anca e nos joelhos, mantendo o peito erguido.",
+   "Logo que aterre, tente saltar de volta à posição inicial.",
+   "Evite: aterrar com o joelho bloqueado; não absorver a força da aterragem; ficar nas pontas dos pés."
+  ]
+ },
+ "gf-pike-jump": {
+  "n": "salto em pike",
+  "st": [
+   "Coloque-se de pé com os pés juntos e os braços ao lado do corpo.",
+   "Salte na vertical e eleve as pernas esticadas à sua frente, levando as mãos em direção às pontas dos pés.",
+   "Volte a trazer as pernas para baixo de si e aterre suavemente.",
+   "Reposicione-se e repita."
+  ]
+ },
+ "gf-split-squat-jump-combo": {
+  "n": "combinação de saltos em afundo",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Salte o mais alto que conseguir e aterre na posição de afundo, baixando a anca em direção ao chão e mantendo o peito erguido.",
+   "A partir da posição mais baixa, salte trocando o pé da frente.",
+   "Ao aterrar, baixe a anca em direção ao chão e mantenha o peito erguido.",
+   "A partir da posição mais baixa, salte e aterre na posição de agachamento com os pés afastados à largura da anca, baixando a anca em direção ao chão e mantendo o peito erguido.",
+   "Evite: aterrar com o joelho bloqueado; não absorver a força da aterragem; ficar nas pontas dos pés; baixar o peito."
+  ]
+ },
+ "gf-triple-extension-jump": {
+  "n": "salto com tripla extensão",
+  "st": [
+   "Segure a barra a meio das coxas, em pega pronada, com as mãos ligeiramente mais afastadas do que a largura dos ombros.",
+   "Os pés ficam afastados à largura da anca.",
+   "Incline-se a partir da anca até a barra ficar logo acima das rótulas.",
+   "Num só movimento, estenda com força a anca, os joelhos e os tornozelos.",
+   "No topo do movimento, encolha os ombros o mais alto que conseguir.",
+   "Vistos de lado, a anca, os joelhos e os tornozelos devem estar totalmente estendidos e em linha reta.",
+   "Devido à natureza explosiva do movimento, o tronco pode ficar ligeiramente atrás da anca.",
+   "Evite: puxar com os braços; mover-se demasiado devagar; não fazer a tripla extensão."
+  ]
+ },
+ "gf-traveling-push-up": {
+  "n": "flexão com deslocamento",
+  "st": [
+   "Comece na posição de flexão.",
+   "Faça uma flexão e depois desloque as mãos e os pés um passo para o lado.",
+   "Faça outra flexão e continue a deslocar-se.",
+   "Mantenha o corpo direito enquanto se move."
+  ]
+ },
+ "gf-depth-push-up": {
+  "n": "flexão em profundidade",
+  "st": [
+   "Coloque dois blocos baixos ou discos afastados à largura dos ombros e comece na posição de flexão com as mãos em cima deles.",
+   "Baixe o peito entre os blocos, abaixo do nível das mãos.",
+   "Empurre com força, salte com as mãos para o chão e de volta para cima dos blocos.",
+   "Mantenha o corpo direito e aterre com os cotovelos ligeiramente fletidos."
+  ]
+ },
+ "gf-clap-to-chest-push-up": {
+  "n": "flexão com palmas no peito",
+  "st": [
+   "Comece na posição de flexão.",
+   "Desça e empurre de forma explosiva para que as mãos saiam do chão.",
+   "Bata com as mãos no peito e volte a apoiá-las antes de aterrar.",
+   "Aterre com os cotovelos ligeiramente fletidos e passe logo à repetição seguinte."
+  ]
+ },
+ "gf-single-arm-plyo-push-up": {
+  "n": "flexão pliométrica com bola medicinal",
+  "st": [
+   "Comece na posição de flexão com uma mão em cima de uma bola medicinal e a outra no chão.",
+   "Desça, depois empurre de forma explosiva e passe por cima da bola para que a outra mão aterre nela.",
+   "Desça novamente do novo lado.",
+   "Mantenha a anca nivelada e desloque-se rapidamente de um lado para o outro."
+  ]
+ },
+ "gf-band-bent-over-row": {
+  "n": "remada curvada com banda elástica",
+  "st": [
+   "Coloque-se de pé sobre o meio de uma banda elástica, com os pés afastados à largura da anca, segurando uma extremidade em cada mão.",
+   "Incline-se para a frente a partir da anca, com as costas direitas, e deixe os braços pendurados.",
+   "Puxe os cotovelos para trás até aos lados do corpo, contraindo as omoplatas.",
+   "Desça de forma controlada."
+  ]
+ },
+ "gf-band-bent-over-lateral-raise": {
+  "n": "elevação lateral curvada com banda elástica",
+  "st": [
+   "Coloque-se de pé sobre o meio de uma banda elástica, segurando uma extremidade em cada mão, e incline-se para a frente a partir da anca com as costas direitas.",
+   "Com os cotovelos ligeiramente fletidos, eleve os braços para os lados até ficarem ao nível das costas.",
+   "Junte as omoplatas e depois desça lentamente.",
+   "Mantenha o pescoço alongado e evite balançar."
+  ]
+ },
+ "gf-band-deadlift": {
+  "n": "peso morto com banda elástica",
+  "st": [
+   "Comece de pé sobre a banda elástica, com os pés afastados à largura dos ombros.",
+   "Incline-se a partir da anca o máximo que conseguir e depois agache-se o resto do caminho necessário para agarrar o meio da banda.",
+   "A anca deve ficar mais baixa do que os ombros.",
+   "Suba segurando a banda com as duas mãos, contraindo os glúteos e mantendo as costas direitas até a anca ficar totalmente estendida.",
+   "No topo do movimento, vistos de lado, os ombros, a anca, os joelhos e os tornozelos ficam em linha reta.",
+   "Comece por fletir a anca e inverta o movimento para voltar à posição inicial.",
+   "Evite: arredondar as costas; subir primeiro a anca; agachar demasiado sem inclinar a partir da anca."
+  ]
+ },
+ "gf-band-good-morning": {
+  "n": "good morning com banda elástica",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Coloque a banda elástica por baixo dos pés e a outra extremidade por cima da parte de trás dos ombros, não no pescoço.",
+   "Desbloqueie os joelhos e incline-se a partir da anca.",
+   "Mantenha as costas direitas e o core contraído.",
+   "Quando a anca deixar de recuar e sentir a carga máxima nos isquiotibiais e glúteos, volte à posição inicial.",
+   "Evite: arredondar as costas; dobrar demasiado os joelhos; continuar a inclinar-se depois de a anca parar."
+  ]
+ },
+ "gf-band-lat-pulldown": {
+  "n": "puxada com banda elástica",
+  "st": [
+   "Prenda uma banda elástica num ponto alto e ajoelhe-se de frente para ela, segurando-a com os braços esticados acima da cabeça.",
+   "Puxe os cotovelos para baixo até aos lados do corpo, contraindo os dorsais e as omoplatas.",
+   "Mantenha o peito erguido e o tronco imóvel.",
+   "Volte de forma controlada."
+  ]
+ },
+ "gf-band-overhead-squat": {
+  "n": "agachamento com banda elástica acima da cabeça",
+  "st": [
+   "Agarre a banda elástica e leve-a acima da cabeça, com os braços totalmente estendidos.",
+   "Afaste as mãos até os braços formarem um «Y» acima da cabeça.",
+   "Mantendo a tensão na banda e segurando-a diretamente acima da cabeça, inicie o movimento a partir da anca e desça para um agachamento.",
+   "Mantenha o peito erguido e os pés assentes no chão.",
+   "A partir de baixo, volte a subir até à posição inicial.",
+   "Evite: baixar o peito; deixar os braços cair para a frente; não manter a tensão na banda."
+  ]
+ },
+ "gf-band-lateral-raise": {
+  "n": "elevação lateral com banda elástica",
+  "st": [
+   "Coloque-se de pé sobre o meio de uma banda elástica, segurando uma extremidade em cada mão ao lado do corpo.",
+   "Com os cotovelos ligeiramente fletidos, eleve os braços para os lados até à altura dos ombros.",
+   "Faça uma pausa e depois desça lentamente.",
+   "Mantenha os ombros em baixo e evite balançar."
+  ]
+ },
+ "gf-band-standing-chest-press": {
+  "n": "press de peito de pé com banda elástica",
+  "st": [
+   "Prenda uma banda elástica atrás de si à altura do peito e coloque-se de costas para ela numa posição de passada, com as mãos junto ao peito.",
+   "Empurre as duas mãos em frente até os braços ficarem estendidos.",
+   "Volte lentamente até as mãos regressarem ao peito.",
+   "Mantenha o core contraído e não se incline para a frente."
+  ]
+ },
+ "gf-band-biceps-curl": {
+  "n": "curl de bíceps com banda elástica",
+  "st": [
+   "Coloque-se de pé sobre o meio de uma banda elástica, segurando uma extremidade em cada mão com as palmas viradas para a frente.",
+   "Mantenha os cotovelos junto ao corpo e flita os braços, levando as mãos em direção aos ombros.",
+   "Contraia no topo e depois desça lentamente.",
+   "Não balance o corpo."
+  ]
+ },
+ "gf-band-standing-twist": {
+  "n": "rotação de pé com banda elástica",
+  "st": [
+   "Prenda uma banda elástica à altura do peito e coloque-se de lado para ela, segurando-a com as duas mãos junto ao peito.",
+   "Estique os braços em frente e rode o tronco para o lado oposto ao ponto de fixação.",
+   "Volte lentamente, de forma controlada.",
+   "Termine a série e depois vire-se para o outro lado."
+  ]
+ },
+ "gf-band-triceps-kickback": {
+  "n": "coice de tríceps com banda elástica",
+  "st": [
+   "Coloque-se de pé sobre uma banda elástica e incline-se para a frente a partir da anca, com as costas direitas e os cotovelos dobrados e colados ao corpo.",
+   "Estique os braços para trás.",
+   "Contraia os tríceps e depois volte lentamente.",
+   "Mantenha os braços imóveis da articulação do ombro ao cotovelo."
+  ]
+ },
+ "gf-band-triceps-pushdown": {
+  "n": "extensão de tríceps em pé com banda elástica",
+  "st": [
+   "Prenda uma banda elástica num ponto alto e segure-a com as duas mãos, com os cotovelos junto ao corpo e dobrados.",
+   "Empurre as mãos para baixo até os braços ficarem esticados.",
+   "Contraia e depois deixe as mãos voltarem a subir lentamente.",
+   "Mantenha os cotovelos junto ao corpo."
+  ]
+ },
+ "gf-band-wood-chop-high-to-low": {
+  "n": "lenhador de cima para baixo com banda elástica",
+  "st": [
+   "Prenda uma banda elástica num ponto alto e coloque-se de lado para ela, segurando-a com as duas mãos acima do ombro mais próximo.",
+   "Puxe a banda para baixo e através do corpo em direção à anca oposta, rodando o tronco e girando o pé de trás.",
+   "Volte lentamente.",
+   "Termine a série e depois troque de lado."
+  ]
+ },
+ "gf-band-upright-row": {
+  "n": "remada alta com banda elástica",
+  "st": [
+   "Coloque-se de pé sobre o meio de uma banda elástica, segurando as extremidades à frente das coxas.",
+   "Puxe as mãos na vertical até à altura do peito, conduzindo o movimento com os cotovelos.",
+   "Desça lentamente.",
+   "Mantenha a banda perto do corpo."
+  ]
+ },
+ "gf-dumbbell-3-way-shoulder-raise": {
+  "n": "elevação de ombros em 3 direções com halteres",
+  "st": [
+   "Coloque-se de pé com um haltere leve em cada mão.",
+   "Eleve os halteres à frente e depois desça; eleve-os para os lados e depois desça.",
+   "Incline-se para a frente a partir da anca e eleve-os para os lados para trabalhar a parte posterior dos ombros.",
+   "Isto é uma repetição; use pesos leves e mantenha o controlo."
+  ]
+ },
+ "gf-dumbbell-curtsy-lunge": {
+  "n": "afundo cruzado com halteres",
+  "st": [
+   "Segure um haltere em cada mão com os braços estendidos.",
+   "Coloque-se de pé, bem direito, com os ombros, a anca e os joelhos em linha reta e os pés afastados à largura da anca.",
+   "Dê um passo para trás da perna direita, mantendo os ombros e a anca virados para a frente e o calcanhar do pé de trás fora do chão.",
+   "Mantenha o peito erguido e o pé da frente assente no chão, com as pontas dos pés viradas para a frente.",
+   "A partir de baixo, empurre de volta até à posição inicial.",
+   "Evite: baixar o peito; não manter o pé da frente assente; tocar com o joelho de trás no chão."
+  ]
+ },
+ "gf-dumbbell-lateral-lunge": {
+  "n": "afundo lateral com halteres",
+  "st": [
+   "Segure um haltere em cada mão com os braços estendidos.",
+   "Coloque-se de pé, bem direito, com os ombros, a anca e os joelhos em linha reta e os pés afastados à largura da anca.",
+   "Dê um passo para um lado e baixe a anca por cima do pé do lado para onde se desloca.",
+   "Mantenha os dois pés assentes e o peito erguido.",
+   "A perna do lado oposto fica totalmente estendida, com o pé assente no chão e as pontas dos pés viradas para a frente.",
+   "A partir de baixo, empurre de volta até à posição inicial.",
+   "Evite: baixar o peito; não manter os dois pés assentes; não manter esticada a perna do lado oposto ao passo."
+  ]
+ },
+ "gf-dumbbell-lateral-squat": {
+  "n": "agachamento lateral com halteres",
+  "st": [
+   "Agarre um haltere em cada mão e leve-os para cima, apoiando-os na parte da frente dos ombros.",
+   "Afaste os pés mais do que a largura dos ombros, com as pontas dos pés viradas para a frente.",
+   "Transfira o peso para uma perna e baixe a anca em direção ao chão, mantendo a perna oposta esticada.",
+   "A partir de baixo, empurre a anca de volta até à posição inicial.",
+   "Evite: deixar as pontas dos pés virar para fora; baixar o peito; não manter os dois pés assentes no chão."
+  ]
+ },
+ "gf-dumbbell-lunge-to-press": {
+  "n": "afundo com desenvolvimento acima da cabeça com halteres",
+  "st": [
+   "Segure um haltere em cada mão com os braços estendidos.",
+   "Coloque-se de pé, bem direito, com os ombros, a anca e os joelhos alinhados e os pés afastados à largura da anca.",
+   "Dê um passo largo para trás, mantendo o pé da frente assente no chão com as pontas dos pés viradas para a frente.",
+   "Quando a parte da frente do pé que recua tocar no chão, baixe a anca, mantendo o joelho da frente por cima do tornozelo.",
+   "O joelho da perna de trás dobra a 90 graus, parando antes de tocar no chão.",
+   "A partir da posição mais baixa, flita os braços para levar os halteres aos ombros e empurre-os acima da cabeça.",
+   "Baixe os halteres de volta aos ombros e estenda os braços até à posição inicial.",
+   "Empurre a partir de baixo de volta à posição inicial.",
+   "Evite: baixar o peito; tocar com o joelho de trás no chão."
+  ]
+ },
+ "gf-dumbbell-push-up": {
+  "n": "flexão com halteres",
+  "st": [
+   "Coloque dois halteres afastados à largura dos ombros e segure-os na posição de flexão.",
+   "Baixe o peito entre as pegas.",
+   "Empurre de volta até os braços ficarem esticados.",
+   "Mantenha os punhos direitos e o corpo em linha reta."
+  ]
+ },
+ "gf-dumbbell-push-up-row": {
+  "n": "flexão com remada com halteres",
+  "st": [
+   "Comece na posição de flexão segurando dois halteres, com os pés um pouco mais afastados do que o habitual.",
+   "Faça uma flexão.",
+   "No topo, puxe um haltere até à anca, baixe-o e depois puxe o outro.",
+   "Mantenha a anca nivelada durante todo o movimento."
+  ]
+ },
+ "gf-dumbbell-rotational-lunge": {
+  "n": "afundo com rotação com haltere",
+  "st": [
+   "Coloque-se de pé segurando um haltere com as duas mãos junto ao peito.",
+   "Dê um passo atrás para um afundo e rode o tronco por cima da perna da frente.",
+   "Volte a rodar para o centro e suba.",
+   "Alterne as pernas."
+  ]
+ },
+ "gf-dumbbell-step-down": {
+  "n": "descida unipodal da caixa com halteres",
+  "st": [
+   "Coloque-se de pé em cima de uma caixa de 45 a 60 cm, com um haltere em cada mão e os braços estendidos ao lado do corpo.",
+   "Desça da caixa para trás com a perna esquerda e flita a anca, tentando manter o peito erguido.",
+   "Baixe o pé esquerdo em direção ao chão e toque levemente no chão com a parte da frente desse pé.",
+   "Sem relaxar nem assentar o pé inteiro no chão, empurre com a perna direita de volta à posição inicial.",
+   "Evite: baixar o peito; relaxar no ponto mais baixo do movimento."
+  ]
+ },
+ "gf-kettlebell-windmill-curl-press": {
+  "n": "moinho duplo com curl e press com kettlebell",
+  "st": [
+   "Segure um kettlebell acima da cabeça com uma mão e outro pendurado na outra mão.",
+   "Empurre a anca para o lado do kettlebell que está acima da cabeça e incline-se para baixo, com os olhos no kettlebell de cima.",
+   "Em baixo, faça um curl com o kettlebell de baixo e depois empurre-o para cima enquanto volta a subir.",
+   "Termine a série e depois troque de lado."
+  ]
+ },
+ "gf-kettlebell-lateral-lunge": {
+  "n": "afundo lateral com kettlebell",
+  "st": [
+   "Agache-se na vertical com os pés afastados à largura da anca.",
+   "Mantendo as costas direitas, agarre o kettlebell pelos lados da pega, em pega pronada, e suba na vertical.",
+   "A pega fica por baixo do queixo, com o kettlebell no centro do peito.",
+   "Com o kettlebell em posição, junte os pés.",
+   "Dê um passo largo para um lado.",
+   "Quando o pé tocar no chão, flita a anca, mantendo a perna oposta esticada.",
+   "Baixe a anca até o joelho ficar dobrado a 90 graus, mantendo o tronco direito.",
+   "As pontas dos dois pés devem apontar para a frente e ambos os pés devem ficar assentes no chão.",
+   "A partir da posição mais baixa, empurre num só movimento de volta à posição inicial.",
+   "Evite: virar as pontas dos pés para fora; não manter os dois pés assentes; baixar o peito."
+  ]
+ },
+ "gf-kettlebell-overhead-lunge": {
+  "n": "afundo com kettlebells acima da cabeça",
+  "st": [
+   "Agache-se na vertical com os pés afastados à largura da anca.",
+   "Mantendo as costas direitas, agarre um kettlebell em cada mão e suba na vertical.",
+   "Empurre os dois kettlebells acima da cabeça até os braços ficarem estendidos e bloqueados.",
+   "Dê um passo largo para trás, mantendo o pé da frente assente no chão com as pontas dos pés viradas para a frente.",
+   "Quando a parte da frente do pé que recua tocar no chão, baixe a anca, mantendo o joelho da frente por cima do tornozelo.",
+   "O joelho da perna de trás dobra a 90 graus, parando antes de tocar no chão.",
+   "Os braços devem manter-se estendidos, segurando os kettlebells acima da cabeça durante todo o movimento.",
+   "Num só movimento, a partir da posição mais baixa, empurre de volta à posição inicial.",
+   "Evite: baixar o peito; deixar o joelho de trás tocar no chão; não manter o pé da frente assente."
+  ]
+ },
+ "gf-kettlebell-overhead-split-squat": {
+  "n": "afundo estático com kettlebells acima da cabeça",
+  "st": [
+   "Empurre dois kettlebells acima da cabeça até os cotovelos ficarem bloqueados e os bíceps alinhados com as orelhas.",
+   "Coloque os pés numa posição desfasada e longa, mantendo o pé da frente assente e o calcanhar do pé de trás fora do chão.",
+   "Puxe as omoplatas para baixo e para trás para estabilizar o corpo.",
+   "Baixe a anca na vertical entre os pés, mantendo o pé da frente assente e o joelho da perna da frente atrás das pontas dos pés.",
+   "A partir da posição mais baixa, empurre a anca na vertical de volta à posição inicial.",
+   "Evite: dobrar os cotovelos; não manter o pé da frente assente; não baixar a anca na vertical."
+  ]
+ },
+ "gf-kettlebell-romanian-deadlift": {
+  "n": "peso morto romeno com kettlebell",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca, segurando a pega do kettlebell com as duas mãos.",
+   "Fique bem direito com as omoplatas para baixo e para trás, mantendo a cabeça e a coluna em posição neutra.",
+   "O kettlebell fica a meio das coxas.",
+   "Desbloqueie ligeiramente os joelhos e incline-se a partir da anca, mantendo as costas direitas.",
+   "O kettlebell deve manter-se perto do corpo durante a descida.",
+   "Quando a anca chegar ao ponto em que já não consegue recuar mais, contraia os glúteos e volte à posição inicial.",
+   "Evite: arredondar as costas; não deixar a anca recuar; manter os joelhos bloqueados durante o movimento."
+  ]
+ },
+ "gf-kettlebell-one-arm-swing": {
+  "n": "swing com kettlebell a um braço",
+  "st": [
+   "Coloque-se de pé com o kettlebell cerca de 30 cm à sua frente e os pés um pouco mais afastados do que a anca.",
+   "Incline-se a partir da anca, agarre-o com uma mão e lance-o para trás entre as pernas.",
+   "Projete a anca para a frente com força para o balançar até à altura do peito, com o braço esticado.",
+   "Deixe-o cair de volta para a inclinação seguinte; termine a série e troque de mão."
+  ]
+ },
+ "gf-kettlebell-upright-row": {
+  "n": "remada alta com kettlebell",
+  "st": [
+   "Segure um kettlebell pelos lados da pega à frente das coxas.",
+   "Puxe-o na vertical até à altura do peito, conduzindo o movimento com os cotovelos.",
+   "Desça lentamente.",
+   "Mantenha o kettlebell perto do corpo."
+  ]
+ },
+ "gf-landmine-rotation": {
+  "n": "rotação na landmine",
+  "st": [
+   "Encaixe uma extremidade de uma barra num canto ou numa landmine e segure a outra extremidade acima da cabeça com os braços esticados.",
+   "Rode a barra para baixo até uma anca, girando os pés e rodando o tronco.",
+   "Volte a levá-la acima da cabeça e para baixo até ao outro lado.",
+   "Mantenha os braços alongados e mova-se de forma controlada."
+  ]
+ },
+ "gf-overhead-plate-lunge": {
+  "n": "afundo com disco acima da cabeça",
+  "st": [
+   "Agache-se corretamente, agarre o disco pelas bordas exteriores e fique de pé, bem direito, com os pés, a anca e os ombros em linha reta.",
+   "Os pés ficam afastados à largura da anca; empurre o disco acima da cabeça.",
+   "Tente afastar as mãos como se quisesse separar o disco, para criar tensão na parte superior das costas e nos ombros e ganhar estabilidade.",
+   "Dê um passo largo em frente, assentando o pé da frente no chão com as pontas dos pés viradas para a frente.",
+   "Quando o pé estiver assente no chão, baixe a anca em direção ao chão, mantendo o joelho da frente por cima do tornozelo.",
+   "O joelho da perna de trás dobra a 90 graus, parando antes de tocar no chão.",
+   "O calcanhar do pé de trás levanta.",
+   "Num só movimento, a partir da posição mais baixa, empurre o peso de volta até ficar de pé com os pés juntos.",
+   "Evite: não manter o disco acima da cabeça; deixar o joelho de trás tocar no chão; não manter o pé da frente assente."
+  ]
+ },
+ "gf-barbell-diagonal-lunge": {
+  "n": "afundo diagonal com barra",
+  "st": [
+   "Retire a barra do suporte, apoiada na parte de trás dos ombros, com os pés afastados à largura da anca.",
+   "Dê um passo em frente num ângulo de 45 graus, mantendo a parte da frente do pé de trás assente e os ombros virados para a frente.",
+   "Baixe a anca em direção ao chão, mantendo o pé da frente assente e o joelho por cima do tornozelo.",
+   "As pontas do pé da frente apontam num ângulo de 45 graus, enquanto os ombros e a anca ficam virados para a frente.",
+   "Evite: não manter o pé da frente assente; rodar os ombros em vez de os manter virados para a frente; girar sobre o pé de trás."
+  ]
+ },
+ "gf-barbell-lateral-squat": {
+  "n": "agachamento lateral com barra",
+  "st": [
+   "Coloque-se por baixo da barra de modo que fique apoiada na parte de trás dos ombros, com os joelhos ligeiramente dobrados e os pés afastados à largura da anca.",
+   "Estenda as pernas, retire a barra do suporte, dê um pequeno passo atrás para se afastar do suporte e junte os pés.",
+   "Vistos de lado, os ombros, a anca, os joelhos e os tornozelos formam uma linha reta.",
+   "Dê um passo para um lado, afastando os pés à largura da anca, enquanto baixa simultaneamente a anca em direção ao chão.",
+   "Desça até ao fundo do agachamento e, num só movimento, empurre de volta à posição inicial.",
+   "Evite: dar um passo demasiado largo; não ter as pontas dos dois pés viradas para a frente; deixar o peito cair para a frente; não fazer a descida e a subida num só movimento."
+  ]
+ },
+ "gf-barbell-push-press": {
+  "n": "push press com barra",
+  "st": [
+   "Segure uma barra na posição de front rack sobre os ombros, com as mãos ligeiramente mais afastadas do que a largura dos ombros.",
+   "Desça alguns centímetros dobrando os joelhos, com o peito erguido.",
+   "Empurre com as pernas e leve a barra acima da cabeça até os braços ficarem bloqueados.",
+   "Baixe-a de volta aos ombros de forma controlada."
+  ]
+ },
+ "gf-barbell-shrug-upright-row": {
+  "n": "encolhimento e remada alta com barra",
+  "st": [
+   "Segure uma barra à frente das coxas em pega pronada.",
+   "Encolha os ombros na vertical e depois desça.",
+   "Puxe a barra até à altura do peito, conduzindo com os cotovelos, e depois desça.",
+   "Isto é uma repetição."
+  ]
+ },
+ "gf-barbell-clean-hang-pull": {
+  "n": "puxada de clean suspenso com barra",
+  "st": [
+   "Segure a barra a meio das coxas, em pega pronada, com as mãos ligeiramente mais afastadas do que a largura dos ombros.",
+   "Os pés ficam afastados à largura da anca.",
+   "Incline-se a partir da anca até a barra ficar logo acima das rótulas.",
+   "Num só movimento, estenda com força a anca, os joelhos e os tornozelos.",
+   "No topo do movimento, encolha os ombros e depois dobre os cotovelos para manter a barra a subir perto do corpo.",
+   "Evite: mover a anca demasiado devagar; não fazer a tripla extensão; puxar demasiado com os braços."
+  ]
+ },
+ "gf-barbell-clean-high-pull": {
+  "n": "puxada alta de clean com barra",
+  "st": [
+   "Aproxime-se da barra de modo que as pontas dos pés fiquem por baixo dela e os pés afastados à largura da anca.",
+   "Agache-se de modo que a anca fique mais baixa do que os ombros e as costas direitas.",
+   "Agarre a barra em pega pronada, ligeiramente mais afastada do que a largura dos ombros e por fora dos joelhos.",
+   "Levante a barra do chão estendendo com força a anca e os joelhos, sem deixar a anca subir mais depressa do que os ombros.",
+   "Quando a barra passar logo acima dos joelhos, empurre ligeiramente a anca para a frente e dobre os joelhos para levar as coxas contra a barra e os joelhos por baixo dela, o chamado «scoop».",
+   "A partir desta posição, continue a estender com força a anca, os joelhos e os tornozelos.",
+   "No topo do movimento, encolha os ombros e depois dobre os cotovelos para manter a barra a subir perto do corpo.",
+   "Evite: deixar a anca subir primeiro; arredondar as costas; puxar com os braços cedo demais."
+  ]
+ },
+ "gf-barbell-hang-clean": {
+  "n": "clean suspenso com barra",
+  "st": [
+   "Coloque-se de pé segurando uma barra à altura das coxas, com as mãos logo por fora das pernas.",
+   "Incline-se a partir da anca até a barra ficar acima dos joelhos.",
+   "Projete a anca para a frente, encolha os ombros e puxe-se para baixo da barra, recebendo-a sobre os ombros com os cotovelos altos.",
+   "Fique de pé e depois baixe a barra até às coxas."
+  ]
+ },
+ "gf-barbell-hang-snatch": {
+  "n": "snatch suspenso com barra",
+  "st": [
+   "Segure uma barra com pega aberta à altura das coxas.",
+   "Incline-se a partir da anca até a barra ficar acima dos joelhos.",
+   "Projete a anca para a frente e puxe-se para baixo da barra, recebendo-a acima da cabeça com os braços bloqueados num agachamento parcial.",
+   "Fique de pé e depois baixe a barra."
+  ]
+ },
+ "gf-barbell-power-snatch": {
+  "n": "power snatch com barra",
+  "st": [
+   "Coloque-se por cima da barra com pega aberta, a anca mais baixa do que os ombros e as costas direitas.",
+   "Empurre o chão para levantar a barra para além dos joelhos e depois estenda a anca de forma explosiva.",
+   "Puxe-se para baixo da barra e receba-a acima da cabeça com os braços bloqueados num agachamento parcial.",
+   "Fique de pé e baixe a barra."
+  ]
+ },
+ "gf-barbell-split-jerk": {
+  "n": "split jerk com barra",
+  "st": [
+   "Segure a barra na posição de front rack sobre os ombros.",
+   "Flita ligeiramente as pernas e impulsione a barra para cima, afastando os pés numa posição de afundo enquanto empurra o corpo para baixo dela.",
+   "Receba-a acima da cabeça com os braços bloqueados.",
+   "Recue o pé da frente, depois avance o pé de trás e baixe a barra."
+  ]
+ },
+ "gf-snatch-press-under": {
+  "n": "snatch press por baixo da barra",
+  "st": [
+   "Coloque-se de pé com uma barra leve ou um bastão de PVC nas costas, com pega aberta de snatch e os pés na posição de agachamento.",
+   "Empurre-se para baixo da barra até um agachamento acima da cabeça, enquanto empurra a barra para cima.",
+   "Fique de pé com a barra acima da cabeça.",
+   "Use este exercício para praticar a receção do snatch."
+  ]
+ },
+ "gf-snatch-quick-drop": {
+  "n": "descida rápida de snatch",
+  "st": [
+   "Coloque-se de pé com uma barra leve ou um bastão de PVC nas costas, com pega aberta de snatch.",
+   "Desça rapidamente para um agachamento acima da cabeça, empurrando a barra para cima até os braços ficarem bloqueados.",
+   "Mantenha brevemente a posição em baixo e depois fique de pé.",
+   "Pratique a velocidade por baixo da barra."
+  ]
+ },
+ "gf-scarecrow": {
+  "n": "espantalho",
+  "st": [
+   "Segure um cabo de vassoura ou bastão de PVC com os cotovelos afastados à altura dos ombros e dobrados a 90 graus, com os antebraços virados para baixo.",
+   "Rode os antebraços para cima até apontarem para o teto.",
+   "Rode de volta para baixo lentamente.",
+   "Mantenha os cotovelos à altura dos ombros."
+  ]
+ },
+ "gf-hanging-flutter-kicks": {
+  "n": "batimentos de pernas suspenso",
+  "st": [
+   "Fique suspenso numa barra de elevações com os braços esticados.",
+   "Eleve ligeiramente as pernas esticadas à sua frente.",
+   "Mova-as para cima e para baixo em movimentos alternados, pequenos e rápidos.",
+   "Evite que o corpo balance."
+  ]
+ },
+ "gf-hanging-leg-lowers": {
+  "n": "descida de pernas suspenso",
+  "st": [
+   "Fique suspenso numa barra de elevações e eleve as pernas até ficarem à altura da anca ou mais acima.",
+   "Desça-as lentamente até ao ponto mais baixo.",
+   "Volte a elevá-las sem balançar.",
+   "Controle a fase de descida."
+  ]
+ },
+ "gf-hanging-windmill": {
+  "n": "limpa para-brisas suspenso",
+  "st": [
+   "Fique suspenso numa barra de elevações e eleve as pernas.",
+   "Rode-as para baixo para um lado e de volta para cima.",
+   "Depois rode-as para o outro lado.",
+   "Mantenha os ombros estáveis."
+  ]
+ },
+ "gf-med-ball-arch-chop": {
+  "n": "lenhador em arco com bola medicinal",
+  "st": [
+   "Segure uma bola medicinal acima da cabeça com os braços esticados.",
+   "Desça-a na diagonal em direção ao lado de fora de um pé, dobrando os joelhos.",
+   "Volte a elevá-la em arco por cima do ombro oposto.",
+   "Alterne os lados."
+  ]
+ },
+ "gf-med-ball-crunch": {
+  "n": "abdominal com bola medicinal",
+  "st": [
+   "Deite-se de costas com os joelhos dobrados, segurando uma bola medicinal na vertical por cima do peito.",
+   "Contraia os abdominais e suba, levando a bola em direção ao teto.",
+   "Desça lentamente.",
+   "Mantenha o pescoço relaxado."
+  ]
+ },
+ "gf-med-ball-figure-8": {
+  "n": "oito com bola medicinal",
+  "st": [
+   "Sente-se inclinado para trás com os pés fora do chão, segurando uma bola medicinal.",
+   "Passe a bola por baixo de uma perna e por cima da outra, desenhando um 8.",
+   "Mantenha as pernas em movimento e o peito erguido.",
+   "Inverta o sentido a meio."
+  ]
+ },
+ "gf-med-ball-single-leg-v-up": {
+  "n": "v-up unilateral com bola medicinal",
+  "st": [
+   "Deite-se de costas segurando uma bola medicinal acima da cabeça.",
+   "Eleve uma perna esticada e o tronco, levando a bola até ao pé.",
+   "Desça de volta.",
+   "Alterne as pernas."
+  ]
+ },
+ "gf-med-ball-toe-touches": {
+  "n": "toque nos pés com bola medicinal",
+  "st": [
+   "Deite-se de costas com as pernas esticadas na vertical, em direção ao teto.",
+   "Segure uma bola medicinal com os braços esticados por cima do peito.",
+   "Contraia os abdominais, suba e toque com a bola nas pontas dos pés.",
+   "Desça lentamente."
+  ]
+ },
+ "gf-med-ball-v-up": {
+  "n": "v-up com bola medicinal",
+  "st": [
+   "Deite-se segurando uma bola medicinal acima da cabeça.",
+   "Eleve as pernas e o tronco ao mesmo tempo e passe a bola para os pés.",
+   "Desça e depois volte a subir para recuperar a bola com as mãos.",
+   "Mova-se de forma controlada."
+  ]
+ },
+ "gf-med-ball-wood-chop": {
+  "n": "lenhador com bola medicinal",
+  "st": [
+   "Segure uma bola medicinal acima de um ombro.",
+   "Agache-se e desça-a através do corpo até ao lado de fora do joelho oposto.",
+   "Empurre de volta à posição inicial.",
+   "Termine a série e depois troque de lado."
+  ]
+ },
+ "gf-split-squat-med-ball-slam": {
+  "n": "afundo com lançamento de bola medicinal",
+  "st": [
+   "Comece de pé com os pés numa posição desfasada e uma bola medicinal segura com as duas mãos no centro do peito.",
+   "Flita a anca, mantendo o peito erguido, e salte o mais alto possível.",
+   "No ar, troque o pé que fica à frente.",
+   "Ao aterrar, flita a anca e os joelhos e lance a bola medicinal contra o chão, do lado de fora da perna da frente.",
+   "Apanhe a bola no ressalto, salte ao mesmo tempo e, no ar, volte a trocar a perna da frente.",
+   "Flita a anca e os joelhos e lance a bola medicinal contra o chão, do lado de fora dessa perna.",
+   "Evite: não fletir a anca; baixar o peito durante o lançamento."
+  ]
+ },
+ "gf-rope-wave-lateral-lunge": {
+  "n": "ondas com corda naval e afundo lateral",
+  "st": [
+   "Comece de pé, de frente para o ponto de fixação da corda.",
+   "Dê um passo em frente com as mãos ao lado do corpo, de modo que a corda passe pelo lado de fora das pernas.",
+   "Crie pequenas ondas alternadas na corda que se propaguem até ao ponto de fixação.",
+   "Para isso, eleve um braço até à altura do ombro e desça-o com força em direção ao chão enquanto o braço oposto sobe até à altura do ombro.",
+   "Dê um passo largo para um lado.",
+   "Quando o pé tocar no chão, flita a anca, mantendo a perna oposta esticada.",
+   "Baixe a anca até o joelho ficar dobrado a 90 graus, mantendo o tronco direito.",
+   "As pontas dos dois pés devem apontar para a frente e ambos os pés devem ficar assentes no chão.",
+   "A partir da posição mais baixa, empurre num só movimento de volta à posição inicial.",
+   "Erro comum: - Não manter as ondas durante o afundo - Baixar o peito durante o afundo."
+  ]
+ },
+ "gf-rope-wave-lunge": {
+  "n": "ondas com corda naval e afundo",
+  "st": [
+   "Comece de pé, de frente para o ponto de fixação da corda.",
+   "Dê um passo em frente com as mãos ao lado do corpo, de modo que a corda passe pelo lado de fora das pernas.",
+   "Crie pequenas ondas alternadas na corda que se propaguem até ao ponto de fixação.",
+   "Para isso, eleve um braço até à altura do ombro e desça-o com força em direção ao chão enquanto o braço oposto sobe até à altura do ombro.",
+   "Depois de estabelecer o ritmo das ondas, dê um passo atrás e desça para um afundo, mantendo o peito erguido.",
+   "Suba completamente e repita com a perna oposta.",
+   "Erro comum: - Não manter as ondas durante o afundo.",
+   "- Baixar o peito durante o afundo."
+  ]
+ },
+ "gf-rope-wave-split-squat": {
+  "n": "ondas com corda naval e afundo estático",
+  "st": [
+   "Comece de pé, de frente para o ponto de fixação da corda.",
+   "Dê um passo em frente com as mãos ao lado do corpo, de modo que a corda passe pelo lado de fora das pernas.",
+   "Coloque-se numa posição desfasada e larga.",
+   "Crie pequenas ondas alternadas na corda que se propaguem até ao ponto de fixação.",
+   "Para isso, eleve um braço até à altura do ombro e desça-o com força em direção ao chão enquanto o braço oposto sobe até à altura do ombro.",
+   "Depois de estabelecer o ritmo das ondas, baixe a anca em direção ao chão até a anca e o joelho da frente ficarem dobrados a 90 graus.",
+   "A partir de baixo, empurre a anca de volta à posição inicial, mantendo o mesmo ritmo das ondas na corda.",
+   "Erro comum: - Não manter as ondas durante o agachamento.",
+   "- Baixar o peito durante o afundo."
+  ]
+ },
+ "gf-rope-side-plank-spiral": {
+  "n": "espiral com corda naval em prancha lateral",
+  "st": [
+   "Segure uma extremidade de uma corda naval e coloque-se em prancha lateral apoiado no outro antebraço.",
+   "Desenhe círculos com a corda, mantendo a anca elevada.",
+   "Mantenha o corpo em linha reta.",
+   "Termine a série e depois troque de lado."
+  ]
+ },
+ "gf-rope-side-plank-waves": {
+  "n": "ondas com corda naval em prancha lateral",
+  "st": [
+   "Segure uma extremidade de uma corda naval e coloque-se em prancha lateral apoiado no outro antebraço.",
+   "Faça ondas rápidas para cima e para baixo com a corda.",
+   "Mantenha a anca elevada e imóvel.",
+   "Termine a série e depois troque de lado."
+  ]
+ },
+ "gf-rope-kneeling-slam": {
+  "n": "batidas com corda naval ajoelhado",
+  "st": [
+   "Ajoelhe-se de frente para o ponto de fixação da corda, segurando uma extremidade em cada mão.",
+   "Eleve as duas extremidades acima da cabeça.",
+   "Bata-as contra o chão com a máxima força possível.",
+   "Repita rapidamente, sem se inclinar para trás."
+  ]
+ },
+ "gf-rope-standing-slam": {
+  "n": "batidas com corda naval",
+  "st": [
+   "Coloque-se de pé de frente para o ponto de fixação, segurando uma extremidade da corda em cada mão, com os joelhos ligeiramente dobrados.",
+   "Eleve as duas extremidades acima da cabeça.",
+   "Bata-as com força contra o chão, descendo para um quarto de agachamento.",
+   "Repita rapidamente."
+  ]
+ },
+ "gf-sandbag-bent-over-row": {
+  "n": "remada curvada com saco de areia",
+  "st": [
+   "Segure um saco de areia pelas pegas e incline-se para a frente a partir da anca, com as costas direitas.",
+   "Puxe o saco até à barriga, contraindo as omoplatas.",
+   "Desça de forma controlada.",
+   "Mantenha as costas direitas durante todo o movimento."
+  ]
+ },
+ "gf-sandbag-balance-step-lunge": {
+  "n": "afundo com equilíbrio e saco de areia",
+  "st": [
+   "Coloque o saco de areia sobre o ombro direito ou esquerdo, com os pés afastados à largura da anca.",
+   "Dê um passo em frente para um afundo com a perna do mesmo lado do saco, com o pé da frente assente no chão e o joelho de trás fora do chão.",
+   "A partir do fundo do afundo, empurre com o pé da frente para voltar à posição inicial, levando nesse movimento o joelho da frente até à altura da anca e mantendo durante dois tempos no topo.",
+   "Comece o afundo seguinte a partir desta posição.",
+   "Evite: não manter os ombros virados para a frente; perder o equilíbrio com o joelho elevado; deixar o joelho de trás tocar no chão."
+  ]
+ },
+ "gf-sandbag-bear-hug-squat": {
+  "n": "agachamento com saco de areia abraçado",
+  "st": [
+   "Levante o saco de areia de modo que fique na vertical.",
+   "Envolva o meio do saco com os braços, de modo que metade da areia fique presa na metade de cima e metade na metade de baixo.",
+   "Puxe os ombros para baixo e para trás, enquanto aperta os cotovelos contra as costelas.",
+   "Baixe a anca em direção ao chão, tentando rodar os pés para fora durante a descida, o que se costuma chamar «rasgar o jornal».",
+   "Mantenha o peito erguido e os pés assentes no chão.",
+   "Deve manter a tensão na parte superior das costas e nos braços, para não deixar a areia passar da metade de cima para a de baixo.",
+   "Quando chegar ao fundo do agachamento, pressione o chão e empurre a anca de volta à posição inicial.",
+   "Evite: deixar a areia passar de cima para baixo; baixar o peito; não manter os pés assentes; deixar os joelhos cair para dentro."
+  ]
+ },
+ "gf-sandbag-biceps-curl": {
+  "n": "curl de bíceps com saco de areia",
+  "st": [
+   "Segure um saco de areia pelas pegas, com as palmas viradas para a frente e os braços esticados.",
+   "Flita os braços para o levar até ao peito, mantendo os cotovelos junto ao corpo.",
+   "Desça lentamente.",
+   "Não balance o corpo."
+  ]
+ },
+ "gf-sandbag-clean": {
+  "n": "clean com saco de areia",
+  "st": [
+   "Comece de pé com os pés afastados à largura da anca.",
+   "Agache-se, agarre o saco de areia pelas pegas interiores e suba de modo que o saco fique a meio das coxas.",
+   "Incline-se para a frente a partir da anca, mantendo o saco perto do corpo, até sentir a carga máxima nos glúteos e isquiotibiais.",
+   "A partir do fundo da inclinação, estenda a anca de forma explosiva e encolha os ombros.",
+   "Quando o saco ficar sem peso, baixe os cotovelos e rode os antebraços por baixo do saco, de modo que fique seguro por baixo do queixo.",
+   "Evite: não usar a anca; puxar apenas com os braços."
+  ]
+ },
+ "gf-sandbag-cyclone": {
+  "n": "ciclone com saco de areia",
+  "st": [
+   "Coloque-se de pé com um saco de areia no chão entre os pés, com os pés bem afastados.",
+   "Agarre-o, levante-o e rode-o em círculo à volta da cabeça.",
+   "Desça-o do outro lado.",
+   "Alterne o sentido."
+  ]
+ },
+ "gf-sandbag-front-lunge": {
+  "n": "afundo frontal com saco de areia",
+  "st": [
+   "Faça um clean do saco de areia até à posição de front rack, de modo que fique apoiado na parte da frente dos ombros.",
+   "Os braços ficam paralelos ao chão.",
+   "Fique de pé, bem direito, com os ombros, a anca, os joelhos e os tornozelos em linha reta.",
+   "Dê um passo largo em frente, assentando o pé da frente no chão com as pontas dos pés viradas para a frente.",
+   "Quando o pé estiver assente no chão, baixe a anca em direção ao chão, mantendo o joelho da frente por cima do tornozelo.",
+   "O joelho da perna de trás dobra a 90 graus, parando antes de tocar no chão.",
+   "O calcanhar do pé de trás levanta.",
+   "Num só movimento, a partir da posição mais baixa, empurre o peso de volta até ficar de pé com os pés juntos.",
+   "Evite: não manter o pé da frente assente; baixar o peito; colocar os pés na mesma linha."
+  ]
+ },
+ "gf-sandbag-front-squat": {
+  "n": "agachamento frontal com saco de areia",
+  "st": [
+   "Faça um clean do saco de areia até à posição de front rack, de modo que fique apoiado na parte da frente dos ombros.",
+   "Os braços ficam paralelos ao chão.",
+   "Fique de pé, bem direito, com os ombros, a anca, os joelhos e os tornozelos em linha reta.",
+   "Baixe a anca em direção ao chão, tentando rodar os pés para fora durante a descida, o que se costuma chamar «rasgar o jornal».",
+   "Mantenha os cotovelos paralelos ao chão, o peito erguido e os pés assentes no chão.",
+   "O peso deve ficar distribuído uniformemente por todo o pé.",
+   "Quando chegar ao fundo do agachamento, pressione o chão e empurre a anca de volta à posição inicial, garantindo que os pés ficam assentes no chão e que os joelhos não caem para dentro.",
+   "Evite: baixar o peito; baixar os cotovelos; não manter os pés assentes no chão; deixar os joelhos cair para dentro."
+  ]
+ },
+ "gf-sandbag-good-morning": {
+  "n": "good morning com saco de areia",
+  "st": [
+   "Agache-se corretamente, agarre o saco de areia com pega neutra (palmas viradas uma para a outra) e fique de pé, bem direito, com os pés, a anca e os ombros em linha reta.",
+   "Faça um clean do saco de areia e um desenvolvimento de ombros, colocando-o sobre os trapézios e os ombros, atrás da cabeça.",
+   "Os cotovelos apontam na vertical para o chão, com os ombros ligeiramente para trás e para baixo.",
+   "Comece por empurrar a anca para trás, mantendo a cabeça e a coluna em posição neutra.",
+   "O saco de areia deve ficar bem apertado contra os trapézios, não contra o pescoço.",
+   "Quando a anca chegar ao seu ponto natural de paragem, empurre-a para a frente, voltando à posição inicial.",
+   "Evite: arredondar as costas; dobrar demasiado os joelhos; continuar a inclinar-se depois de a anca deixar de recuar."
+  ]
+ },
+ "gf-sandbag-kneeling-around-world": {
+  "n": "volta ao mundo ajoelhado com saco de areia",
+  "st": [
+   "Ajoelhe-se com o tronco direito, segurando um saco de areia à frente do peito.",
+   "Rode-o à volta da cabeça, mantendo a anca imóvel.",
+   "Traga-o de volta para a frente.",
+   "Alterne o sentido."
+  ]
+ },
+ "gf-sandbag-lateral-drag": {
+  "n": "arrasto lateral com saco de areia",
+  "st": [
+   "Coloque-se em prancha alta com um saco de areia ao lado de uma mão.",
+   "Passe a outra mão por baixo do corpo e arraste o saco até ao lado oposto.",
+   "Repita com a outra mão.",
+   "Mantenha a anca imóvel e nivelada."
+  ]
+ },
+ "gf-sandbag-lateral-lunge": {
+  "n": "afundo lateral com saco de areia",
+  "st": [
+   "Faça um clean do saco de areia até à posição de front rack, de modo que fique apoiado na parte da frente dos ombros.",
+   "Os braços ficam paralelos ao chão.",
+   "Fique de pé, bem direito, com os ombros, a anca, os joelhos e os tornozelos em linha reta.",
+   "Dê um passo largo para um lado.",
+   "Quando o pé tocar no chão, flita a anca, mantendo a perna oposta esticada.",
+   "Baixe a anca até o joelho ficar dobrado a 90 graus, mantendo o tronco direito.",
+   "As pontas dos dois pés devem apontar para a frente e ambos os pés devem ficar assentes no chão.",
+   "A partir da posição mais baixa, empurre num só movimento de volta à posição inicial.",
+   "Evite: virar as pontas dos pés para fora; não manter os dois pés assentes; baixar o peito."
+  ]
+ },
+ "gf-sandbag-overhead-lateral-lunge": {
+  "n": "afundo lateral com saco de areia acima da cabeça",
+  "st": [
+   "Agache-se corretamente, agarre o saco de areia pelas pegas das extremidades e fique de pé, bem direito, com os pés, a anca e os ombros em linha reta.",
+   "Os pés ficam afastados à largura da anca; empurre o saco de areia acima da cabeça.",
+   "Tente afastar as pegas uma da outra para criar tensão no saco e limitar o quanto ele descai.",
+   "Dê um passo largo para um lado.",
+   "Quando o pé tocar no chão, flita a anca, mantendo a perna oposta esticada.",
+   "Baixe a anca até o joelho ficar dobrado a 90 graus, mantendo o tronco direito.",
+   "As pontas dos dois pés devem apontar para a frente e ambos os pés devem ficar assentes no chão.",
+   "A partir da posição mais baixa, empurre num só movimento de volta à posição inicial.",
+   "Evite: deixar o saco de areia descair ao meio; não manter os dois pés assentes; baixar o peito."
+  ]
+ },
+ "gf-sandbag-overhead-squat": {
+  "n": "agachamento com saco de areia acima da cabeça",
+  "st": [
+   "Faça um clean do saco de areia de modo que fique apoiado sobre os nós dos dedos.",
+   "Empurre o saco acima da cabeça até os cotovelos ficarem bloqueados e os bíceps alinhados com as orelhas.",
+   "Baixe a anca em direção ao chão, tentando rodar os pés para fora durante a descida, o que se costuma chamar «rasgar o jornal».",
+   "Mantenha o peito erguido, os pés assentes no chão e o saco de areia diretamente acima da cabeça.",
+   "Quando chegar ao fundo do agachamento, pressione o chão e empurre a anca de volta à posição inicial.",
+   "Evite: não manter os cotovelos bloqueados; baixar o peito; não manter os pés assentes no chão; deixar os joelhos cair para dentro; deixar os pés rodar para dentro."
+  ]
+ },
+ "gf-sandbag-romanian-deadlift": {
+  "n": "peso morto romeno com saco de areia",
+  "st": [
+   "Agache-se corretamente, agarre o saco de areia com pega neutra (palmas viradas uma para a outra) e fique de pé, bem direito, com os pés, a anca e os ombros em linha reta.",
+   "Os pés ficam afastados à largura da anca e o saco de areia a meio das coxas.",
+   "Empurre lentamente a anca para trás enquanto baixa o saco de areia em direção ao chão.",
+   "Os ombros ficam ligeiramente por cima do saco, com a cabeça e a coluna em posição neutra.",
+   "A inclinação continua até a anca chegar ao seu ponto natural de paragem.",
+   "Projete a anca para a frente com força, voltando à posição inicial.",
+   "Evite: arredondar as costas; rodar os ombros ou a anca; subir a anca antes do saco em vez de mover tudo como um só bloco."
+  ]
+ },
+ "gf-sandbag-rotational-lunge": {
+  "n": "afundo com rotação e saco de areia",
+  "st": [
+   "Agache-se corretamente, agarre o saco de areia com pega neutra (palmas viradas uma para a outra) e fique de pé, bem direito, com os pés, a anca e os ombros em linha reta.",
+   "Os pés ficam afastados à largura da anca e o saco de areia a meio das coxas.",
+   "Dê um passo atrás para um afundo, mantendo o pé da frente assente e sem deixar o joelho de trás tocar no chão.",
+   "Ao recuar, balance o saco para o lado de fora da perna da frente.",
+   "Num só movimento, empurre de volta à posição inicial e balance o saco até à altura do peito, conduzindo-o para o afundo seguinte com a perna oposta.",
+   "Evite: não usar a anca para impulsionar o saco de areia; perder o controlo do saco de areia."
+  ]
+ },
+ "gf-sandbag-shoulder-lunge": {
+  "n": "afundo com saco de areia ao ombro",
+  "st": [
+   "Coloque o saco de areia sobre o ombro direito ou esquerdo, com os pés afastados à largura da anca.",
+   "Dê um passo largo em frente, assentando o pé da frente no chão com as pontas dos pés viradas para a frente.",
+   "Quando o pé estiver assente no chão, baixe a anca em direção ao chão, mantendo o joelho da frente por cima do tornozelo.",
+   "O joelho da perna de trás dobra a 90 graus, parando antes de tocar no chão.",
+   "O calcanhar do pé de trás levanta.",
+   "Num só movimento, a partir da posição mais baixa, empurre o peso de volta até ficar de pé com os pés juntos.",
+   "Evite: não manter os ombros virados para a frente; não assentar o pé da frente; deixar o joelho de trás tocar no chão."
+  ]
+ },
+ "gf-sandbag-shoulder-squat": {
+  "n": "agachamento com saco de areia ao ombro",
+  "st": [
+   "Coloque o saco de areia sobre o ombro direito ou esquerdo, com os pés afastados à largura da anca.",
+   "Baixe a anca em direção ao chão, tentando rodar os pés para fora durante a descida, o que se costuma chamar «rasgar o jornal».",
+   "Mantenha o peito erguido e os pés assentes no chão.",
+   "Quando chegar ao fundo do agachamento, pressione o chão e empurre a anca de volta à posição inicial.",
+   "Evite: não manter os ombros virados para a frente; baixar o peito; não manter os pés assentes no chão; deixar os joelhos cair para dentro."
+  ]
+ },
+ "gf-sandbag-single-grip-row": {
+  "n": "remada curvada com saco de areia a uma pega",
+  "st": [
+   "Segure um saco de areia por uma pega e incline-se para a frente a partir da anca, com as costas direitas.",
+   "Puxe o saco até à anca.",
+   "Desça de forma controlada, resistindo à rotação.",
+   "Termine a série e depois troque de mão."
+  ]
+ },
+ "gf-sandbag-single-leg-deadlift": {
+  "n": "peso morto unilateral com saco de areia",
+  "st": [
+   "Agache-se corretamente, agarre o saco de areia com pega neutra (palmas viradas uma para a outra) e fique de pé, bem direito, com os pés, a anca e os ombros em linha reta.",
+   "Ative os ombros puxando-os para baixo e para trás, com o saco de areia a meio das coxas.",
+   "Transfira o peso para a perna direita ou esquerda.",
+   "Desbloqueie o joelho e incline-se a partir da anca, elevando a perna oposta até ficar paralela ao chão.",
+   "Mantenha as costas direitas, com os ombros e a anca paralelos ao chão.",
+   "Quando a anca deixar de recuar, contraia o glúteo e volte à posição inicial.",
+   "Evite: arredondar as costas; rodar os ombros ou a anca; dobrar demasiado o joelho da perna de apoio."
+  ]
+ },
+ "gf-sandbag-standing-around-world": {
+  "n": "volta ao mundo de pé com saco de areia",
+  "st": [
+   "Coloque-se de pé, bem direito, segurando um saco de areia à frente do peito.",
+   "Rode-o à volta da cabeça, mantendo a anca imóvel.",
+   "Traga-o de volta para a frente.",
+   "Alterne o sentido."
+  ]
+ },
+ "gf-sandbag-suitcase-lunge": {
+  "n": "afundo com saco de areia lateral",
+  "st": [
+   "Agarre o saco de areia com uma mão, em pega pronada.",
+   "Consoante a marca do saco de areia, poderá ter de juntar as duas pegas ao centro, dobrando o saco ao meio.",
+   "Dê um passo largo em frente, assentando o pé da frente no chão com as pontas dos pés viradas para a frente.",
+   "Quando o pé estiver assente no chão, baixe a anca em direção ao chão, mantendo o joelho da frente por cima do tornozelo.",
+   "O joelho da perna de trás dobra a 90 graus, parando antes de tocar no chão.",
+   "O calcanhar do pé de trás levanta.",
+   "Num só movimento, a partir da posição mais baixa, empurre o peso de volta até ficar de pé com os pés juntos.",
+   "Evite: não manter os ombros virados para a frente; não assentar o pé da frente; deixar o joelho de trás tocar no chão."
+  ]
+ },
+ "gf-roll-calf": {
+  "n": "rolo de espuma nos gémeos",
+  "st": [
+   "Coloque um rolo de espuma por baixo dos gémeos.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-roll-forearm": {
+  "n": "rolo nos antebraços",
+  "st": [
+   "Coloque um rolo duplo (peanut) ou duas bolas presas com fita por baixo do antebraço.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-roll-glute": {
+  "n": "rolo de espuma nos glúteos",
+  "st": [
+   "Coloque um rolo de espuma por baixo do glúteo, cruzando o tornozelo desse lado por cima do outro joelho.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-roll-hamstring": {
+  "n": "rolo de espuma nos isquiotibiais",
+  "st": [
+   "Coloque um rolo de espuma por baixo dos isquiotibiais.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-roll-it-band": {
+  "n": "rolo de espuma na parte exterior da coxa",
+  "st": [
+   "Deite-se de lado e coloque um rolo de espuma por baixo da parte exterior da coxa.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-roll-lower-back": {
+  "n": "rolo de espuma na zona lombar",
+  "st": [
+   "Coloque um rolo de espuma por baixo da zona lombar, abraçando os joelhos.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-roll-quad": {
+  "n": "rolo de espuma nos quadríceps",
+  "st": [
+   "Deite-se de barriga para baixo e coloque um rolo de espuma por baixo das coxas.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-roll-t-spine": {
+  "n": "rolo de espuma na parte superior das costas",
+  "st": [
+   "Coloque um rolo de espuma por baixo da parte superior das costas, com as mãos atrás da cabeça.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-roll-triceps": {
+  "n": "rolo de espuma nos tríceps",
+  "st": [
+   "Deite-se de lado e coloque um rolo de espuma por baixo da parte de trás do braço.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-roll-hip-flexor": {
+  "n": "rolo nos flexores da anca",
+  "st": [
+   "Deite-se de barriga para baixo e coloque um rolo de espuma por baixo da parte da frente da anca.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-ball-roll-lats": {
+  "n": "bola de massagem nos dorsais",
+  "st": [
+   "Deite-se de lado e coloque uma bola de lacrosse por baixo da lateral das costas, abaixo da axila.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-ball-roll-glute": {
+  "n": "bola de massagem nos glúteos",
+  "st": [
+   "Sentado, coloque uma bola de lacrosse por baixo do glúteo e depois incline-se para a frente.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-ball-roll-foot": {
+  "n": "bola de massagem nos isquiotibiais",
+  "st": [
+   "Sentado, coloque uma bola de lacrosse por baixo da parte de trás da coxa.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-stick-quad": {
+  "n": "bastão de massagem nos quadríceps",
+  "st": [
+   "Sentado, coloque um bastão de massagem sobre a coxa e pressione-o.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-stick-shin": {
+  "n": "bastão de massagem nas canelas",
+  "st": [
+   "Sentado, coloque um bastão de massagem sobre a canela e pressione-o.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-stick-hamstring": {
+  "n": "bastão de massagem nos isquiotibiais",
+  "st": [
+   "Ajoelhado, coloque um bastão de massagem sobre a parte de trás da coxa e pressione-o.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-stick-lower-back": {
+  "n": "bastão de massagem na zona lombar",
+  "st": [
+   "Sentado, coloque um bastão de massagem sobre a zona lombar e pressione-o.",
+   "Apoie-se nas mãos e nos pés e role lentamente para cima e para baixo ao longo da zona.",
+   "Faça uma pausa nos pontos mais tensos e respire durante alguns segundos.",
+   "Role durante 30 a 60 segundos; evite as articulações e os ossos."
+  ]
+ },
+ "gf-suspension-assisted-squat": {
+  "n": "agachamento assistido em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação e incline-se ligeiramente para trás, com os braços esticados e os pés afastados à largura da anca.",
+   "Desça para um agachamento profundo, usando as fitas para se manter equilibrado e com o tronco direito.",
+   "Empurre com os calcanhares para subir.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-squat-to-press": {
+  "n": "agachamento assistido com press em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação, segurando as pegas junto ao peito.",
+   "Agache-se e depois, ao subir, empurre as pegas para cima, acima da cabeça.",
+   "Baixe as mãos ao entrar no agachamento seguinte.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-balance-lunge": {
+  "n": "afundo de equilíbrio em suspensão",
+  "st": [
+   "Coloque-se de pé de frente para o ponto de fixação, com as fitas de suspensão a meio comprimento e os braços dobrados ao lado do corpo.",
+   "Crie tensão nas fitas inclinando-se ligeiramente para trás.",
+   "Dê um passo atrás com uma perna e baixe a anca em direção ao chão.",
+   "Desça o mais fundo que conseguir, mas sem ir além do ponto em que a coxa fica paralela ao chão.",
+   "O pé de trás não assenta no chão; fica suspenso 2 a 5 cm acima dele.",
+   "A partir de baixo, empurre de volta à posição inicial.",
+   "Evite: baixar o peito; deixar a ponta do pé de trás tocar no chão; não baixar a anca."
+  ]
+ },
+ "gf-suspension-crossing-balance-lunge": {
+  "n": "afundo cruzado de equilíbrio em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação com os braços esticados.",
+   "Leve uma perna para trás, cruzando-a por trás da outra num afundo cruzado, e desça bem.",
+   "Empurre com o pé da frente para subir e repita do outro lado.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-biceps-curl": {
+  "n": "curl de bíceps em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação e incline-se para trás com os braços esticados à sua frente e as palmas viradas para cima.",
+   "Flita os braços levando as mãos em direção à testa, mantendo os cotovelos altos e imóveis.",
+   "Volte a estender os braços de forma controlada.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-burpee": {
+  "n": "burpee em suspensão",
+  "st": [
+   "Encaixe um pé no apoio para o pé das fitas de suspensão, de costas para o ponto de fixação.",
+   "Agache-se, apoie as mãos no chão e salte com a perna livre para trás até à posição de prancha.",
+   "Faça uma flexão, traga a perna de volta com um salto e salte para cima sobre a perna de apoio.",
+   "Termine a série e depois troque de perna."
+  ]
+ },
+ "gf-suspension-chest-press": {
+  "n": "press de peito em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de costas para o ponto de fixação e incline-se para a frente com os braços esticados e o corpo em linha reta.",
+   "Baixe o peito entre as pegas dobrando os cotovelos.",
+   "Empurre de volta até os braços ficarem esticados.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-clock-press": {
+  "n": "press relógio em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de costas para o ponto de fixação e incline-se para a frente com os braços esticados.",
+   "Abra um braço para o lado, como o ponteiro de um relógio, enquanto baixa o corpo, mantendo o outro braço esticado.",
+   "Empurre de volta ao centro e repita para o outro lado.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-cossack-squat": {
+  "n": "agachamento cossaco em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação com os pés bem afastados.",
+   "Transfira o peso para um lado e desça bem sobre essa perna, mantendo a outra esticada com as pontas dos pés para cima.",
+   "Empurre de volta, passando pelo centro, até ao outro lado.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-curtsy-lunge": {
+  "n": "afundo cruzado em suspensão",
+  "st": [
+   "Coloque-se de pé de frente para o ponto de fixação, com as fitas de suspensão a meio comprimento e os braços dobrados ao lado do corpo.",
+   "Crie tensão nas fitas inclinando-se ligeiramente para trás.",
+   "Dê um passo atrás com uma perna e cruze-a por trás da perna de apoio.",
+   "Baixe a anca em direção ao chão, mantendo o peito erguido.",
+   "Desça o mais fundo que conseguir, mas sem ir além do ponto em que a coxa fica paralela ao chão.",
+   "O pé de trás fica suspenso 2 a 5 cm acima do chão.",
+   "A partir de baixo, empurre de volta à posição inicial.",
+   "Evite: deixar o joelho da perna de apoio passar à frente da ponta do pé; baixar o peito; deixar a ponta do pé de trás tocar no chão."
+  ]
+ },
+ "gf-suspension-forward-lunge-hip-flexor": {
+  "n": "afundo à frente em suspensão com alongamento dos flexores da anca",
+  "st": [
+   "Coloque-se de pé de costas para o ponto de fixação das fitas de suspensão.",
+   "Segure uma pega em cada mão, com as palmas viradas para a frente.",
+   "Dê um passo em frente com a perna direita e desça para um afundo, mantendo o joelho da frente por cima do tornozelo.",
+   "Ao dar o passo, estique a mão esquerda para cima, empurrando contra as fitas de suspensão.",
+   "Ative o glúteo da perna esquerda para facilitar um melhor alongamento.",
+   "Evite: deixar folga nas fitas de suspensão; não manter o pé da frente assente no chão."
+  ]
+ },
+ "gf-suspension-half-kneeling-rollout": {
+  "n": "rollout em semiajoelhado em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Ajoelhe-se sobre um joelho de costas para o ponto de fixação, com os braços esticados à frente a segurar as pegas.",
+   "Incline-se para a frente e deixe os braços subir acima da cabeça, mantendo o corpo em linha reta do joelho à cabeça.",
+   "Puxe de volta à posição inicial usando os abdominais e os dorsais.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-half-kneeling-y-fly": {
+  "n": "abertura em y em semiajoelhado em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Ajoelhe-se sobre um joelho de frente para o ponto de fixação e incline-se para trás com os braços esticados à sua frente.",
+   "Eleve os braços para cima e para fora em forma de Y, puxando o peito em direção ao ponto de fixação.",
+   "Volte de forma controlada.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-half-kneeling-split-squat": {
+  "n": "afundo estático em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação numa posição de passada, com os braços esticados.",
+   "Baixe o joelho de trás em direção ao chão, mantendo o peito erguido.",
+   "Empurre com o pé da frente para subir; termine a série e troque de perna.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-high-row": {
+  "n": "remada alta em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação e incline-se para trás com os braços esticados à frente, à altura dos ombros, e as palmas viradas para baixo.",
+   "Puxe as pegas em direção ao rosto, com os cotovelos altos e abertos.",
+   "Volte a estender os braços.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-hip-abduction": {
+  "n": "abdução da anca em suspensão",
+  "st": [
+   "Deite-se de costas com os calcanhares nos apoios para os pés das fitas de suspensão.",
+   "Eleve a anca do chão até o corpo ficar em linha reta.",
+   "Afaste bem as pernas e depois volte a juntá-las.",
+   "Mantenha a anca elevada durante todo o movimento."
+  ]
+ },
+ "gf-suspension-hip-drop": {
+  "n": "descida lateral da anca em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Coloque-se de lado para o ponto de fixação, segurando as pegas acima da cabeça.",
+   "Deixe a anca descair para fora, afastando-a do ponto de fixação e alongando a lateral do corpo.",
+   "Puxe a anca de volta para baixo de si para ficar bem direito.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-hip-hinge": {
+  "n": "dobradiça da anca em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação com os braços esticados e ligeiramente elevados.",
+   "Leve a anca para trás com as costas direitas, deixando os braços subir acima da cabeça.",
+   "Empurre a anca para a frente para ficar bem direito.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-single-leg-hip-hinge": {
+  "n": "dobradiça da anca unilateral em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação, apoiado numa perna, com os braços esticados.",
+   "Incline-se para a frente a partir da anca, estendendo a outra perna para trás, até o corpo ficar quase na horizontal.",
+   "Volte à posição de pé; termine a série e troque de perna.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-hip-press": {
+  "n": "elevação da anca em suspensão",
+  "st": [
+   "Deite-se de costas com os calcanhares nos apoios para os pés e os joelhos dobrados.",
+   "Pressione os calcanhares para baixo e eleve a anca até o corpo ficar em linha reta dos joelhos aos ombros.",
+   "Desça lentamente.",
+   "Mantenha os braços no chão para se equilibrar."
+  ]
+ },
+ "gf-suspension-hamstring-curl": {
+  "n": "flexão dos isquiotibiais em suspensão",
+  "st": [
+   "Deite-se de costas com os calcanhares nos apoios para os pés e as pernas esticadas.",
+   "Eleve a anca e depois puxe os calcanhares em direção aos glúteos.",
+   "Volte a esticar as pernas, mantendo a anca elevada.",
+   "Mova-se de forma controlada."
+  ]
+ },
+ "gf-suspension-incline-press": {
+  "n": "press inclinado em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de costas para o ponto de fixação e incline-se para a frente com as pegas seguras bem alto.",
+   "Desça dobrando os cotovelos, empurrando numa trajetória inclinada para cima.",
+   "Empurre de volta até os braços ficarem esticados.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-jump-squat": {
+  "n": "agachamento com salto em suspensão",
+  "st": [
+   "Coloque-se de pé de frente para o ponto de fixação, com os pés afastados à largura da anca e as fitas de suspensão a meio comprimento.",
+   "Segure as pegas com as palmas viradas para dentro e os cotovelos dobrados ao lado do corpo.",
+   "Crie tensão nas fitas inclinando-se ligeiramente para trás.",
+   "Baixe a anca em direção ao chão, tentando rodar os pés para fora durante a descida, o que se costuma chamar «rasgar o jornal».",
+   "Mantenha o peito erguido e os pés assentes no chão.",
+   "Durante a descida, os braços sobem, mantendo os cotovelos dobrados.",
+   "Quando chegar ao fundo do agachamento, pressione o chão e salte o mais alto que conseguir.",
+   "Flita a anca para absorver a força da aterragem e tente reduzir ao mínimo o tempo de contacto com o chão.",
+   "Evite: baixar o peito; não fletir a anca para absorver a força da aterragem."
+  ]
+ },
+ "gf-suspension-long-torso-stretch": {
+  "n": "alongamento longo do tronco em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Coloque-se de lado para o ponto de fixação, segurando as duas pegas acima da cabeça.",
+   "Cruze a perna de fora por trás e afaste a anca, formando uma curva longa ao longo da lateral do corpo.",
+   "Mantenha e depois troque de lado.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-lunge": {
+  "n": "afundo em suspensão",
+  "st": [
+   "Coloque as fitas de suspensão a meio comprimento e no modo de pega única.",
+   "Coloque-se de pé de costas para as fitas de suspensão, virado para o lado oposto ao ponto de fixação.",
+   "Coloque um pé no apoio para o pé, de modo que apenas um pé fique no chão.",
+   "Fique de pé, bem direito, com os pés, a anca e os ombros em linha reta.",
+   "Desça para a posição de afundo enquanto empurra a perna suspensa para trás.",
+   "Garanta que o joelho da perna de apoio não passa à frente da ponta do pé.",
+   "Alterne o balanço dos braços, imitando a técnica de sprint.",
+   "Evite: não manter o pé de apoio assente; baixar o peito; não deixar a perna suspensa recuar."
+  ]
+ },
+ "gf-suspension-lunge-hop": {
+  "n": "afundo com salto em suspensão",
+  "st": [
+   "Coloque as fitas de suspensão a meio comprimento e no modo de pega única.",
+   "Coloque-se de pé de costas para as fitas de suspensão, virado para o lado oposto ao ponto de fixação.",
+   "Coloque um pé no apoio para o pé, de modo que apenas um pé fique no chão.",
+   "Fique de pé, bem direito, com os pés, a anca e os ombros em linha reta.",
+   "Desça para a posição de afundo enquanto empurra a perna suspensa para trás.",
+   "Garanta que o joelho da perna de apoio não passa à frente da ponta do pé.",
+   "Alterne o balanço dos braços, imitando a técnica de sprint.",
+   "A partir de baixo, dê impulso com a perna da frente, tentando saltar o mais alto possível.",
+   "Evite: baixar o peito; não fletir a anca e o joelho na aterragem."
+  ]
+ },
+ "gf-suspension-mid-row": {
+  "n": "remada média em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação e incline-se para trás com os braços esticados e as palmas viradas para dentro.",
+   "Puxe o peito até às pegas, contraindo as omoplatas.",
+   "Volte a estender os braços.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-overhead-back-extension": {
+  "n": "extensão das costas acima da cabeça em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação e incline-se para trás com os braços esticados.",
+   "Puxe os braços para cima, acima da cabeça, mantendo-os esticados, e endireite o corpo.",
+   "Volte lentamente.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-pendulum": {
+  "n": "pêndulo em suspensão",
+  "st": [
+   "Coloque os pés nos apoios para os pés e mantenha uma prancha alta com as mãos por baixo dos ombros.",
+   "Balance as pernas para um lado e de volta, e depois para o outro lado.",
+   "Mantenha a anca nivelada e os braços esticados.",
+   "Mova-se de forma controlada."
+  ]
+ },
+ "gf-suspension-power-pull": {
+  "n": "puxada explosiva em suspensão",
+  "st": [
+   "Fique de frente para o ponto de fixação, segurando uma pega com uma mão, e incline-se para trás.",
+   "Estique o braço livre para trás e rode o corpo, abrindo-o em direção ao chão.",
+   "Puxe-se para cima e rode de volta até ficar de frente para o ponto de fixação, esticando a mão livre para a frente.",
+   "Termine a série e depois troque de mão."
+  ]
+ },
+ "gf-suspension-assisted-pull-up": {
+  "n": "elevação assistida em suspensão",
+  "st": [
+   "Coloque as fitas em baixo e sente-se por baixo delas, segurando as pegas com os braços esticados.",
+   "Puxe o peito para cima entre as pegas, ajudando com as pernas o mínimo possível.",
+   "Desça lentamente até os braços ficarem esticados.",
+   "Mantenha os ombros em baixo."
+  ]
+ },
+ "gf-suspension-resisted-torso-rotation": {
+  "n": "rotação do tronco com resistência em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Coloque-se de lado para o ponto de fixação, segurando as duas pegas com os braços esticados à frente do peito.",
+   "Rode o tronco para o lado oposto ao ponto de fixação e depois puxe de volta ao centro.",
+   "Termine a série e depois troque de lado.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-reverse-lunge": {
+  "n": "afundo para trás em suspensão",
+  "st": [
+   "Coloque-se de pé de frente para o ponto de fixação, com as fitas de suspensão a meio comprimento e os braços dobrados ao lado do corpo.",
+   "Crie tensão nas fitas inclinando-se ligeiramente para trás.",
+   "Dê um passo largo para trás, mantendo o pé da frente assente no chão com as pontas dos pés viradas para a frente.",
+   "Quando a parte da frente do pé que recua tocar no chão, baixe a anca, mantendo o joelho da frente por cima do tornozelo.",
+   "O joelho da perna de trás dobra a 90 graus, parando antes de tocar no chão.",
+   "Num só movimento, a partir da posição mais baixa, empurre de volta à posição inicial.",
+   "Evite: puxar demasiado as fitas de suspensão a partir de baixo; não manter o pé da frente assente."
+  ]
+ },
+ "gf-suspension-single-arm-row": {
+  "n": "remada a um braço em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação, segurando uma pega, e incline-se para trás com o braço esticado.",
+   "Puxe o corpo para cima, mantendo a anca e os ombros virados para a frente.",
+   "Volte lentamente; termine a série e troque de mão.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-single-leg-jump-squat": {
+  "n": "agachamento unilateral com salto em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação, apoiado numa perna.",
+   "Agache-se sobre a perna de apoio e salte para cima de forma explosiva.",
+   "Aterre suavemente na mesma perna; termine a série e troque de perna.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-single-leg-squat": {
+  "n": "agachamento unilateral em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação, apoiado numa perna, com a outra estendida à frente.",
+   "Desça lentamente o mais fundo que conseguir sobre a perna de apoio.",
+   "Empurre para subir; termine a série e troque de perna.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-speed-skater": {
+  "n": "patinador em suspensão",
+  "st": [
+   "Coloque-se de pé de frente para o ponto de fixação, com as fitas de suspensão a meio comprimento e os braços dobrados ao lado do corpo.",
+   "Crie tensão nas fitas inclinando-se ligeiramente para trás.",
+   "Equilibre-se numa perna e salte para o lado o mais longe que conseguir, cruzando a perna oposta por trás da perna de aterragem e fletindo a anca e os joelhos para absorver o impacto.",
+   "Mantenha o peito erguido e, assim que aterrar, salte no sentido oposto.",
+   "Evite: baixar o peito; ficar demasiado tempo no chão; não fletir a anca e os joelhos no impacto."
+  ]
+ },
+ "gf-suspension-spiderman-push-up": {
+  "n": "flexão homem-aranha em suspensão",
+  "st": [
+   "Coloque os pés nos apoios para os pés e comece na posição de flexão.",
+   "Ao descer na flexão, leve um joelho em direção ao cotovelo do mesmo lado.",
+   "Empurre para cima e volte a perna à posição inicial; depois repita do outro lado.",
+   "Mantenha a anca nivelada."
+  ]
+ },
+ "gf-suspension-split-fly": {
+  "n": "abertura alternada em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de costas para o ponto de fixação e incline-se para a frente com os braços esticados.",
+   "Abra um braço para o lado enquanto o outro fica à frente, baixando o peito.",
+   "Traga o braço de volta e repita para o outro lado.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-split-squat-m-fly": {
+  "n": "afundo estático com abertura em M em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação numa posição de passada, inclinado para trás com os braços esticados.",
+   "Desça para um afundo estático enquanto puxa os cotovelos para baixo e para trás, formando um M.",
+   "Suba e estique os braços; termine a série e troque de perna.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-split-squat-t-fly": {
+  "n": "afundo estático com abertura em T em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação numa posição de passada, inclinado para trás com os braços esticados.",
+   "Desça para um afundo estático enquanto abre os braços esticados para os lados, formando um T.",
+   "Suba e volte a juntar os braços; termine a série e troque de perna.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-split-squat-y-fly": {
+  "n": "afundo estático com abertura em Y em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação numa posição de passada, inclinado para trás com os braços esticados.",
+   "Desça para um afundo estático enquanto eleva os braços esticados acima da cabeça, formando um Y.",
+   "Suba e baixe os braços; termine a série e troque de perna.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-squat": {
+  "n": "agachamento em suspensão",
+  "st": [
+   "Coloque-se de pé de frente para o ponto de fixação, com os pés afastados à largura da anca e as fitas de suspensão a meio comprimento.",
+   "Segure as pegas com as palmas viradas para dentro e os cotovelos dobrados ao lado do corpo.",
+   "Crie tensão nas fitas inclinando-se ligeiramente para trás.",
+   "Baixe a anca em direção ao chão, tentando rodar os pés para fora durante a descida, o que se costuma chamar «rasgar o jornal».",
+   "Mantenha o peito erguido e os pés assentes no chão.",
+   "Durante a descida, os braços sobem, mantendo os cotovelos dobrados.",
+   "Quando chegar ao fundo do agachamento, pressione o chão e empurre a anca de volta à posição inicial.",
+   "Evite: baixar o peito; não manter os pés assentes; deixar folga nas fitas de suspensão."
+  ]
+ },
+ "gf-suspension-step-back-lunge": {
+  "n": "afundo com passo atrás em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de frente para o ponto de fixação com os braços esticados.",
+   "Leve um pé atrás e desça para um afundo.",
+   "Empurre com o pé da frente para voltar a subir; alterne as pernas.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-supine-plank": {
+  "n": "prancha invertida em suspensão",
+  "st": [
+   "Deite-se de costas com os calcanhares nos apoios para os pés e os braços no chão.",
+   "Eleve a anca até o corpo ficar em linha reta dos calcanhares aos ombros.",
+   "Mantenha a posição sem deixar a anca descair.",
+   "Desça lentamente."
+  ]
+ },
+ "gf-suspension-t-spine-rotation": {
+  "n": "rotação torácica em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Coloque-se de lado para o ponto de fixação, segurando uma pega com a mão mais próxima, e incline-se para trás.",
+   "Passe o outro braço por baixo e através do corpo; depois rode, abrindo o corpo, e estique-o para cima e para trás.",
+   "Siga a mão com o olhar; termine a série e troque de lado.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-triceps-press": {
+  "n": "extensão de tríceps em suspensão",
+  "st": [
+   "Ajuste as fitas de suspensão ao comprimento adequado e segure as duas pegas.",
+   "Fique de costas para o ponto de fixação e incline-se para a frente com os braços esticados à altura dos ombros.",
+   "Dobre apenas os cotovelos, levando as mãos em direção à testa.",
+   "Estique os braços para voltar a subir.",
+   "Mantenha as fitas sempre tensas; aproxime ou afaste os pés para ajustar a dificuldade."
+  ]
+ },
+ "gf-suspension-v-sit": {
+  "n": "v-sit em suspensão",
+  "st": [
+   "Deite-se de costas com os calcanhares nos apoios para os pés.",
+   "Eleve o tronco e leve as mãos em direção aos pés, formando um V.",
+   "Desça lentamente.",
+   "Mantenha as pernas esticadas."
+  ]
+ },
+ "gf-suspension-abducted-lunge": {
+  "n": "afundo em abdução em suspensão",
+  "st": [
+   "Coloque as fitas de suspensão a meio comprimento e no modo de pega única.",
+   "Coloque-se de pé com o ombro direito ou esquerdo virado para o ponto de fixação.",
+   "Coloque o pé do lado de dentro no apoio para o pé.",
+   "Estabilize o tronco estendendo os braços à sua frente e juntando as palmas das mãos numa contração isométrica.",
+   "Leve a perna suspensa para o lado e baixe a anca em direção ao chão até o joelho da frente ficar dobrado a 90 graus.",
+   "A partir de baixo, empurre a anca de volta à posição inicial e traga a perna suspensa de volta à posição neutra.",
+   "Evite: não manter o pé de apoio assente; baixar o peito."
+  ]
+ },
+ "gf-suspension-active-straight-leg-raise": {
+  "n": "elevação ativa da perna esticada em suspensão",
+  "st": [
+   "Coloque as fitas de suspensão no modo de pega única.",
+   "Deite-se no chão e coloque o pé direito no apoio para o pé das fitas de suspensão.",
+   "Deslize o corpo até a perna que está nas fitas ficar esticada e sentir alongamento nos isquiotibiais.",
+   "Pressione as mãos contra o chão e contraia os abdominais.",
+   "Eleve a perna que não está nas fitas o mais alto que conseguir, mantendo as duas pernas totalmente estendidas e a anca em contacto com o chão.",
+   "Mantenha durante 2 tempos e volte à posição inicial.",
+   "Evite: deixar a anca levantar do chão; deixar a perna livre rodar para fora."
+  ]
+ },
+ "gf-walking-plank": {
+  "n": "caminhada até à prancha",
+  "st": [
+   "Coloque-se de pé, bem direito, depois incline-se para a frente e apoie as mãos no chão.",
+   "Avance com as mãos até ficar em prancha alta.",
+   "Volte com as mãos até aos pés e fique de pé.",
+   "Mantenha as pernas o mais esticadas possível."
+  ]
+ },
+ "gf-wall-ball": {
+  "n": "wall ball",
+  "st": [
+   "Coloque-se de pé de frente para uma parede, segurando uma bola medicinal junto ao peito.",
+   "Agache-se, depois suba de forma explosiva e lance a bola para cima, para um alvo na parede.",
+   "Apanhe-a e desça logo para o agachamento seguinte.",
+   "Mantenha o peito erguido."
+  ]
+ },
+ "gf-warrior-stretch": {
+  "n": "o melhor alongamento do mundo",
+  "st": [
+   "Dê um passo em frente para um afundo profundo e apoie as duas mãos no chão, do lado de dentro do pé da frente.",
+   "Baixe o cotovelo do mesmo lado em direção ao peito do pé da frente.",
+   "Rode e estique esse braço para cima em direção ao teto, seguindo-o com o olhar.",
+   "Volte e passe para o outro lado."
+  ]
+ },
+ "gf-wide-outs": {
+  "n": "saltos de abertura em agachamento",
+  "st": [
+   "Comece num quarto de agachamento com os pés juntos e as mãos junto ao peito.",
+   "Salte afastando bem os pés e aterre num agachamento mais profundo.",
+   "Salte voltando a juntá-los e repita rapidamente.",
+   "Mantenha-se baixo durante todo o movimento."
+  ]
+ }
+}

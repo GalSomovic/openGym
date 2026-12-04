@@ -144,7 +144,7 @@ struct ExerciseBlockView: View {
             let tags = [view.cardio ? String(localized: "Cardio") : nil,
                         !view.cardio && !view.timed && view.perSide ? String(localized: "Per side") : nil,
                         catalog[e.id].map { catalog.muscleName($0.tg ?? $0.bp) },
-                        catalog[e.id]?.eq?.capitalizedWords,
+                        catalog[e.id]?.eq.map { catalog.muscleName($0) },
                         view.bestText].compactMap { $0 }
             FlowTags(tags: tags)
             if let n = view.routineNote { NoteLine(text: n, icon: "list.clipboard") }

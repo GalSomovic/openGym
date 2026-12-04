@@ -1,0 +1,2611 @@
+{
+ "gf-squat": {
+  "n": "Kniebeuge mit Körpergewicht",
+  "st": [
+   "Stell dich mit etwa schulterbreit geöffneten Füßen hin, die Zehen leicht nach außen gedreht.",
+   "Schieb die Hüfte nach hinten und beuge die Knie, halte die Brust aufrecht und die Fersen am Boden; streck die Arme zum Ausbalancieren nach vorn.",
+   "Geh so tief, bis deine Oberschenkel mindestens parallel zum Boden sind, die Knie zeigen in Richtung der Zehen.",
+   "Drück dich über den ganzen Fuß wieder nach oben und spann oben das Gesäß an."
+  ]
+ },
+ "gf-plank": {
+  "n": "Plank",
+  "st": [
+   "Stütz dich auf die Unterarme, die Ellbogen direkt unter den Schultern.",
+   "Setz die Füße nach hinten, sodass dein Körper von Kopf bis Ferse eine gerade Linie bildet.",
+   "Spann den Bauch und das Gesäß an; lass die Hüfte weder durchhängen noch nach oben wandern.",
+   "Atme gleichmäßig weiter und halte die Position für die vorgegebene Zeit."
+  ]
+ },
+ "gf-bulgarian-split-squat": {
+  "n": "Bulgarische Split-Kniebeuge",
+  "st": [
+   "Stell dich eine Schrittlänge vor eine Bank und leg den Spann des hinteren Fußes darauf ab.",
+   "Halte die Brust aufrecht und senk dich gerade nach unten, bis der vordere Oberschenkel etwa parallel zum Boden ist.",
+   "Halte das vordere Knie über dem Fuß und den Großteil deines Gewichts auf dem vorderen Bein.",
+   "Drück dich über die vordere Ferse wieder nach oben. Mach alle Wiederholungen und wechsle dann das Bein."
+  ]
+ },
+ "gf-reverse-lunge": {
+  "n": "Ausfallschritt nach hinten",
+  "st": [
+   "Stell dich aufrecht hin, die Füße hüftbreit auseinander.",
+   "Mach mit einem Fuß einen Schritt nach hinten und senk dich ab, bis beide Knie etwa 90 Grad gebeugt sind und das hintere Knie knapp über dem Boden ist.",
+   "Halte den Oberkörper aufrecht und das vordere Knie über dem Sprunggelenk.",
+   "Drück dich über die vordere Ferse ab, zieh den hinteren Fuß nach vorn und richte dich auf. Wechsle die Beine ab."
+  ]
+ },
+ "gf-wall-sit": {
+  "n": "Wandsitzen",
+  "st": [
+   "Stell dich mit dem Rücken an eine Wand, die Füße etwa 60 cm vor dir.",
+   "Rutsch an der Wand nach unten, bis deine Oberschenkel parallel zum Boden und die Knie über den Sprunggelenken sind.",
+   "Halte den Rücken flach an der Wand und das Gewicht auf den Fersen.",
+   "Halte die Position für die vorgegebene Zeit, atme gleichmäßig und rutsch dann wieder nach oben."
+  ]
+ },
+ "gf-step-up": {
+  "n": "Step-up",
+  "st": [
+   "Stell dich vor eine stabile Box oder Stufe, etwa auf Kniehöhe.",
+   "Setz einen Fuß komplett auf die Box und drück dich über diese Ferse nach oben, bis du darauf stehst.",
+   "Zieh den anderen Fuß nach und steh oben aufrecht.",
+   "Steig zuerst mit dem hinteren Bein wieder hinunter, dann mit dem führenden Bein. Wiederhole und wechsle dann das führende Bein."
+  ]
+ },
+ "gf-dead-hang": {
+  "n": "Dead Hang",
+  "st": [
+   "Greif eine Klimmzugstange im Obergriff, die Hände etwa schulterbreit.",
+   "Häng mit gestreckten Armen, die Füße vom Boden gelöst.",
+   "Halte die Schultern aktiv, nicht bis zu den Ohren hochgezogen, und den Körper ruhig.",
+   "Halte die Position für die vorgegebene Zeit und steig dann ab."
+  ]
+ },
+ "gf-negative-pull-up": {
+  "n": "Negativer Klimmzug",
+  "st": [
+   "Spring oder steig nach oben, sodass dein Kinn über der Stange ist, und halte sie im Obergriff.",
+   "Halte die obere Position einen Moment, die Brust aufrecht.",
+   "Lass dich so langsam wie möglich ab, über drei bis fünf Sekunden, bis deine Arme gestreckt sind.",
+   "Steig ab, setz neu an und wiederhole."
+  ]
+ },
+ "gf-toes-to-bar": {
+  "n": "Toes to Bar",
+  "st": [
+   "Häng mit gestreckten Armen an einer Klimmzugstange.",
+   "Spann den Bauch an und heb die gestreckten Beine, während du die Stange mit gestreckten Armen nach unten drückst.",
+   "Führ die Zehen nach oben, bis sie die Stange zwischen deinen Händen berühren.",
+   "Senk die Beine kontrolliert ab, ohne zu schwingen."
+  ]
+ },
+ "gf-jumping-jack": {
+  "n": "Hampelmann",
+  "st": [
+   "Stell dich aufrecht hin, die Füße zusammen und die Arme seitlich am Körper.",
+   "Spring mit den Füßen weiter als schulterbreit auseinander und schwing dabei die Arme seitlich nach oben über den Kopf.",
+   "Spring zurück in die Ausgangsposition, Füße zusammen und Arme unten.",
+   "Halte einen gleichmäßigen Rhythmus und lande weich auf den Fußballen."
+  ]
+ },
+ "gf-high-knees": {
+  "n": "Kniehebelauf",
+  "st": [
+   "Stell dich aufrecht hin, die Füße hüftbreit auseinander.",
+   "Lauf auf der Stelle und zieh jedes Knie bis auf Hüfthöhe.",
+   "Bewege die Arme im Takt der Beine mit und bleib auf den Fußballen.",
+   "Halte die Brust aufrecht und den Rumpf fest für die vorgegebene Zeit."
+  ]
+ },
+ "gf-pike-push-up": {
+  "n": "Pike-Liegestütz",
+  "st": [
+   "Beginne in der Liegestützposition, geh dann mit den Füßen näher heran und heb die Hüfte hoch, sodass dein Körper ein umgedrehtes V bildet.",
+   "Halte die Beine so gestreckt wie möglich und den Kopf zwischen den Armen.",
+   "Beuge die Ellbogen und senk den Scheitel in Richtung Boden, etwas vor deinen Händen.",
+   "Drück dich wieder hoch, bis die Arme gestreckt sind. Halte die Hüfte die ganze Zeit oben."
+  ]
+ },
+ "gf-lying-leg-raise": {
+  "n": "Beinheben liegend",
+  "st": [
+   "Leg dich auf den Rücken, die Beine gestreckt und die Hände neben dem Körper oder unter der Hüfte.",
+   "Drück den unteren Rücken in den Boden und heb die gestreckten Beine, bis sie zur Decke zeigen.",
+   "Senk sie langsam ab, bis sie knapp über dem Boden schweben, ohne ins Hohlkreuz zu gehen.",
+   "Wiederhole für die vorgegebene Anzahl an Wiederholungen."
+  ]
+ },
+ "gf-hollow-hold": {
+  "n": "Hollow Body Hold",
+  "st": [
+   "Leg dich auf den Rücken, die Arme gestreckt über dem Kopf und die Beine geschlossen.",
+   "Drück den unteren Rücken in den Boden und heb Schultern, Arme und Beine ein paar Zentimeter an.",
+   "Dein Körper bildet eine flache Kurve wie eine Banane; halte den unteren Rücken die ganze Zeit unten.",
+   "Halte die Position für die vorgegebene Zeit und atme gleichmäßig."
+  ]
+ },
+ "gf-bird-dog": {
+  "n": "Bird Dog",
+  "st": [
+   "Geh in den Vierfüßlerstand, die Hände unter den Schultern und die Knie unter der Hüfte.",
+   "Spann den Rumpf an und streck einen Arm nach vorn, während du das gegenüberliegende Bein gerade nach hinten streckst.",
+   "Halte kurz, mit flachem Rücken und waagerechter Hüfte.",
+   "Kehr in den Vierfüßlerstand zurück und wechsle die Seite."
+  ]
+ },
+ "gf-hand-release-push-up": {
+  "n": "Hand-Release-Liegestütz",
+  "st": [
+   "Beginne in der hohen Plank, die Hände unter den Schultern und der Körper in einer geraden Linie.",
+   "Senk dich ganz ab, bis Brust, Hüfte und Oberschenkel den Boden berühren.",
+   "Heb die Hände vom Boden und streck die Arme seitlich zu einem T aus, dann bring sie zurück unter die Schultern.",
+   "Drück dich als eine gerade Linie zurück in die Plank. Das ist eine Wiederholung."
+  ]
+ },
+ "gf-side-plank": {
+  "n": "Seitliche Plank",
+  "st": [
+   "Leg dich auf die Seite, die Beine gestreckt und übereinander, gestützt auf den Unterarm mit dem Ellbogen unter der Schulter.",
+   "Heb die Hüfte, sodass dein Körper von Kopf bis Fuß eine gerade Linie bildet.",
+   "Halte die Hüfte oben und die obere Hand an der Hüfte oder nach oben gestreckt.",
+   "Halte die Position für die vorgegebene Zeit und wechsle dann die Seite."
+  ]
+ },
+ "gf-v-up": {
+  "n": "V-Up",
+  "st": [
+   "Leg dich auf den Rücken, die Arme gestreckt über dem Kopf und die Beine gestreckt.",
+   "Heb in einer Bewegung Beine und Oberkörper an und greif mit den Händen in Richtung Zehen, im Gleichgewicht auf dem Gesäß.",
+   "Senk dich kontrolliert ab, ohne Füße oder Schultern auf dem Boden abzulegen.",
+   "Wiederhole für die vorgegebene Anzahl an Wiederholungen."
+  ]
+ },
+ "gf-bicycle-crunch": {
+  "n": "Fahrrad-Crunch",
+  "st": [
+   "Leg dich auf den Rücken, die Hände locker hinter dem Kopf und die Schultern angehoben.",
+   "Zieh ein Knie zur Brust, während du das andere Bein flach ausstreckst.",
+   "Dreh den Oberkörper, um den gegenüberliegenden Ellbogen zum gebeugten Knie zu führen.",
+   "Wechsle die Seiten in einer fließenden Tretbewegung."
+  ]
+ },
+ "gf-superman": {
+  "n": "Superman",
+  "st": [
+   "Leg dich auf den Bauch, die Arme gestreckt über dem Kopf und die Beine gestreckt.",
+   "Spann das Gesäß an und heb ein gestrecktes Bein und den gegenüberliegenden Arm ein paar Zentimeter vom Boden.",
+   "Halte kurz, senk kontrolliert ab und heb dann das andere Bein und den anderen Arm; wechsle immer weiter ab.",
+   "Halte die Hüfte am Boden und den Nacken lang. Leichter: Leg die Stirn auf die Hände und heb jeweils nur ein Bein. Schwerer: Heb beide Arme und beide Beine gleichzeitig."
+  ]
+ },
+ "gf-sit-to-stand": {
+  "n": "Aufstehen vom Stuhl",
+  "st": [
+   "Setz dich vorn auf einen stabilen Stuhl, die Füße flach und hüftbreit, die Arme verschränkt oder nach vorn gestreckt.",
+   "Lehn die Brust nach vorn und steh auf, indem du dich über die ganzen Füße abdrückst, möglichst ohne die Hände zu benutzen.",
+   "Richte dich ganz auf und setz dich dann langsam und kontrolliert wieder hin.",
+   "Nimm anfangs die Hände an den Armlehnen zu Hilfe, wenn nötig; versuche, sie mit den Wochen immer weniger zu brauchen."
+  ]
+ },
+ "gf-tandem-stance": {
+  "n": "Tandemstand",
+  "st": [
+   "Stell dich neben eine Arbeitsplatte oder Wand, an der du dich abstützen kannst.",
+   "Setz einen Fuß direkt vor den anderen, die Ferse berührt die Zehen, wie auf einem Seil.",
+   "Halte die Position ruhig für die vorgegebene Zeit, blick nach vorn und stütz dich nur ab, wenn nötig.",
+   "Wechsle den vorderen Fuß und wiederhole."
+  ]
+ },
+ "gf-single-leg-stance": {
+  "n": "Einbeinstand",
+  "st": [
+   "Stell dich neben eine Arbeitsplatte oder Wand, an der du dich abstützen kannst.",
+   "Verlagere dein Gewicht auf einen Fuß und heb den anderen etwas vom Boden.",
+   "Halte die Position ruhig für die vorgegebene Zeit; leg eine Fingerspitze auf die Stütze, wenn du wackelst.",
+   "Wechsle das Bein. Schwerer: Lass die Stütze los oder dreh den Kopf langsam von Seite zu Seite."
+  ]
+ },
+ "gf-heel-to-toe-walk": {
+  "n": "Fersen-Zehen-Gang",
+  "st": [
+   "Stell dich an ein Ende eines Flurs oder neben eine Arbeitsplatte, damit du dich abstützen kannst.",
+   "Geh vorwärts und setz dabei die Ferse jedes Fußes direkt vor die Zehen des anderen.",
+   "Blick nach vorn statt auf deine Füße und halte ein gleichmäßiges, langsames Tempo.",
+   "Geh 10 bis 20 Schritte, dreh dich vorsichtig um und geh zurück."
+  ]
+ },
+ "gf-walk": {
+  "n": "Gehen",
+  "st": [
+   "Geh aufrecht mit erhobenem Kopf, lockeren Schultern und natürlich mitschwingenden Armen.",
+   "Setz mit der Ferse auf und roll über den Fuß ab, um dich mit den Zehen abzudrücken.",
+   "Für zügiges Gehen wähle ein Tempo, bei dem du noch sprechen, aber nicht mehr singen kannst."
+  ]
+ },
+ "gf-cycling": {
+  "n": "Radfahren",
+  "st": [
+   "Stell den Sattel so ein, dass dein Knie am tiefsten Punkt jeder Pedalumdrehung nur leicht gebeugt ist.",
+   "Halte den Lenker locker, die Ellbogen leicht gebeugt und den Rücken lang.",
+   "Tritt in runden, gleichmäßigen Kreisen und schalte die Gänge, um am Berg eine konstante Trittfrequenz zu halten.",
+   "Trag einen Helm und halte dich an die Verkehrsregeln."
+  ]
+ },
+ "gf-half-kneeling-wall-rotation": {
+  "n": "Rotation an der Wand im Halbknien",
+  "st": [
+   "Knie auf einem Knie, mit der Seite zu einer Wand, die Arme gestreckt vor dir auf Schulterhöhe.",
+   "Halte die Hüfte gerade und öffne den oberen Arm quer über den Körper zur Wand hinter dir, folge deiner Hand mit den Augen.",
+   "Dreh nur aus dem oberen Rücken; halte unteren Rücken und Hüfte ruhig.",
+   "Kehr kontrolliert zurück und wiederhole, dann wechsle die Seite."
+  ]
+ },
+ "gf-knee-to-wall-ankle-mobilization": {
+  "n": "Knie zur Wand in 3 Richtungen",
+  "st": [
+   "Stell dich in einer kurzen Schrittstellung vor eine Wand, die vorderen Zehen ein paar Zentimeter davon entfernt.",
+   "Lass die vordere Ferse am Boden und schieb das vordere Knie nach vorn, bis es die Wand direkt über den Zehen berührt.",
+   "Wiederhole in Richtung Fußaußenseite und dann in Richtung Fußinnenseite.",
+   "Setz den Fuß weiter zurück, sobald dein Sprunggelenk beweglicher wird; wechsle das Bein."
+  ]
+ },
+ "gf-90-90-active-hamstring": {
+  "n": "Aktive 90/90-Beinbeuger-Dehnung",
+  "st": [
+   "Leg dich mit dem Gesicht nach oben auf den Boden.",
+   "Heb das rechte oder linke Bein an, sodass die Hüfte um 90 Grad gebeugt ist und das Knie ebenfalls um 90 Grad.",
+   "Greif mit beiden Händen die Rückseite des Beins, während die Schultern flach am Boden bleiben.",
+   "Zieh die Fußspitze an und streck das Knie des angehobenen Beins so weit wie möglich.",
+   "Halte für eine Zählzeit von 2 und beuge das Knie wieder auf 90 Grad.",
+   "Vermeide: das gegenüberliegende Knie zu beugen; die Hüfte unter oder über 90 Grad zu bewegen."
+  ]
+ },
+ "gf-arm-circles": {
+  "n": "Armkreisen",
+  "st": [
+   "Stell dich hin, die Arme seitlich ausgestreckt und die Handflächen nach oben.",
+   "Kreise die Arme im Uhrzeigersinn und vergrößere dabei die Kreise.",
+   "Vermeide: die Handflächen nicht nach oben zu halten."
+  ]
+ },
+ "gf-cat-camel": {
+  "n": "Katze-Kamel",
+  "st": [
+   "Beginne im Vierfüßlerstand, die Hände unter den Schultern und die Knie unter der Hüfte.",
+   "Mach einen runden Rücken zur Decke und zieh dabei Kinn und Becken ein.",
+   "Lass dann den Bauch sinken und heb Brust und Steißbein an, sodass sich der Rücken durchbiegt.",
+   "Beweg dich langsam im Rhythmus deines Atems zwischen den beiden Positionen."
+  ]
+ },
+ "gf-childs-pose": {
+  "n": "Kindhaltung",
+  "st": [
+   "Knie dich hin, die großen Zehen zusammen und die Knie auseinander.",
+   "Setz die Hüfte nach hinten auf die Fersen und wandere mit den Händen nach vorn, bis die Brust Richtung Boden sinkt.",
+   "Leg die Stirn ab und streck die Arme lang nach vorn.",
+   "Atme langsam und halte die Position."
+  ]
+ },
+ "gf-90-90-hip-switch": {
+  "n": "90/90-Hüftwechsel",
+  "st": [
+   "Setz dich aufrecht hin, die Knie gebeugt und die Füße weiter als hüftbreit, die Hände bei Bedarf hinter dir.",
+   "Lass beide Knie zu einer Seite sinken, sodass vorderes und hinteres Bein jeweils einen 90-Grad-Winkel bilden.",
+   "Heb die Knie an und dreh sie zur anderen Seite.",
+   "Halte die Brust aufrecht und beweg dich fließend von Seite zu Seite."
+  ]
+ },
+ "gf-couch-stretch": {
+  "n": "Couch-Dehnung",
+  "st": [
+   "Knie dich mit dem Rücken zu einer Wand, Bank oder Couch hin und leg ein Schienbein daran an, das Knie auf einem Polster.",
+   "Setz den anderen Fuß in einen Ausfallschritt nach vorn.",
+   "Spann das Gesäß des hinteren Beins an und richte die Brust auf, bis du eine Dehnung vorn an Hüfte und Oberschenkel spürst.",
+   "Halte die Position und wechsle dann das Bein."
+  ]
+ },
+ "gf-cross-body-shoulder-stretch": {
+  "n": "Schulterdehnung quer vor dem Körper",
+  "st": [
+   "Führ einen Arm gestreckt quer vor die Brust.",
+   "Halte ihn mit der anderen Hand oberhalb des Ellbogens und zieh ihn sanft zu dir heran.",
+   "Halte die Schulter unten, weg vom Ohr.",
+   "Halte die Position und wechsle dann den Arm."
+  ]
+ },
+ "gf-figure-4-stretch": {
+  "n": "Figur-4-Dehnung",
+  "st": [
+   "Leg dich auf den Rücken, die Knie gebeugt.",
+   "Leg einen Knöchel über das gegenüberliegende Knie.",
+   "Greif hindurch und halte hinter dem unteren Oberschenkel, dann zieh ihn zur Brust, bis du eine Dehnung in der Hüfte spürst.",
+   "Halte die Position und wechsle dann die Seite."
+  ]
+ },
+ "gf-half-kneeling-ankle-mobilization": {
+  "n": "Sprunggelenksmobilisation im Halbknien",
+  "st": [
+   "Geh in den Halbkniestand.",
+   "Halte den Rücken gerade, beide Knie sind auf 90° gebeugt.",
+   "Stell einen PVC-Stab außen neben den vorderen Fuß, nahe dem kleinen Zeh.",
+   "Drück den PVC-Stab in den Boden und spann dabei die Bauchmuskeln an.",
+   "Halte die Ferse des vorderen Fußes flach am Boden.",
+   "Schieb das Knie in Richtung Außenseite des PVC-Stabs.",
+   "Vermeide: dass sich die Fersen vom Boden lösen."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-rotation": {
+  "n": "Hüftbeuger-Dehnung im Halbknien mit Rotation",
+  "st": [
+   "Geh in den Kniestand, der rechte Fuß flach aufgestellt und das linke Knie am Boden.",
+   "Leg einen PVC-Stab waagerecht hinten über die Schultern und beuge vorderes und hinteres Bein jeweils um 90 Grad.",
+   "Spann den Rumpf an, zieh den PVC-Stab leicht nach unten und dreh dich zum vorderen Bein.",
+   "Aktiviere das Gesäß der gedehnten Seite und halte das Knie des vorderen Beins über dem Sprunggelenk.",
+   "Vermeide: dich nach vorn zu lehnen, statt das Gesäß anzuspannen."
+  ]
+ },
+ "gf-seated-hip-cross-stretch": {
+  "n": "Überkreuzte Hüftdehnung im Sitzen",
+  "st": [
+   "Setz dich mit beiden Beinen gestreckt hin.",
+   "Führ einen Fuß über das andere Knie und stell ihn auf den Boden.",
+   "Umarme das gebeugte Knie, zieh es zur Brust, sitz aufrecht und dreh die Brust zum gebeugten Knie.",
+   "Halte die Position und wechsle dann die Seite."
+  ]
+ },
+ "gf-supine-knee-crossover": {
+  "n": "Knie-Crossover in Rückenlage",
+  "st": [
+   "Leg dich auf den Rücken, die Arme seitlich ausgestreckt.",
+   "Beuge ein Knie und lass es quer über den Körper Richtung Boden sinken.",
+   "Halte beide Schultern unten und dreh den Kopf vom Knie weg.",
+   "Halte die Position, kehr zurück und wechsle die Seite."
+  ]
+ },
+ "gf-seated-hip-internal-rotation": {
+  "n": "Hüft-Innenrotation im Sitzen",
+  "st": [
+   "Setz dich hin, nach hinten auf die Hände gestützt, die Knie gebeugt und die Füße weiter als hüftbreit.",
+   "Lass ein Knie nach innen Richtung Boden sinken, sodass sich die Hüfte nach innen dreht.",
+   "Bring es wieder hoch und wiederhole mit dem anderen Knie.",
+   "Lass die Füße an ihrem Platz und beweg dich langsam."
+  ]
+ },
+ "gf-passive-strap-hamstring-stretch": {
+  "n": "Beinbeuger-Dehnung liegend mit Gurt",
+  "st": [
+   "Leg dich auf den Rücken und leg einen Gurt oder ein Handtuch um einen Fuß.",
+   "Streck dieses Bein zur Decke, das andere Bein bleibt flach am Boden.",
+   "Zieh das Bein mit dem Gurt sanft zu dir, bis du eine Dehnung an der Rückseite des Oberschenkels spürst.",
+   "Halte die Position und wechsle dann das Bein."
+  ]
+ },
+ "gf-seated-tibialis-stretch": {
+  "n": "Schienbeinmuskel-Dehnung im Sitzen",
+  "st": [
+   "Setz dich mit einem gestreckten Bein hin und leg den Knöchel des anderen Beins über dieses Knie.",
+   "Halte den Spann des übergeschlagenen Fußes und zieh die Zehen nach unten und innen.",
+   "Spüre die Dehnung vorn entlang des Schienbeins.",
+   "Halte die Position und wechsle dann die Seite."
+  ]
+ },
+ "gf-kneeling-wrist-stretch": {
+  "n": "Handgelenksdehnung im Knien",
+  "st": [
+   "Geh in den Vierfüßlerstand und dreh die Hände so, dass die Finger nach hinten zu den Knien zeigen.",
+   "Halte die Handflächen flach und setz die Hüfte sanft nach hinten, bis du eine Dehnung in den Unterarmen spürst.",
+   "Schaukle langsam vor und zurück und probier es dann mit den Handrücken am Boden.",
+   "Bleib dabei schmerzfrei."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-stretch": {
+  "n": "Hüftbeuger-Dehnung im Halbknien",
+  "st": [
+   "Knie auf einem Knie und halte zum Ausbalancieren einen Besenstiel oder PVC-Stab senkrecht neben dir.",
+   "Kipp das Becken nach hinten und spann das Gesäß des knienden Beins an.",
+   "Schieb die Hüfte nach vorn, bis du eine Dehnung vorn an der Hüfte spürst; streck den Arm derselben Seite über den Kopf, um sie zu verstärken.",
+   "Halte die Position und wechsle dann die Seite."
+  ]
+ },
+ "gf-dowel-hip-hinge": {
+  "n": "Hüftbeuge mit Stab",
+  "st": [
+   "Stell dich hin und halte einen Besenstiel oder PVC-Stab im Obergriff vor den Oberschenkeln.",
+   "Beuge die Knie leicht und schieb die Hüfte nach hinten, sodass der Stab mit flachem Rücken an den Oberschenkeln hinuntergleitet.",
+   "Geh so weit, bis du eine Dehnung in den Beinbeugern spürst, und schieb dann die Hüfte nach vorn, um dich aufzurichten.",
+   "Halte den Rücken die ganze Zeit flach."
+  ]
+ },
+ "gf-standing-quad-stretch": {
+  "n": "Quadrizeps-Dehnung im Stehen",
+  "st": [
+   "Stell dich aufrecht hin, beuge ein Knie und führ die Ferse zum Gesäß.",
+   "Halte den Knöchel mit der Hand derselben Seite.",
+   "Halte die Knie zusammen und schieb die Hüfte leicht nach vorn, bis du eine Dehnung vorn am Oberschenkel spürst.",
+   "Halte die Position und wechsle dann das Bein."
+  ]
+ },
+ "gf-side-sitting-forward-lean": {
+  "n": "Vorbeuge im Seitsitz",
+  "st": [
+   "Setz dich mit einem Bein vor dir und dem anderen hinter dir gebeugt hin, beide etwa im 90-Grad-Winkel.",
+   "Sitz aufrecht über dem vorderen Schienbein.",
+   "Beuge dich mit langem Rücken aus der Hüfte über das vordere Bein, bis du eine Dehnung in der Hüfte spürst.",
+   "Halte die Position und wechsle dann die Seite."
+  ]
+ },
+ "gf-slant-board-calf-stretch": {
+  "n": "Wadendehnung auf dem Schrägbrett",
+  "st": [
+   "Stell dich auf ein Schrägbrett oder eine Stufe, die Fersen tiefer als die Zehen.",
+   "Halte die Beine gestreckt und den Körper aufrecht.",
+   "Schieb die Hüfte leicht nach vorn, bis du eine Dehnung in den Waden spürst.",
+   "Halte die Position und beuge dann die Knie etwas, um die Wade weiter unten zu dehnen."
+  ]
+ },
+ "gf-star-stretch": {
+  "n": "Stern-Dehnung",
+  "st": [
+   "Stell dich mit weit geöffneten Füßen hin, die Arme seitlich ausgestreckt.",
+   "Greif mit einer Hand nach unten zum gegenüberliegenden Fuß, während der andere Arm nach oben greift.",
+   "Kehr in die Sternposition zurück und wiederhole zur anderen Seite.",
+   "Halte die Beine gestreckt, aber nicht durchgedrückt."
+  ]
+ },
+ "gf-overhead-strap-triceps-stretch": {
+  "n": "Trizeps-Dehnung über Kopf mit Gurt",
+  "st": [
+   "Halte einen Gurt oder ein Handtuch in einer Hand und lass es hinter den Kopf fallen, der Ellbogen zeigt nach oben.",
+   "Greif mit der anderen Hand hinter den Rücken und fass den Gurt.",
+   "Zieh mit der unteren Hand sanft nach unten, um den oberen Arm zu dehnen.",
+   "Halte die Position und wechsle dann die Seite."
+  ]
+ },
+ "gf-sumo-squat-stretch": {
+  "n": "Sumo-Kniebeuge-Dehnung",
+  "st": [
+   "Stell dich mit weiter als schulterbreiten Füßen hin, die Zehen nach außen gedreht.",
+   "Sink mit aufrechter Brust in eine tiefe Kniebeuge.",
+   "Drück die Ellbogen gegen die Innenseiten der Knie, um sie nach außen zu schieben.",
+   "Halte die Position und atme langsam."
+  ]
+ },
+ "gf-supine-knee-to-chest": {
+  "n": "Knie-zur-Brust-Dehnung in Rückenlage",
+  "st": [
+   "Leg dich auf den Rücken, beide Beine gestreckt.",
+   "Zieh ein Knie mit beiden Händen zur Brust.",
+   "Halte das andere Bein flach am Boden.",
+   "Halte die Position und wechsle dann das Bein."
+  ]
+ },
+ "gf-supine-leg-over": {
+  "n": "Bein-Überschlag in Rückenlage",
+  "st": [
+   "Beginne in Rückenlage, der Kopf liegt am Boden.",
+   "Die Füße sind zusammen, die Arme seitlich ausgestreckt, die Handflächen nach unten.",
+   "Versuche, mit dem Fuß die gegenüberliegende Hand zu berühren, während die Schultern flach am Boden bleiben.",
+   "Wechsle die Beine ab.",
+   "Vermeide: dass sich die Schultern vom Boden lösen; das Knie zu beugen."
+  ]
+ },
+ "gf-supine-straight-leg-raise": {
+  "n": "Gestrecktes Beinheben in Rückenlage",
+  "st": [
+   "Beginne in Rückenlage auf dem Boden.",
+   "Ein Fuß steht flach auf dem Boden, das andere Bein ist ausgestreckt.",
+   "Die Arme sind seitlich ausgestreckt, die Handflächen nach unten, und der Kopf liegt am Boden.",
+   "Heb das Bein so hoch du kannst, während das Gesäß am Boden bleibt, das Bein gestreckt ist und die Fußspitze angezogen.",
+   "Lass das Bein schnell Richtung Boden fallen und stopp etwa 2 Zoll (ca. 5 cm), bevor die Ferse den Boden berührt.",
+   "Vermeide: die Fußspitze nicht anzuziehen; mit der Ferse auf den Boden aufzuschlagen; die Hüfte vom Boden abzuheben."
+  ]
+ },
+ "gf-t-spine-heel-sit-reach": {
+  "n": "BWS-Rotation im Fersensitz",
+  "st": [
+   "Knie dich hin, setz die Hüfte nach hinten auf die Fersen und leg eine Hand vor dir auf den Boden.",
+   "Leg die andere Hand hinter den Kopf.",
+   "Dreh diesen Ellbogen zur Decke, folge ihm mit den Augen und führ ihn dann nach unten zum Stützarm.",
+   "Wiederhole und wechsle dann die Seite."
+  ]
+ },
+ "gf-t-spine-rib-grab": {
+  "n": "BWS-Rotation mit Rippengriff",
+  "st": [
+   "Leg dich auf die Seite, die Knie bis auf Hüfthöhe angezogen und die Arme gestreckt vor dir.",
+   "Leg die obere Hand auf deine unteren Rippen.",
+   "Dreh die obere Schulter nach hinten Richtung Boden hinter dir, die Knie bleiben zusammen.",
+   "Kehr zurück und wiederhole, dann wechsle die Seite."
+  ]
+ },
+ "gf-trunk-circles": {
+  "n": "Rumpfkreisen",
+  "st": [
+   "Beginne aufrecht stehend, die Hände an der Hüfte und die Füße hüftbreit auseinander.",
+   "Beuge dich aus der Hüfte nach vorn, bis die Brust parallel zum Boden ist.",
+   "Kreise den Rumpf, während die Beine gestreckt bleiben.",
+   "Wenn die vorgegebene Anzahl an Wiederholungen erreicht ist, wechsle die Drehrichtung.",
+   "Vermeide: einen runden Rücken."
+  ]
+ },
+ "gf-trunk-flexion-extension": {
+  "n": "Rumpfbeugen und -strecken",
+  "st": [
+   "Stell dich aufrecht hin, die Hände an der Hüfte.",
+   "Halte die Beine gestreckt und beuge dich aus der Hüfte so weit nach vorn wie möglich, ohne den Rücken zu runden.",
+   "Streck dich aus der Hüfte nach hinten.",
+   "Vermeide: einen runden oberen Rücken."
+  ]
+ },
+ "gf-trunk-twists": {
+  "n": "Rumpfdrehungen",
+  "st": [
+   "Stell dich aufrecht hin, die Füße hüftbreit auseinander und die Arme seitlich vom Körper ausgestreckt.",
+   "Halte die Schultern über der Hüfte und dreh den Rumpf, wobei du auf dem Fuß der Gegenseite drehst.",
+   "Dreh in die entgegengesetzte Richtung und dreh dabei auf dem anderen Fuß.",
+   "Vermeide: die Schultern nicht über der Hüfte zu halten; die Ferse nicht mitzudrehen."
+  ]
+ },
+ "gf-long-arm-chest-stretch": {
+  "n": "Brustdehnung mit gestrecktem Arm",
+  "st": [
+   "Stell dich neben einen Pfosten oder Türrahmen und leg die Hand hinter dir auf Schulterhöhe daran, der Arm gestreckt.",
+   "Mach mit dem näheren Fuß einen Schritt nach vorn.",
+   "Dreh die Brust langsam vom Arm weg, bis du eine Dehnung über die Brust und vorn am Arm spürst.",
+   "Halte die Position und wechsle dann die Seite."
+  ]
+ },
+ "gf-4-way-bear-crawl": {
+  "n": "Bärengang in 4 Richtungen",
+  "st": [
+   "Geh auf Hände und Füße, die Knie gebeugt und knapp über dem Boden schwebend.",
+   "Krabble ein paar Schritte vorwärts und beweg dabei die gegenüberliegende Hand und den Fuß gleichzeitig.",
+   "Krabble dann seitwärts, rückwärts und zur anderen Seite.",
+   "Halte den Rücken flach und die Knie tief."
+  ]
+ },
+ "gf-butt-kicks": {
+  "n": "Anfersen",
+  "st": [
+   "Beginne aufrecht stehend.",
+   "Beuge ein Bein im Knie nach hinten und versuche, die Ferse so nah wie möglich ans Gesäß zu bringen, während du gleichzeitig den gegenüberliegenden Arm hebst.",
+   "Wiederhole auf der anderen Seite und wechsle ab.",
+   "Vermeide: zu langsame Füße; den unteren Rücken statt unter die Hüfte zu treten."
+  ]
+ },
+ "gf-carioca": {
+  "n": "Carioca",
+  "st": [
+   "Beginne aufrecht stehend, die Arme seitlich ausgestreckt und die Handflächen nach oben.",
+   "Mach einen schnellen Schritt mit dem linken Fuß hinter den rechten Fuß.",
+   "Setz den rechten Fuß parallel neben den linken und kreuz dann den linken Fuß vor dem rechten; wiederhole über die vorgegebene Strecke.",
+   "Die Bewegung kommt aus der Hüfte; der Oberkörper dreht sich nicht mit.",
+   "Vermeide: den Oberkörper zu drehen."
+  ]
+ },
+ "gf-carioca-knee-drive": {
+  "n": "Carioca mit Kniehub",
+  "st": [
+   "Beginne aufrecht stehend, die Arme seitlich ausgestreckt und die Handflächen nach oben.",
+   "Mach einen schnellen Schritt mit dem linken Fuß hinter den rechten Fuß.",
+   "Setz den rechten Fuß mit hohem Knie parallel neben den linken und kreuz dann den linken Fuß vor dem rechten; wiederhole über die vorgegebene Strecke.",
+   "Die Bewegung kommt aus der Hüfte; der Oberkörper dreht sich nicht mit.",
+   "Vermeide: das Knie nicht bis auf Hüfthöhe zu bringen."
+  ]
+ },
+ "gf-crab-walk": {
+  "n": "Krebsgang",
+  "st": [
+   "Beginne mit Händen und Füßen am Boden, der Rücken zeigt zum Boden.",
+   "Versuche, die Hüfte Richtung Himmel zu drücken.",
+   "Halte den Oberkörper gerade, während du den rechten Arm und den linken Fuß nach vorn setzt; wechsle die Bewegung ab, bis du die vorgegebene Strecke erreicht hast.",
+   "Vermeide: die Hüfte zum Boden sinken zu lassen; den Kopf nicht hinten zu halten."
+  ]
+ },
+ "gf-crossover-lunge": {
+  "n": "Überkreuz-Ausfallschritt",
+  "st": [
+   "Beginne aufrecht stehend, die Füße schulterbreit und die Hände seitlich am Körper.",
+   "Kreuz den linken Fuß vor den rechten.",
+   "Geh in die Hocke und bring das rechte Knie hinter die linke Ferse.",
+   "Der linke Fuß steht flach am Boden und das linke Knie ist über dem Sprunggelenk.",
+   "Richte dich wieder in die Ausgangsposition auf.",
+   "Vermeide: nicht auf einer Linie zurückzutreten; mit dem kreuzenden Bein nicht weit genug nach vorn zu treten."
+  ]
+ },
+ "gf-crossover-walk": {
+  "n": "Überkreuz-Gang",
+  "st": [
+   "Beginne in einer Hockposition.",
+   "Kreuz ein Bein über das andere und mach dann einen Schritt zur Seite.",
+   "Die Hüfte bleibt während der gesamten Bewegung tief.",
+   "Setz die Bewegung fort, bis du die vorgegebene Strecke geschafft hast.",
+   "Vermeide: die Hüfte nach oben kommen zu lassen."
+  ]
+ },
+ "gf-diagonal-lunge": {
+  "n": "Diagonaler Ausfallschritt",
+  "st": [
+   "Beginne aufrecht stehend, die Füße hüftbreit auseinander.",
+   "Mach mit einem Bein einen Schritt im 45-Grad-Winkel und halte die Schultern gerade in Blickrichtung.",
+   "Senk die Hüfte Richtung Boden, während der vordere Fuß flach bleibt und die Brust aufrecht.",
+   "Das hintere Knie berührt den Boden nicht.",
+   "Drück dich vom vorderen Bein ab, kehr in die Ausgangsposition zurück und wiederhole auf der anderen Seite.",
+   "Vermeide: die Brust in die Bewegungsrichtung zu drehen."
+  ]
+ },
+ "gf-fire-hydrants": {
+  "n": "Fire Hydrant",
+  "st": [
+   "Beginne im Vierfüßlerstand, die Hände unter den Schultern und die Knie unter der Hüfte.",
+   "Lass das Knie gebeugt und heb ein Bein seitlich an, bis der Oberschenkel etwa auf Hüfthöhe ist.",
+   "Halte kurz, ohne die Hüfte zu kippen, und senk dann kontrolliert ab.",
+   "Beende den Satz und wechsle dann die Seite."
+  ]
+ },
+ "gf-frankenstein-walk": {
+  "n": "Frankenstein-Gang",
+  "st": [
+   "Beginne aufrecht stehend, die Hände seitlich am Körper.",
+   "Mach einen Schritt nach vorn und schwing das andere Bein gestreckt so hoch wie möglich nach oben, während du mit dem gegenüberliegenden Arm zur Fußspitze greifst.",
+   "Senk das Bein wieder auf den Boden, mach mit diesem Bein einen Schritt nach vorn und schwing das andere Bein gestreckt nach oben, wobei du mit dem gegenüberliegenden Arm zur Fußspitze greifst.",
+   "Vermeide: auf die Zehenspitzen des hinteren Beins zu gehen; das Knie des schwingenden Beins zu beugen."
+  ]
+ },
+ "gf-lateral-leg-swing": {
+  "n": "Seitliches Beinschwingen",
+  "st": [
+   "Steh aufrecht und ruhig an einer Stelle.",
+   "Du kannst dich an einer Wand abstützen.",
+   "Schwing das Bein vom Körper weg.",
+   "Schwing das Bein quer vor dem Körper vorbei, das Bein gestreckt und die Fußspitze angezogen.",
+   "Wiederhole diese Bewegung.",
+   "Vermeide: die Brust sinken zu lassen; zu starke Rotation in der Hüfte."
+  ]
+ },
+ "gf-front-leg-swing": {
+  "n": "Beinschwingen vor und zurück",
+  "st": [
+   "Steh aufrecht, eine Hand an einer Wand oder einer stabilen Fläche.",
+   "Schwing ein Bein so hoch wie möglich nach vorn, ohne die Brust nach hinten kippen zu lassen, und schwing es in einer Bewegung nach hinten, ohne die Brust nach vorn kippen zu lassen.",
+   "Vermeide: die Brust kippen zu lassen."
+  ]
+ },
+ "gf-groiners": {
+  "n": "Groiner",
+  "st": [
+   "Beginne in der Liegestützposition.",
+   "Setz einen Fuß außen neben die Hand derselben Seite.",
+   "Spring mit diesem Fuß zurück und setz dann den anderen Fuß außen neben die gegenüberliegende Hand.",
+   "Vermeide: den Fuß nicht direkt neben die Hand zu setzen; den Fuß in der vorderen Position nicht flach aufzusetzen."
+  ]
+ },
+ "gf-heel-toe-raises": {
+  "n": "Fersen- und Zehenheben",
+  "st": [
+   "Stell dich aufrecht hin, die Hände an der Hüfte und die Füße hüftbreit auseinander.",
+   "Drück dich zuerst auf die Fußballen hoch und zieh dann die Zehen an, sodass du auf den Fersen stehst.",
+   "Wiederhole diese Bewegung.",
+   "Vermeide: die Hüfte nach hinten zu schieben, wenn du die Zehen anziehst."
+  ]
+ },
+ "gf-highland-flings": {
+  "n": "Highland Flings",
+  "st": [
+   "Stell dich aufrecht hin, die Füße hüftbreit auseinander und die Arme seitlich vom Körper ausgestreckt.",
+   "Kreuz deinen linken Arm und dein linkes Bein vor deinem rechten Arm und rechten Bein.",
+   "Wechsle die Bewegung ab und kreuz den rechten Arm und das rechte Bein vor dem linken Arm und linken Bein.",
+   "Vermeide: Arme und Beine nicht weit genug zu öffnen."
+  ]
+ },
+ "gf-lateral-lunge": {
+  "n": "Seitlicher Ausfallschritt",
+  "st": [
+   "Stell dich mit geschlossenen Füßen hin, die Hände vor der Brust.",
+   "Mach einen großen Schritt zur Seite und setz die Hüfte über dem Schrittbein nach hinten, während das andere Bein gestreckt bleibt.",
+   "Halte die Brust aufrecht und beide Füße nach vorn gerichtet.",
+   "Drück dich ab, kehr zurück und wiederhole zur anderen Seite."
+  ]
+ },
+ "gf-lateral-shuffle": {
+  "n": "Seitlicher Shuffle",
+  "st": [
+   "Beginne in einer athletischen Grundposition mit tiefer Hüfte und aufrechter Brust.",
+   "Halte die athletische Position, während du dich seitwärts bewegst; drück dich mit dem hinteren Fuß ab und versuche, die Füße die ganze Zeit im gleichen Abstand zu halten.",
+   "Vermeide: den Fuß des führenden Beins nach außen zu drehen; die Fersen zusammenzuschlagen."
+  ]
+ },
+ "gf-standing-side-bend": {
+  "n": "Seitbeuge im Stehen",
+  "st": [
+   "Stell dich aufrecht hin, die Hände an der Hüfte und die Füße hüftbreit auseinander.",
+   "Halte Füße, Hüfte und Kopf nach vorn gerichtet, während du dich zur Seite neigst.",
+   "Kehr in die Ausgangsposition zurück, bevor du dich zur anderen Seite neigst.",
+   "Vermeide: dich nach vorn zu beugen."
+  ]
+ },
+ "gf-lateral-squat-wave": {
+  "n": "Seitliche Kniebeuge-Welle",
+  "st": [
+   "Beginne stehend, die Füße schulterbreit auseinander.",
+   "Geh in die Kniebeuge und mach dann einen Schritt zur Seite, das Körpergewicht bleibt über dem hinteren Bein.",
+   "Während sich das führende Bein streckt, verlagerst du dein Körpergewicht vom hinteren auf das führende Bein.",
+   "Schultern und Zehen zeigen während der gesamten Bewegung nach vorn.",
+   "Dort angekommen, zieh das hintere Bein zurück in die Kniebeugeposition und wiederhole die Bewegung.",
+   "Vermeide: die Brust sinken zu lassen; das Gewicht nicht auf das führende Bein zu verlagern."
+  ]
+ },
+ "gf-lateral-step-squat": {
+  "n": "Kniebeuge mit Seitschritt",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Mach einen Schritt zur Seite und geh in die Kniebeuge, die Füße flach und die Brust aufrecht.",
+   "Richte dich wieder auf, stell die Füße zusammen und wiederhole die Bewegung.",
+   "Vermeide: die Füße nicht zusammenzustellen, bevor du erneut zur Seite trittst."
+  ]
+ },
+ "gf-long-strider": {
+  "n": "Long Strider",
+  "st": [
+   "Beginne aufrecht stehend, die Füße hüftbreit auseinander.",
+   "Streck den gegenüberliegenden Arm und das Bein nach vorn.",
+   "Wechsle Arme und Beine ab, während du auf der Stelle bleibst.",
+   "Vermeide: Arm und Bein derselben Seite zu benutzen."
+  ]
+ },
+ "gf-lunge-power-skip": {
+  "n": "Ausfallschritt mit Power-Skip",
+  "st": [
+   "Beginne aufrecht stehend.",
+   "Mach einen Schritt nach vorn in einen Ausfallschritt, die Brust aufrecht.",
+   "Drück dich explosiv vom vorderen Bein ab und zieh dabei das hintere Bein nach oben.",
+   "Lande und kehr in den Ausfallschritt zurück, wobei das angehobene Bein nun das vordere Bein ist.",
+   "Vermeide: die Brust sinken zu lassen; nach vorn statt nach oben abzuspringen."
+  ]
+ },
+ "gf-plank-leg-extension": {
+  "n": "Plank mit Beinführung",
+  "st": [
+   "Beginne in der Liegestützposition, die Hände unter den Schultern und die Füße hüftbreit auseinander.",
+   "Führ ein gestrecktes Bein zur Hand derselben Seite oder so weit, wie du es gestreckt halten kannst, und tippe mit der Ferse auf den Boden.",
+   "Bring das Bein zurück in die Ausgangsposition und wiederhole auf der anderen Seite.",
+   "Vermeide: das Knie des bewegten Beins zu beugen; die aktive Plank nicht zu halten."
+  ]
+ },
+ "gf-plank-hand-raise": {
+  "n": "Plank mit Armheben",
+  "st": [
+   "Beginne in der hohen Plank, die Hände unter den Schultern und die Füße etwas auseinander.",
+   "Spann den Rumpf an und heb einen Arm gestreckt nach vorn.",
+   "Halte die Hüfte waagerecht und ruhig, dann setz die Hand wieder ab.",
+   "Wechsle die Arme ab."
+  ]
+ },
+ "gf-prone-leg-over": {
+  "n": "Bein-Überschlag in Bauchlage",
+  "st": [
+   "Leg dich auf den Bauch, die Arme seitlich ausgestreckt.",
+   "Heb ein Bein an und schwing es quer über den Körper zur gegenüberliegenden Hand, lass dabei die Hüfte mitdrehen.",
+   "Kehr zurück und wiederhole mit dem anderen Bein.",
+   "Halte die Brust so tief wie möglich."
+  ]
+ },
+ "gf-scorpion": {
+  "n": "Skorpion",
+  "st": [
+   "Beginne im Vierfüßlerstand mit Händen, Knien und Zehen am Boden.",
+   "Halte die Schultern parallel zum Boden und heb ein Bein so hoch wie möglich, während das Knie im 90-Grad-Winkel gebeugt und die Fußspitze angezogen bleibt.",
+   "Vermeide: Schultern oder Hüfte zu verdrehen; die Fußspitze zu entspannen; den 90-Grad-Winkel im Knie nicht zu halten."
+  ]
+ },
+ "gf-side-slide-arm-swing": {
+  "n": "Seitwärts-Slide mit Armschwung",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Bewege dich im Seitwärts-Shuffle und lass die Arme frei schwingen, vor dem Körper und über dem Kopf überkreuzend.",
+   "Halte die Arme während der gesamten Bewegung locker.",
+   "Vermeide: die Hüfte zu drehen."
+  ]
+ },
+ "gf-single-leg-balance-reach": {
+  "n": "Einbeinige Balance mit Vorbeuge",
+  "st": [
+   "Beginne aufrecht stehend, die Hände seitlich am Körper.",
+   "Beuge dich aus der Hüfte nach vorn, ein Fuß bleibt am Boden, das andere Bein hebt sich gestreckt nach hinten.",
+   "Das ausgestreckte Bein ist in Linie mit der Hüfte, und die Schultern sind parallel zum Boden.",
+   "Senk das Bein ab, mach einen Schritt nach vorn und wiederhole auf der anderen Seite.",
+   "Vermeide: Hüfte und/oder Schultern zu verdrehen."
+  ]
+ },
+ "gf-spiderman-crawl": {
+  "n": "Spiderman-Krabbeln",
+  "st": [
+   "Beginne in der Liegestützposition.",
+   "Greif mit dem linken Arm nach vorn, während du das rechte Knie zum rechten Ellbogen ziehst.",
+   "Greif mit dem rechten Arm nach vorn und zieh das linke Knie zum linken Ellbogen.",
+   "Wechsle die Bewegung weiter ab, bis du die vorgegebene Strecke geschafft hast.",
+   "Vermeide: Arm und Bein derselben Seite gleichzeitig zu bewegen."
+  ]
+ },
+ "gf-split-jack": {
+  "n": "Ausfallschritt-Hampelmann",
+  "st": [
+   "Beginne mit geschlossenen Füßen, die Hände seitlich am Körper.",
+   "Spring mit einem Fuß nach hinten und dem anderen nach vorn, während du die Arme über dem Kopf kreuzt wie beim Hampelmann.",
+   "Vermeide: die Ellbogen zu beugen; nicht abzuwechseln, welche Hand vorn kreuzt."
+  ]
+ },
+ "gf-split-squat-drops": {
+  "n": "Split-Kniebeuge-Drops",
+  "st": [
+   "Beginne stehend mit geschlossenen Füßen.",
+   "Lass dich in einen Ausfallschritt fallen, das Knie über dem Sprunggelenk, der vordere Fuß flach und das hintere Knie über dem Boden.",
+   "Spring in einer Bewegung zurück in die Ausgangsposition und wiederhole auf der anderen Seite.",
+   "Vermeide: das hintere Knie auf den Boden aufschlagen zu lassen."
+  ]
+ },
+ "gf-squat-to-stand": {
+  "n": "Squat to Stand",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Geh in die Hocke und leg beide Hände flach zwischen deinen Füßen auf den Boden.",
+   "Lass die Hände flach am Boden, richte dich auf und schieb die Hüfte so weit wie möglich nach oben; halte oben für eine Zählzeit von 2 und kehr in die Ausgangsposition zurück.",
+   "Vermeide: dass sich die Hände vom Boden lösen."
+  ]
+ },
+ "gf-walking-knee-hug": {
+  "n": "Knieumarmung im Gehen",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Heb ein Knie an, umfass es mit beiden Händen und zieh es zur Brust, während der Fuß des Standbeins flach am Boden bleibt.",
+   "Senk das angehobene Bein ab und tritt darauf.",
+   "Zieh dann das andere Knie zur Brust.",
+   "Vermeide: die Brust sinken zu lassen; die Fußspitze nicht anzuziehen; das Becken nach hinten kippen zu lassen."
+  ]
+ },
+ "gf-walking-leg-cradle": {
+  "n": "Bein-Wiege im Gehen",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Heb ein Bein an, halte den Knöchel mit einer Hand und leg die andere aufs Knie.",
+   "Zieh den Knöchel leicht nach oben und drück das Knie nach unten, während der Fuß des Standbeins flach am Boden bleibt.",
+   "Senk das angehobene Bein ab und tritt darauf.",
+   "Heb das andere Bein an und wiederhole die Übung.",
+   "Vermeide: die Brust sinken zu lassen."
+  ]
+ },
+ "gf-walking-lunge-elbow-to-instep": {
+  "n": "Ausfallschritt im Gehen mit Ellbogen zum Spann",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Mach mit einem Bein einen Schritt nach vorn und senk die Hüfte Richtung Boden, das hintere Bein gestreckt, das vordere Knie hinter den Zehen und der vordere Fuß flach.",
+   "Leg die Hand der Gegenseite des vorderen Beins flach auf den Boden.",
+   "Führ den anderen Ellbogen an die Innenseite des vorderen Knies.",
+   "Kehr in die Ausgangsposition zurück und wiederhole mit dem anderen Bein.",
+   "Vermeide: im oberen Rücken einzudrehen; das hintere Bein nicht lang zu halten."
+  ]
+ },
+ "gf-walking-lunge-side-reach": {
+  "n": "Ausfallschritt im Gehen mit seitlichem Strecken",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Mach mit einem Bein einen Schritt nach vorn und senk die Hüfte Richtung Boden, das hintere Bein gestreckt, das vordere Knie hinter den Zehen, der vordere Fuß flach und die Brust aufrecht.",
+   "Streck am tiefsten Punkt des Ausfallschritts die Hand der Gegenseite des vorderen Beins so hoch wie möglich nach oben und dann zur Seite hinüber.",
+   "Steig auf das vordere Bein hoch und wiederhole auf der anderen Seite.",
+   "Vermeide: den vorderen Fuß nicht flach zu halten; nicht erst nach oben zu strecken, bevor du zur Seite gehst."
+  ]
+ },
+ "gf-walking-quad-stretch": {
+  "n": "Quadrizeps-Dehnung im Gehen",
+  "st": [
+   "Beginne stehend mit geschlossenen Füßen.",
+   "Heb ein Bein vor dir an, greif den Knöchel und zieh den Fuß nach hinten hinter dich.",
+   "Halte die Brust aufrecht und die Knie zusammen und halte für eine Zählzeit von 1.",
+   "Senk den Fuß ab, mach einen Schritt nach vorn und wiederhole auf der anderen Seite.",
+   "Vermeide: das Knie des angehobenen Beins seitlich abzuspreizen; die Brust nach vorn sinken zu lassen."
+  ]
+ },
+ "gf-box-depth-jump": {
+  "n": "Depth Jump",
+  "st": [
+   "Beginne oben auf der Box stehend, die Zehen an der Kante.",
+   "Steig mit einem Bein von der Box, als würdest du „über eine Planke gehen“.",
+   "Lande auf dem Boden und gib in Hüfte und Knien nach, um den Aufprall abzufangen.",
+   "Spring aus der tiefen Position so hoch wie möglich senkrecht nach oben.",
+   "Vermeide: nicht mit beiden Füßen gleichzeitig zu landen; zu lange in der tiefen Landeposition zu verharren."
+  ]
+ },
+ "gf-box-jump": {
+  "n": "Box Jump",
+  "st": [
+   "Stell dich vor eine Box, die Füße hüftbreit und die Zehen 4 bis 6 Zoll (ca. 10–15 cm) von der vorderen Kante entfernt.",
+   "Beuge dich aus der Hüfte und bring aus der tiefen Position in einer kraftvollen Bewegung die Arme nach oben und streck die Hüfte nach oben.",
+   "Lande mit dem ganzen Fuß oben auf der Box und gib erneut in Hüfte und Knien nach, um die Landung abzufangen.",
+   "Steig wieder von der Box herunter und wiederhole für die vorgegebene Anzahl an Wiederholungen.",
+   "Vermeide: nicht mit den ganzen Füßen auf der Box zu landen; die Landung nicht abzufangen; auf den Zehen zu bleiben."
+  ]
+ },
+ "gf-single-leg-box-tuck-jump": {
+  "n": "Einbeiniger Tuck Jump an der Box",
+  "st": [
+   "Stell dich vor eine Box oder stabile Fläche und setz einen Fuß oben darauf.",
+   "Der Fuß steht so auf der Box, dass die Ferse vollständig darauf ist und Knie und Hüfte im 90-Grad-Winkel oder etwas darunter gebeugt sind.",
+   "Drück dich mit dem Bein auf der Box ab und versuche, so hoch wie möglich zu springen, während du das Bein vom Boden bis auf Hüfthöhe hochziehst.",
+   "Komm wieder herunter, setz denselben Fuß zurück auf die Box und lande weich in der Ausgangsposition.",
+   "Vermeide: eine zu hohe Box; den vorderen Fuß nicht ganz auf die Box zu setzen; mit dem Körper vor und zurück zu schaukeln."
+  ]
+ },
+ "gf-lateral-box-jump": {
+  "n": "Seitlicher Box Jump",
+  "st": [
+   "Stell dich neben eine niedrige Box, die Füße hüftbreit auseinander.",
+   "Geh in eine Viertelkniebeuge und spring seitlich auf die Box, lande weich mit beiden Füßen.",
+   "Steig oder spring wieder herunter und wiederhole.",
+   "Lande mit gebeugten Knien und wechsle mit jedem Satz die Seite."
+  ]
+ },
+ "gf-lateral-squat-jump": {
+  "n": "Seitlicher Kniebeugesprung",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Spring so weit wie möglich nach rechts oder links und halte Hüfte und Schultern gerade in Blickrichtung.",
+   "Fang die Landung ab, indem du in Hüfte und Knien nachgibst, und halte dabei die Brust aufrecht.",
+   "Versuche, sofort nach der Landung zurück in deine Ausgangsposition zu springen.",
+   "Vermeide: mit durchgestrecktem Knie zu landen; die Landung nicht abzufangen; auf den Zehen zu bleiben."
+  ]
+ },
+ "gf-pike-jump": {
+  "n": "Pike Jump",
+  "st": [
+   "Stell dich mit geschlossenen Füßen hin, die Arme seitlich am Körper.",
+   "Spring senkrecht nach oben, heb die gestreckten Beine vor dir an und greif mit den Händen zu den Zehen.",
+   "Bring die Beine wieder unter dich und lande weich.",
+   "Setz neu an und wiederhole."
+  ]
+ },
+ "gf-split-squat-jump-combo": {
+  "n": "Split-Kniebeugesprung-Kombination",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Spring so hoch wie möglich und lande in einer Split-Kniebeuge, senk die Hüfte Richtung Boden und halte die Brust aufrecht.",
+   "Spring aus der tiefen Position nach oben und wechsle dabei den vorderen Fuß.",
+   "Senk bei der Landung die Hüfte Richtung Boden und halte die Brust aufrecht.",
+   "Spring aus der tiefen Position und lande in einer Kniebeuge mit hüftbreiten Füßen, senk die Hüfte Richtung Boden und halte die Brust aufrecht.",
+   "Vermeide: mit durchgestrecktem Knie zu landen; die Landung nicht abzufangen; auf den Zehen zu bleiben; die Brust sinken zu lassen."
+  ]
+ },
+ "gf-triple-extension-jump": {
+  "n": "Dreifachstreckungs-Sprung",
+  "st": [
+   "Halte die Stange auf Höhe der Oberschenkelmitte, die Hände etwas weiter als schulterbreit im Obergriff.",
+   "Deine Füße sind hüftbreit auseinander.",
+   "Beuge dich aus der Hüfte, bis die Stange knapp über der Kniescheibe ist.",
+   "Streck in einer Bewegung kraftvoll Hüfte, Knie und Sprunggelenke.",
+   "Zieh am höchsten Punkt der Bewegung die Schultern so hoch wie möglich.",
+   "Von der Seite betrachtet sind Hüfte, Knie und Sprunggelenke vollständig gestreckt und in einer geraden Linie.",
+   "Durch die explosive Bewegung kann der Oberkörper leicht hinter der Hüfte sein.",
+   "Vermeide: mit den Armen zu ziehen; dich zu langsam zu bewegen; nicht vollständig dreifach zu strecken."
+  ]
+ },
+ "gf-traveling-push-up": {
+  "n": "Wandernder Liegestütz",
+  "st": [
+   "Beginne in der Liegestützposition.",
+   "Mach einen Liegestütz und wandere dann mit Händen und Füßen einen Schritt zur Seite.",
+   "Mach einen weiteren Liegestütz und wandere weiter.",
+   "Halte deinen Körper gerade, während du dich bewegst."
+  ]
+ },
+ "gf-depth-push-up": {
+  "n": "Depth-Liegestütz",
+  "st": [
+   "Leg zwei niedrige Blöcke oder Hantelscheiben schulterbreit auseinander und beginne im Liegestütz mit den Händen darauf.",
+   "Senk die Brust zwischen den Blöcken unter Handhöhe ab.",
+   "Drück dich kraftvoll hoch, spring mit den Händen auf den Boden und wieder zurück auf die Blöcke.",
+   "Halte deinen Körper gerade und lande mit weichen Ellbogen."
+  ]
+ },
+ "gf-clap-to-chest-push-up": {
+  "n": "Liegestütz mit Klatschen an die Brust",
+  "st": [
+   "Beginne in der Liegestützposition.",
+   "Senk dich ab und drück dich explosiv hoch, sodass deine Hände den Boden verlassen.",
+   "Klatsch mit den Händen an die Brust und bring sie vor der Landung wieder nach unten.",
+   "Lande mit weichen Ellbogen und geh direkt in die nächste Wiederholung."
+  ]
+ },
+ "gf-single-arm-plyo-push-up": {
+  "n": "Einarmiger Plyo-Liegestütz",
+  "st": [
+   "Beginne im Liegestütz mit einer Hand auf einem Medizinball und der anderen auf dem Boden.",
+   "Senk dich ab, drück dich dann explosiv hoch und wechsle über den Ball, sodass die andere Hand darauf landet.",
+   "Senk dich auf der neuen Seite erneut ab.",
+   "Halte die Hüfte gerade und bewege dich schnell von Seite zu Seite."
+  ]
+ },
+ "gf-band-bent-over-row": {
+  "n": "Vorgebeugtes Rudern mit Band",
+  "st": [
+   "Stell dich hüftbreit auf die Mitte eines Bandes und halte in jeder Hand ein Ende.",
+   "Beuge dich mit flachem Rücken aus der Hüfte nach vorn und lass die Arme hängen.",
+   "Zieh die Ellbogen nach hinten an die Seiten und drück die Schulterblätter zusammen.",
+   "Senk kontrolliert ab."
+  ]
+ },
+ "gf-band-bent-over-lateral-raise": {
+  "n": "Vorgebeugtes Seitheben mit Band",
+  "st": [
+   "Stell dich auf die Mitte eines Bandes, halte in jeder Hand ein Ende und beuge dich mit flachem Rücken aus der Hüfte nach vorn.",
+   "Heb die Arme mit leicht gebeugten Ellbogen seitlich an, bis sie auf Höhe deines Rückens sind.",
+   "Drück die Schulterblätter zusammen und senk dann langsam ab.",
+   "Halte den Nacken lang und vermeide Schwung."
+  ]
+ },
+ "gf-band-deadlift": {
+  "n": "Kreuzheben mit Band",
+  "st": [
+   "Stell dich schulterbreit auf das Band.",
+   "Beuge dich so weit wie möglich aus der Hüfte und geh dann den Rest der Strecke in die Hocke, bis du die Mitte des Bandes greifen kannst.",
+   "Deine Hüfte ist tiefer als die Schultern.",
+   "Richte dich auf, während du das Band mit beiden Händen hältst, spann das Gesäß an und halte den Rücken flach, bis die Hüfte vollständig gestreckt ist.",
+   "Am höchsten Punkt sind Schultern, Hüfte, Knie und Sprunggelenke von der Seite betrachtet in einer geraden Linie.",
+   "Beuge zuerst die Hüfte und kehr die Bewegung um, um in die Ausgangsposition zurückzukehren.",
+   "Vermeide: einen runden Rücken; die Hüfte zuerst hochschießen zu lassen; zu viel in die Hocke zu gehen statt aus der Hüfte zu beugen."
+  ]
+ },
+ "gf-band-good-morning": {
+  "n": "Good Morning mit Band",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Das Band liegt unter deinen Füßen und das andere Ende hinten über deinen Schultern, nicht auf dem Nacken.",
+   "Löse die Knie leicht und beuge dich aus der Hüfte.",
+   "Halte den Rücken flach und den Rumpf angespannt.",
+   "Sobald die Hüfte nicht weiter nach hinten geht und du die maximale Spannung in Beinbeugern und Gesäß spürst, kehr in die Ausgangsposition zurück.",
+   "Vermeide: einen runden Rücken; die Knie zu stark zu beugen; dich weiter vorzubeugen, obwohl die Hüfte sich nicht mehr bewegt."
+  ]
+ },
+ "gf-band-lat-pulldown": {
+  "n": "Latziehen mit Band",
+  "st": [
+   "Befestige ein Band weit oben, knie dich davor und halte das Band mit gestreckten Armen über dem Kopf.",
+   "Zieh die Ellbogen nach unten an die Seiten und spann dabei Latissimus und Schulterblätter an.",
+   "Halte die Brust aufrecht und den Oberkörper ruhig.",
+   "Kehr kontrolliert zurück."
+  ]
+ },
+ "gf-band-overhead-squat": {
+  "n": "Überkopf-Kniebeuge mit Band",
+  "st": [
+   "Greif das Band und führ es über den Kopf, sodass die Arme vollständig gestreckt sind.",
+   "Zieh die Hände auseinander, bis deine Arme über dem Kopf ein „Y“ bilden.",
+   "Halte die Spannung im Band, während du es direkt über dem Kopf hältst, starte die Bewegung aus der Hüfte und geh in die Kniebeuge.",
+   "Halte die Brust aufrecht und die Füße flach am Boden.",
+   "Richte dich aus der tiefen Position wieder in die Ausgangsposition auf.",
+   "Vermeide: die Brust sinken zu lassen; die Arme nach vorn fallen zu lassen; die Spannung im Band nicht zu halten."
+  ]
+ },
+ "gf-band-lateral-raise": {
+  "n": "Seitheben mit Band",
+  "st": [
+   "Stell dich auf die Mitte eines Bandes und halte in jeder Hand seitlich ein Ende.",
+   "Heb die Arme mit leicht gebeugten Ellbogen seitlich bis auf Schulterhöhe an.",
+   "Halte kurz inne und senk dann langsam ab.",
+   "Halte die Schultern unten und vermeide Schwung."
+  ]
+ },
+ "gf-band-standing-chest-press": {
+  "n": "Brustdrücken im Stehen mit Band",
+  "st": [
+   "Befestige ein Band hinter dir auf Brusthöhe und stell dich mit dem Rücken dazu in Schrittstellung, die Hände vor der Brust.",
+   "Drück beide Hände gerade nach vorn, bis die Arme gestreckt sind.",
+   "Kehr langsam zurück, bis die Hände wieder vor der Brust sind.",
+   "Halte den Rumpf fest und lehn dich nicht nach vorn."
+  ]
+ },
+ "gf-band-biceps-curl": {
+  "n": "Bizeps-Curl mit Band",
+  "st": [
+   "Stell dich auf die Mitte eines Bandes und halte in jeder Hand ein Ende, die Handflächen nach vorn.",
+   "Halte die Ellbogen seitlich am Körper und beuge die Hände zu den Schultern.",
+   "Spann oben an und senk dann langsam ab.",
+   "Hol keinen Schwung mit dem Körper."
+  ]
+ },
+ "gf-band-standing-twist": {
+  "n": "Rumpfdrehung im Stehen mit Band",
+  "st": [
+   "Befestige ein Band auf Brusthöhe, stell dich seitlich dazu und halte es mit beiden Händen vor der Brust.",
+   "Drück die Arme gestreckt nach vorn und dreh den Oberkörper vom Befestigungspunkt weg.",
+   "Kehr langsam und kontrolliert zurück.",
+   "Beende den Satz und dreh dich dann zur anderen Seite."
+  ]
+ },
+ "gf-band-triceps-kickback": {
+  "n": "Trizeps-Kickback mit Band",
+  "st": [
+   "Stell dich auf ein Band und beuge dich mit flachem Rücken aus der Hüfte nach vorn, die Ellbogen gebeugt und fest an den Seiten.",
+   "Streck die Arme nach hinten.",
+   "Spann den Trizeps an und kehr dann langsam zurück.",
+   "Halte die Oberarme ruhig."
+  ]
+ },
+ "gf-band-triceps-pushdown": {
+  "n": "Trizepsdrücken mit Band",
+  "st": [
+   "Befestige ein Band weit oben und halte es mit beiden Händen, die Ellbogen gebeugt an den Seiten.",
+   "Drück die Hände nach unten, bis die Arme gestreckt sind.",
+   "Spann an und lass die Hände dann langsam wieder nach oben kommen.",
+   "Halte die Ellbogen eng am Körper."
+  ]
+ },
+ "gf-band-wood-chop-high-to-low": {
+  "n": "Holzhacker von oben nach unten mit Band",
+  "st": [
+   "Befestige ein Band weit oben, stell dich seitlich dazu und halte es mit beiden Händen über der näheren Schulter.",
+   "Zieh das Band nach unten und quer über den Körper zur gegenüberliegenden Hüfte, dreh dabei den Oberkörper und den hinteren Fuß mit.",
+   "Kehr langsam zurück.",
+   "Beende den Satz und wechsle dann die Seite."
+  ]
+ },
+ "gf-band-upright-row": {
+  "n": "Aufrechtes Rudern mit Band",
+  "st": [
+   "Stell dich auf die Mitte eines Bandes und halte die Enden vor den Oberschenkeln.",
+   "Zieh die Hände gerade nach oben bis auf Brusthöhe, die Ellbogen führen.",
+   "Senk langsam ab.",
+   "Halte das Band nah am Körper."
+  ]
+ },
+ "gf-dumbbell-3-way-shoulder-raise": {
+  "n": "Schulterheben in 3 Richtungen mit Kurzhanteln",
+  "st": [
+   "Stell dich mit einer leichten Kurzhantel in jeder Hand hin.",
+   "Heb die Kurzhanteln nach vorn und senk sie ab; heb sie zur Seite und senk sie ab.",
+   "Beuge dich aus der Hüfte nach vorn und heb sie seitlich an, um die hinteren Schultern zu trainieren.",
+   "Das ist eine Wiederholung; halte die Gewichte leicht und die Bewegung kontrolliert."
+  ]
+ },
+ "gf-dumbbell-curtsy-lunge": {
+  "n": "Curtsy-Ausfallschritt mit Kurzhanteln",
+  "st": [
+   "Halte in jeder Hand eine Kurzhantel mit gestreckten Armen.",
+   "Stell dich aufrecht hin, Schultern, Hüfte und Knie in einer geraden Linie und die Füße hüftbreit auseinander.",
+   "Tritt hinter das rechte Bein, halte Schultern und Hüfte nach vorn ausgerichtet und die Ferse des hinteren Fußes über dem Boden.",
+   "Halte die Brust aufrecht und den vorderen Fuß flach am Boden, die Zehen zeigen nach vorn.",
+   "Drück dich aus der tiefen Position zurück in die Ausgangsposition.",
+   "Vermeide: die Brust sinken zu lassen; den vorderen Fuß nicht flach zu halten; mit dem hinteren Knie den Boden zu berühren."
+  ]
+ },
+ "gf-dumbbell-lateral-lunge": {
+  "n": "Seitlicher Ausfallschritt mit Kurzhanteln",
+  "st": [
+   "Halte in jeder Hand eine Kurzhantel mit gestreckten Armen.",
+   "Stell dich aufrecht hin, Schultern, Hüfte und Knie in einer geraden Linie und die Füße hüftbreit auseinander.",
+   "Mach einen Schritt zur Seite und senk die Hüfte über dem Fuß der Seite ab, zu der du dich bewegst.",
+   "Halte beide Füße flach und die Brust aufrecht.",
+   "Das Bein der Gegenseite ist vollständig gestreckt, der Fuß flach am Boden und die Zehen nach vorn.",
+   "Drück dich aus der tiefen Position zurück in die Ausgangsposition.",
+   "Vermeide: die Brust sinken zu lassen; nicht beide Füße flach zu halten; das gegenüberliegende Bein nicht gestreckt zu halten."
+  ]
+ },
+ "gf-dumbbell-lateral-squat": {
+  "n": "Seitliche Kniebeuge mit Kurzhanteln",
+  "st": [
+   "Greif in jede Hand eine Kurzhantel und beuge sie hoch, sodass sie vorn auf den Schultern aufliegen.",
+   "Stell dich weiter als schulterbreit hin, die Zehen zeigen nach vorn.",
+   "Verlagere dein Gewicht auf ein Bein und senk die Hüfte Richtung Boden, während das andere Bein gestreckt bleibt.",
+   "Drück die Hüfte aus der tiefen Position zurück in die Ausgangsposition.",
+   "Vermeide: die Zehen nach außen zeigen zu lassen; die Brust sinken zu lassen; nicht beide Füße flach am Boden zu halten."
+  ]
+ },
+ "gf-dumbbell-lunge-to-press": {
+  "n": "Ausfallschritt mit Überkopfdrücken und Kurzhanteln",
+  "st": [
+   "Halte in jeder Hand eine Kurzhantel mit gestreckten Armen.",
+   "Stell dich aufrecht hin, Schultern, Hüfte und Knie in einer Linie und die Füße hüftbreit auseinander.",
+   "Mach einen großen Schritt nach hinten, der vordere Fuß bleibt flach am Boden und die Zehen zeigen nach vorn.",
+   "Sobald der Fußballen des hinteren Beins den Boden berührt, senk die Hüfte ab, das vordere Knie bleibt über dem Sprunggelenk.",
+   "Das hintere Knie beugt sich auf 90 Grad und stoppt knapp über dem Boden.",
+   "Beuge aus der tiefen Position die Kurzhanteln hoch und drück sie über den Kopf.",
+   "Senk die Kurzhanteln wieder auf die Schultern und streck die Arme nach unten vollständig aus.",
+   "Drück dich aus der tiefen Position zurück in die Ausgangsposition.",
+   "Vermeide: die Brust sinken zu lassen; mit dem hinteren Knie den Boden zu berühren."
+  ]
+ },
+ "gf-dumbbell-push-up": {
+  "n": "Liegestütz an Kurzhanteln",
+  "st": [
+   "Leg zwei Kurzhanteln schulterbreit auseinander und halte sie in der Liegestützposition.",
+   "Senk die Brust zwischen die Griffe ab.",
+   "Drück dich wieder hoch, bis die Arme gestreckt sind.",
+   "Halte die Handgelenke gerade und deinen Körper in einer Linie."
+  ]
+ },
+ "gf-dumbbell-push-up-row": {
+  "n": "Liegestütz mit Rudern und Kurzhanteln",
+  "st": [
+   "Beginne im Liegestütz mit zwei Kurzhanteln in den Händen, die Füße etwas weiter als üblich.",
+   "Mach einen Liegestütz.",
+   "Zieh oben eine Kurzhantel zur Hüfte, senk sie ab und rudere dann mit der anderen.",
+   "Halte die Hüfte die ganze Zeit gerade."
+  ]
+ },
+ "gf-dumbbell-rotational-lunge": {
+  "n": "Ausfallschritt mit Rotation und Kurzhantel",
+  "st": [
+   "Stell dich hin und halte eine Kurzhantel mit beiden Händen vor der Brust.",
+   "Mach einen Schritt nach hinten in einen Ausfallschritt und dreh den Oberkörper über das vordere Bein.",
+   "Dreh dich zurück zur Mitte und steig hoch.",
+   "Wechsle die Beine ab."
+  ]
+ },
+ "gf-dumbbell-step-down": {
+  "n": "Einbeiniger Step-down mit Kurzhanteln",
+  "st": [
+   "Stell dich auf eine 18 bis 24 Zoll (ca. 45–60 cm) hohe Box, in jeder Hand eine Kurzhantel, die Arme seitlich gestreckt.",
+   "Steig mit dem linken Bein nach hinten von der Box und beuge dich aus der Hüfte, während du versuchst, die Brust aufrecht zu halten.",
+   "Senk den linken Fuß Richtung Boden und tippe den Boden leicht mit dem Fußballen an.",
+   "Ohne zu entspannen und den ganzen Fuß abzusetzen, drück dich mit dem rechten Bein zurück in die Ausgangsposition.",
+   "Vermeide: die Brust sinken zu lassen; am tiefsten Punkt der Bewegung zu entspannen."
+  ]
+ },
+ "gf-kettlebell-windmill-curl-press": {
+  "n": "Doppelte Windmühle mit Curl und Drücken mit Kettlebells",
+  "st": [
+   "Halte eine Kettlebell in einer Hand über dem Kopf und eine weitere hängend in der anderen Hand.",
+   "Schieb die Hüfte zur Seite der oberen Kettlebell hinaus und beuge dich nach unten, den Blick auf die obere Kettlebell gerichtet.",
+   "Beuge unten die untere Kettlebell hoch und drück sie dann nach oben, während du dich wieder aufrichtest.",
+   "Beende den Satz und wechsle dann die Seite."
+  ]
+ },
+ "gf-kettlebell-lateral-lunge": {
+  "n": "Seitlicher Ausfallschritt mit Kettlebell",
+  "st": [
+   "Geh mit hüftbreiten Füßen gerade nach unten in die Hocke.",
+   "Halte den Rücken flach, greif die Kettlebell im Obergriff an den Hörnern und richte dich gerade auf.",
+   "Die Griffe sind unter deinem Kinn, die Kettlebell bleibt mittig vor deiner Brust.",
+   "Sobald die Kettlebell in Position ist, stell die Füße zusammen.",
+   "Mach einen großen Schritt zur Seite.",
+   "Sobald der Fuß den Boden berührt, beuge dich aus der Hüfte, das gegenüberliegende Bein bleibt gestreckt.",
+   "Senk die Hüfte ab, bis das Knie 90 Grad gebeugt ist, und halte dabei den Oberkörper aufrecht.",
+   "Die Zehen beider Füße zeigen nach vorn und beide Füße stehen flach am Boden.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in die Ausgangsposition.",
+   "Vermeide: die Zehen nach außen zu drehen; nicht beide Füße flach zu halten; die Brust sinken zu lassen."
+  ]
+ },
+ "gf-kettlebell-overhead-lunge": {
+  "n": "Überkopf-Ausfallschritt mit Kettlebells",
+  "st": [
+   "Geh mit hüftbreiten Füßen gerade nach unten in die Hocke.",
+   "Halte den Rücken flach, greif in jede Hand eine Kettlebell und richte dich gerade auf.",
+   "Drück beide Kettlebells über den Kopf, bis die Arme durchgestreckt sind.",
+   "Mach einen großen Schritt nach hinten, der vordere Fuß bleibt flach am Boden und die Zehen zeigen nach vorn.",
+   "Sobald der Fußballen des hinteren Beins den Boden berührt, senk die Hüfte ab, das vordere Knie bleibt über dem Sprunggelenk.",
+   "Das hintere Knie beugt sich auf 90 Grad und stoppt knapp über dem Boden.",
+   "Deine Arme bleiben während der gesamten Bewegung durchgestreckt und halten die Kettlebells über dem Kopf.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in die Ausgangsposition.",
+   "Vermeide: die Brust sinken zu lassen; mit dem hinteren Knie den Boden zu berühren; den vorderen Fuß nicht flach zu halten."
+  ]
+ },
+ "gf-kettlebell-overhead-split-squat": {
+  "n": "Überkopf-Split-Kniebeuge mit Kettlebells",
+  "st": [
+   "Drück zwei Kettlebells über den Kopf, bis die Ellbogen durchgestreckt sind und die Bizeps auf Höhe der Ohren sind.",
+   "Stell die Füße in einer langen Schrittstellung auf, der vordere Fuß flach und die Ferse des hinteren Fußes über dem Boden.",
+   "Zieh die Schulterblätter nach hinten unten, um sie im Körper zu fixieren.",
+   "Senk die Hüfte gerade zwischen deinen Füßen ab, der vordere Fuß bleibt flach und das vordere Knie hinter den Zehen.",
+   "Drück die Hüfte aus der tiefen Position gerade nach oben in die Ausgangsposition.",
+   "Vermeide: die Ellbogen zu beugen; den vorderen Fuß nicht flach zu halten; die Hüfte nicht gerade nach unten abzusenken."
+  ]
+ },
+ "gf-kettlebell-romanian-deadlift": {
+  "n": "Rumänisches Kreuzheben mit Kettlebell",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit, und greif den Kettlebell-Griff mit beiden Händen.",
+   "Richte dich auf, die Schulterblätter nach hinten unten, Kopf und Wirbelsäule neutral.",
+   "Die Kettlebell hängt auf Höhe der Oberschenkelmitte.",
+   "Löse die Knie leicht und beuge dich mit flachem Rücken aus der Hüfte.",
+   "Die Kettlebell bleibt auf dem Weg nach unten nah am Körper.",
+   "Sobald die Hüfte nicht weiter nach hinten kann, spann das Gesäß an und kehr in die Ausgangsposition zurück.",
+   "Vermeide: einen runden Rücken; die Hüfte nicht nach hinten wandern zu lassen; die Knie während der Bewegung durchgestreckt zu halten."
+  ]
+ },
+ "gf-kettlebell-one-arm-swing": {
+  "n": "Einarmiger Swing mit Kettlebell",
+  "st": [
+   "Stell dich hin, die Kettlebell etwa 30 cm vor dir, die Füße etwas weiter als hüftbreit.",
+   "Beuge dich aus der Hüfte, greif sie mit einer Hand und schwing sie zwischen den Beinen nach hinten.",
+   "Schieb die Hüfte explosiv nach vorn, um sie mit gestrecktem Arm bis auf Brusthöhe zu schwingen.",
+   "Lass sie in die nächste Hüftbeuge zurückfallen; beende den Satz und wechsle die Hand."
+  ]
+ },
+ "gf-kettlebell-upright-row": {
+  "n": "Aufrechtes Rudern mit Kettlebell",
+  "st": [
+   "Halte eine Kettlebell an den Hörnern vor den Oberschenkeln.",
+   "Zieh sie gerade nach oben bis auf Brusthöhe, die Ellbogen führen.",
+   "Senk langsam ab.",
+   "Halte die Kettlebell nah am Körper."
+  ]
+ },
+ "gf-landmine-rotation": {
+  "n": "Landmine-Rotation",
+  "st": [
+   "Klemm ein Ende einer Langhantel in eine Ecke oder eine Landmine und halte das andere Ende mit gestreckten Armen über dem Kopf.",
+   "Dreh die Stange nach unten zu einer Hüfte, dreh dabei die Füße mit und rotiere den Oberkörper.",
+   "Bring sie wieder über den Kopf und nach unten zur anderen Seite.",
+   "Halte die Arme lang und beweg dich kontrolliert."
+  ]
+ },
+ "gf-overhead-plate-lunge": {
+  "n": "Überkopf-Ausfallschritt mit Hantelscheibe",
+  "st": [
+   "Geh sauber in die Hocke, greif die Hantelscheibe an den Außenkanten und richte dich auf, Füße, Hüfte und Schultern in einer geraden Linie.",
+   "Die Füße sind hüftbreit auseinander, und du drückst die Hantelscheibe über den Kopf.",
+   "Versuche, die Hantelscheibe auseinanderzuziehen, um für Stabilität Spannung im oberen Rücken und in den Schultern aufzubauen.",
+   "Mach einen großen Schritt nach vorn und setz den vorderen Fuß flach auf den Boden, die Zehen zeigen nach vorn.",
+   "Sobald der Fuß flach am Boden ist, senk die Hüfte Richtung Boden, das vordere Knie bleibt über dem Sprunggelenk.",
+   "Das hintere Knie beugt sich auf 90 Grad und stoppt knapp über dem Boden.",
+   "Die Ferse des hinteren Fußes hebt sich.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in den Stand mit geschlossenen Füßen.",
+   "Vermeide: die Hantelscheibe nicht über dem Kopf zu halten; mit dem hinteren Knie den Boden zu berühren; den vorderen Fuß nicht flach zu halten."
+  ]
+ },
+ "gf-barbell-diagonal-lunge": {
+  "n": "Diagonaler Ausfallschritt mit Langhantel",
+  "st": [
+   "Heb die Stange aus der Ablage, sie liegt hinten auf den Schultern, die Füße hüftbreit auseinander.",
+   "Mach einen Schritt im 45-Grad-Winkel nach vorn, der Fußballen des hinteren Fußes bleibt am Boden und die Schultern zeigen gerade nach vorn.",
+   "Senk die Hüfte Richtung Boden, der vordere Fuß bleibt flach und das Knie über dem Sprunggelenk.",
+   "Die Zehen des vorderen Fußes zeigen im 45-Grad-Winkel nach außen, während Schultern und Hüfte nach vorn zeigen.",
+   "Vermeide: den vorderen Fuß nicht flach zu halten; die Schultern zu verdrehen, statt sie gerade zu halten; auf dem hinteren Fuß zu drehen."
+  ]
+ },
+ "gf-barbell-lateral-squat": {
+  "n": "Seitliche Kniebeuge mit Langhantel",
+  "st": [
+   "Stell dich so unter die Stange, dass sie hinten über den Schultern liegt, die Knie leicht gebeugt und die Füße hüftbreit.",
+   "Streck die Beine, heb die Stange aus der Ablage, mach einen kleinen Schritt zurück und stell die Füße zusammen.",
+   "Von der Seite betrachtet bilden Schultern, Hüfte, Knie und Sprunggelenke eine gerade Linie.",
+   "Mach einen Schritt zur Seite auf Hüftbreite und senk gleichzeitig die Hüfte Richtung Boden.",
+   "Geh bis zum tiefsten Punkt deiner Kniebeuge und drück dich in einer Bewegung zurück in die Ausgangsposition.",
+   "Vermeide: zu weit zur Seite zu treten; die Zehen beider Füße nicht nach vorn zu richten; die Brust nach vorn sinken zu lassen; Ab- und Aufwärtsbewegung nicht in einem Zug auszuführen."
+  ]
+ },
+ "gf-barbell-push-press": {
+  "n": "Schwungdrücken mit Langhantel",
+  "st": [
+   "Halte eine Langhantel in der Front-Rack-Position auf den Schultern, die Hände knapp weiter als schulterbreit.",
+   "Geh durch Beugen der Knie ein paar Zentimeter in die Knie, die Brust aufrecht.",
+   "Drück dich explosiv aus den Beinen hoch und drück die Stange über den Kopf, bis die Arme durchgestreckt sind.",
+   "Senk sie kontrolliert zurück auf die Schultern."
+  ]
+ },
+ "gf-barbell-shrug-upright-row": {
+  "n": "Shrugs und aufrechtes Rudern mit Langhantel",
+  "st": [
+   "Halte eine Langhantel im Obergriff vor den Oberschenkeln.",
+   "Zieh die Schultern gerade nach oben und senk sie dann ab.",
+   "Zieh die Stange mit führenden Ellbogen bis auf Brusthöhe und senk sie dann ab.",
+   "Das ist eine Wiederholung."
+  ]
+ },
+ "gf-barbell-clean-hang-pull": {
+  "n": "Umsetz-Zug aus dem Hang mit Langhantel",
+  "st": [
+   "Halte die Stange auf Höhe der Oberschenkelmitte, die Hände etwas weiter als schulterbreit im Obergriff.",
+   "Deine Füße sind hüftbreit auseinander.",
+   "Beuge dich aus der Hüfte, bis die Stange knapp über den Kniescheiben ist.",
+   "Streck in einer Bewegung kraftvoll Hüfte, Knie und Sprunggelenke.",
+   "Zieh am höchsten Punkt der Bewegung die Schultern hoch und beuge danach die Ellbogen, damit die Stange weiter nach oben und nah am Körper geführt wird.",
+   "Vermeide: die Hüfte zu langsam zu bewegen; nicht vollständig dreifach zu strecken; zu viel mit den Armen zu ziehen."
+  ]
+ },
+ "gf-barbell-clean-high-pull": {
+  "n": "Umsetz-Hochzug mit Langhantel",
+  "st": [
+   "Tritt so an die Stange heran, dass deine Zehen unter der Stange sind, die Füße hüftbreit auseinander.",
+   "Geh in die Hocke, sodass die Hüfte tiefer als die Schultern ist und der Rücken flach.",
+   "Greif die Stange im Obergriff etwas weiter als schulterbreit, außerhalb der Knie.",
+   "Heb die Stange vom Boden, indem du Hüfte und Knie kraftvoll streckst, ohne die Hüfte schneller als die Schultern steigen zu lassen.",
+   "Sobald die Stange knapp über dem Knie ist, schieb die Hüfte leicht nach vorn und beuge die Knie, sodass die Oberschenkel an die Stange und die Knie unter die Stange kommen, auch bekannt als „Scoop“.",
+   "Streck aus dieser Position weiter kraftvoll Hüfte, Knie und Sprunggelenke.",
+   "Zieh am höchsten Punkt der Bewegung die Schultern hoch und beuge danach die Ellbogen, damit die Stange weiter nach oben und nah am Körper geführt wird.",
+   "Vermeide: die Hüfte zuerst hochkommen zu lassen; einen runden Rücken; zu früh mit den Armen zu ziehen."
+  ]
+ },
+ "gf-barbell-hang-clean": {
+  "n": "Umsetzen aus dem Hang mit Langhantel",
+  "st": [
+   "Stell dich hin und halte eine Langhantel an den Oberschenkeln, die Hände knapp außerhalb der Beine.",
+   "Beuge dich aus der Hüfte, bis die Stange über den Knien ist.",
+   "Schieb die Hüfte explosiv nach vorn, zieh die Schultern hoch und zieh dich unter die Stange; fang sie mit hohen Ellbogen auf den Schultern auf.",
+   "Richte dich auf und senk die Stange dann zu den Oberschenkeln ab."
+  ]
+ },
+ "gf-barbell-hang-snatch": {
+  "n": "Reißen aus dem Hang mit Langhantel",
+  "st": [
+   "Halte eine Langhantel im weiten Griff an den Oberschenkeln.",
+   "Beuge dich aus der Hüfte, bis die Stange über den Knien ist.",
+   "Streck die Hüfte explosiv durch und zieh dich unter die Stange; fang sie mit durchgestreckten Armen in einer halben Kniebeuge über dem Kopf auf.",
+   "Richte dich auf und senk dann die Stange ab."
+  ]
+ },
+ "gf-barbell-power-snatch": {
+  "n": "Power-Reißen mit Langhantel",
+  "st": [
+   "Stell dich im weiten Griff über die Langhantel, die Hüfte tiefer als die Schultern und der Rücken flach.",
+   "Drück den Boden von dir weg, um die Stange an den Knien vorbeizuheben, und streck dann die Hüfte explosiv.",
+   "Zieh dich unter die Stange und fang sie mit durchgestreckten Armen in einer halben Kniebeuge über dem Kopf auf.",
+   "Richte dich auf und senk die Stange ab."
+  ]
+ },
+ "gf-barbell-split-jerk": {
+  "n": "Ausstoßen im Ausfallschritt mit Langhantel",
+  "st": [
+   "Halte die Langhantel in der Front-Rack-Position auf den Schultern.",
+   "Geh kurz in die Knie und treib die Stange nach oben, während du die Füße in einen Ausfallschritt spreizt und dich unter die Stange drückst.",
+   "Fang sie mit durchgestreckten Armen über dem Kopf auf.",
+   "Setz den vorderen Fuß zurück, dann den hinteren Fuß nach vorn, und senk die Stange ab."
+  ]
+ },
+ "gf-snatch-press-under": {
+  "n": "Snatch Press Under",
+  "st": [
+   "Stell dich mit einer leichten Stange oder einem PVC-Stab im weiten Reißgriff auf dem Rücken hin, die Füße in Kniebeugestellung.",
+   "Drück dich unter der Stange nach unten in eine Überkopf-Kniebeuge, während du gegen die Stange nach oben drückst.",
+   "Richte dich mit der Stange über dem Kopf auf.",
+   "Nutze diese Übung, um das Auffangen beim Reißen zu üben."
+  ]
+ },
+ "gf-snatch-quick-drop": {
+  "n": "Snatch Quick Drop",
+  "st": [
+   "Stell dich mit einer leichten Stange oder einem PVC-Stab im weiten Reißgriff auf dem Rücken hin.",
+   "Lass dich schnell in eine Überkopf-Kniebeuge fallen und stoß dabei die Stange nach oben, bis die Arme durchgestreckt sind.",
+   "Halte die tiefe Position kurz und richte dich dann auf.",
+   "Trainiere die Geschwindigkeit unter der Stange."
+  ]
+ },
+ "gf-scarecrow": {
+  "n": "Vogelscheuche",
+  "st": [
+   "Halte einen Besenstiel oder PVC-Stab mit den Ellbogen seitlich auf Schulterhöhe und 90 Grad gebeugt, die Unterarme hängen nach unten.",
+   "Dreh die Unterarme nach oben, bis sie zur Decke zeigen.",
+   "Dreh sie langsam wieder nach unten.",
+   "Halte die Ellbogen auf Schulterhöhe."
+  ]
+ },
+ "gf-hanging-flutter-kicks": {
+  "n": "Flutter Kicks im Hang",
+  "st": [
+   "Häng mit gestreckten Armen an einer Klimmzugstange.",
+   "Heb die gestreckten Beine etwas vor dir an.",
+   "Bewege sie in kleinen, schnellen Wechselbewegungen auf und ab.",
+   "Halte deinen Körper ruhig, ohne zu schwingen."
+  ]
+ },
+ "gf-hanging-leg-lowers": {
+  "n": "Beinsenken im Hang",
+  "st": [
+   "Häng an einer Klimmzugstange und heb die Beine bis auf Hüfthöhe oder höher.",
+   "Senk sie langsam ganz nach unten ab.",
+   "Heb sie erneut, ohne zu schwingen.",
+   "Kontrolliere die Absenkphase."
+  ]
+ },
+ "gf-hanging-windmill": {
+  "n": "Scheibenwischer im Hang",
+  "st": [
+   "Häng an einer Klimmzugstange und heb die Beine an.",
+   "Dreh sie nach unten zu einer Seite und wieder nach oben.",
+   "Dreh sie dann zur anderen Seite.",
+   "Halte die Schultern stabil."
+  ]
+ },
+ "gf-med-ball-arch-chop": {
+  "n": "Bogen-Holzhacker mit Medizinball",
+  "st": [
+   "Halte einen Medizinball mit gestreckten Armen über dem Kopf.",
+   "Führ ihn diagonal nach unten zur Außenseite eines Fußes und beuge dabei die Knie.",
+   "Heb ihn in einem Bogen wieder nach oben über die gegenüberliegende Schulter.",
+   "Wechsle die Seiten ab."
+  ]
+ },
+ "gf-med-ball-crunch": {
+  "n": "Crunch mit Medizinball",
+  "st": [
+   "Leg dich mit gebeugten Knien auf den Rücken und halte einen Medizinball gerade über der Brust.",
+   "Roll dich hoch und streck den Ball zur Decke.",
+   "Senk langsam ab.",
+   "Halte den Nacken entspannt."
+  ]
+ },
+ "gf-med-ball-figure-8": {
+  "n": "Achter mit Medizinball",
+  "st": [
+   "Setz dich zurückgelehnt hin, die Füße vom Boden gehoben, und halte einen Medizinball.",
+   "Führ den Ball in einer Acht unter einem Bein und über das andere hindurch.",
+   "Halte die Beine in Bewegung und die Brust aufrecht.",
+   "Wechsle nach der Hälfte die Richtung."
+  ]
+ },
+ "gf-med-ball-single-leg-v-up": {
+  "n": "Einbeiniger V-Up mit Medizinball",
+  "st": [
+   "Leg dich auf den Rücken und halte einen Medizinball über dem Kopf.",
+   "Heb ein gestrecktes Bein und den Oberkörper an und führ den Ball zum Fuß.",
+   "Senk dich wieder ab.",
+   "Wechsle die Beine ab."
+  ]
+ },
+ "gf-med-ball-toe-touches": {
+  "n": "Zehen berühren mit Medizinball",
+  "st": [
+   "Leg dich auf den Rücken, die Beine gestreckt zur Decke.",
+   "Halte einen Medizinball mit gestreckten Armen über der Brust.",
+   "Roll dich hoch und berühre mit dem Ball die Zehen.",
+   "Senk langsam ab."
+  ]
+ },
+ "gf-med-ball-v-up": {
+  "n": "V-Up mit Medizinball",
+  "st": [
+   "Leg dich flach hin und halte einen Medizinball über dem Kopf.",
+   "Heb Beine und Oberkörper gleichzeitig an und übergib den Ball an die Füße.",
+   "Senk dich ab und komm dann wieder hoch, um den Ball wieder in die Hände zu nehmen.",
+   "Beweg dich kontrolliert."
+  ]
+ },
+ "gf-med-ball-wood-chop": {
+  "n": "Holzhacker mit Medizinball",
+  "st": [
+   "Halte einen Medizinball über einer Schulter.",
+   "Geh in die Hocke und führ ihn quer über den Körper nach unten zur Außenseite des gegenüberliegenden Knies.",
+   "Drück dich zurück in die Ausgangsposition.",
+   "Beende den Satz und wechsle dann die Seite."
+  ]
+ },
+ "gf-split-squat-med-ball-slam": {
+  "n": "Split-Kniebeuge mit Medizinball-Slam",
+  "st": [
+   "Beginne stehend in Schrittstellung und halte einen Medizinball mit beiden Händen mittig vor der Brust.",
+   "Gib in der Hüfte nach, halte die Brust aufrecht und spring so hoch wie möglich.",
+   "Wechsle in der Luft den vorderen Fuß.",
+   "Gib bei der Landung in Hüfte und Knien nach und schmettere den Medizinball neben die Außenseite des vorderen Beins.",
+   "Fang den Medizinball beim Abprallen, spring gleichzeitig ab und wechsle in der Luft erneut das vordere Bein.",
+   "Gib in Hüfte und Knien nach und schmettere den Medizinball neben die Außenseite dieses Beins.",
+   "Vermeide: nicht in der Hüfte nachzugeben; die Brust beim Slam sinken zu lassen."
+  ]
+ },
+ "gf-rope-wave-lateral-lunge": {
+  "n": "Battle-Rope-Wellen mit seitlichem Ausfallschritt",
+  "st": [
+   "Beginne stehend, mit Blick zum Befestigungspunkt des Seils.",
+   "Mach einen Schritt nach vorn, die Hände seitlich am Körper, sodass das Seil außen an deinen Beinen entlangläuft.",
+   "Erzeuge kleine, abwechselnde Wellen im Seil, die bis zum Befestigungspunkt laufen.",
+   "Heb dazu einen Arm auf Schulterhöhe und schlag ihn schnell Richtung Boden, während der andere Arm auf Schulterhöhe kommt.",
+   "Mach einen großen Schritt zur Seite.",
+   "Sobald der Fuß den Boden berührt, beuge dich aus der Hüfte, das gegenüberliegende Bein bleibt gestreckt.",
+   "Senk die Hüfte ab, bis das Knie 90 Grad gebeugt ist, und halte dabei den Oberkörper aufrecht.",
+   "Die Zehen beider Füße zeigen nach vorn und beide Füße stehen flach am Boden.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in die Ausgangsposition.",
+   "Häufiger Fehler: - Die Wellen während des Ausfallschritts nicht weiterlaufen zu lassen - Die Brust während des Ausfallschritts sinken zu lassen."
+  ]
+ },
+ "gf-rope-wave-lunge": {
+  "n": "Battle-Rope-Wellen mit Ausfallschritt",
+  "st": [
+   "Beginne stehend, mit Blick zum Befestigungspunkt des Seils.",
+   "Mach einen Schritt nach vorn, die Hände seitlich am Körper, sodass das Seil außen an deinen Beinen entlangläuft.",
+   "Erzeuge kleine, abwechselnde Wellen im Seil, die bis zum Befestigungspunkt laufen.",
+   "Heb dazu einen Arm auf Schulterhöhe und schlag ihn schnell Richtung Boden, während der andere Arm auf Schulterhöhe kommt.",
+   "Sobald der Rhythmus der Wellen steht, mach einen Schritt nach hinten und geh mit aufrechter Brust in einen Ausfallschritt.",
+   "Richte dich ganz auf und wiederhole mit dem anderen Bein.",
+   "Häufiger Fehler: - Die Wellen während des Ausfallschritts nicht weiterlaufen zu lassen.",
+   "- Die Brust während des Ausfallschritts sinken zu lassen."
+  ]
+ },
+ "gf-rope-wave-split-squat": {
+  "n": "Battle-Rope-Wellen mit Split-Kniebeuge",
+  "st": [
+   "Beginne stehend, mit Blick zum Befestigungspunkt des Seils.",
+   "Mach einen Schritt nach vorn, die Hände seitlich am Körper, sodass das Seil außen an deinen Beinen entlangläuft.",
+   "Geh in eine weite Schrittstellung.",
+   "Erzeuge kleine, abwechselnde Wellen im Seil, die bis zum Befestigungspunkt laufen.",
+   "Heb dazu einen Arm auf Schulterhöhe und schlag ihn schnell Richtung Boden, während der andere Arm auf Schulterhöhe kommt.",
+   "Sobald der Rhythmus der Wellen steht, senk die Hüfte Richtung Boden, bis Hüfte und vorderes Knie 90 Grad gebeugt sind.",
+   "Drück die Hüfte aus der tiefen Position zurück in die Ausgangsposition und halte dabei den Rhythmus der Wellen im Seil.",
+   "Häufiger Fehler: - Die Wellen während der Kniebeuge nicht weiterlaufen zu lassen.",
+   "- Die Brust während des Ausfallschritts sinken zu lassen."
+  ]
+ },
+ "gf-rope-side-plank-spiral": {
+  "n": "Battle-Rope-Spiralen in der seitlichen Plank",
+  "st": [
+   "Halte ein Ende eines Battle Ropes und geh auf dem anderen Unterarm in die seitliche Plank.",
+   "Zeichne mit dem Seil Kreise und halte dabei die Hüfte oben.",
+   "Halte deinen Körper in einer geraden Linie.",
+   "Beende den Satz und wechsle dann die Seite."
+  ]
+ },
+ "gf-rope-side-plank-waves": {
+  "n": "Battle-Rope-Wellen in der seitlichen Plank",
+  "st": [
+   "Halte ein Ende eines Battle Ropes und geh auf dem anderen Unterarm in die seitliche Plank.",
+   "Mach schnelle Auf-und-ab-Wellen mit dem Seil.",
+   "Halte die Hüfte oben und ruhig.",
+   "Beende den Satz und wechsle dann die Seite."
+  ]
+ },
+ "gf-rope-kneeling-slam": {
+  "n": "Battle-Rope-Slam im Knien",
+  "st": [
+   "Knie dich mit Blick zum Befestigungspunkt hin und halte in jeder Hand ein Ende.",
+   "Heb beide Enden über den Kopf.",
+   "Schlag sie so kräftig wie möglich nach unten.",
+   "Wiederhole schnell, ohne dich nach hinten zu lehnen."
+  ]
+ },
+ "gf-rope-standing-slam": {
+  "n": "Battle-Rope-Slam",
+  "st": [
+   "Stell dich mit Blick zum Befestigungspunkt hin, in jeder Hand ein Ende des Seils, die Knie leicht gebeugt.",
+   "Heb beide Enden über den Kopf.",
+   "Schlag sie kräftig nach unten und geh dabei in eine Viertelkniebeuge.",
+   "Wiederhole schnell."
+  ]
+ },
+ "gf-sandbag-bent-over-row": {
+  "n": "Vorgebeugtes Rudern mit Sandsack",
+  "st": [
+   "Halte einen Sandsack an den Griffen und beuge dich mit flachem Rücken aus der Hüfte nach vorn.",
+   "Zieh den Sack zum Bauch und drück die Schulterblätter zusammen.",
+   "Senk kontrolliert ab.",
+   "Halte den Rücken die ganze Zeit flach."
+  ]
+ },
+ "gf-sandbag-balance-step-lunge": {
+  "n": "Ausfallschritt mit Balance und Sandsack",
+  "st": [
+   "Leg den Sandsack über die rechte oder linke Schulter, die Füße hüftbreit auseinander.",
+   "Mach mit dem Bein der Seite, auf der der Sandsack liegt, einen Ausfallschritt nach vorn, der vordere Fuß flach am Boden und das hintere Knie über dem Boden.",
+   "Drück dich aus dem tiefsten Punkt über den vorderen Fuß zurück in die Ausgangsposition, zieh dabei das vordere Knie auf Hüfthöhe und halte oben für eine Zählzeit von zwei.",
+   "Starte den nächsten Ausfallschritt aus dieser Position.",
+   "Vermeide: die Schultern nicht gerade zu halten; mit angehobenem Knie das Gleichgewicht zu verlieren; mit dem hinteren Knie den Boden zu berühren."
+  ]
+ },
+ "gf-sandbag-bear-hug-squat": {
+  "n": "Bear-Hug-Kniebeuge mit Sandsack",
+  "st": [
+   "Heb den Sandsack so auf, dass er senkrecht steht.",
+   "Schling die Arme um die Mitte des Sacks, sodass die Hälfte des Sandes in der oberen und die Hälfte in der unteren Hälfte eingeschlossen ist.",
+   "Zieh die Schultern nach hinten unten und die Ellbogen an die Rippen.",
+   "Senk die Hüfte Richtung Boden und versuche beim Absenken, die Füße nach außen zu drehen, was man auch „die Zeitung zerreißen“ nennt.",
+   "Halte die Brust aufrecht und die Füße flach am Boden.",
+   "Halte die Spannung im oberen Rücken und in den Armen, damit der Sand nicht von oben nach unten rutscht.",
+   "Sobald du am tiefsten Punkt deiner Kniebeuge bist, drück dich in den Boden und schieb die Hüfte zurück in die Ausgangsposition.",
+   "Vermeide: den Sand von oben nach unten rutschen zu lassen; die Brust sinken zu lassen; die Füße nicht flach zu halten; die Knie nach innen fallen zu lassen."
+  ]
+ },
+ "gf-sandbag-biceps-curl": {
+  "n": "Bizeps-Curl mit Sandsack",
+  "st": [
+   "Halte einen Sandsack an den Griffen, die Handflächen nach vorn und die Arme gestreckt.",
+   "Beuge ihn bis zur Brust hoch, die Ellbogen bleiben seitlich am Körper.",
+   "Senk langsam ab.",
+   "Hol keinen Schwung."
+  ]
+ },
+ "gf-sandbag-clean": {
+  "n": "Umsetzen mit Sandsack",
+  "st": [
+   "Beginne stehend, die Füße hüftbreit auseinander.",
+   "Geh in die Hocke, greif den Sandsack an den inneren Griffen und richte dich auf, sodass der Sack auf Höhe der Oberschenkelmitte hängt.",
+   "Beuge dich aus der Hüfte nach vorn, der Sandsack bleibt nah am Körper, bis du die maximale Spannung in Gesäß und Beinbeugern spürst.",
+   "Streck aus der tiefsten Position explosiv die Hüfte und zieh die Schultern hoch.",
+   "Sobald der Sack schwerelos wird, senk die Ellbogen und roll die Unterarme unter den Sack, sodass er unter dem Kinn liegt.",
+   "Vermeide: die Hüfte nicht einzusetzen; nur mit den Armen zu ziehen."
+  ]
+ },
+ "gf-sandbag-cyclone": {
+  "n": "Zyklon mit Sandsack",
+  "st": [
+   "Stell dich breitbeinig hin, der Sandsack liegt zwischen deinen Füßen am Boden.",
+   "Greif ihn, heb ihn an und schwing ihn im Kreis um deinen Kopf.",
+   "Bring ihn auf der anderen Seite wieder nach unten.",
+   "Wechsle die Richtung ab."
+  ]
+ },
+ "gf-sandbag-front-lunge": {
+  "n": "Ausfallschritt nach vorn mit Sandsack",
+  "st": [
+   "Setz den Sandsack in die Front-Rack-Position um, sodass er vorn auf den Schultern liegt.",
+   "Die Oberarme sind parallel zum Boden.",
+   "Stell dich aufrecht hin, Schultern, Hüfte, Knie und Sprunggelenke in einer geraden Linie.",
+   "Mach einen großen Schritt nach vorn und setz den vorderen Fuß flach auf den Boden, die Zehen zeigen nach vorn.",
+   "Sobald der Fuß flach am Boden ist, senk die Hüfte Richtung Boden, das vordere Knie bleibt über dem Sprunggelenk.",
+   "Das hintere Knie beugt sich auf 90 Grad und stoppt knapp über dem Boden.",
+   "Die Ferse des hinteren Fußes hebt sich.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in den Stand mit geschlossenen Füßen.",
+   "Vermeide: den vorderen Fuß nicht flach zu halten; die Brust sinken zu lassen; auf einer Linie zu treten."
+  ]
+ },
+ "gf-sandbag-front-squat": {
+  "n": "Frontkniebeuge mit Sandsack",
+  "st": [
+   "Setz den Sandsack in die Front-Rack-Position um, sodass er vorn auf den Schultern liegt.",
+   "Die Oberarme sind parallel zum Boden.",
+   "Stell dich aufrecht hin, Schultern, Hüfte, Knie und Sprunggelenke in einer geraden Linie.",
+   "Senk die Hüfte Richtung Boden und versuche beim Absenken, die Füße nach außen zu drehen, was man auch „die Zeitung zerreißen“ nennt.",
+   "Halte die Ellbogen parallel zum Boden, die Brust aufrecht und die Füße flach am Boden.",
+   "Dein Gewicht ist gleichmäßig über die Füße verteilt.",
+   "Sobald du am tiefsten Punkt deiner Kniebeuge bist, drück dich in den Boden und schieb die Hüfte zurück in die Ausgangsposition; achte darauf, dass die Füße flach am Boden bleiben und die Knie nicht nach innen fallen.",
+   "Vermeide: die Brust sinken zu lassen; die Ellbogen sinken zu lassen; die Füße nicht flach am Boden zu halten; die Knie nach innen fallen zu lassen."
+  ]
+ },
+ "gf-sandbag-good-morning": {
+  "n": "Good Morning mit Sandsack",
+  "st": [
+   "Geh sauber in die Hocke, greif den Sandsack im Neutralgriff (Handflächen zueinander) und richte dich auf, Füße, Hüfte und Schultern in einer geraden Linie.",
+   "Setz den Sandsack um, drück ihn über den Kopf und leg ihn hinter dem Kopf quer über Nacken- und Schultermuskulatur.",
+   "Die Ellbogen zeigen gerade nach unten zum Boden, die Schultern leicht nach hinten unten.",
+   "Beginne, indem du die Hüfte nach hinten schiebst, Kopf und Wirbelsäule bleiben neutral.",
+   "Der Sandsack liegt fest an der oberen Nackenmuskulatur an, nicht am Hals.",
+   "Sobald die Hüfte ihren natürlichen Endpunkt erreicht, schieb sie nach vorn und kehr in die Ausgangsposition zurück.",
+   "Vermeide: einen runden Rücken; die Knie zu stark zu beugen; dich weiter vorzubeugen, obwohl die Hüfte nicht mehr nach hinten geht."
+  ]
+ },
+ "gf-sandbag-kneeling-around-world": {
+  "n": "Around the World im Knien mit Sandsack",
+  "st": [
+   "Knie dich aufrecht hin und halte einen Sandsack vor der Brust.",
+   "Kreise ihn um deinen Kopf, die Hüfte bleibt ruhig.",
+   "Bring ihn wieder nach vorn.",
+   "Wechsle die Richtung ab."
+  ]
+ },
+ "gf-sandbag-lateral-drag": {
+  "n": "Seitliches Ziehen mit Sandsack",
+  "st": [
+   "Geh in die hohe Plank, ein Sandsack liegt neben einer Hand.",
+   "Greif mit der anderen Hand unter deinem Körper hindurch und zieh den Sack auf die andere Seite.",
+   "Wiederhole mit der anderen Hand.",
+   "Halte die Hüfte ruhig und waagerecht."
+  ]
+ },
+ "gf-sandbag-lateral-lunge": {
+  "n": "Seitlicher Ausfallschritt mit Sandsack",
+  "st": [
+   "Setz den Sandsack in die Front-Rack-Position um, sodass er vorn auf den Schultern liegt.",
+   "Die Oberarme sind parallel zum Boden.",
+   "Stell dich aufrecht hin, Schultern, Hüfte, Knie und Sprunggelenke in einer geraden Linie.",
+   "Mach einen großen Schritt zur Seite.",
+   "Sobald der Fuß den Boden berührt, beuge dich aus der Hüfte, das gegenüberliegende Bein bleibt gestreckt.",
+   "Senk die Hüfte ab, bis das Knie 90 Grad gebeugt ist, und halte dabei den Oberkörper aufrecht.",
+   "Die Zehen beider Füße zeigen nach vorn und beide Füße stehen flach am Boden.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in die Ausgangsposition.",
+   "Vermeide: die Zehen nach außen zu drehen; nicht beide Füße flach zu halten; die Brust sinken zu lassen."
+  ]
+ },
+ "gf-sandbag-overhead-lateral-lunge": {
+  "n": "Seitlicher Überkopf-Ausfallschritt mit Sandsack",
+  "st": [
+   "Geh sauber in die Hocke, greif den Sandsack an den äußeren Endgriffen und richte dich auf, Füße, Hüfte und Schultern in einer geraden Linie.",
+   "Die Füße sind hüftbreit auseinander, und du drückst den Sandsack über den Kopf.",
+   "Versuche, die Griffe auseinanderzuziehen, um Spannung im Sandsack aufzubauen und das Durchhängen zu begrenzen.",
+   "Mach einen großen Schritt zur Seite.",
+   "Sobald der Fuß den Boden berührt, beuge dich aus der Hüfte, das gegenüberliegende Bein bleibt gestreckt.",
+   "Senk die Hüfte ab, bis das Knie 90 Grad gebeugt ist, und halte dabei den Oberkörper aufrecht.",
+   "Die Zehen beider Füße zeigen nach vorn und beide Füße stehen flach am Boden.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in die Ausgangsposition.",
+   "Vermeide: den Sandsack in der Mitte durchhängen zu lassen; nicht beide Füße flach zu halten; die Brust sinken zu lassen."
+  ]
+ },
+ "gf-sandbag-overhead-squat": {
+  "n": "Überkopf-Kniebeuge mit Sandsack",
+  "st": [
+   "Setz den Sandsack so um, dass er oben auf deinen Fingerknöcheln liegt.",
+   "Drück den Sack über den Kopf, bis die Ellbogen durchgestreckt und die Bizeps auf Höhe der Ohren sind.",
+   "Senk die Hüfte Richtung Boden und versuche beim Absenken, die Füße nach außen zu drehen, was man auch „die Zeitung zerreißen“ nennt.",
+   "Halte die Brust aufrecht, die Füße flach am Boden und den Sandsack direkt über dem Kopf.",
+   "Sobald du am tiefsten Punkt deiner Kniebeuge bist, drück dich in den Boden und schieb die Hüfte zurück in die Ausgangsposition.",
+   "Vermeide: die Ellbogen nicht durchgestreckt zu halten; die Brust sinken zu lassen; die Füße nicht flach am Boden zu halten; die Knie nach innen fallen zu lassen; die Füße nach innen knicken zu lassen."
+  ]
+ },
+ "gf-sandbag-romanian-deadlift": {
+  "n": "Rumänisches Kreuzheben mit Sandsack",
+  "st": [
+   "Geh sauber in die Hocke, greif den Sandsack im Neutralgriff (Handflächen zueinander) und richte dich auf, Füße, Hüfte und Schultern in einer geraden Linie.",
+   "Die Füße sind hüftbreit auseinander und der Sandsack hängt auf Höhe der Oberschenkelmitte.",
+   "Schieb die Hüfte langsam nach hinten, während du den Sandsack Richtung Boden absenkst.",
+   "Die Schultern sind leicht über dem Sandsack, Kopf und Wirbelsäule in neutraler Position.",
+   "Setz die Hüftbeuge fort, bis die Hüfte ihren natürlichen Endpunkt erreicht.",
+   "Schieb die Hüfte schnell wieder nach vorn und kehr in die Ausgangsposition zurück.",
+   "Vermeide: einen runden Rücken; Schultern oder Hüfte zu verdrehen; die Hüfte vor dem Sack hochzubringen, statt dich als Einheit zu bewegen."
+  ]
+ },
+ "gf-sandbag-rotational-lunge": {
+  "n": "Ausfallschritt mit Rotation und Sandsack",
+  "st": [
+   "Geh sauber in die Hocke, greif den Sandsack im Neutralgriff (Handflächen zueinander) und richte dich auf, Füße, Hüfte und Schultern in einer geraden Linie.",
+   "Die Füße sind hüftbreit auseinander und der Sandsack hängt auf Höhe der Oberschenkelmitte.",
+   "Mach einen Schritt nach hinten in einen Ausfallschritt, der vordere Fuß bleibt flach und das hintere Knie berührt den Boden nicht.",
+   "Schwing den Sack beim Zurücktreten zur Außenseite des vorderen Beins.",
+   "Drück dich in einer Bewegung zurück in die Ausgangsposition, schwing den Sack auf Brusthöhe und führ ihn in den nächsten Ausfallschritt auf dem anderen Bein.",
+   "Vermeide: den Sandsack nicht aus der Hüfte anzutreiben; den Sandsack nicht unter Kontrolle zu haben."
+  ]
+ },
+ "gf-sandbag-shoulder-lunge": {
+  "n": "Ausfallschritt mit Sandsack auf der Schulter",
+  "st": [
+   "Leg den Sandsack über die rechte oder linke Schulter, die Füße hüftbreit auseinander.",
+   "Mach einen großen Schritt nach vorn und setz den vorderen Fuß flach auf den Boden, die Zehen zeigen nach vorn.",
+   "Sobald der Fuß flach am Boden ist, senk die Hüfte Richtung Boden, das vordere Knie bleibt über dem Sprunggelenk.",
+   "Das hintere Knie beugt sich auf 90 Grad und stoppt knapp über dem Boden.",
+   "Die Ferse des hinteren Fußes hebt sich.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in den Stand mit geschlossenen Füßen.",
+   "Vermeide: die Schultern nicht gerade zu halten; den vorderen Fuß nicht flach aufzusetzen; mit dem hinteren Knie den Boden zu berühren."
+  ]
+ },
+ "gf-sandbag-shoulder-squat": {
+  "n": "Kniebeuge mit Sandsack auf der Schulter",
+  "st": [
+   "Leg den Sandsack über die rechte oder linke Schulter, die Füße hüftbreit auseinander.",
+   "Senk die Hüfte Richtung Boden und versuche beim Absenken, die Füße nach außen zu drehen, was man auch „die Zeitung zerreißen“ nennt.",
+   "Halte die Brust aufrecht und die Füße flach am Boden.",
+   "Sobald du am tiefsten Punkt deiner Kniebeuge bist, drück dich in den Boden und schieb die Hüfte zurück in die Ausgangsposition.",
+   "Vermeide: die Schultern nicht gerade zu halten; die Brust sinken zu lassen; die Füße nicht flach am Boden zu halten; die Knie nach innen fallen zu lassen."
+  ]
+ },
+ "gf-sandbag-single-grip-row": {
+  "n": "Vorgebeugtes einhändiges Rudern mit Sandsack",
+  "st": [
+   "Halte einen Sandsack an einem Griff und beuge dich mit flachem Rücken aus der Hüfte nach vorn.",
+   "Zieh den Sack zur Hüfte.",
+   "Senk kontrolliert ab und widersteh der Verdrehung.",
+   "Beende den Satz und wechsle dann die Hand."
+  ]
+ },
+ "gf-sandbag-single-leg-deadlift": {
+  "n": "Einbeiniges Kreuzheben mit Sandsack",
+  "st": [
+   "Geh sauber in die Hocke, greif den Sandsack im Neutralgriff (Handflächen zueinander) und richte dich auf, Füße, Hüfte und Schultern in einer geraden Linie.",
+   "Aktiviere die Schultern, indem du sie nach hinten unten ziehst, der Sandsack hängt auf Höhe der Oberschenkelmitte.",
+   "Verlagere dein Gewicht auf das rechte oder linke Bein.",
+   "Löse das Knie leicht und beuge dich aus der Hüfte, während du das andere Bein waagerecht zum Boden anhebst.",
+   "Halte den Rücken flach, Schultern und Hüfte parallel zum Boden.",
+   "Sobald die Hüfte nicht weiter nach hinten geht, spann das Gesäß an und kehr in die Ausgangsposition zurück.",
+   "Vermeide: einen runden Rücken; Schultern oder Hüfte zu verdrehen; das Knie des Standbeins zu stark zu beugen."
+  ]
+ },
+ "gf-sandbag-standing-around-world": {
+  "n": "Around the World im Stehen mit Sandsack",
+  "st": [
+   "Stell dich aufrecht hin und halte einen Sandsack vor der Brust.",
+   "Kreise ihn um deinen Kopf, die Hüfte bleibt ruhig.",
+   "Bring ihn wieder nach vorn.",
+   "Wechsle die Richtung ab."
+  ]
+ },
+ "gf-sandbag-suitcase-lunge": {
+  "n": "Suitcase-Ausfallschritt mit Sandsack",
+  "st": [
+   "Greif den Sandsack mit einer Hand im Obergriff.",
+   "Je nach Sandsack-Marke musst du eventuell beide Griffe zur Mitte ziehen und den Sandsack dabei in der Mitte falten.",
+   "Mach einen großen Schritt nach vorn und setz den vorderen Fuß flach auf den Boden, die Zehen zeigen nach vorn.",
+   "Sobald der Fuß flach am Boden ist, senk die Hüfte Richtung Boden, das vordere Knie bleibt über dem Sprunggelenk.",
+   "Das hintere Knie beugt sich auf 90 Grad und stoppt knapp über dem Boden.",
+   "Die Ferse des hinteren Fußes hebt sich.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in den Stand mit geschlossenen Füßen.",
+   "Vermeide: die Schultern nicht gerade zu halten; den vorderen Fuß nicht flach aufzusetzen; mit dem hinteren Knie den Boden zu berühren."
+  ]
+ },
+ "gf-roll-calf": {
+  "n": "Waden mit der Faszienrolle",
+  "st": [
+   "Leg eine Faszienrolle unter deine Waden.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-roll-forearm": {
+  "n": "Unterarme ausrollen",
+  "st": [
+   "Leg eine Peanut-Rolle oder zwei zusammengeklebte Bälle unter deinen Unterarm.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-roll-glute": {
+  "n": "Gesäß mit der Faszienrolle",
+  "st": [
+   "Leg eine Faszienrolle unter dein Gesäß und leg den Knöchel dieser Seite über das andere Knie.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-roll-hamstring": {
+  "n": "Beinbeuger mit der Faszienrolle",
+  "st": [
+   "Leg eine Faszienrolle unter deine Beinbeuger.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-roll-it-band": {
+  "n": "Oberschenkelaußenseite mit der Faszienrolle",
+  "st": [
+   "Leg dich auf die Seite und leg eine Faszienrolle unter die Außenseite deines Oberschenkels.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-roll-lower-back": {
+  "n": "Unterer Rücken mit der Faszienrolle",
+  "st": [
+   "Leg eine Faszienrolle unter deinen unteren Rücken und umarme deine Knie.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-roll-quad": {
+  "n": "Quadrizeps mit der Faszienrolle",
+  "st": [
+   "Leg dich auf den Bauch und leg eine Faszienrolle unter deine Oberschenkel.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-roll-t-spine": {
+  "n": "Oberer Rücken mit der Faszienrolle",
+  "st": [
+   "Leg eine Faszienrolle unter deinen oberen Rücken, die Hände hinter dem Kopf.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-roll-triceps": {
+  "n": "Trizeps mit der Faszienrolle",
+  "st": [
+   "Leg dich auf die Seite und leg eine Faszienrolle unter die Rückseite deines Oberarms.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-roll-hip-flexor": {
+  "n": "Hüftbeuger ausrollen",
+  "st": [
+   "Leg dich auf den Bauch und leg eine Faszienrolle unter die Vorderseite deiner Hüfte.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-ball-roll-lats": {
+  "n": "Latissimus mit dem Massageball",
+  "st": [
+   "Leg dich auf die Seite und leg einen Lacrosse-Ball unter die Seite deines Rückens, unterhalb der Achsel.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-ball-roll-glute": {
+  "n": "Gesäß mit dem Massageball",
+  "st": [
+   "Leg im Sitzen einen Lacrosse-Ball unter dein Gesäß und beuge dich dann nach vorn.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-ball-roll-foot": {
+  "n": "Beinbeuger mit dem Massageball",
+  "st": [
+   "Leg im Sitzen einen Lacrosse-Ball unter die Rückseite deines Oberschenkels.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-stick-quad": {
+  "n": "Quadrizeps mit dem Massagestab",
+  "st": [
+   "Setz dich hin, leg einen Massagestab auf deinen Oberschenkel und drück ihn an.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-stick-shin": {
+  "n": "Schienbein mit dem Massagestab",
+  "st": [
+   "Setz dich hin, leg einen Massagestab auf dein Schienbein und drück ihn an.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-stick-hamstring": {
+  "n": "Beinbeuger mit dem Massagestab",
+  "st": [
+   "Knie dich hin, leg einen Massagestab an die Rückseite deines Oberschenkels und drück ihn an.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-stick-lower-back": {
+  "n": "Unterer Rücken mit dem Massagestab",
+  "st": [
+   "Setz dich hin, leg einen Massagestab an deinen unteren Rücken und drück ihn an.",
+   "Stütz dich mit Händen und Füßen ab und roll langsam über den Bereich auf und ab.",
+   "Halte an verspannten Stellen inne und atme ein paar Sekunden.",
+   "Roll 30 bis 60 Sekunden lang; meide Gelenke und Knochen."
+  ]
+ },
+ "gf-suspension-assisted-squat": {
+  "n": "Assistierte Kniebeuge am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt hin und lehn dich mit gestreckten Armen leicht zurück, die Füße hüftbreit auseinander.",
+   "Setz dich in eine tiefe Kniebeuge und nutze die Gurte, um im Gleichgewicht und aufrecht zu bleiben.",
+   "Drück dich über die Fersen nach oben.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-squat-to-press": {
+  "n": "Assistierte Kniebeuge mit Drücken am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt hin und halte die Griffe vor der Brust.",
+   "Geh in die Kniebeuge, richte dich dann auf und drück die Griffe beim Hochkommen über den Kopf.",
+   "Senk die Hände, während du in die nächste Kniebeuge gehst.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-balance-lunge": {
+  "n": "Balance-Ausfallschritt am Schlingentrainer",
+  "st": [
+   "Stell dich mit Blick zum Befestigungspunkt hin, der Schlingentrainer auf mittlerer Länge, die Arme seitlich gebeugt.",
+   "Bau Spannung im Schlingentrainer auf, indem du dich leicht zurücklehnst.",
+   "Mach mit einem Bein einen Schritt nach hinten und senk die Hüfte Richtung Boden.",
+   "Geh so tief, wie du kannst, aber nicht tiefer, als bis dein Oberschenkel parallel zum Boden ist.",
+   "Der hintere Fuß wird nicht auf den Boden gesetzt, sondern schwebt ein bis zwei Zoll (ca. 2–5 cm) darüber.",
+   "Drück dich aus der tiefen Position zurück in die Ausgangsposition.",
+   "Vermeide: die Brust sinken zu lassen; mit den Zehen des hinteren Beins den Boden zu berühren; die Hüfte nicht abzusenken."
+  ]
+ },
+ "gf-suspension-crossing-balance-lunge": {
+  "n": "Überkreuz-Balance-Ausfallschritt am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit gestreckten Armen und Blick zum Befestigungspunkt hin.",
+   "Setz ein Bein nach hinten und quer hinter das andere in einen Curtsy-Ausfallschritt und geh tief nach unten.",
+   "Drück dich über den vorderen Fuß hoch und wiederhole auf der anderen Seite.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-biceps-curl": {
+  "n": "Bizeps-Curl am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt hin und lehn dich zurück, die Arme gestreckt vor dir, die Handflächen nach oben.",
+   "Beuge die Hände zur Stirn, die Ellbogen bleiben hoch und ruhig.",
+   "Senk dich kontrolliert zurück, bis die Arme gestreckt sind.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-burpee": {
+  "n": "Burpee am Schlingentrainer",
+  "st": [
+   "Häng einen Fuß in die Fußschlaufe eines Schlingentrainers, mit dem Rücken zum Befestigungspunkt.",
+   "Geh in die Hocke, setz die Hände auf den Boden und spring mit dem freien Bein nach hinten in die Plank.",
+   "Mach einen Liegestütz, spring mit dem Bein wieder nach vorn und spring auf dem Standbein hoch.",
+   "Beende den Satz und wechsle dann das Bein."
+  ]
+ },
+ "gf-suspension-chest-press": {
+  "n": "Brustdrücken am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit dem Rücken zum Befestigungspunkt und lehn dich mit gestreckten Armen nach vorn, der Körper in einer Linie.",
+   "Senk die Brust zwischen die Griffe ab, indem du die Ellbogen beugst.",
+   "Drück dich zurück, bis die Arme gestreckt sind.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-clock-press": {
+  "n": "Uhrzeiger-Drücken am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit dem Rücken zum Befestigungspunkt und lehn dich mit gestreckten Armen nach vorn.",
+   "Öffne einen Arm wie einen Uhrzeiger zur Seite, während du den Körper absenkst; der andere Arm bleibt gestreckt.",
+   "Drück dich zurück zur Mitte und wiederhole zur anderen Seite.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-cossack-squat": {
+  "n": "Kosaken-Kniebeuge am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich breitbeinig mit Blick zum Befestigungspunkt hin.",
+   "Verlagere dein Gewicht zu einer Seite und setz dich tief in dieses Bein, das andere Bein bleibt gestreckt mit den Zehen nach oben.",
+   "Drück dich über die Mitte zur anderen Seite.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-curtsy-lunge": {
+  "n": "Curtsy-Ausfallschritt am Schlingentrainer",
+  "st": [
+   "Stell dich mit Blick zum Befestigungspunkt hin, der Schlingentrainer auf mittlerer Länge und die Arme seitlich gebeugt.",
+   "Bau Spannung im Schlingentrainer auf, indem du dich leicht zurücklehnst.",
+   "Mach mit einem Bein einen Schritt nach hinten und kreuz es hinter das Standbein.",
+   "Senk die Hüfte Richtung Boden und halte die Brust aufrecht.",
+   "Geh so tief, wie du kannst, aber nicht tiefer, als bis dein Oberschenkel parallel zum Boden ist.",
+   "Der hintere Fuß schwebt ein bis zwei Zoll (ca. 2–5 cm) über dem Boden.",
+   "Drück dich aus der tiefen Position zurück in die Ausgangsposition.",
+   "Vermeide: das Knie des Standbeins über die Zehen wandern zu lassen; die Brust sinken zu lassen; mit den Zehen des hinteren Fußes den Boden zu berühren."
+  ]
+ },
+ "gf-suspension-forward-lunge-hip-flexor": {
+  "n": "Ausfallschritt nach vorn mit Hüftbeuger-Dehnung am Schlingentrainer",
+  "st": [
+   "Stell dich mit dem Rücken zum Befestigungspunkt des Schlingentrainers hin.",
+   "Halte in jeder Hand einen Griff, die Handflächen nach vorn.",
+   "Mach mit dem rechten Bein einen Schritt nach vorn und geh in einen Ausfallschritt, das vordere Knie bleibt über dem Sprunggelenk.",
+   "Streck beim Schritt die linke Hand nach oben und drück gegen den Schlingentrainer.",
+   "Spann das Gesäß des linken Beins an, um die Dehnung zu verstärken.",
+   "Vermeide: Durchhang im Schlingentrainer; den vorderen Fuß nicht flach am Boden zu halten."
+  ]
+ },
+ "gf-suspension-half-kneeling-rollout": {
+  "n": "Rollout im Halbknien am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Knie dich mit dem Rücken zum Befestigungspunkt auf ein Knie, die Arme gestreckt vor dir mit den Griffen in den Händen.",
+   "Lehn dich nach vorn und lass die Arme über den Kopf steigen, der Körper bleibt vom Knie bis zum Kopf in einer Linie.",
+   "Zieh dich mit Bauch und Latissimus zurück in die Ausgangsposition.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-half-kneeling-y-fly": {
+  "n": "Y-Fly im Halbknien am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Knie dich mit Blick zum Befestigungspunkt auf ein Knie und lehn dich mit gestreckten Armen vor dir zurück.",
+   "Heb die Arme nach oben und außen zu einem Y und zieh dabei die Brust zum Befestigungspunkt.",
+   "Senk dich kontrolliert zurück.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-half-kneeling-split-squat": {
+  "n": "Split-Kniebeuge am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich in Schrittstellung mit Blick zum Befestigungspunkt hin, die Arme gestreckt.",
+   "Senk das hintere Knie Richtung Boden und halte die Brust aufrecht.",
+   "Drück dich über den vorderen Fuß hoch; beende den Satz und wechsle das Bein.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-high-row": {
+  "n": "Hohes Rudern am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt hin und lehn dich zurück, die Arme gestreckt vor dir auf Schulterhöhe, die Handflächen nach unten.",
+   "Zieh die Griffe zum Gesicht, die Ellbogen hoch und nach außen.",
+   "Senk dich zurück, bis die Arme gestreckt sind.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-hip-abduction": {
+  "n": "Hüftabduktion am Schlingentrainer",
+  "st": [
+   "Leg dich auf den Rücken, die Fersen in den Fußschlaufen eines Schlingentrainers.",
+   "Heb die Hüfte vom Boden, bis dein Körper eine gerade Linie bildet.",
+   "Öffne die Beine weit und führ sie dann wieder zusammen.",
+   "Halte die Hüfte die ganze Zeit oben."
+  ]
+ },
+ "gf-suspension-hip-drop": {
+  "n": "Hip Drop am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich seitlich zum Befestigungspunkt und halte die Griffe über dem Kopf.",
+   "Lass die Hüfte vom Befestigungspunkt weg nach außen sinken und dehne so die Körperseite.",
+   "Zieh die Hüfte wieder unter dich und richte dich auf.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-hip-hinge": {
+  "n": "Hüftbeuge am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt hin, die Arme gestreckt und leicht angehoben.",
+   "Schieb die Hüfte mit flachem Rücken nach hinten und lass die Arme über den Kopf steigen.",
+   "Schieb die Hüfte nach vorn und richte dich auf.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-single-leg-hip-hinge": {
+  "n": "Einbeinige Hüftbeuge am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt auf ein Bein, die Arme gestreckt.",
+   "Beuge dich aus der Hüfte nach vorn und streck das andere Bein nach hinten, bis dein Körper fast waagerecht ist.",
+   "Kehr in den Stand zurück; beende den Satz und wechsle das Bein.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-hip-press": {
+  "n": "Hüftheben am Schlingentrainer",
+  "st": [
+   "Leg dich auf den Rücken, die Fersen in den Fußschlaufen und die Knie gebeugt.",
+   "Drück die Fersen nach unten und heb die Hüfte, bis dein Körper von den Knien bis zu den Schultern gerade ist.",
+   "Senk langsam ab.",
+   "Lass die Arme zur Stabilisierung auf dem Boden."
+  ]
+ },
+ "gf-suspension-hamstring-curl": {
+  "n": "Beinbeuger-Curl am Schlingentrainer",
+  "st": [
+   "Leg dich auf den Rücken, die Fersen in den Fußschlaufen und die Beine gestreckt.",
+   "Heb die Hüfte und zieh dann die Fersen zum Gesäß.",
+   "Streck die Beine wieder, die Hüfte bleibt oben.",
+   "Beweg dich kontrolliert."
+  ]
+ },
+ "gf-suspension-incline-press": {
+  "n": "Schrägdrücken am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit dem Rücken zum Befestigungspunkt und lehn dich nach vorn, die Griffe hoch gehalten.",
+   "Senk dich ab, indem du die Ellbogen beugst, und drück schräg nach oben.",
+   "Drück dich zurück, bis die Arme gestreckt sind.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-jump-squat": {
+  "n": "Kniebeugesprung am Schlingentrainer",
+  "st": [
+   "Stell dich mit Blick zum Befestigungspunkt hin, die Füße hüftbreit und der Schlingentrainer auf mittlerer Länge.",
+   "Halte die Griffe mit den Handflächen nach innen, die Ellbogen seitlich gebeugt.",
+   "Bau Spannung im Schlingentrainer auf, indem du dich leicht zurücklehnst.",
+   "Senk die Hüfte Richtung Boden und versuche beim Absenken, die Füße nach außen zu drehen, was man auch „die Zeitung zerreißen“ nennt.",
+   "Halte die Brust aufrecht und die Füße flach am Boden.",
+   "Während du dich absenkst, steigen die Arme mit gebeugten Ellbogen nach oben.",
+   "Sobald du am tiefsten Punkt deiner Kniebeuge bist, drück dich in den Boden und spring so hoch wie möglich.",
+   "Gib in der Hüfte nach, um die Landung abzufangen, und halte die Bodenkontaktzeit so kurz wie möglich.",
+   "Vermeide: die Brust sinken zu lassen; nicht in der Hüfte nachzugeben, um die Landung abzufangen."
+  ]
+ },
+ "gf-suspension-long-torso-stretch": {
+  "n": "Lange Rumpfdehnung am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich seitlich zum Befestigungspunkt und halte beide Griffe über dem Kopf.",
+   "Kreuz das äußere Bein nach hinten und schieb die Hüfte weg, sodass entlang deiner Seite ein langer Bogen entsteht.",
+   "Halte die Position und wechsle dann die Seite.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-lunge": {
+  "n": "Ausfallschritt am Schlingentrainer",
+  "st": [
+   "Stell den Schlingentrainer auf mittlere Länge und in den Einzelgriff-Modus.",
+   "Stell dich mit dem Rücken zum Schlingentrainer, mit Blick weg vom Befestigungspunkt.",
+   "Setz einen Fuß in die Fußschlaufe, sodass nur ein Fuß am Boden steht.",
+   "Stell dich aufrecht hin, Füße, Hüfte und Schultern in einer geraden Linie.",
+   "Senk deinen Körper in einen Ausfallschritt, während du das aufgehängte Bein nach hinten schiebst.",
+   "Achte darauf, dass das Knie des Standbeins nicht über die Zehen hinausgeht.",
+   "Schwing die Arme abwechselnd wie beim Sprinten mit.",
+   "Vermeide: den Fuß des Standbeins nicht flach zu halten; die Brust sinken zu lassen; das aufgehängte Bein nicht nach hinten wandern zu lassen."
+  ]
+ },
+ "gf-suspension-lunge-hop": {
+  "n": "Ausfallschritt mit Sprung am Schlingentrainer",
+  "st": [
+   "Stell den Schlingentrainer auf mittlere Länge und in den Einzelgriff-Modus.",
+   "Stell dich mit dem Rücken zum Schlingentrainer, mit Blick weg vom Befestigungspunkt.",
+   "Setz einen Fuß in die Fußschlaufe, sodass nur ein Fuß am Boden steht.",
+   "Stell dich aufrecht hin, Füße, Hüfte und Schultern in einer geraden Linie.",
+   "Senk deinen Körper in einen Ausfallschritt, während du das aufgehängte Bein nach hinten schiebst.",
+   "Achte darauf, dass das Knie des Standbeins nicht über die Zehen hinausgeht.",
+   "Schwing die Arme abwechselnd wie beim Sprinten mit.",
+   "Drück dich aus der tiefen Position mit dem vorderen Bein ab und versuche, so hoch wie möglich zu springen.",
+   "Vermeide: die Brust sinken zu lassen; bei der Landung nicht in Hüfte und Knie nachzugeben."
+  ]
+ },
+ "gf-suspension-mid-row": {
+  "n": "Rudern am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt hin und lehn dich mit gestreckten Armen zurück, die Handflächen nach innen.",
+   "Zieh deine Brust zu den Griffen hoch und drück dabei die Schulterblätter zusammen.",
+   "Senk dich zurück, bis die Arme gestreckt sind.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-overhead-back-extension": {
+  "n": "Überkopf-Rückenstrecken am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt hin und lehn dich mit gestreckten Armen zurück.",
+   "Zieh die gestreckten Arme über den Kopf und bring deinen Körper in eine aufrechte Position.",
+   "Senk dich langsam zurück.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-pendulum": {
+  "n": "Pendel am Schlingentrainer",
+  "st": [
+   "Setz die Füße in die Fußschlaufen und halte die hohe Plank, die Hände unter den Schultern.",
+   "Schwing die Beine zu einer Seite und zurück, dann zur anderen Seite.",
+   "Halte die Hüfte waagerecht und die Arme gestreckt.",
+   "Beweg dich kontrolliert."
+  ]
+ },
+ "gf-suspension-power-pull": {
+  "n": "Power Pull am Schlingentrainer",
+  "st": [
+   "Stell dich mit Blick zum Befestigungspunkt hin, halte einen Griff mit einer Hand und lehn dich zurück.",
+   "Lass den freien Arm nach hinten greifen und dreh deinen Körper offen Richtung Boden.",
+   "Zieh dich hoch und dreh dich zurück zum Befestigungspunkt, während die freie Hand nach vorn greift.",
+   "Beende den Satz und wechsle dann die Hand."
+  ]
+ },
+ "gf-suspension-assisted-pull-up": {
+  "n": "Assistierter Klimmzug am Schlingentrainer",
+  "st": [
+   "Stell die Gurte tief ein, setz dich darunter und halte die Griffe mit gestreckten Armen.",
+   "Zieh deine Brust zwischen die Griffe hoch und hilf dabei so wenig wie möglich mit den Beinen.",
+   "Senk dich langsam ab, bis die Arme gestreckt sind.",
+   "Halte die Schultern unten."
+  ]
+ },
+ "gf-suspension-resisted-torso-rotation": {
+  "n": "Rumpfrotation gegen Widerstand am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich seitlich zum Befestigungspunkt und halte beide Griffe mit gestreckten Armen vor der Brust.",
+   "Dreh den Oberkörper vom Befestigungspunkt weg und zieh dich dann zurück zur Mitte.",
+   "Beende den Satz und wechsle dann die Seite.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-reverse-lunge": {
+  "n": "Ausfallschritt nach hinten am Schlingentrainer",
+  "st": [
+   "Stell dich mit Blick zum Befestigungspunkt hin, der Schlingentrainer auf mittlerer Länge, die Arme seitlich gebeugt.",
+   "Bau Spannung im Schlingentrainer auf, indem du dich leicht zurücklehnst.",
+   "Mach einen großen Schritt nach hinten, der vordere Fuß bleibt flach am Boden und die Zehen zeigen nach vorn.",
+   "Sobald der Fußballen des hinteren Beins den Boden berührt, senk die Hüfte ab, das vordere Knie bleibt über dem Sprunggelenk.",
+   "Das hintere Knie beugt sich auf 90 Grad und stoppt knapp über dem Boden.",
+   "Drück dich aus der tiefen Position in einer Bewegung zurück in die Ausgangsposition.",
+   "Vermeide: aus der tiefen Position zu stark am Schlingentrainer zu ziehen; den vorderen Fuß nicht flach zu halten."
+  ]
+ },
+ "gf-suspension-single-arm-row": {
+  "n": "Einarmiges Rudern am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt hin, halte einen Griff und lehn dich mit gestrecktem Arm zurück.",
+   "Zieh deinen Körper hoch und halte Hüfte und Schultern gerade.",
+   "Senk dich langsam zurück; beende den Satz und wechsle die Hand.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-single-leg-jump-squat": {
+  "n": "Einbeiniger Kniebeugesprung am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt auf ein Bein.",
+   "Geh auf dem Standbein in die Kniebeuge und spring explosiv hoch.",
+   "Lande weich auf demselben Bein; beende den Satz und wechsle das Bein.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-single-leg-squat": {
+  "n": "Einbeinige Kniebeuge am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit Blick zum Befestigungspunkt auf ein Bein, das andere nach vorn gestreckt.",
+   "Setz dich auf dem Standbein langsam so tief wie möglich.",
+   "Drück dich hoch in den Stand; beende den Satz und wechsle das Bein.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-speed-skater": {
+  "n": "Eisschnellläufer am Schlingentrainer",
+  "st": [
+   "Stell dich mit Blick zum Befestigungspunkt hin, der Schlingentrainer auf mittlerer Länge und die Arme seitlich gebeugt.",
+   "Bau Spannung im Schlingentrainer auf, indem du dich leicht zurücklehnst.",
+   "Balanciere auf einem Bein und spring so weit wie möglich zur Seite, kreuz das andere Bein hinter das Landebein und gib in Hüfte und Knien nach, um den Aufprall abzufangen.",
+   "Halte die Brust aufrecht und spring direkt nach der Landung in die entgegengesetzte Richtung.",
+   "Vermeide: die Brust sinken zu lassen; zu lange am Boden zu bleiben; beim Aufprall nicht in Hüfte und Knien nachzugeben."
+  ]
+ },
+ "gf-suspension-spiderman-push-up": {
+  "n": "Spiderman-Liegestütz am Schlingentrainer",
+  "st": [
+   "Setz die Füße in die Fußschlaufen und beginne in der Liegestützposition.",
+   "Während du dich in den Liegestütz absenkst, zieh ein Knie zum Ellbogen derselben Seite.",
+   "Drück dich hoch, bring das Bein zurück und wiederhole auf der anderen Seite.",
+   "Halte die Hüfte waagerecht."
+  ]
+ },
+ "gf-suspension-split-fly": {
+  "n": "Split-Fly am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit dem Rücken zum Befestigungspunkt und lehn dich mit gestreckten Armen nach vorn.",
+   "Öffne einen Arm zur Seite, während der andere vorn bleibt, und senk dabei die Brust ab.",
+   "Bring den Arm zurück und wiederhole zur anderen Seite.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-split-squat-m-fly": {
+  "n": "Split-Kniebeuge mit M-Fly am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich in Schrittstellung mit Blick zum Befestigungspunkt hin und lehn dich mit gestreckten Armen zurück.",
+   "Geh in eine Split-Kniebeuge und zieh dabei die Ellbogen nach hinten unten zu einem M.",
+   "Richte dich auf und streck die Arme; beende den Satz und wechsle das Bein.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-split-squat-t-fly": {
+  "n": "Split-Kniebeuge mit T-Fly am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich in Schrittstellung mit Blick zum Befestigungspunkt hin und lehn dich mit gestreckten Armen zurück.",
+   "Geh in eine Split-Kniebeuge und öffne dabei die gestreckten Arme seitlich zu einem T.",
+   "Richte dich auf und führ die Arme wieder zusammen; beende den Satz und wechsle das Bein.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-split-squat-y-fly": {
+  "n": "Split-Kniebeuge mit Y-Fly am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich in Schrittstellung mit Blick zum Befestigungspunkt hin und lehn dich mit gestreckten Armen zurück.",
+   "Geh in eine Split-Kniebeuge und heb dabei die gestreckten Arme über den Kopf zu einem Y.",
+   "Richte dich auf und senk die Arme; beende den Satz und wechsle das Bein.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-squat": {
+  "n": "Kniebeuge am Schlingentrainer",
+  "st": [
+   "Stell dich mit Blick zum Befestigungspunkt hin, die Füße hüftbreit und der Schlingentrainer auf mittlerer Länge.",
+   "Halte die Griffe mit den Handflächen nach innen, die Ellbogen seitlich gebeugt.",
+   "Bau Spannung im Schlingentrainer auf, indem du dich leicht zurücklehnst.",
+   "Senk die Hüfte Richtung Boden und versuche beim Absenken, die Füße nach außen zu drehen, was man auch „die Zeitung zerreißen“ nennt.",
+   "Halte die Brust aufrecht und die Füße flach am Boden.",
+   "Während du dich absenkst, steigen die Arme mit gebeugten Ellbogen nach oben.",
+   "Sobald du am tiefsten Punkt deiner Kniebeuge bist, drück dich in den Boden und schieb die Hüfte zurück in die Ausgangsposition.",
+   "Vermeide: die Brust sinken zu lassen; die Füße nicht flach zu halten; Durchhang im Schlingentrainer."
+  ]
+ },
+ "gf-suspension-step-back-lunge": {
+  "n": "Rückwärts-Ausfallschritt am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit gestreckten Armen und Blick zum Befestigungspunkt hin.",
+   "Setz einen Fuß nach hinten und geh in einen Ausfallschritt.",
+   "Drück dich über den vorderen Fuß zurück nach oben; wechsle die Beine ab.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-supine-plank": {
+  "n": "Rückwärtige Plank am Schlingentrainer",
+  "st": [
+   "Leg dich auf den Rücken, die Fersen in den Fußschlaufen und die Arme auf dem Boden.",
+   "Heb die Hüfte, bis dein Körper von den Fersen bis zu den Schultern gerade ist.",
+   "Halte die Position, ohne die Hüfte durchhängen zu lassen.",
+   "Senk langsam ab."
+  ]
+ },
+ "gf-suspension-t-spine-rotation": {
+  "n": "BWS-Rotation am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich seitlich zum Befestigungspunkt, halte einen Griff mit der näheren Hand und lehn dich zurück.",
+   "Führ den anderen Arm unten quer hindurch, dreh dich dann auf und streck ihn nach oben und hinten.",
+   "Folge deiner Hand mit den Augen; beende den Satz und wechsle die Seite.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-triceps-press": {
+  "n": "Trizepsdrücken am Schlingentrainer",
+  "st": [
+   "Stell die Gurte des Schlingentrainers auf die richtige Länge ein und halte beide Griffe.",
+   "Stell dich mit dem Rücken zum Befestigungspunkt und lehn dich mit gestreckten Armen auf Schulterhöhe nach vorn.",
+   "Beuge nur die Ellbogen und führ die Hände zur Stirn.",
+   "Streck die Arme, um dich wieder hochzudrücken.",
+   "Halte die Gurte die ganze Zeit gespannt; geh mit den Füßen näher heran oder weiter weg, um die Schwierigkeit anzupassen."
+  ]
+ },
+ "gf-suspension-v-sit": {
+  "n": "V-Sitz am Schlingentrainer",
+  "st": [
+   "Leg dich auf den Rücken, die Fersen in den Fußschlaufen.",
+   "Heb den Oberkörper an und streck die Hände zu den Füßen, sodass ein V entsteht.",
+   "Senk dich langsam wieder ab.",
+   "Halte die Beine gestreckt."
+  ]
+ },
+ "gf-suspension-abducted-lunge": {
+  "n": "Abduzierter Ausfallschritt am Schlingentrainer",
+  "st": [
+   "Stell den Schlingentrainer auf mittlere Länge und in den Einzelgriff-Modus.",
+   "Stell dich mit der rechten oder linken Schulter zum Befestigungspunkt.",
+   "Setz den inneren Fuß in die Fußschlaufe.",
+   "Stabilisiere deinen Oberkörper, indem du die Arme vor dir ausstreckst und die Handflächen isometrisch gegeneinanderdrückst.",
+   "Schieb das aufgehängte Bein zur Seite und senk die Hüfte Richtung Boden, bis das vordere Knie 90 Grad gebeugt ist.",
+   "Drück die Hüfte aus der tiefen Position zurück in die Ausgangsposition und bring das aufgehängte Bein zurück in die neutrale Position.",
+   "Vermeide: den Fuß des Standbeins nicht flach zu halten; die Brust sinken zu lassen."
+  ]
+ },
+ "gf-suspension-active-straight-leg-raise": {
+  "n": "Aktives gestrecktes Beinheben am Schlingentrainer",
+  "st": [
+   "Stell den Schlingentrainer in den Einzelgriff-Modus.",
+   "Leg dich flach auf den Boden und setz den rechten Fuß in die Fußschlaufe des Schlingentrainers.",
+   "Rutsch mit dem Körper nach unten, bis das Bein im Schlingentrainer gestreckt ist und du eine Dehnung im Beinbeuger spürst.",
+   "Drück die Hände in den Boden und spann die Bauchmuskeln an.",
+   "Heb das freie Bein so hoch wie möglich, während beide Beine vollständig gestreckt bleiben und die Hüfte Kontakt zum Boden hält.",
+   "Halte für eine Zählzeit von 2 und kehr in die Ausgangsposition zurück.",
+   "Vermeide: die Hüfte vom Boden abzuheben; das freie Bein nach außen kippen zu lassen."
+  ]
+ },
+ "gf-walking-plank": {
+  "n": "Plank Walk-out",
+  "st": [
+   "Stell dich aufrecht hin, beuge dich dann nach vorn und setz die Hände auf den Boden.",
+   "Wandere mit den Händen nach vorn, bis du in der hohen Plank bist.",
+   "Wandere mit ihnen zurück zu den Füßen und richte dich auf.",
+   "Halte die Beine so gestreckt wie möglich."
+  ]
+ },
+ "gf-wall-ball": {
+  "n": "Wall Ball",
+  "st": [
+   "Stell dich mit Blick zu einer Wand hin und halte einen Medizinball vor der Brust.",
+   "Geh in die Kniebeuge, richte dich dann explosiv auf und wirf den Ball nach oben gegen ein Ziel an der Wand.",
+   "Fang ihn und geh direkt in die nächste Kniebeuge.",
+   "Halte die Brust aufrecht."
+  ]
+ },
+ "gf-warrior-stretch": {
+  "n": "World's Greatest Stretch",
+  "st": [
+   "Mach einen Schritt nach vorn in einen tiefen Ausfallschritt und setz beide Hände innen neben dem vorderen Fuß auf den Boden.",
+   "Senk den Ellbogen derselben Seite Richtung Innenseite des vorderen Fußes.",
+   "Dreh dich auf und streck diesen Arm zur Decke, folge ihm mit den Augen.",
+   "Kehr zurück und wechsle mit einem Schritt zur anderen Seite."
+  ]
+ },
+ "gf-wide-outs": {
+  "n": "Kniebeuge-Wide-Outs",
+  "st": [
+   "Beginne in einer Viertelkniebeuge mit geschlossenen Füßen, die Hände vor der Brust.",
+   "Spring mit den Füßen weit auseinander und lande in einer tieferen Kniebeuge.",
+   "Spring wieder zusammen und wiederhole schnell.",
+   "Bleib die ganze Zeit tief."
+  ]
+ }
+}

@@ -41,11 +41,18 @@ public final class GymStore {
     /// Bumped on every change, for screens that read the profile through `pick`.
     public private(set) var revision = 0
     public private(set) var lastError: String?
+    /// The language the engine's text is in (see `followSystemLanguage`).
+    public private(set) var language = LanguageState.english
+
+    /// Posted (object: the store) after the engine switched language, for caches of engine text.
+    public static let languageDidChange = Notification.Name("GymStore.languageDidChange")
 
     @ObservationIgnored private let engine: Engine
     @ObservationIgnored private let storage: StateStorage
     @ObservationIgnored private var saveTask: Task<Void, Never>?
     @ObservationIgnored private let saveDelay: Duration
+    @ObservationIgnored private var followsSystemLanguage = false
+    @ObservationIgnored private var localeObserver: NSObjectProtocol?
 
     public init(storage: StateStorage, engine: Engine = .shared, saveDelay: Duration = .milliseconds(400)) {
         self.storage = storage
@@ -98,7 +105,42 @@ public final class GymStore {
     /// Replaces the whole profile (an openGym backup being restored).
     public func replaceProfile(json: String) throws {
         _ = try engine.call("actions", "load", [json], as: Bool.self)
+        // A restored backup may carry a language of its own (openGym's `lang`).
+        if followsSystemLanguage { applyLanguage() }
         changed()
+    }
+
+    /* ------------------------------ language ------------------------------ */
+
+    private struct LanguageChoice: Decodable { var lang: String; var pack: String?; var showEn: Bool; var enOnly: Bool }
+
+    /// Puts the engine in the device's language (or the one the profile chose, for an openGym
+    /// profile that picked one) and follows the device when its language changes.
+    public func followSystemLanguage() {
+        followsSystemLanguage = true
+        applyLanguage()
+        guard localeObserver == nil else { return }
+        localeObserver = NotificationCenter.default.addObserver(
+            forName: NSLocale.currentLocaleDidChangeNotification, object: nil, queue: .main
+        ) { [weak self] _ in
+            MainActor.assumeIsolated { self?.applyLanguage() }
+        }
+    }
+
+    /// Applies `system` (one of `EngineLanguage.supported`; the device's by default), unless the
+    /// profile chose its own language.
+    public func applyLanguage(system: String? = nil) {
+        do {
+            let choice = try engine.call("language", "resolve", [system ?? EngineLanguage.device], as: LanguageChoice.self)
+            language = try engine.setLanguage(choice.lang, pack: choice.pack, showEnglish: choice.showEn, englishOnly: choice.enOnly)
+            Terms.replace((try? engine.call("library", "labels", as: [String: String].self)) ?? [:])
+        } catch {
+            lastError = "\(error)"
+            return
+        }
+        refresh()
+        revision &+= 1
+        NotificationCenter.default.post(name: Self.languageDidChange, object: self)
     }
 
     public func beginWorkout(routineIds: [String], bodyWeight: Double?, freestyleName: String) {

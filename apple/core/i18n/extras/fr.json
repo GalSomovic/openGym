@@ -1,0 +1,2611 @@
+{
+ "gf-squat": {
+  "n": "squat au poids du corps",
+  "st": [
+   "Tiens-toi debout, les pieds écartés environ à la largeur des épaules, les pointes légèrement tournées vers l'extérieur.",
+   "Pousse les hanches vers l'arrière et fléchis les genoux en gardant la poitrine relevée et les talons au sol ; tends les bras devant toi pour l'équilibre.",
+   "Descends jusqu'à ce que tes cuisses soient au moins parallèles au sol, les genoux dans l'axe des orteils.",
+   "Pousse sur tout le pied pour te relever, en contractant les fessiers en haut."
+  ]
+ },
+ "gf-plank": {
+  "n": "planche",
+  "st": [
+   "Prends appui sur les avant-bras, les coudes directement sous les épaules.",
+   "Recule les pieds pour que ton corps forme une ligne droite de la tête aux talons.",
+   "Gaine tes abdominaux et contracte les fessiers ; ne laisse pas les hanches s'affaisser ni remonter.",
+   "Respire régulièrement et tiens la position pendant le temps prévu."
+  ]
+ },
+ "gf-bulgarian-split-squat": {
+  "n": "squat bulgare",
+  "st": [
+   "Place-toi à une grande enjambée devant un banc et pose le dessus du pied arrière dessus.",
+   "Garde la poitrine relevée et descends verticalement jusqu'à ce que la cuisse avant soit à peu près parallèle au sol.",
+   "Garde le genou avant au-dessus du pied et la majeure partie du poids sur la jambe avant.",
+   "Pousse sur le talon avant pour te relever. Termine toutes les répétitions, puis change de jambe."
+  ]
+ },
+ "gf-reverse-lunge": {
+  "n": "fente arrière",
+  "st": [
+   "Tiens-toi bien droit, les pieds écartés à la largeur des hanches.",
+   "Recule un pied et descends jusqu'à ce que les deux genoux soient fléchis à environ 90 degrés, le genou arrière juste au-dessus du sol.",
+   "Garde le buste droit et le genou avant au-dessus de la cheville.",
+   "Pousse sur le talon avant pour ramener le pied arrière vers l'avant et te relever. Alterne les jambes."
+  ]
+ },
+ "gf-wall-sit": {
+  "n": "chaise contre le mur",
+  "st": [
+   "Tiens-toi dos au mur, les pieds environ 60 centimètres devant toi.",
+   "Glisse le long du mur jusqu'à ce que tes cuisses soient parallèles au sol et tes genoux au-dessus des chevilles.",
+   "Garde le dos bien à plat contre le mur et le poids sur les talons.",
+   "Tiens pendant le temps prévu en respirant régulièrement, puis remonte en glissant."
+  ]
+ },
+ "gf-step-up": {
+  "n": "montée sur box",
+  "st": [
+   "Place-toi face à une box ou une marche solide, à peu près à hauteur du genou.",
+   "Pose tout le pied sur la box et pousse sur ce talon pour monter dessus.",
+   "Ramène l'autre pied et tiens-toi bien droit en haut.",
+   "Redescends d'abord avec la jambe arrière, puis avec la jambe d'appui. Répète, puis change de jambe d'appui."
+  ]
+ },
+ "gf-dead-hang": {
+  "n": "suspension passive",
+  "st": [
+   "Saisis une barre de traction en pronation, les mains écartées environ à la largeur des épaules.",
+   "Suspends-toi, les bras tendus et les pieds décollés du sol.",
+   "Garde les épaules actives, sans les hausser vers les oreilles, et le corps immobile.",
+   "Tiens pendant le temps prévu, puis redescends."
+  ]
+ },
+ "gf-negative-pull-up": {
+  "n": "traction négative",
+  "st": [
+   "Saute ou monte sur un support pour avoir le menton au-dessus de la barre, tenue en pronation.",
+   "Tiens la position haute un instant, la poitrine relevée.",
+   "Descends aussi lentement que possible, en trois à cinq secondes, jusqu'à avoir les bras tendus.",
+   "Redescends au sol, replace-toi et recommence."
+  ]
+ },
+ "gf-toes-to-bar": {
+  "n": "toes to bar",
+  "st": [
+   "Suspends-toi à une barre de traction, les bras tendus.",
+   "Gaine tes abdominaux et lève les jambes tendues, en poussant la barre vers le bas avec les bras tendus.",
+   "Monte les orteils jusqu'à toucher la barre entre tes mains.",
+   "Redescends les jambes de façon contrôlée, sans balancer."
+  ]
+ },
+ "gf-jumping-jack": {
+  "n": "jumping jack",
+  "st": [
+   "Tiens-toi bien droit, les pieds joints et les bras le long du corps.",
+   "Saute en écartant les pieds plus largement que les épaules tout en levant les bras sur les côtés jusqu'au-dessus de la tête.",
+   "Reviens en sautant à la position de départ, pieds joints et bras baissés.",
+   "Garde un rythme régulier et réceptionne-toi en douceur sur l'avant des pieds."
+  ]
+ },
+ "gf-high-knees": {
+  "n": "montées de genoux",
+  "st": [
+   "Tiens-toi bien droit, les pieds écartés à la largeur des hanches.",
+   "Cours sur place en montant chaque genou à hauteur de hanche.",
+   "Balance les bras au rythme des jambes et reste sur l'avant des pieds.",
+   "Garde la poitrine relevée et le tronc gainé pendant le temps prévu."
+  ]
+ },
+ "gf-pike-push-up": {
+  "n": "pompe pike",
+  "st": [
+   "Pars en position de pompe, puis rapproche les pieds et monte les hanches pour que ton corps forme un V inversé.",
+   "Garde les jambes aussi tendues que possible et la tête entre les bras.",
+   "Fléchis les coudes pour descendre le sommet de la tête vers le sol, un peu devant les mains.",
+   "Pousse pour revenir bras tendus. Garde les hanches hautes tout au long du mouvement."
+  ]
+ },
+ "gf-lying-leg-raise": {
+  "n": "relevé de jambes allongé",
+  "st": [
+   "Allonge-toi sur le dos, les jambes tendues et les mains le long du corps ou sous les hanches.",
+   "Plaque le bas du dos au sol et lève les jambes tendues jusqu'à ce qu'elles pointent vers le plafond.",
+   "Redescends-les lentement jusqu'à ce qu'elles flottent juste au-dessus du sol, sans cambrer le dos.",
+   "Répète pour le nombre de répétitions prévu."
+  ]
+ },
+ "gf-hollow-hold": {
+  "n": "hollow body hold",
+  "st": [
+   "Allonge-toi sur le dos, les bras tendus au-dessus de la tête et les jambes jointes.",
+   "Plaque le bas du dos au sol et décolle les épaules, les bras et les jambes de quelques centimètres.",
+   "Ton corps forme une légère courbe comme une banane ; garde le bas du dos au sol tout le temps.",
+   "Tiens pendant le temps prévu en respirant régulièrement."
+  ]
+ },
+ "gf-bird-dog": {
+  "n": "bird dog",
+  "st": [
+   "Mets-toi à quatre pattes, les mains sous les épaules et les genoux sous les hanches.",
+   "Gaine le tronc et tends un bras vers l'avant tout en étendant la jambe opposée droit vers l'arrière.",
+   "Tiens un instant, le dos plat et les hanches à niveau.",
+   "Reviens à quatre pattes et change de côté."
+  ]
+ },
+ "gf-hand-release-push-up": {
+  "n": "pompe avec décollé des mains",
+  "st": [
+   "Pars en planche haute, les mains sous les épaules et le corps bien aligné.",
+   "Descends complètement jusqu'à ce que la poitrine, les hanches et les cuisses touchent le sol.",
+   "Décolle les mains du sol et écarte les bras sur les côtés en T, puis ramène-les sous les épaules.",
+   "Pousse pour revenir en planche en gardant le corps bien droit. Cela compte pour une répétition."
+  ]
+ },
+ "gf-side-plank": {
+  "n": "planche latérale",
+  "st": [
+   "Allonge-toi sur le côté, les jambes tendues et superposées, en appui sur l'avant-bras, le coude sous l'épaule.",
+   "Soulève les hanches pour que ton corps forme une ligne droite de la tête aux pieds.",
+   "Garde les hanches hautes et la main du dessus sur la hanche ou tendue vers le haut.",
+   "Tiens pendant le temps prévu, puis change de côté."
+  ]
+ },
+ "gf-v-up": {
+  "n": "v-up",
+  "st": [
+   "Allonge-toi sur le dos, les bras tendus au-dessus de la tête et les jambes tendues.",
+   "En un seul mouvement, lève les jambes et le haut du corps et tends les mains vers les orteils, en équilibre sur les fesses.",
+   "Redescends de façon contrôlée sans laisser les pieds ni les épaules reposer au sol.",
+   "Répète pour le nombre de répétitions prévu."
+  ]
+ },
+ "gf-bicycle-crunch": {
+  "n": "crunch vélo",
+  "st": [
+   "Allonge-toi sur le dos, les mains posées légèrement derrière la tête et les épaules décollées.",
+   "Amène un genou vers la poitrine tout en tendant l'autre jambe près du sol.",
+   "Pivote le buste pour amener le coude opposé vers le genou fléchi.",
+   "Change de côté dans un mouvement de pédalage fluide."
+  ]
+ },
+ "gf-superman": {
+  "n": "superman",
+  "st": [
+   "Allonge-toi sur le ventre, les bras tendus au-dessus de la tête et les jambes tendues.",
+   "Contracte les fessiers et soulève une jambe tendue et le bras opposé de quelques centimètres du sol.",
+   "Tiens un instant, redescends de façon contrôlée, puis soulève l'autre jambe et l'autre bras ; continue en alternant.",
+   "Garde les hanches au sol et la nuque allongée. Plus facile : pose le front sur les mains et soulève une jambe à la fois. Plus difficile : soulève les deux bras et les deux jambes ensemble."
+  ]
+ },
+ "gf-sit-to-stand": {
+  "n": "assis-debout",
+  "st": [
+   "Assieds-toi vers l'avant d'une chaise solide, les pieds à plat et écartés à la largeur des hanches, les bras croisés ou tendus devant toi.",
+   "Penche la poitrine vers l'avant et lève-toi en poussant sur tout le pied, sans t'aider des mains si possible.",
+   "Redresse-toi complètement, puis rassieds-toi lentement et de façon contrôlée.",
+   "Au début, aide-toi des accoudoirs si nécessaire ; essaie d'en avoir de moins en moins besoin au fil des semaines."
+  ]
+ },
+ "gf-tandem-stance": {
+  "n": "position tandem",
+  "st": [
+   "Place-toi à côté d'un plan de travail ou d'un mur que tu peux toucher pour t'appuyer.",
+   "Place un pied juste devant l'autre, le talon touchant les orteils, comme sur une corde raide.",
+   "Reste stable pendant le temps prévu, le regard droit devant, en ne touchant l'appui qu'en cas de besoin.",
+   "Inverse le pied de devant et recommence."
+  ]
+ },
+ "gf-single-leg-stance": {
+  "n": "équilibre sur une jambe",
+  "st": [
+   "Place-toi à côté d'un plan de travail ou d'un mur que tu peux toucher pour t'appuyer.",
+   "Transfère ton poids sur un pied et décolle légèrement l'autre du sol.",
+   "Reste stable pendant le temps prévu ; pose un doigt sur l'appui si tu vacilles.",
+   "Change de jambe. Plus difficile : lâche l'appui ou tourne lentement la tête d'un côté à l'autre."
+  ]
+ },
+ "gf-heel-to-toe-walk": {
+  "n": "marche talon-orteils",
+  "st": [
+   "Place-toi au bout d'un couloir ou à côté d'un plan de travail, afin de pouvoir atteindre un appui.",
+   "Avance en posant le talon de chaque pied juste devant les orteils de l'autre.",
+   "Regarde devant toi plutôt que tes pieds et garde un rythme lent et régulier.",
+   "Fais 10 à 20 pas, fais demi-tour prudemment et reviens."
+  ]
+ },
+ "gf-walk": {
+  "n": "marche",
+  "st": [
+   "Marche bien droit, la tête haute, les épaules relâchées et les bras qui se balancent naturellement.",
+   "Pose le talon puis déroule le pied pour pousser sur les orteils.",
+   "Pour une marche rapide, choisis une allure à laquelle tu peux parler mais pas chanter."
+  ]
+ },
+ "gf-cycling": {
+  "n": "vélo",
+  "st": [
+   "Règle la selle pour que le genou soit à peine fléchi au point bas de chaque coup de pédale.",
+   "Tiens le guidon sans serrer, les coudes souples et le dos allongé.",
+   "Pédale en cercles fluides et change de vitesse pour garder une cadence régulière dans les côtes.",
+   "Porte un casque et respecte le code de la route."
+  ]
+ },
+ "gf-half-kneeling-wall-rotation": {
+  "n": "rotation contre le mur en semi-agenouillé",
+  "st": [
+   "Mets-toi un genou au sol, de côté par rapport à un mur, les bras tendus devant toi à hauteur des épaules.",
+   "Garde les hanches de face et ouvre le bras du dessus en travers du corps vers le mur derrière toi, en suivant la main du regard.",
+   "Pivote uniquement avec le haut du dos ; garde le bas du dos et les hanches immobiles.",
+   "Reviens de façon contrôlée et répète, puis change de côté."
+  ]
+ },
+ "gf-knee-to-wall-ankle-mobilization": {
+  "n": "genou au mur 3 directions",
+  "st": [
+   "Place-toi en fente courte face à un mur, les orteils avant à quelques centimètres de celui-ci.",
+   "En gardant le talon avant au sol, pousse le genou avant vers l'avant pour toucher le mur, dans l'axe des orteils.",
+   "Répète vers l'extérieur du pied, puis vers l'intérieur.",
+   "Recule le pied à mesure que la cheville s'assouplit ; change de jambe."
+  ]
+ },
+ "gf-90-90-active-hamstring": {
+  "n": "étirement actif des ischio-jambiers 90/90",
+  "st": [
+   "Allonge-toi au sol sur le dos.",
+   "Monte la jambe droite ou gauche pour que la hanche soit fléchie à 90 degrés, le genou également fléchi à 90 degrés.",
+   "Saisis l'arrière de la jambe à deux mains en gardant les épaules à plat au sol.",
+   "Fléchis le pied vers toi et tends le genou de la jambe levée autant que possible.",
+   "Tiens sur un compte de 2 et refléchis le genou à 90 degrés.",
+   "À éviter : laisser le genou opposé se plier ; amener la hanche en deçà ou au-delà de 90 degrés."
+  ]
+ },
+ "gf-arm-circles": {
+  "n": "cercles de bras",
+  "st": [
+   "Tiens-toi debout, les bras tendus sur les côtés et les paumes vers le haut.",
+   "Fais tourner les bras dans le sens des aiguilles d'une montre en agrandissant progressivement les cercles.",
+   "À éviter : ne pas garder les paumes vers le haut."
+  ]
+ },
+ "gf-cat-camel": {
+  "n": "chat-chameau",
+  "st": [
+   "Pars à quatre pattes, les mains sous les épaules et les genoux sous les hanches.",
+   "Arrondis le dos vers le plafond en rentrant le menton et le bassin.",
+   "Puis laisse descendre le ventre et relève la poitrine et le coccyx en creusant le dos.",
+   "Passe lentement d'une position à l'autre au rythme de ta respiration."
+  ]
+ },
+ "gf-childs-pose": {
+  "n": "posture de l'enfant",
+  "st": [
+   "Mets-toi à genoux, les gros orteils joints et les genoux écartés.",
+   "Ramène les hanches vers les talons et avance les mains jusqu'à ce que la poitrine descende vers le sol.",
+   "Pose le front et allonge bien les bras.",
+   "Respire lentement et tiens la position."
+  ]
+ },
+ "gf-90-90-hip-switch": {
+  "n": "bascule des hanches 90/90",
+  "st": [
+   "Assieds-toi bien droit, les genoux fléchis et les pieds plus écartés que les hanches, les mains derrière toi si nécessaire.",
+   "Laisse tomber les deux genoux d'un côté pour que la jambe avant et la jambe arrière forment chacune un angle de 90 degrés.",
+   "Soulève les genoux et fais-les pivoter de l'autre côté.",
+   "Garde la poitrine relevée et passe d'un côté à l'autre de façon fluide."
+  ]
+ },
+ "gf-couch-stretch": {
+  "n": "étirement du canapé",
+  "st": [
+   "Mets-toi à genoux dos à un mur, un banc ou un canapé et place un tibia contre celui-ci, le genou sur un coussin.",
+   "Avance l'autre pied en position de fente.",
+   "Contracte le fessier de la jambe arrière et redresse la poitrine jusqu'à sentir un étirement à l'avant de la hanche et de la cuisse.",
+   "Tiens, puis change de jambe."
+  ]
+ },
+ "gf-cross-body-shoulder-stretch": {
+  "n": "étirement de l'épaule bras croisé",
+  "st": [
+   "Amène un bras tendu en travers de la poitrine.",
+   "Tiens-le au-dessus du coude avec l'autre main et tire-le doucement vers toi.",
+   "Garde l'épaule basse, loin de l'oreille.",
+   "Tiens, puis change de bras."
+  ]
+ },
+ "gf-figure-4-stretch": {
+  "n": "étirement en figure 4",
+  "st": [
+   "Allonge-toi sur le dos, les genoux fléchis.",
+   "Croise une cheville sur le genou opposé.",
+   "Passe les mains et saisis l'arrière du bas de la cuisse, puis tire-la vers la poitrine jusqu'à sentir un étirement dans la hanche.",
+   "Tiens, puis change de côté."
+  ]
+ },
+ "gf-half-kneeling-ankle-mobilization": {
+  "n": "mobilisation de la cheville en semi-agenouillé",
+  "st": [
+   "Mets-toi en position semi-agenouillée.",
+   "Garde le dos droit, les deux genoux fléchis à 90°.",
+   "Place un bâton en PVC à l'extérieur du pied avant, près du petit orteil.",
+   "Appuie le bâton en PVC dans le sol en engageant les abdominaux.",
+   "Garde le talon du pied avant à plat au sol.",
+   "Pousse le genou vers l'extérieur du bâton en PVC.",
+   "À éviter : décoller les talons du sol."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-rotation": {
+  "n": "étirement des fléchisseurs de hanche en semi-agenouillé avec rotation",
+  "st": [
+   "Mets-toi à genoux, le pied droit à plat et le genou gauche au sol.",
+   "Place un bâton en PVC horizontalement en travers de l'arrière des épaules, les jambes avant et arrière fléchies à 90 degrés.",
+   "Gaine le tronc, tire légèrement le bâton vers le bas et pivote vers la jambe avant.",
+   "Active le fessier du côté étiré et garde le genou de la jambe avant au-dessus de la cheville.",
+   "À éviter : se pencher en avant au lieu de contracter le fessier."
+  ]
+ },
+ "gf-seated-hip-cross-stretch": {
+  "n": "étirement de la hanche jambe croisée assis",
+  "st": [
+   "Assieds-toi, les deux jambes tendues.",
+   "Croise un pied par-dessus l'autre genou et pose-le au sol.",
+   "Serre le genou fléchi contre la poitrine et assieds-toi bien droit, en tournant la poitrine vers le genou fléchi.",
+   "Tiens, puis change de côté."
+  ]
+ },
+ "gf-supine-knee-crossover": {
+  "n": "genou croisé allongé",
+  "st": [
+   "Allonge-toi sur le dos, les bras écartés sur les côtés.",
+   "Fléchis un genou et laisse-le tomber en travers du corps vers le sol.",
+   "Garde les deux épaules au sol et tourne la tête à l'opposé du genou.",
+   "Tiens, reviens et change de côté."
+  ]
+ },
+ "gf-seated-hip-internal-rotation": {
+  "n": "rotation interne de hanche assis",
+  "st": [
+   "Assieds-toi penché en arrière en appui sur les mains, les genoux fléchis et les pieds plus écartés que les hanches.",
+   "Laisse un genou tomber vers l'intérieur jusqu'au sol, en faisant tourner cette hanche vers l'intérieur.",
+   "Ramène-le et répète avec l'autre genou.",
+   "Garde les pieds en place et bouge lentement."
+  ]
+ },
+ "gf-passive-strap-hamstring-stretch": {
+  "n": "étirement des ischio-jambiers allongé avec sangle",
+  "st": [
+   "Allonge-toi sur le dos et passe une sangle ou une serviette autour d'un pied.",
+   "Tends cette jambe vers le plafond en gardant l'autre jambe à plat.",
+   "Utilise la sangle pour tirer doucement la jambe vers toi jusqu'à sentir un étirement à l'arrière de la cuisse.",
+   "Tiens, puis change de jambe."
+  ]
+ },
+ "gf-seated-tibialis-stretch": {
+  "n": "étirement du tibial assis",
+  "st": [
+   "Assieds-toi avec une jambe tendue et croise l'autre cheville sur ce genou.",
+   "Saisis le dessus du pied croisé et tire les orteils vers le bas et vers l'intérieur.",
+   "Sens l'étirement le long de l'avant du tibia.",
+   "Tiens, puis change de côté."
+  ]
+ },
+ "gf-kneeling-wrist-stretch": {
+  "n": "étirement des poignets à genoux",
+  "st": [
+   "Mets-toi à quatre pattes et tourne les mains pour que les doigts pointent vers les genoux.",
+   "En gardant les paumes à plat, recule doucement les hanches jusqu'à sentir un étirement dans les avant-bras.",
+   "Bascule lentement d'avant en arrière, puis essaie avec le dos des mains au sol.",
+   "Reste sans douleur."
+  ]
+ },
+ "gf-half-kneeling-hip-flexor-stretch": {
+  "n": "étirement des fléchisseurs de hanche en semi-agenouillé",
+  "st": [
+   "Mets-toi un genou au sol en tenant un manche à balai ou un bâton en PVC vertical à côté de toi pour l'équilibre.",
+   "Rentre le bassin et contracte le fessier de la jambe au sol.",
+   "Avance les hanches jusqu'à sentir un étirement à l'avant de la hanche ; lève le bras du même côté au-dessus de la tête pour l'accentuer.",
+   "Tiens, puis change de côté."
+  ]
+ },
+ "gf-dowel-hip-hinge": {
+  "n": "charnière de hanche avec bâton",
+  "st": [
+   "Tiens-toi debout en tenant un manche à balai ou un bâton en PVC devant les cuisses, en prise pronation.",
+   "Déverrouille les genoux et pousse les hanches vers l'arrière, en faisant glisser le bâton le long des cuisses, le dos plat.",
+   "Descends jusqu'à sentir un étirement dans les ischio-jambiers, puis pousse les hanches vers l'avant pour te redresser.",
+   "Garde le dos plat tout au long du mouvement."
+  ]
+ },
+ "gf-standing-quad-stretch": {
+  "n": "étirement des quadriceps debout",
+  "st": [
+   "Tiens-toi bien droit et fléchis un genou en amenant le talon vers les fessiers.",
+   "Tiens la cheville avec la main du même côté.",
+   "Garde les genoux serrés et pousse légèrement la hanche vers l'avant jusqu'à sentir un étirement à l'avant de la cuisse.",
+   "Tiens, puis change de jambe."
+  ]
+ },
+ "gf-side-sitting-forward-lean": {
+  "n": "flexion avant assis sur le côté",
+  "st": [
+   "Assieds-toi avec une jambe fléchie devant toi et l'autre fléchie derrière, toutes deux à environ 90 degrés.",
+   "Assieds-toi bien droit au-dessus du tibia avant.",
+   "Penche-toi vers l'avant au-dessus de la jambe avant, le dos allongé, jusqu'à sentir un étirement dans la hanche.",
+   "Tiens, puis change de côté."
+  ]
+ },
+ "gf-slant-board-calf-stretch": {
+  "n": "étirement des mollets sur planche inclinée",
+  "st": [
+   "Monte sur une planche inclinée ou une marche, les talons plus bas que les orteils.",
+   "Garde les jambes tendues et le corps bien droit.",
+   "Avance légèrement les hanches jusqu'à sentir un étirement dans les mollets.",
+   "Tiens, puis fléchis un peu les genoux pour étirer le bas du mollet."
+  ]
+ },
+ "gf-star-stretch": {
+  "n": "étirement en étoile",
+  "st": [
+   "Tiens-toi debout, les pieds bien écartés et les bras tendus sur les côtés.",
+   "Descends une main vers le pied opposé tandis que l'autre bras monte vers le haut.",
+   "Reviens en position d'étoile et répète de l'autre côté.",
+   "Garde les jambes tendues mais pas verrouillées."
+  ]
+ },
+ "gf-overhead-strap-triceps-stretch": {
+  "n": "étirement des triceps au-dessus de la tête avec sangle",
+  "st": [
+   "Tiens une sangle ou une serviette dans une main et laisse-la tomber derrière la tête, le coude pointé vers le haut.",
+   "Passe l'autre main derrière le dos et attrape la sangle.",
+   "Tire doucement vers le bas avec la main du bas pour étirer le bras du haut.",
+   "Tiens, puis change de côté."
+  ]
+ },
+ "gf-sumo-squat-stretch": {
+  "n": "étirement en squat sumo",
+  "st": [
+   "Tiens-toi debout, les pieds plus écartés que les épaules et les pointes tournées vers l'extérieur.",
+   "Descends dans un squat profond, la poitrine relevée.",
+   "Appuie les coudes contre l'intérieur des genoux pour les pousser vers l'extérieur.",
+   "Tiens en respirant lentement."
+  ]
+ },
+ "gf-supine-knee-to-chest": {
+  "n": "étirement genou à la poitrine allongé",
+  "st": [
+   "Allonge-toi sur le dos, les deux jambes tendues.",
+   "Tire un genou vers la poitrine avec les deux mains.",
+   "Garde l'autre jambe à plat au sol.",
+   "Tiens, puis change de jambe."
+  ]
+ },
+ "gf-supine-leg-over": {
+  "n": "jambe croisée allongé",
+  "st": [
+   "Pars allongé sur le dos, la tête au sol.",
+   "Les pieds sont joints et les bras tendus sur les côtés, paumes vers le bas.",
+   "Essaie de toucher la main opposée avec le pied en gardant les épaules à plat au sol.",
+   "Alterne les jambes.",
+   "À éviter : laisser les épaules se décoller du sol ; plier le genou."
+  ]
+ },
+ "gf-supine-straight-leg-raise": {
+  "n": "relevé de jambe tendue allongé",
+  "st": [
+   "Pars allongé sur le dos au sol.",
+   "Un pied est à plat au sol et l'autre jambe tendue.",
+   "Les bras sont tendus sur les côtés, paumes vers le bas, et la tête au sol.",
+   "Lève la jambe aussi haut que possible en gardant les fesses au sol, la jambe tendue et le pied fléchi vers toi.",
+   "Laisse redescendre la jambe rapidement vers le sol, en t'arrêtant environ 5 centimètres avant que le talon ne touche le sol.",
+   "À éviter : ne pas fléchir le pied ; taper le talon au sol ; laisser les hanches se décoller du sol."
+  ]
+ },
+ "gf-t-spine-heel-sit-reach": {
+  "n": "rotation thoracique assis sur les talons",
+  "st": [
+   "Mets-toi à genoux et assieds les hanches sur les talons, puis pose une main au sol devant toi.",
+   "Place l'autre main derrière la tête.",
+   "Fais pivoter ce coude vers le plafond en le suivant du regard, puis ramène-le vers le bras au sol.",
+   "Répète, puis change de côté."
+  ]
+ },
+ "gf-t-spine-rib-grab": {
+  "n": "rotation thoracique main sur les côtes",
+  "st": [
+   "Allonge-toi sur le côté, les genoux fléchis à hauteur des hanches et les bras tendus devant toi.",
+   "Pose la main du dessus sur le bas de tes côtes.",
+   "Fais pivoter l'épaule du dessus vers le sol derrière toi en gardant les genoux serrés.",
+   "Reviens et répète, puis change de côté."
+  ]
+ },
+ "gf-trunk-circles": {
+  "n": "cercles du tronc",
+  "st": [
+   "Pars debout bien droit, les mains sur les hanches et les pieds écartés à la largeur des hanches.",
+   "Penche-toi en avant depuis les hanches jusqu'à ce que la poitrine soit parallèle au sol.",
+   "Fais tourner le tronc en mouvement circulaire, en gardant les jambes tendues.",
+   "Une fois le nombre de répétitions prévu atteint, inverse le sens de rotation.",
+   "À éviter : arrondir le dos."
+  ]
+ },
+ "gf-trunk-flexion-extension": {
+  "n": "flexion et extension du tronc",
+  "st": [
+   "Tiens-toi bien droit, les mains sur les hanches.",
+   "Garde les jambes tendues et penche-toi depuis les hanches aussi loin que possible vers l'avant sans arrondir le dos.",
+   "Penche-toi vers l'arrière depuis les hanches.",
+   "À éviter : arrondir le haut du dos."
+  ]
+ },
+ "gf-trunk-twists": {
+  "n": "rotations du tronc",
+  "st": [
+   "Tiens-toi bien droit, les pieds écartés à la largeur des hanches et les bras tendus sur les côtés.",
+   "En gardant les épaules au-dessus des hanches, fais pivoter le tronc en pivotant sur le pied opposé au sens de rotation.",
+   "Pivote dans l'autre sens, en pivotant sur l'autre pied.",
+   "À éviter : ne pas garder les épaules au-dessus des hanches ; ne pas décoller le talon."
+  ]
+ },
+ "gf-long-arm-chest-stretch": {
+  "n": "étirement des pectoraux bras tendu",
+  "st": [
+   "Place-toi à côté d'un poteau ou d'un encadrement de porte et pose la main dessus à hauteur d'épaule, derrière toi, le bras tendu.",
+   "Avance le pied le plus proche.",
+   "Tourne lentement la poitrine à l'opposé du bras jusqu'à sentir un étirement sur la poitrine et l'avant du bras.",
+   "Tiens, puis change de côté."
+  ]
+ },
+ "gf-4-way-bear-crawl": {
+  "n": "marche de l'ours 4 directions",
+  "st": [
+   "Mets-toi sur les mains et les pieds, les genoux fléchis et juste au-dessus du sol.",
+   "Avance de quelques pas en déplaçant ensemble la main et le pied opposés.",
+   "Puis déplace-toi sur le côté, en arrière et de l'autre côté.",
+   "Garde le dos plat et les genoux bas."
+  ]
+ },
+ "gf-butt-kicks": {
+  "n": "talons-fesses",
+  "st": [
+   "Pars debout bien droit.",
+   "Fléchis une jambe vers l'arrière en essayant d'amener le talon le plus près possible des fesses tout en levant le bras opposé.",
+   "Répète de l'autre côté et alterne.",
+   "À éviter : des pieds trop lents ; frapper le bas du dos au lieu de ramener le talon sous la hanche."
+  ]
+ },
+ "gf-carioca": {
+  "n": "carioca",
+  "st": [
+   "Pars debout bien droit, les bras tendus sur les côtés et les paumes vers le haut.",
+   "Fais un pas rapide du pied gauche derrière le pied droit.",
+   "Ramène le pied droit parallèle au pied gauche, puis croise le pied gauche devant le pied droit, et répète sur la distance prévue.",
+   "Le mouvement vient des hanches ; le haut du corps ne doit pas pivoter.",
+   "À éviter : faire pivoter le haut du corps."
+  ]
+ },
+ "gf-carioca-knee-drive": {
+  "n": "carioca avec montée de genou",
+  "st": [
+   "Pars debout bien droit, les bras tendus sur les côtés et les paumes vers le haut.",
+   "Fais un pas rapide du pied gauche derrière le pied droit.",
+   "Ramène le pied droit en montant le genou haut, parallèle au pied gauche, puis croise le pied gauche devant le pied droit, et répète sur la distance prévue.",
+   "Le mouvement vient des hanches ; le haut du corps ne doit pas pivoter.",
+   "À éviter : ne pas monter le genou à hauteur de hanche."
+  ]
+ },
+ "gf-crab-walk": {
+  "n": "marche du crabe",
+  "st": [
+   "Pars avec les mains et les pieds au sol, le dos tourné vers le sol.",
+   "Essaie de pousser les hanches vers le ciel.",
+   "Garde le tronc à plat tout en avançant le bras droit et le pied gauche, en alternant le mouvement jusqu'à atteindre la distance prévue.",
+   "À éviter : laisser tomber les hanches au sol ; ne pas garder la tête en arrière."
+  ]
+ },
+ "gf-crossover-lunge": {
+  "n": "fente croisée",
+  "st": [
+   "Pars debout bien droit, les pieds écartés à la largeur des épaules et les mains le long du corps.",
+   "Croise le pied gauche devant le droit.",
+   "Descends en squat en plaçant le genou droit derrière le talon gauche.",
+   "Le pied gauche doit être à plat au sol et le genou gauche au-dessus de la cheville.",
+   "Remonte en position de départ.",
+   "À éviter : ne pas reculer sur la ligne ; ne pas avancer suffisamment loin avec la jambe qui croise."
+  ]
+ },
+ "gf-crossover-walk": {
+  "n": "marche croisée",
+  "st": [
+   "Pars en position accroupie.",
+   "Croise une jambe devant l'autre, puis fais un pas sur le côté.",
+   "Les hanches doivent rester basses tout au long du mouvement.",
+   "Continue le mouvement jusqu'à avoir parcouru la distance prévue.",
+   "À éviter : laisser les hanches remonter."
+  ]
+ },
+ "gf-diagonal-lunge": {
+  "n": "fente en diagonale",
+  "st": [
+   "Pars debout bien droit, les pieds écartés à la largeur des hanches.",
+   "Fais un pas à 45 degrés avec une jambe, en gardant les épaules face à la direction de ton regard.",
+   "Descends les hanches vers le sol en gardant le pied avant à plat et la poitrine relevée.",
+   "Le genou arrière ne doit pas toucher le sol.",
+   "Pousse sur la jambe avant pour revenir à la position de départ, puis répète de l'autre côté.",
+   "À éviter : tourner la poitrine dans la direction du déplacement."
+  ]
+ },
+ "gf-fire-hydrants": {
+  "n": "fire hydrant",
+  "st": [
+   "Pars à quatre pattes, les mains sous les épaules et les genoux sous les hanches.",
+   "En gardant le genou fléchi, lève une jambe sur le côté jusqu'à ce que la cuisse soit à peu près à hauteur de la hanche.",
+   "Tiens brièvement sans basculer les hanches, puis redescends de façon contrôlée.",
+   "Termine la série, puis change de côté."
+  ]
+ },
+ "gf-frankenstein-walk": {
+  "n": "marche frankenstein",
+  "st": [
+   "Pars debout bien droit, les mains le long du corps.",
+   "Fais un pas en avant et lance la jambe libre tendue aussi haut que possible tout en tendant le bras opposé pour toucher la pointe du pied.",
+   "Repose la jambe au sol, avance avec cette jambe et lance l'autre jambe tendue vers le haut, en tendant le bras opposé pour toucher la pointe du pied.",
+   "À éviter : monter sur la pointe du pied de la jambe arrière ; plier le genou de la jambe lancée."
+  ]
+ },
+ "gf-lateral-leg-swing": {
+  "n": "balancement latéral de jambe",
+  "st": [
+   "Tiens-toi bien droit et immobile.",
+   "Tu peux t'appuyer contre un mur.",
+   "Balance la jambe vers l'extérieur.",
+   "Balance la jambe devant le corps, en gardant la jambe tendue et le pied fléchi vers toi.",
+   "Répète ce mouvement.",
+   "À éviter : laisser tomber la poitrine ; trop de rotation au niveau des hanches."
+  ]
+ },
+ "gf-front-leg-swing": {
+  "n": "balancement de jambe avant-arrière",
+  "st": [
+   "Tiens-toi bien droit, une main sur un mur ou une surface stable.",
+   "Lance une jambe vers l'avant aussi haut que possible sans laisser la poitrine partir vers l'arrière, puis, d'un seul mouvement, ramène-la derrière toi sans laisser la poitrine plonger vers l'avant.",
+   "À éviter : laisser la poitrine plonger."
+  ]
+ },
+ "gf-groiners": {
+  "n": "groiner",
+  "st": [
+   "Pars en position de pompe.",
+   "Amène un pied à l'extérieur de la main du même côté.",
+   "Renvoie ce pied en arrière, puis amène l'autre pied à l'extérieur de la main opposée.",
+   "À éviter : ne pas placer le pied juste à côté de la main ; ne pas poser le pied à plat en position avancée."
+  ]
+ },
+ "gf-heel-toe-raises": {
+  "n": "élévations talons et pointes",
+  "st": [
+   "Tiens-toi bien droit, les mains sur les hanches et les pieds écartés à la largeur des hanches.",
+   "Monte d'abord sur l'avant des pieds, puis relève les orteils pour te retrouver sur les talons.",
+   "Répète ce mouvement.",
+   "À éviter : sortir les fesses en relevant les orteils."
+  ]
+ },
+ "gf-highland-flings": {
+  "n": "highland flings",
+  "st": [
+   "Tiens-toi bien droit, les pieds écartés à la largeur des hanches et les bras tendus sur les côtés.",
+   "Croise le bras gauche et la jambe gauche devant le bras droit et la jambe droite.",
+   "Alterne le mouvement en croisant le bras droit et la jambe droite devant le bras gauche et la jambe gauche.",
+   "À éviter : ne pas ouvrir suffisamment les bras et les jambes."
+  ]
+ },
+ "gf-lateral-lunge": {
+  "n": "fente latérale",
+  "st": [
+   "Tiens-toi debout, les pieds joints et les mains devant la poitrine.",
+   "Fais un grand pas sur le côté en reculant les hanches au-dessus de la jambe qui avance, l'autre jambe restant tendue.",
+   "Garde la poitrine relevée et les deux pieds orientés vers l'avant.",
+   "Pousse pour revenir et répète de l'autre côté."
+  ]
+ },
+ "gf-lateral-shuffle": {
+  "n": "pas chassés latéraux",
+  "st": [
+   "Pars en position athlétique, les hanches basses et la poitrine relevée.",
+   "Garde la position athlétique en te déplaçant latéralement, en poussant sur le pied arrière et en essayant de garder le même écart entre les pieds tout le temps.",
+   "À éviter : tourner vers l'extérieur le pied de la jambe qui mène ; claquer les talons l'un contre l'autre."
+  ]
+ },
+ "gf-standing-side-bend": {
+  "n": "flexion latérale debout",
+  "st": [
+   "Tiens-toi bien droit, les mains sur les hanches et les pieds écartés à la largeur des hanches.",
+   "Garde les pieds, les hanches et la tête orientés vers l'avant en te penchant sur le côté.",
+   "Reviens à la position de départ avant de te pencher de l'autre côté.",
+   "À éviter : se pencher vers l'avant."
+  ]
+ },
+ "gf-lateral-squat-wave": {
+  "n": "vague de squat latéral",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des épaules.",
+   "Descends en squat, puis fais un pas sur le côté en gardant le poids du corps sur la jambe arrière.",
+   "Pendant que la jambe qui mène s'étend, transfère le poids du corps de la jambe arrière vers la jambe qui mène.",
+   "Les épaules et les orteils restent orientés vers l'avant tout au long du mouvement.",
+   "Une fois en place, ramène la jambe arrière en position de squat et répète le mouvement.",
+   "À éviter : laisser tomber la poitrine ; ne pas transférer la charge d'une jambe vers la jambe qui mène."
+  ]
+ },
+ "gf-lateral-step-squat": {
+  "n": "squat avec pas latéral",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Fais un pas sur le côté et descends en position de squat, en gardant les pieds à plat et la poitrine relevée.",
+   "Relève-toi, rapproche les pieds et répète le mouvement.",
+   "À éviter : ne pas rapprocher les pieds avant de refaire un pas sur le côté."
+  ]
+ },
+ "gf-long-strider": {
+  "n": "grande foulée sur place",
+  "st": [
+   "Pars debout bien droit, les pieds écartés à la largeur des hanches.",
+   "Tends vers l'avant le bras et la jambe opposés.",
+   "Alterne les bras et les jambes en restant sur place.",
+   "À éviter : utiliser le bras et la jambe du même côté."
+  ]
+ },
+ "gf-lunge-power-skip": {
+  "n": "fente avec saut explosif",
+  "st": [
+   "Pars debout bien droit.",
+   "Fais un pas en avant en fente, en gardant la poitrine relevée.",
+   "Pousse sur la jambe avant tout en montant la jambe arrière.",
+   "Réceptionne-toi et reviens en fente, la jambe levée devenant la jambe avant de la fente.",
+   "À éviter : laisser tomber la poitrine ; pousser vers l'avant plutôt que vers le haut."
+  ]
+ },
+ "gf-plank-leg-extension": {
+  "n": "planche avec extension de jambe",
+  "st": [
+   "Pars en position de pompe, les mains sous les épaules et les pieds écartés à la largeur des hanches.",
+   "Amène une jambe tendue vers la main du même côté, ou aussi haut que possible en gardant la jambe tendue, et touche le sol avec le talon.",
+   "Ramène la jambe en position de départ et répète de l'autre côté.",
+   "À éviter : plier le genou de la jambe en mouvement ; ne pas maintenir une planche active."
+  ]
+ },
+ "gf-plank-hand-raise": {
+  "n": "planche avec levée de bras",
+  "st": [
+   "Pars en planche haute, les mains sous les épaules et les pieds légèrement écartés.",
+   "Gaine le tronc et tends un bras droit devant toi.",
+   "Garde les hanches à niveau et immobiles, puis repose la main.",
+   "Alterne les bras."
+  ]
+ },
+ "gf-prone-leg-over": {
+  "n": "jambe croisée sur le ventre",
+  "st": [
+   "Allonge-toi sur le ventre, les bras écartés sur les côtés.",
+   "Lève une jambe et fais-la passer en travers du corps vers la main opposée, en laissant la hanche pivoter.",
+   "Reviens et répète avec l'autre jambe.",
+   "Garde la poitrine aussi basse que possible."
+  ]
+ },
+ "gf-scorpion": {
+  "n": "scorpion",
+  "st": [
+   "Pars à quatre pattes, les mains, les genoux et les orteils en contact avec le sol.",
+   "En gardant les épaules parallèles au sol, monte une jambe aussi haut que possible en conservant le genou fléchi à 90 degrés et le pied fléchi vers toi.",
+   "À éviter : tourner les épaules ou les hanches ; relâcher le pied ; ne pas garder le genou fléchi à 90 degrés."
+  ]
+ },
+ "gf-side-slide-arm-swing": {
+  "n": "pas chassés avec balancement des bras",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Fais des pas chassés latéraux en laissant les bras se balancer librement et se croiser devant toi et au-dessus de la tête.",
+   "Garde les bras relâchés tout au long du mouvement.",
+   "À éviter : tourner les hanches."
+  ]
+ },
+ "gf-single-leg-balance-reach": {
+  "n": "équilibre sur une jambe avec allongement",
+  "st": [
+   "Pars debout bien droit, les mains le long du corps.",
+   "Penche-toi en avant depuis les hanches en gardant un pied au sol et en laissant l'autre monter droit vers l'arrière.",
+   "La jambe tendue doit être dans l'alignement des hanches et les épaules parallèles au sol.",
+   "Redescends la jambe, avance d'un pas et répète de l'autre côté.",
+   "À éviter : tourner les hanches et/ou les épaules."
+  ]
+ },
+ "gf-spiderman-crawl": {
+  "n": "marche spiderman",
+  "st": [
+   "Pars en position de pompe.",
+   "Avance le bras gauche devant toi tout en amenant le genou droit vers le coude droit.",
+   "Avance le bras droit et amène le genou gauche vers le coude gauche.",
+   "Continue à alterner le mouvement jusqu'à avoir parcouru la distance prévue.",
+   "À éviter : avancer le bras et la jambe du même côté en même temps."
+  ]
+ },
+ "gf-split-jack": {
+  "n": "jumping jack en fente",
+  "st": [
+   "Pars les pieds joints et les mains le long du corps.",
+   "Envoie un pied vers l'arrière et l'autre vers l'avant tout en croisant les bras au-dessus de la tête, comme pour un jumping jack.",
+   "À éviter : plier les coudes ; ne pas alterner la main qui croise devant."
+  ]
+ },
+ "gf-split-squat-drops": {
+  "n": "fentes sautées depuis debout",
+  "st": [
+   "Pars debout, les pieds joints.",
+   "Descends en fente en gardant le genou au-dessus de la cheville, le pied avant à plat et le genou arrière au-dessus du sol.",
+   "D'un seul mouvement, reviens en sautant à la position de départ et répète de l'autre côté.",
+   "À éviter : laisser le genou arrière frapper le sol."
+  ]
+ },
+ "gf-squat-to-stand": {
+  "n": "squat vers debout",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Descends en squat et pose les deux mains à plat au sol entre tes pieds.",
+   "En gardant les mains à plat, redresse-toi en montant les hanches aussi haut que possible ; en haut, tiens sur un compte de 2 puis reviens à la position de départ.",
+   "À éviter : décoller les mains du sol."
+  ]
+ },
+ "gf-walking-knee-hug": {
+  "n": "genou à la poitrine en marchant",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Monte un genou et saisis-le à deux mains, en le tirant vers la poitrine tout en gardant le pied de la jambe d'appui à plat au sol.",
+   "Redescends la jambe levée et prends appui dessus.",
+   "Puis monte l'autre genou vers la poitrine.",
+   "À éviter : laisser tomber la poitrine ; ne pas fléchir le pied vers toi ; laisser le bassin basculer."
+  ]
+ },
+ "gf-walking-leg-cradle": {
+  "n": "berceau de jambe en marchant",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Monte une jambe en tenant la cheville d'une main et en plaçant l'autre main sur le genou.",
+   "Tire légèrement la cheville vers le haut et appuie sur le genou vers le bas, tout en gardant le pied de la jambe d'appui à plat au sol.",
+   "Redescends la jambe levée et prends appui dessus.",
+   "Monte l'autre jambe et répète l'exercice.",
+   "À éviter : laisser tomber la poitrine."
+  ]
+ },
+ "gf-walking-lunge-elbow-to-instep": {
+  "n": "fente marchée coude au cou-de-pied",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Fais un pas en avant et descends les hanches vers le sol, en gardant la jambe arrière tendue, le genou avant derrière les orteils et le pied avant à plat.",
+   "Pose à plat au sol la main opposée à la jambe avant.",
+   "Amène l'autre coude à l'intérieur du genou avant.",
+   "Reviens à la position de départ, puis répète avec l'autre jambe.",
+   "À éviter : enrouler le haut du dos ; ne pas garder la jambe arrière allongée."
+  ]
+ },
+ "gf-walking-lunge-side-reach": {
+  "n": "fente marchée avec allongement latéral",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Fais un pas en avant et descends les hanches vers le sol, en gardant la jambe arrière tendue, le genou avant derrière les orteils, le pied avant à plat et la poitrine relevée.",
+   "En bas de la fente, tends la main opposée à la jambe avant aussi haut que possible, puis incline-toi sur le côté.",
+   "Monte sur la jambe avant et répète de l'autre côté.",
+   "À éviter : ne pas garder le pied avant à plat ; ne pas monter le bras avant de l'incliner sur le côté."
+  ]
+ },
+ "gf-walking-quad-stretch": {
+  "n": "étirement des quadriceps en marchant",
+  "st": [
+   "Pars debout, les pieds joints.",
+   "Monte une jambe devant toi, saisis la cheville et tire le pied derrière toi.",
+   "Garde la poitrine relevée et les genoux serrés, et tiens sur un compte de 1.",
+   "Repose le pied, avance d'un pas et répète de l'autre côté.",
+   "À éviter : écarter sur le côté le genou de la jambe levée ; laisser la poitrine tomber vers l'avant."
+  ]
+ },
+ "gf-box-depth-jump": {
+  "n": "depth jump",
+  "st": [
+   "Pars debout sur la box, les orteils au bord.",
+   "Descends de la box avec une jambe, comme si tu marchais dans le vide.",
+   "Réceptionne-toi au sol en fléchissant les hanches et les genoux pour absorber l'impact.",
+   "Depuis la position basse, saute droit vers le haut aussi haut que possible.",
+   "À éviter : ne pas atterrir sur les deux pieds en même temps ; rester trop longtemps en bas de la réception."
+  ]
+ },
+ "gf-box-jump": {
+  "n": "box jump",
+  "st": [
+   "Place-toi face à une box, les pieds écartés à la largeur des hanches et les orteils à 10 à 15 cm (4 à 6 pouces) du bord avant.",
+   "Fléchis les hanches puis, en un mouvement puissant depuis la position basse, lance les bras et tends les hanches vers le haut.",
+   "Atterris sur la box avec tout le pied et fléchis à nouveau les hanches et les genoux pour absorber l'impact.",
+   "Redescends de la box et répète pour le nombre de répétitions prévu.",
+   "À éviter : ne pas poser les pieds entièrement sur la box ; ne pas amortir la réception ; rester sur la pointe des pieds."
+  ]
+ },
+ "gf-single-leg-box-tuck-jump": {
+  "n": "saut groupé sur une jambe avec box",
+  "st": [
+   "Place-toi face à une box ou une surface stable, un pied posé dessus.",
+   "Le pied doit être posé de sorte que le talon soit entièrement sur la box, le genou et la hanche fléchis à 90 degrés ou un peu moins.",
+   "Pousse sur la jambe posée sur la box en essayant de sauter le plus haut possible tout en montant l'autre jambe à hauteur de hanche.",
+   "Redescends en reposant le même pied sur la box et reviens en douceur à la position de départ.",
+   "À éviter : une box trop haute ; ne pas poser le pied avant entièrement sur la box ; balancer le corps d'avant en arrière."
+  ]
+ },
+ "gf-lateral-box-jump": {
+  "n": "box jump latéral",
+  "st": [
+   "Place-toi à côté d'une box basse, les pieds écartés à la largeur des hanches.",
+   "Descends en quart de squat et saute latéralement sur la box, en atterrissant en douceur sur les deux pieds.",
+   "Redescends en marchant ou en sautant et recommence.",
+   "Atterris les genoux fléchis et change de côté à chaque série."
+  ]
+ },
+ "gf-lateral-squat-jump": {
+  "n": "squat sauté latéral",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Saute le plus loin possible vers la droite ou la gauche, en gardant les hanches et les épaules face à la direction de ton regard.",
+   "À la réception, absorbe l'impact en fléchissant les hanches et les genoux tout en gardant la poitrine relevée.",
+   "Dès la réception, essaie de revenir en sautant à la position de départ.",
+   "À éviter : atterrir genou verrouillé ; ne pas amortir la réception ; rester sur la pointe des pieds."
+  ]
+ },
+ "gf-pike-jump": {
+  "n": "saut carpé",
+  "st": [
+   "Tiens-toi debout, les pieds joints et les bras le long du corps.",
+   "Saute droit vers le haut et lève les jambes tendues devant toi, en tendant les mains vers les orteils.",
+   "Ramène les jambes sous toi et atterris en douceur.",
+   "Replace-toi et recommence."
+  ]
+ },
+ "gf-split-squat-jump-combo": {
+  "n": "combo squat sauté et fentes sautées",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Saute le plus haut possible et atterris en position de fente, en descendant les hanches vers le sol et en gardant la poitrine relevée.",
+   "Depuis la position basse, saute en inversant le pied avant.",
+   "À la réception, descends les hanches vers le sol et garde la poitrine relevée.",
+   "Depuis la position basse, saute et atterris en position de squat, les pieds écartés à la largeur des hanches, en descendant les hanches vers le sol et en gardant la poitrine relevée.",
+   "À éviter : atterrir genou verrouillé ; ne pas amortir la réception ; rester sur la pointe des pieds ; laisser tomber la poitrine."
+  ]
+ },
+ "gf-triple-extension-jump": {
+  "n": "saut en triple extension",
+  "st": [
+   "Tiens la barre à mi-cuisse, les mains un peu plus écartées que la largeur des épaules, en prise pronation.",
+   "Les pieds sont écartés à la largeur des hanches.",
+   "Fléchis les hanches jusqu'à ce que la barre soit juste au-dessus des rotules.",
+   "D'un seul mouvement, tends avec force les hanches, les genoux et les chevilles.",
+   "En haut du mouvement, hausse les épaules aussi haut que possible.",
+   "Vus de profil, les hanches, les genoux et les chevilles doivent être complètement tendus et alignés.",
+   "En raison du caractère explosif du mouvement, le buste peut se trouver légèrement en arrière des hanches.",
+   "À éviter : tirer avec les bras ; aller trop lentement ; ne pas réaliser la triple extension."
+  ]
+ },
+ "gf-traveling-push-up": {
+  "n": "pompe en déplacement",
+  "st": [
+   "Pars en position de pompe.",
+   "Fais une pompe, puis déplace les mains et les pieds d'un pas sur le côté.",
+   "Fais une autre pompe et continue à te déplacer.",
+   "Garde le corps droit pendant le déplacement."
+  ]
+ },
+ "gf-depth-push-up": {
+  "n": "pompe en profondeur",
+  "st": [
+   "Place deux blocs bas ou deux disques écartés à la largeur des épaules et pars en position de pompe, les mains dessus.",
+   "Descends la poitrine entre les blocs, plus bas que le niveau des mains.",
+   "Pousse fort, saute avec les mains au sol puis reviens sur les blocs.",
+   "Garde le corps droit et réceptionne-toi les coudes souples."
+  ]
+ },
+ "gf-clap-to-chest-push-up": {
+  "n": "pompe avec frappe sur la poitrine",
+  "st": [
+   "Pars en position de pompe.",
+   "Descends et pousse de façon explosive pour que les mains décollent du sol.",
+   "Frappe la poitrine avec les mains et repose-les avant la réception.",
+   "Réceptionne-toi les coudes souples et enchaîne directement la répétition suivante."
+  ]
+ },
+ "gf-single-arm-plyo-push-up": {
+  "n": "pompe pliométrique alternée sur médecine-ball",
+  "st": [
+   "Pars en position de pompe, une main sur un médecine-ball et l'autre au sol.",
+   "Descends, puis pousse de façon explosive et passe au-dessus du ballon pour que l'autre main se pose dessus.",
+   "Descends à nouveau du nouveau côté.",
+   "Garde les hanches de face et passe rapidement d'un côté à l'autre."
+  ]
+ },
+ "gf-band-bent-over-row": {
+  "n": "rowing penché avec élastique",
+  "st": [
+   "Tiens-toi debout au milieu d'un élastique, les pieds écartés à la largeur des hanches, une extrémité dans chaque main.",
+   "Penche-toi en avant, le dos plat, et laisse pendre les bras.",
+   "Tire les coudes vers l'arrière le long du corps en serrant les omoplates.",
+   "Redescends de façon contrôlée."
+  ]
+ },
+ "gf-band-bent-over-lateral-raise": {
+  "n": "élévations latérales penché avec élastique",
+  "st": [
+   "Tiens-toi debout au milieu d'un élastique, une extrémité dans chaque main, et penche-toi en avant, le dos plat.",
+   "Les coudes légèrement fléchis, lève les bras sur les côtés jusqu'à ce qu'ils soient à hauteur du dos.",
+   "Serre les omoplates, puis redescends lentement.",
+   "Garde la nuque allongée et évite de balancer."
+  ]
+ },
+ "gf-band-deadlift": {
+  "n": "soulevé de terre avec élastique",
+  "st": [
+   "Commence debout sur l'élastique, les pieds écartés à la largeur des épaules.",
+   "Fléchis les hanches autant que possible, puis descends en squat sur le reste de la distance nécessaire pour saisir le milieu de l'élastique.",
+   "Tes hanches doivent être plus basses que tes épaules.",
+   "Redresse-toi en tenant l'élastique à deux mains, en contractant les fessiers et en gardant le dos plat jusqu'à ce que les hanches soient complètement verrouillées.",
+   "En haut du mouvement, vus de profil, les épaules, les hanches, les genoux et les chevilles sont alignés.",
+   "Fléchis d'abord les hanches et inverse le mouvement pour revenir à la position de départ.",
+   "À éviter : arrondir le dos ; monter les hanches en premier ; trop s'accroupir au lieu de fléchir les hanches."
+  ]
+ },
+ "gf-band-good-morning": {
+  "n": "good morning avec élastique",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Place l'élastique sous tes pieds et l'autre extrémité en travers de l'arrière des épaules, pas sur la nuque.",
+   "Déverrouille les genoux et fléchis les hanches.",
+   "Garde le dos plat et le tronc gainé.",
+   "Lorsque les hanches cessent de reculer et que tu sens la charge maximale dans les ischio-jambiers et les fessiers, reviens à la position de départ.",
+   "À éviter : arrondir le dos ; trop plier les genoux ; continuer à te pencher alors que les hanches ne bougent plus."
+  ]
+ },
+ "gf-band-lat-pulldown": {
+  "n": "tirage vertical avec élastique",
+  "st": [
+   "Fixe un élastique en hauteur et mets-toi à genoux face à lui, en le tenant bras tendus au-dessus de la tête.",
+   "Tire les coudes vers le bas le long du corps en contractant les dorsaux et en serrant les omoplates.",
+   "Garde la poitrine relevée et le buste immobile.",
+   "Reviens de façon contrôlée."
+  ]
+ },
+ "gf-band-overhead-squat": {
+  "n": "squat bras tendus au-dessus de la tête avec élastique",
+  "st": [
+   "Saisis l'élastique et monte-le au-dessus de la tête, les bras complètement tendus.",
+   "Écarte les mains jusqu'à ce que tes bras forment un « Y » au-dessus de la tête.",
+   "En maintenant la tension de l'élastique directement au-dessus de la tête, amorce le mouvement depuis les hanches et descends en squat.",
+   "Garde la poitrine relevée et les pieds à plat au sol.",
+   "Depuis la position basse, remonte à la position de départ.",
+   "À éviter : laisser tomber la poitrine ; laisser les bras partir vers l'avant ; ne pas maintenir la tension de l'élastique."
+  ]
+ },
+ "gf-band-lateral-raise": {
+  "n": "élévations latérales avec élastique",
+  "st": [
+   "Tiens-toi debout au milieu d'un élastique, une extrémité dans chaque main le long du corps.",
+   "Les coudes légèrement fléchis, lève les bras sur les côtés jusqu'à hauteur des épaules.",
+   "Marque une pause, puis redescends lentement.",
+   "Garde les épaules basses et évite de balancer."
+  ]
+ },
+ "gf-band-standing-chest-press": {
+  "n": "développé poitrine debout avec élastique",
+  "st": [
+   "Fixe un élastique derrière toi à hauteur de poitrine et place-toi dos à lui en fente, les mains au niveau de la poitrine.",
+   "Pousse les deux mains droit devant toi jusqu'à ce que les bras soient tendus.",
+   "Reviens lentement jusqu'à ce que les mains soient de nouveau au niveau de la poitrine.",
+   "Garde le tronc gainé et ne te penche pas en avant."
+  ]
+ },
+ "gf-band-biceps-curl": {
+  "n": "curl biceps avec élastique",
+  "st": [
+   "Tiens-toi debout au milieu d'un élastique, une extrémité dans chaque main, paumes vers l'avant.",
+   "Garde les coudes le long du corps et monte les mains vers les épaules.",
+   "Contracte en haut, puis redescends lentement.",
+   "Ne balance pas le corps."
+  ]
+ },
+ "gf-band-standing-twist": {
+  "n": "rotation debout avec élastique",
+  "st": [
+   "Fixe un élastique à hauteur de poitrine et place-toi de profil par rapport à lui, en le tenant à deux mains contre la poitrine.",
+   "Tends les bras devant toi et fais pivoter le buste à l'opposé du point d'ancrage.",
+   "Reviens lentement de façon contrôlée.",
+   "Termine la série, puis tourne-toi de l'autre côté."
+  ]
+ },
+ "gf-band-triceps-kickback": {
+  "n": "kickback triceps avec élastique",
+  "st": [
+   "Tiens-toi debout sur un élastique et penche-toi en avant, le dos plat, les coudes fléchis et collés au corps.",
+   "Tends les bras vers l'arrière.",
+   "Contracte les triceps, puis reviens lentement.",
+   "Garde les bras immobiles."
+  ]
+ },
+ "gf-band-triceps-pushdown": {
+  "n": "extension des triceps vers le bas avec élastique",
+  "st": [
+   "Fixe un élastique en hauteur et tiens-le à deux mains, les coudes fléchis le long du corps.",
+   "Pousse les mains vers le bas jusqu'à ce que les bras soient tendus.",
+   "Contracte, puis laisse les mains remonter lentement.",
+   "Garde les coudes serrés contre le corps."
+  ]
+ },
+ "gf-band-wood-chop-high-to-low": {
+  "n": "bûcheron de haut en bas avec élastique",
+  "st": [
+   "Fixe un élastique en hauteur et place-toi de profil par rapport à lui, en le tenant à deux mains au-dessus de l'épaule la plus proche.",
+   "Tire l'élastique vers le bas en travers du corps vers la hanche opposée, en faisant pivoter le buste et en pivotant sur le pied arrière.",
+   "Reviens lentement.",
+   "Termine la série, puis change de côté."
+  ]
+ },
+ "gf-band-upright-row": {
+  "n": "tirage menton avec élastique",
+  "st": [
+   "Tiens-toi debout au milieu d'un élastique, les extrémités tenues devant les cuisses.",
+   "Tire les mains droit vers le haut jusqu'à hauteur de poitrine, en menant avec les coudes.",
+   "Redescends lentement.",
+   "Garde l'élastique près du corps."
+  ]
+ },
+ "gf-dumbbell-3-way-shoulder-raise": {
+  "n": "élévations des épaules 3 directions aux haltères",
+  "st": [
+   "Tiens-toi debout avec un haltère léger dans chaque main.",
+   "Lève les haltères devant toi, puis redescends ; lève-les sur les côtés, puis redescends.",
+   "Penche-toi en avant et lève-les sur les côtés pour l'arrière des épaules.",
+   "Cela compte pour une répétition ; garde des charges légères et des mouvements contrôlés."
+  ]
+ },
+ "gf-dumbbell-curtsy-lunge": {
+  "n": "fente croisée arrière aux haltères",
+  "st": [
+   "Tiens un haltère dans chaque main, bras tendus.",
+   "Tiens-toi bien droit, les épaules, les hanches et les genoux alignés et les pieds écartés à la largeur des hanches.",
+   "Fais un pas en arrière derrière la jambe droite, en gardant les épaules et les hanches face à l'avant et le talon du pied arrière décollé du sol.",
+   "Garde la poitrine relevée et le pied avant à plat au sol, les orteils orientés vers l'avant.",
+   "Depuis la position basse, pousse pour remonter à la position de départ.",
+   "À éviter : laisser tomber la poitrine ; ne pas garder le pied avant à plat ; toucher le sol avec le genou arrière."
+  ]
+ },
+ "gf-dumbbell-lateral-lunge": {
+  "n": "fente latérale aux haltères",
+  "st": [
+   "Tiens un haltère dans chaque main, bras tendus.",
+   "Tiens-toi bien droit, les épaules, les hanches et les genoux alignés et les pieds écartés à la largeur des hanches.",
+   "Fais un pas sur le côté et descends les hanches au-dessus du pied du côté vers lequel tu te déplaces.",
+   "Garde les deux pieds à plat et la poitrine relevée.",
+   "La jambe opposée est complètement tendue, le pied à plat au sol et les orteils orientés vers l'avant.",
+   "Depuis la position basse, pousse pour remonter à la position de départ.",
+   "À éviter : laisser tomber la poitrine ; ne pas garder les deux pieds à plat ; ne pas garder tendue la jambe opposée à la fente."
+  ]
+ },
+ "gf-dumbbell-lateral-squat": {
+  "n": "squat latéral aux haltères",
+  "st": [
+   "Saisis un haltère dans chaque main et monte-les pour qu'ils reposent sur l'avant des épaules.",
+   "Écarte les pieds plus largement que les épaules, les orteils orientés vers l'avant.",
+   "Transfère ton poids sur une jambe et descends les hanches vers le sol en gardant l'autre jambe tendue.",
+   "Depuis la position basse, pousse les hanches pour remonter à la position de départ.",
+   "À éviter : laisser les orteils pointer vers l'extérieur ; laisser tomber la poitrine ; ne pas garder les deux pieds à plat au sol."
+  ]
+ },
+ "gf-dumbbell-lunge-to-press": {
+  "n": "fente avec développé au-dessus de la tête aux haltères",
+  "st": [
+   "Tiens un haltère dans chaque main, bras tendus.",
+   "Tiens-toi bien droit, les épaules, les hanches et les genoux alignés et les pieds écartés à la largeur des hanches.",
+   "Fais un grand pas en arrière en gardant le pied avant à plat au sol, les orteils orientés vers l'avant.",
+   "Une fois l'avant du pied arrière posé au sol, descends les hanches en gardant le genou avant au-dessus de la cheville.",
+   "Le genou de la jambe arrière se fléchit à 90 degrés et s'arrête juste avant de toucher le sol.",
+   "Depuis la position basse, monte les haltères en curl puis pousse-les au-dessus de la tête.",
+   "Redescends les haltères aux épaules, puis tends de nouveau les bras jusqu'au verrouillage.",
+   "Pousse depuis la position basse pour revenir à la position de départ.",
+   "À éviter : laisser tomber la poitrine ; toucher le sol avec le genou arrière."
+  ]
+ },
+ "gf-dumbbell-push-up": {
+  "n": "pompe sur haltères",
+  "st": [
+   "Place deux haltères écartés à la largeur des épaules et tiens-les en position de pompe.",
+   "Descends la poitrine entre les poignées.",
+   "Pousse pour revenir bras tendus.",
+   "Garde les poignets droits et le corps aligné."
+  ]
+ },
+ "gf-dumbbell-push-up-row": {
+  "n": "pompe avec rowing aux haltères",
+  "st": [
+   "Pars en position de pompe en tenant deux haltères, les pieds un peu plus écartés que d'habitude.",
+   "Fais une pompe.",
+   "En haut, tire un haltère vers la hanche, repose-le, puis tire l'autre.",
+   "Garde les hanches de face tout au long du mouvement."
+  ]
+ },
+ "gf-dumbbell-rotational-lunge": {
+  "n": "fente avec rotation aux haltères",
+  "st": [
+   "Tiens-toi debout en tenant un haltère à deux mains contre la poitrine.",
+   "Recule en fente et fais pivoter le buste au-dessus de la jambe avant.",
+   "Reviens au centre et remonte.",
+   "Alterne les jambes."
+  ]
+ },
+ "gf-dumbbell-step-down": {
+  "n": "descente de box sur une jambe aux haltères",
+  "st": [
+   "Tiens-toi debout sur une box de 45 à 60 cm (18 à 24 pouces), un haltère dans chaque main, les bras tendus le long du corps.",
+   "Descends de la box vers l'arrière avec la jambe gauche et fléchis les hanches en essayant de garder la poitrine relevée.",
+   "Descends le pied gauche vers le sol et touche légèrement le sol avec l'avant de ce pied.",
+   "Sans relâcher ni poser tout le pied au sol, pousse sur la jambe droite pour revenir à la position de départ.",
+   "À éviter : laisser tomber la poitrine ; relâcher en bas du mouvement."
+  ]
+ },
+ "gf-kettlebell-windmill-curl-press": {
+  "n": "double windmill curl et développé au kettlebell",
+  "st": [
+   "Tiens un kettlebell au-dessus de la tête d'une main et un autre en suspension dans l'autre main.",
+   "Pousse les hanches du côté du kettlebell levé et penche-toi, les yeux sur le kettlebell du haut.",
+   "En bas, monte le kettlebell du bas en curl, puis pousse-le au-dessus de la tête en te redressant.",
+   "Termine la série, puis change de côté."
+  ]
+ },
+ "gf-kettlebell-lateral-lunge": {
+  "n": "fente latérale au kettlebell",
+  "st": [
+   "Descends en squat vertical, les pieds écartés à la largeur des hanches.",
+   "En gardant le dos plat, saisis le kettlebell par les cornes en prise pronation et redresse-toi.",
+   "Les poignées se trouvent sous le menton, le kettlebell au centre de la poitrine.",
+   "Une fois le kettlebell en place, rapproche les pieds.",
+   "Fais un grand pas sur le côté.",
+   "Dès que le pied touche le sol, fléchis les hanches en gardant la jambe opposée tendue.",
+   "Descends les hanches jusqu'à ce que le genou soit fléchi à 90 degrés, en gardant le buste droit.",
+   "Les orteils des deux pieds doivent pointer vers l'avant et les deux pieds rester à plat au sol.",
+   "Depuis la position basse, remonte d'un seul mouvement à la position de départ.",
+   "À éviter : orienter les orteils vers l'extérieur ; ne pas garder les deux pieds à plat ; laisser tomber la poitrine."
+  ]
+ },
+ "gf-kettlebell-overhead-lunge": {
+  "n": "fente bras tendus au-dessus de la tête au kettlebell",
+  "st": [
+   "Descends en squat vertical, les pieds écartés à la largeur des hanches.",
+   "En gardant le dos plat, saisis un kettlebell dans chaque main et redresse-toi.",
+   "Pousse les deux kettlebells au-dessus de la tête jusqu'à ce que les bras soient verrouillés.",
+   "Fais un grand pas en arrière en gardant le pied avant à plat au sol, les orteils orientés vers l'avant.",
+   "Une fois l'avant du pied arrière posé au sol, descends les hanches en gardant le genou avant au-dessus de la cheville.",
+   "Le genou de la jambe arrière se fléchit à 90 degrés et s'arrête juste avant de toucher le sol.",
+   "Tes bras doivent rester verrouillés et maintenir les kettlebells au-dessus de la tête pendant tout le mouvement.",
+   "Depuis la position basse, remonte d'un seul mouvement à la position de départ.",
+   "À éviter : laisser tomber la poitrine ; laisser le genou arrière toucher le sol ; ne pas garder le pied avant à plat."
+  ]
+ },
+ "gf-kettlebell-overhead-split-squat": {
+  "n": "squat fendu bras tendus au-dessus de la tête au kettlebell",
+  "st": [
+   "Pousse deux kettlebells au-dessus de la tête jusqu'à ce que les coudes soient verrouillés et les biceps alignés avec les oreilles.",
+   "Place les pieds en fente longue, le pied avant à plat et le talon du pied arrière décollé du sol.",
+   "Abaisse les omoplates et ramène-les vers l'arrière pour bien te gainer.",
+   "Descends les hanches verticalement entre les pieds, en gardant le pied avant à plat et le genou de la jambe avant derrière les orteils.",
+   "Depuis la position basse, pousse les hanches droit vers le haut pour revenir à la position de départ.",
+   "À éviter : plier les coudes ; ne pas garder le pied avant à plat ; ne pas descendre les hanches verticalement."
+  ]
+ },
+ "gf-kettlebell-romanian-deadlift": {
+  "n": "soulevé de terre roumain au kettlebell",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches, en tenant la poignée du kettlebell à deux mains.",
+   "Tiens-toi bien droit, les omoplates abaissées et ramenées vers l'arrière, la tête et la colonne en position neutre.",
+   "Le kettlebell est tenu à mi-cuisse.",
+   "Déverrouille légèrement les genoux et fléchis les hanches en gardant le dos plat.",
+   "Le kettlebell doit rester près du corps pendant la descente.",
+   "Lorsque les hanches ne peuvent plus reculer, contracte les fessiers et reviens à la position de départ.",
+   "À éviter : arrondir le dos ; ne pas laisser les hanches reculer ; garder les genoux verrouillés pendant le mouvement."
+  ]
+ },
+ "gf-kettlebell-one-arm-swing": {
+  "n": "swing à un bras au kettlebell",
+  "st": [
+   "Tiens-toi debout avec le kettlebell à une trentaine de centimètres devant toi, les pieds un peu plus écartés que les hanches.",
+   "Fléchis les hanches, saisis-le d'une main et lance-le en arrière entre tes jambes.",
+   "Projette les hanches vers l'avant pour le balancer jusqu'à hauteur de poitrine, le bras tendu.",
+   "Laisse-le redescendre dans la flexion de hanches suivante ; termine la série et change de main."
+  ]
+ },
+ "gf-kettlebell-upright-row": {
+  "n": "tirage menton au kettlebell",
+  "st": [
+   "Tiens un kettlebell par les cornes devant les cuisses.",
+   "Tire-le droit vers le haut jusqu'à hauteur de poitrine, en menant avec les coudes.",
+   "Redescends lentement.",
+   "Garde le kettlebell près du corps."
+  ]
+ },
+ "gf-landmine-rotation": {
+  "n": "rotation au landmine",
+  "st": [
+   "Cale une extrémité d'une barre dans un coin ou un landmine et tiens l'autre extrémité au-dessus de la tête, les bras tendus.",
+   "Fais descendre la barre vers une hanche en pivotant sur les pieds et en tournant le buste.",
+   "Remonte-la au-dessus de la tête puis descends-la de l'autre côté.",
+   "Garde les bras allongés et bouge de façon contrôlée."
+  ]
+ },
+ "gf-overhead-plate-lunge": {
+  "n": "fente avec disque au-dessus de la tête",
+  "st": [
+   "Descends en squat correctement, saisis le disque par les bords extérieurs et redresse-toi, les pieds, les hanches et les épaules alignés.",
+   "Les pieds sont écartés à la largeur des hanches ; pousse le disque au-dessus de la tête.",
+   "Essaie d'écarter le disque avec les mains pour créer de la tension dans le haut du dos et les épaules et gagner en stabilité.",
+   "Fais un grand pas en avant en posant le pied avant à plat au sol, les orteils orientés vers l'avant.",
+   "Une fois le pied à plat au sol, descends les hanches vers le sol en gardant le genou avant au-dessus de la cheville.",
+   "Le genou de la jambe arrière se fléchit à 90 degrés et s'arrête juste avant de toucher le sol.",
+   "Le talon du pied arrière se soulève.",
+   "Depuis la position basse, remonte d'un seul mouvement en position debout, les pieds joints.",
+   "À éviter : ne pas garder le disque au-dessus de la tête ; laisser le genou arrière toucher le sol ; ne pas garder le pied avant à plat."
+  ]
+ },
+ "gf-barbell-diagonal-lunge": {
+  "n": "fente en diagonale à la barre",
+  "st": [
+   "Sors la barre du rack, posée en travers de l'arrière des épaules, les pieds écartés à la largeur des hanches.",
+   "Avance à 45 degrés en gardant l'avant du pied arrière bien ancré et les épaules face à l'avant.",
+   "Descends les hanches vers le sol en gardant le pied avant à plat et le genou au-dessus de la cheville.",
+   "Les orteils du pied avant pointent à 45 degrés tandis que les épaules et les hanches restent face à l'avant.",
+   "À éviter : ne pas garder le pied avant à plat ; tourner les épaules au lieu de les garder de face ; pivoter sur le pied arrière."
+  ]
+ },
+ "gf-barbell-lateral-squat": {
+  "n": "squat latéral à la barre",
+  "st": [
+   "Place-toi sous la barre pour qu'elle repose en travers de l'arrière des épaules, les genoux légèrement fléchis et les pieds écartés à la largeur des hanches.",
+   "Tends les jambes, sors la barre du rack, fais un petit pas en arrière pour te dégager du rack et rapproche les pieds.",
+   "Vus de profil, les épaules, les hanches, les genoux et les chevilles forment une ligne droite.",
+   "Fais un pas sur le côté pour écarter les pieds à la largeur des hanches tout en descendant les hanches vers le sol.",
+   "Descends au bas de ton squat puis remonte d'un seul mouvement à la position de départ.",
+   "À éviter : faire un pas trop grand ; ne pas avoir les orteils des deux pieds orientés vers l'avant ; laisser tomber la poitrine vers l'avant ; ne pas enchaîner la descente et la montée en un seul mouvement."
+  ]
+ },
+ "gf-barbell-push-press": {
+  "n": "push press à la barre",
+  "st": [
+   "Tiens une barre en position de front rack sur les épaules, les mains juste un peu plus écartées que la largeur des épaules.",
+   "Fléchis les genoux de quelques centimètres, la poitrine relevée.",
+   "Pousse sur les jambes et envoie la barre au-dessus de la tête jusqu'à avoir les bras verrouillés.",
+   "Redescends-la sur les épaules de façon contrôlée."
+  ]
+ },
+ "gf-barbell-shrug-upright-row": {
+  "n": "haussement d'épaules et tirage menton à la barre",
+  "st": [
+   "Tiens une barre devant les cuisses en prise pronation.",
+   "Hausse les épaules droit vers le haut, puis relâche.",
+   "Tire la barre jusqu'à hauteur de poitrine en menant avec les coudes, puis redescends.",
+   "Cela compte pour une répétition."
+  ]
+ },
+ "gf-barbell-clean-hang-pull": {
+  "n": "tirage d'épaulé depuis la suspension à la barre",
+  "st": [
+   "Tiens la barre à mi-cuisse, les mains un peu plus écartées que la largeur des épaules, en prise pronation.",
+   "Les pieds sont écartés à la largeur des hanches.",
+   "Fléchis les hanches jusqu'à ce que la barre soit juste au-dessus des rotules.",
+   "D'un seul mouvement, tends avec force les hanches, les genoux et les chevilles.",
+   "En haut du mouvement, hausse les épaules puis fléchis les coudes pour que la barre continue de monter près du corps.",
+   "À éviter : une extension de hanches trop lente ; ne pas réaliser la triple extension ; trop tirer avec les bras."
+  ]
+ },
+ "gf-barbell-clean-high-pull": {
+  "n": "tirage haut d'épaulé à la barre",
+  "st": [
+   "Approche-toi de la barre pour avoir les orteils dessous, les pieds écartés à la largeur des hanches.",
+   "Descends en squat pour que les hanches soient plus basses que les épaules, le dos plat.",
+   "Saisis la barre en prise pronation, un peu plus large que les épaules et à l'extérieur des genoux.",
+   "Décolle la barre du sol en tendant avec force les hanches et les genoux, sans laisser les hanches monter plus vite que les épaules.",
+   "Lorsque la barre passe juste au-dessus des genoux, avance légèrement les hanches et fléchis les genoux pour amener les cuisses contre la barre et les genoux sous celle-ci, ce qu'on appelle le « scoop ».",
+   "Depuis cette position, continue à tendre avec force les hanches, les genoux et les chevilles.",
+   "En haut du mouvement, hausse les épaules puis fléchis les coudes pour que la barre continue de monter près du corps.",
+   "À éviter : laisser les hanches monter en premier ; arrondir le dos ; tirer trop tôt avec les bras."
+  ]
+ },
+ "gf-barbell-hang-clean": {
+  "n": "épaulé depuis la suspension à la barre",
+  "st": [
+   "Tiens-toi debout en tenant une barre au niveau des cuisses, les mains juste à l'extérieur des jambes.",
+   "Fléchis les hanches jusqu'à ce que la barre soit au-dessus des genoux.",
+   "Projette les hanches vers l'avant, hausse les épaules et passe sous la barre en tirant pour la réceptionner sur les épaules, les coudes hauts.",
+   "Redresse-toi, puis redescends la barre au niveau des cuisses."
+  ]
+ },
+ "gf-barbell-hang-snatch": {
+  "n": "arraché depuis la suspension à la barre",
+  "st": [
+   "Tiens une barre en prise large au niveau des cuisses.",
+   "Fléchis les hanches jusqu'à ce que la barre soit au-dessus des genoux.",
+   "Projette les hanches vers l'avant et passe sous la barre en tirant pour la réceptionner au-dessus de la tête, bras verrouillés, en squat partiel.",
+   "Redresse-toi, puis redescends la barre."
+  ]
+ },
+ "gf-barbell-power-snatch": {
+  "n": "power snatch à la barre",
+  "st": [
+   "Place-toi au-dessus de la barre en prise large, les hanches plus basses que les épaules et le dos plat.",
+   "Pousse dans le sol pour faire passer la barre au-delà des genoux, puis tends les hanches de façon explosive.",
+   "Passe sous la barre et réceptionne-la au-dessus de la tête, bras verrouillés, en squat partiel.",
+   "Redresse-toi et redescends la barre."
+  ]
+ },
+ "gf-barbell-split-jerk": {
+  "n": "jeté fendu à la barre",
+  "st": [
+   "Tiens la barre en position de front rack sur les épaules.",
+   "Fléchis puis pousse la barre vers le haut en écartant les pieds en fente pendant que tu passes dessous en poussant.",
+   "Réceptionne-la au-dessus de la tête, bras verrouillés.",
+   "Recule le pied avant, puis avance le pied arrière, et redescends la barre."
+  ]
+ },
+ "gf-snatch-press-under": {
+  "n": "press sous la barre d'arraché",
+  "st": [
+   "Tiens-toi debout avec une barre légère ou un bâton en PVC sur le dos en prise large d'arraché, les pieds en position de squat.",
+   "Descends sous la barre en squat bras tendus au-dessus de la tête tout en poussant dessus.",
+   "Redresse-toi avec la barre au-dessus de la tête.",
+   "Utilise cet exercice pour travailler la réception de l'arraché."
+  ]
+ },
+ "gf-snatch-quick-drop": {
+  "n": "descente rapide d'arraché",
+  "st": [
+   "Tiens-toi debout avec une barre légère ou un bâton en PVC sur le dos en prise large d'arraché.",
+   "Descends rapidement en squat bras tendus au-dessus de la tête, en poussant la barre jusqu'à avoir les bras verrouillés.",
+   "Tiens brièvement la position basse, puis redresse-toi.",
+   "Travaille la vitesse de passage sous la barre."
+  ]
+ },
+ "gf-scarecrow": {
+  "n": "épouvantail",
+  "st": [
+   "Tiens un manche à balai ou un bâton en PVC, les coudes écartés à hauteur des épaules et fléchis à 90 degrés, les avant-bras pendants.",
+   "Fais pivoter les avant-bras vers le haut jusqu'à ce qu'ils pointent vers le plafond.",
+   "Redescends lentement en rotation.",
+   "Garde les coudes à hauteur des épaules."
+  ]
+ },
+ "gf-hanging-flutter-kicks": {
+  "n": "battements de jambes en suspension",
+  "st": [
+   "Suspends-toi à une barre de traction, les bras tendus.",
+   "Lève légèrement les jambes tendues devant toi.",
+   "Fais-les battre de haut en bas par petits mouvements rapides et alternés.",
+   "Empêche ton corps de se balancer."
+  ]
+ },
+ "gf-hanging-leg-lowers": {
+  "n": "descentes de jambes en suspension",
+  "st": [
+   "Suspends-toi à une barre de traction et lève les jambes jusqu'à hauteur des hanches ou plus haut.",
+   "Redescends-les lentement jusqu'en bas.",
+   "Remonte-les sans te balancer.",
+   "Contrôle la phase de descente."
+  ]
+ },
+ "gf-hanging-windmill": {
+  "n": "essuie-glace en suspension",
+  "st": [
+   "Suspends-toi à une barre de traction et lève les jambes.",
+   "Fais-les pivoter vers le bas d'un côté, puis remonte.",
+   "Puis fais-les pivoter de l'autre côté.",
+   "Garde les épaules stables."
+  ]
+ },
+ "gf-med-ball-arch-chop": {
+  "n": "bûcheron en arc au médecine-ball",
+  "st": [
+   "Tiens un médecine-ball au-dessus de la tête, les bras tendus.",
+   "Abats-le en diagonale vers l'extérieur d'un pied en fléchissant les genoux.",
+   "Remonte-le en arc au-dessus de l'épaule opposée.",
+   "Alterne les côtés."
+  ]
+ },
+ "gf-med-ball-crunch": {
+  "n": "crunch au médecine-ball",
+  "st": [
+   "Allonge-toi sur le dos, les genoux fléchis, en tenant un médecine-ball tendu au-dessus de la poitrine.",
+   "Enroule le buste en poussant le ballon vers le plafond.",
+   "Redescends lentement.",
+   "Garde la nuque relâchée."
+  ]
+ },
+ "gf-med-ball-figure-8": {
+  "n": "huit au médecine-ball",
+  "st": [
+   "Assieds-toi penché en arrière, les pieds décollés du sol, en tenant un médecine-ball.",
+   "Passe le ballon sous une jambe puis au-dessus de l'autre en dessinant un huit.",
+   "Garde les jambes en mouvement et la poitrine relevée.",
+   "Inverse le sens à mi-parcours."
+  ]
+ },
+ "gf-med-ball-single-leg-v-up": {
+  "n": "v-up sur une jambe au médecine-ball",
+  "st": [
+   "Allonge-toi sur le dos en tenant un médecine-ball au-dessus de la tête.",
+   "Lève une jambe tendue et le haut du corps en amenant le ballon vers le pied.",
+   "Redescends.",
+   "Alterne les jambes."
+  ]
+ },
+ "gf-med-ball-toe-touches": {
+  "n": "touchers d'orteils au médecine-ball",
+  "st": [
+   "Allonge-toi sur le dos, les jambes tendues vers le plafond.",
+   "Tiens un médecine-ball, les bras tendus au-dessus de la poitrine.",
+   "Enroule le buste et touche les orteils avec le ballon.",
+   "Redescends lentement."
+  ]
+ },
+ "gf-med-ball-v-up": {
+  "n": "v-up au médecine-ball",
+  "st": [
+   "Allonge-toi à plat en tenant un médecine-ball au-dessus de la tête.",
+   "Lève ensemble les jambes et le haut du corps et passe le ballon entre tes pieds.",
+   "Redescends, puis remonte pour reprendre le ballon dans les mains.",
+   "Bouge de façon contrôlée."
+  ]
+ },
+ "gf-med-ball-wood-chop": {
+  "n": "bûcheron au médecine-ball",
+  "st": [
+   "Tiens un médecine-ball au-dessus d'une épaule.",
+   "Descends en squat et abats-le en travers du corps vers l'extérieur du genou opposé.",
+   "Remonte avec force à la position de départ.",
+   "Termine la série, puis change de côté."
+  ]
+ },
+ "gf-split-squat-med-ball-slam": {
+  "n": "fente sautée avec slam au médecine-ball",
+  "st": [
+   "Pars debout, les pieds décalés, en tenant un médecine-ball à deux mains au centre de la poitrine.",
+   "Fléchis les hanches en gardant la poitrine relevée et saute aussi haut que possible.",
+   "En l'air, inverse le pied avant.",
+   "À la réception, fléchis les hanches et les genoux et frappe le médecine-ball au sol à l'extérieur de la jambe avant.",
+   "Rattrape le médecine-ball au rebond, saute en même temps et, en l'air, inverse de nouveau la jambe avant.",
+   "Fléchis les hanches et les genoux et frappe le médecine-ball au sol à l'extérieur de cette jambe.",
+   "À éviter : ne pas fléchir les hanches ; laisser tomber la poitrine pendant le slam."
+  ]
+ },
+ "gf-rope-wave-lateral-lunge": {
+  "n": "vagues à la corde ondulatoire avec fente latérale",
+  "st": [
+   "Pars debout, face au point d'ancrage de la corde.",
+   "Fais un pas en avant, les mains le long du corps, pour que la corde passe à l'extérieur des jambes.",
+   "Crée de petites vagues alternées dans la corde, qui se propagent jusqu'au point d'ancrage.",
+   "Pour cela, monte un bras à hauteur d'épaule et abats-le vivement vers le sol pendant que le bras opposé monte à hauteur d'épaule.",
+   "Fais un grand pas sur le côté.",
+   "Dès que le pied touche le sol, fléchis les hanches en gardant la jambe opposée tendue.",
+   "Descends les hanches jusqu'à ce que le genou soit fléchi à 90 degrés, en gardant le buste droit.",
+   "Les orteils des deux pieds doivent pointer vers l'avant et les deux pieds rester à plat au sol.",
+   "Depuis la position basse, remonte d'un seul mouvement à la position de départ.",
+   "Erreurs fréquentes : - Ne pas entretenir les vagues pendant la fente - Laisser tomber la poitrine pendant la fente."
+  ]
+ },
+ "gf-rope-wave-lunge": {
+  "n": "vagues à la corde ondulatoire avec fente",
+  "st": [
+   "Pars debout, face au point d'ancrage de la corde.",
+   "Fais un pas en avant, les mains le long du corps, pour que la corde passe à l'extérieur des jambes.",
+   "Crée de petites vagues alternées dans la corde, qui se propagent jusqu'au point d'ancrage.",
+   "Pour cela, monte un bras à hauteur d'épaule et abats-le vivement vers le sol pendant que le bras opposé monte à hauteur d'épaule.",
+   "Une fois le rythme des vagues installé, recule d'un pas et descends en fente en gardant la poitrine relevée.",
+   "Redresse-toi complètement et répète avec l'autre jambe.",
+   "Erreur fréquente : - Ne pas entretenir les vagues pendant la fente.",
+   "- Laisser tomber la poitrine pendant la fente."
+  ]
+ },
+ "gf-rope-wave-split-squat": {
+  "n": "vagues à la corde ondulatoire avec squat fendu",
+  "st": [
+   "Pars debout, face au point d'ancrage de la corde.",
+   "Fais un pas en avant, les mains le long du corps, pour que la corde passe à l'extérieur des jambes.",
+   "Place-toi en fente large, les pieds décalés.",
+   "Crée de petites vagues alternées dans la corde, qui se propagent jusqu'au point d'ancrage.",
+   "Pour cela, monte un bras à hauteur d'épaule et abats-le vivement vers le sol pendant que le bras opposé monte à hauteur d'épaule.",
+   "Une fois le rythme des vagues installé, descends les hanches vers le sol jusqu'à ce que les hanches et le genou avant soient fléchis à 90 degrés.",
+   "Depuis la position basse, pousse les hanches pour revenir à la position de départ en gardant le même rythme de vagues.",
+   "Erreur fréquente : - Ne pas entretenir les vagues pendant le squat.",
+   "- Laisser tomber la poitrine pendant la fente."
+  ]
+ },
+ "gf-rope-side-plank-spiral": {
+  "n": "spirales à la corde ondulatoire en planche latérale",
+  "st": [
+   "Tiens une extrémité d'une corde ondulatoire et place-toi en planche latérale sur l'autre avant-bras.",
+   "Dessine des cercles avec la corde en gardant les hanches levées.",
+   "Garde le corps bien aligné.",
+   "Termine la série, puis change de côté."
+  ]
+ },
+ "gf-rope-side-plank-waves": {
+  "n": "vagues à la corde ondulatoire en planche latérale",
+  "st": [
+   "Tiens une extrémité d'une corde ondulatoire et place-toi en planche latérale sur l'autre avant-bras.",
+   "Fais des vagues rapides de haut en bas avec la corde.",
+   "Garde les hanches levées et immobiles.",
+   "Termine la série, puis change de côté."
+  ]
+ },
+ "gf-rope-kneeling-slam": {
+  "n": "slam à genoux à la corde ondulatoire",
+  "st": [
+   "Mets-toi à genoux face au point d'ancrage de la corde, une extrémité dans chaque main.",
+   "Lève les deux extrémités au-dessus de la tête.",
+   "Abats-les au sol aussi fort que possible.",
+   "Répète rapidement sans te pencher en arrière."
+  ]
+ },
+ "gf-rope-standing-slam": {
+  "n": "slam à la corde ondulatoire",
+  "st": [
+   "Tiens-toi debout face au point d'ancrage, une extrémité de la corde dans chaque main, les genoux légèrement fléchis.",
+   "Lève les deux extrémités au-dessus de la tête.",
+   "Abats-les fort au sol en descendant en quart de squat.",
+   "Répète rapidement."
+  ]
+ },
+ "gf-sandbag-bent-over-row": {
+  "n": "rowing penché au sac de sable",
+  "st": [
+   "Tiens un sac de sable par les poignées et penche-toi en avant, le dos plat.",
+   "Tire le sac vers le ventre en serrant les omoplates.",
+   "Redescends de façon contrôlée.",
+   "Garde le dos plat tout au long du mouvement."
+  ]
+ },
+ "gf-sandbag-balance-step-lunge": {
+  "n": "fente avec équilibre au sac de sable",
+  "st": [
+   "Place le sac de sable sur l'épaule droite ou gauche, les pieds écartés à la largeur des hanches.",
+   "Avance en fente avec la jambe du même côté que le sac, le pied avant à plat au sol et le genou arrière au-dessus du sol.",
+   "Depuis le bas de la fente, pousse sur le pied avant pour revenir à la position de départ, en montant au passage le genou avant à hauteur de hanche, et tiens sur un compte de deux en haut du mouvement.",
+   "Enchaîne la fente suivante depuis cette position.",
+   "À éviter : ne pas garder les épaules de face ; perdre l'équilibre genou levé ; laisser le genou arrière toucher le sol."
+  ]
+ },
+ "gf-sandbag-bear-hug-squat": {
+  "n": "squat bear hug au sac de sable",
+  "st": [
+   "Soulève le sac de sable pour le placer à la verticale.",
+   "Entoure le milieu du sac avec les bras pour que la moitié du sable reste bloquée dans la partie haute et l'autre moitié dans la partie basse.",
+   "Abaisse les épaules et ramène-les vers l'arrière en serrant les coudes contre les côtes.",
+   "Descends les hanches vers le sol en essayant de faire tourner les pieds vers l'extérieur, ce qu'on appelle « déchirer le journal », pendant la descente.",
+   "Garde la poitrine relevée et les pieds à plat au sol.",
+   "Maintiens la tension dans le haut du dos et les bras pour empêcher le sable de glisser de la partie haute vers la partie basse.",
+   "Arrivé en bas du squat, pousse dans le sol et remonte les hanches jusqu'à la position de départ.",
+   "À éviter : laisser le sable glisser du haut vers le bas ; laisser tomber la poitrine ; ne pas garder les pieds à plat ; laisser les genoux rentrer vers l'intérieur."
+  ]
+ },
+ "gf-sandbag-biceps-curl": {
+  "n": "curl biceps au sac de sable",
+  "st": [
+   "Tiens un sac de sable par les poignées, paumes vers l'avant et bras tendus.",
+   "Monte-le vers la poitrine en gardant les coudes le long du corps.",
+   "Redescends lentement.",
+   "Ne balance pas."
+  ]
+ },
+ "gf-sandbag-clean": {
+  "n": "épaulé au sac de sable",
+  "st": [
+   "Pars debout, les pieds écartés à la largeur des hanches.",
+   "Descends en squat, saisis le sac de sable par les poignées intérieures et redresse-toi pour tenir le sac à mi-cuisse.",
+   "Penche-toi en avant depuis les hanches en gardant le sac près du corps, jusqu'à sentir la charge maximale dans les fessiers et les ischio-jambiers.",
+   "Depuis le bas de la flexion, tends les hanches de façon explosive et hausse les épaules.",
+   "Lorsque le sac semble ne plus rien peser, abaisse les coudes et enroule les avant-bras sous le sac pour le tenir sous le menton.",
+   "À éviter : ne pas utiliser les hanches ; tirer uniquement avec les bras."
+  ]
+ },
+ "gf-sandbag-cyclone": {
+  "n": "cyclone au sac de sable",
+  "st": [
+   "Tiens-toi debout, les pieds écartés largement, un sac de sable au sol entre les pieds.",
+   "Saisis-le, soulève-le et fais-le tourner en cercle autour de la tête.",
+   "Redescends-le de l'autre côté.",
+   "Alterne les sens."
+  ]
+ },
+ "gf-sandbag-front-lunge": {
+  "n": "fente avant au sac de sable",
+  "st": [
+   "Épaule le sac de sable en position de front rack pour qu'il repose sur l'avant des épaules.",
+   "Les bras sont parallèles au sol.",
+   "Tiens-toi bien droit, les épaules, les hanches, les genoux et les chevilles alignés.",
+   "Fais un grand pas en avant en posant le pied avant à plat au sol, les orteils orientés vers l'avant.",
+   "Une fois le pied à plat au sol, descends les hanches vers le sol en gardant le genou avant au-dessus de la cheville.",
+   "Le genou de la jambe arrière se fléchit à 90 degrés et s'arrête juste avant de toucher le sol.",
+   "Le talon du pied arrière se soulève.",
+   "Depuis la position basse, remonte d'un seul mouvement en position debout, les pieds joints.",
+   "À éviter : ne pas garder le pied avant à plat ; laisser tomber la poitrine ; poser les pieds sur une même ligne."
+  ]
+ },
+ "gf-sandbag-front-squat": {
+  "n": "squat avant au sac de sable",
+  "st": [
+   "Épaule le sac de sable en position de front rack pour qu'il repose sur l'avant des épaules.",
+   "Les bras sont parallèles au sol.",
+   "Tiens-toi bien droit, les épaules, les hanches, les genoux et les chevilles alignés.",
+   "Descends les hanches vers le sol en essayant de faire tourner les pieds vers l'extérieur, ce qu'on appelle « déchirer le journal », pendant la descente.",
+   "Garde les coudes parallèles au sol, la poitrine relevée et les pieds à plat au sol.",
+   "Ton poids doit être réparti uniformément sur tout le pied.",
+   "Arrivé en bas du squat, pousse dans le sol et remonte les hanches jusqu'à la position de départ, en veillant à garder les pieds à plat et à ne pas laisser les genoux rentrer vers l'intérieur.",
+   "À éviter : laisser tomber la poitrine ; laisser tomber les coudes ; ne pas garder les pieds à plat au sol ; laisser les genoux rentrer vers l'intérieur."
+  ]
+ },
+ "gf-sandbag-good-morning": {
+  "n": "good morning au sac de sable",
+  "st": [
+   "Descends en squat correctement, saisis le sac de sable en prise neutre (paumes face à face) et redresse-toi, les pieds, les hanches et les épaules alignés.",
+   "Épaule le sac puis pousse-le au-dessus de la tête pour le placer en travers des trapèzes et des épaules, derrière la tête.",
+   "Les coudes pointent droit vers le sol, les épaules légèrement en arrière et abaissées.",
+   "Commence par pousser les hanches vers l'arrière, en gardant la tête et la colonne en position neutre.",
+   "Le sac doit être bien plaqué contre les trapèzes, pas contre la nuque.",
+   "Lorsque les hanches atteignent leur point d'arrêt naturel, pousse-les vers l'avant pour revenir à la position de départ.",
+   "À éviter : arrondir le dos ; trop plier les genoux ; continuer à te pencher alors que les hanches ne reculent plus."
+  ]
+ },
+ "gf-sandbag-kneeling-around-world": {
+  "n": "tour du monde à genoux au sac de sable",
+  "st": [
+   "Mets-toi à genoux, le buste droit, en tenant un sac de sable devant la poitrine.",
+   "Fais-le tourner autour de la tête en gardant les hanches immobiles.",
+   "Ramène-le devant toi.",
+   "Alterne les sens."
+  ]
+ },
+ "gf-sandbag-lateral-drag": {
+  "n": "traîné latéral au sac de sable",
+  "st": [
+   "Place-toi en planche haute avec un sac de sable à côté d'une main.",
+   "Passe l'autre main sous ton corps et traîne le sac jusqu'à l'autre côté.",
+   "Répète avec l'autre main.",
+   "Garde les hanches immobiles et à niveau."
+  ]
+ },
+ "gf-sandbag-lateral-lunge": {
+  "n": "fente latérale au sac de sable",
+  "st": [
+   "Épaule le sac de sable en position de front rack pour qu'il repose sur l'avant des épaules.",
+   "Les bras sont parallèles au sol.",
+   "Tiens-toi bien droit, les épaules, les hanches, les genoux et les chevilles alignés.",
+   "Fais un grand pas sur le côté.",
+   "Dès que le pied touche le sol, fléchis les hanches en gardant la jambe opposée tendue.",
+   "Descends les hanches jusqu'à ce que le genou soit fléchi à 90 degrés, en gardant le buste droit.",
+   "Les orteils des deux pieds doivent pointer vers l'avant et les deux pieds rester à plat au sol.",
+   "Depuis la position basse, remonte d'un seul mouvement à la position de départ.",
+   "À éviter : orienter les orteils vers l'extérieur ; ne pas garder les deux pieds à plat ; laisser tomber la poitrine."
+  ]
+ },
+ "gf-sandbag-overhead-lateral-lunge": {
+  "n": "fente latérale au sac de sable au-dessus de la tête",
+  "st": [
+   "Descends en squat correctement, saisis le sac de sable par les poignées extérieures et redresse-toi, les pieds, les hanches et les épaules alignés.",
+   "Les pieds sont écartés à la largeur des hanches ; pousse le sac au-dessus de la tête.",
+   "Essaie d'écarter les poignées pour mettre le sac sous tension et limiter son affaissement.",
+   "Fais un grand pas sur le côté.",
+   "Dès que le pied touche le sol, fléchis les hanches en gardant la jambe opposée tendue.",
+   "Descends les hanches jusqu'à ce que le genou soit fléchi à 90 degrés, en gardant le buste droit.",
+   "Les orteils des deux pieds doivent pointer vers l'avant et les deux pieds rester à plat au sol.",
+   "Depuis la position basse, remonte d'un seul mouvement à la position de départ.",
+   "À éviter : laisser le sac s'affaisser au milieu ; ne pas garder les deux pieds à plat ; laisser tomber la poitrine."
+  ]
+ },
+ "gf-sandbag-overhead-squat": {
+  "n": "squat au sac de sable au-dessus de la tête",
+  "st": [
+   "Épaule le sac de sable pour qu'il repose sur le dessus des phalanges.",
+   "Pousse le sac au-dessus de la tête jusqu'à ce que les coudes soient verrouillés et les biceps au niveau des oreilles.",
+   "Descends les hanches vers le sol en essayant de faire tourner les pieds vers l'extérieur, ce qu'on appelle « déchirer le journal », pendant la descente.",
+   "Garde la poitrine relevée, les pieds à plat au sol et le sac juste au-dessus de la tête.",
+   "Arrivé en bas du squat, pousse dans le sol et remonte les hanches jusqu'à la position de départ.",
+   "À éviter : ne pas garder les coudes verrouillés ; laisser tomber la poitrine ; ne pas garder les pieds à plat au sol ; laisser les genoux rentrer vers l'intérieur ; laisser les pieds s'affaisser vers l'intérieur."
+  ]
+ },
+ "gf-sandbag-romanian-deadlift": {
+  "n": "soulevé de terre roumain au sac de sable",
+  "st": [
+   "Descends en squat correctement, saisis le sac de sable en prise neutre (paumes face à face) et redresse-toi, les pieds, les hanches et les épaules alignés.",
+   "Les pieds sont écartés à la largeur des hanches et le sac tenu à mi-cuisse.",
+   "Pousse lentement les hanches vers l'arrière tout en descendant le sac vers le sol.",
+   "Les épaules se placent légèrement au-dessus du sac, la tête et la colonne en position neutre.",
+   "Poursuis la flexion jusqu'à ce que les hanches atteignent leur point d'arrêt naturel.",
+   "Ramène vivement les hanches vers l'avant pour revenir à la position de départ.",
+   "À éviter : arrondir le dos ; tourner les épaules ou les hanches ; remonter les hanches avant le sac au lieu de bouger d'un seul bloc."
+  ]
+ },
+ "gf-sandbag-rotational-lunge": {
+  "n": "fente avec rotation au sac de sable",
+  "st": [
+   "Descends en squat correctement, saisis le sac de sable en prise neutre (paumes face à face) et redresse-toi, les pieds, les hanches et les épaules alignés.",
+   "Les pieds sont écartés à la largeur des hanches et le sac tenu à mi-cuisse.",
+   "Recule en fente, en gardant le pied avant à plat et sans laisser le genou arrière toucher le sol.",
+   "En reculant, balance le sac vers l'extérieur de la jambe avant.",
+   "D'un seul mouvement, remonte à la position de départ et balance le sac jusqu'à hauteur de poitrine, en l'accompagnant dans la fente suivante sur l'autre jambe.",
+   "À éviter : ne pas utiliser les hanches pour propulser le sac ; ne pas contrôler le sac."
+  ]
+ },
+ "gf-sandbag-shoulder-lunge": {
+  "n": "fente avec sac de sable sur l'épaule",
+  "st": [
+   "Place le sac de sable sur l'épaule droite ou gauche, les pieds écartés à la largeur des hanches.",
+   "Fais un grand pas en avant en posant le pied avant à plat au sol, les orteils orientés vers l'avant.",
+   "Une fois le pied à plat au sol, descends les hanches vers le sol en gardant le genou avant au-dessus de la cheville.",
+   "Le genou de la jambe arrière se fléchit à 90 degrés et s'arrête juste avant de toucher le sol.",
+   "Le talon du pied arrière se soulève.",
+   "Depuis la position basse, remonte d'un seul mouvement en position debout, les pieds joints.",
+   "À éviter : ne pas garder les épaules de face ; ne pas poser le pied avant à plat ; laisser le genou arrière toucher le sol."
+  ]
+ },
+ "gf-sandbag-shoulder-squat": {
+  "n": "squat avec sac de sable sur l'épaule",
+  "st": [
+   "Place le sac de sable sur l'épaule droite ou gauche, les pieds écartés à la largeur des hanches.",
+   "Descends les hanches vers le sol en essayant de faire tourner les pieds vers l'extérieur, ce qu'on appelle « déchirer le journal », pendant la descente.",
+   "Garde la poitrine relevée et les pieds à plat au sol.",
+   "Arrivé en bas du squat, pousse dans le sol et remonte les hanches jusqu'à la position de départ.",
+   "À éviter : ne pas garder les épaules de face ; laisser tomber la poitrine ; ne pas garder les pieds à plat au sol ; laisser les genoux rentrer vers l'intérieur."
+  ]
+ },
+ "gf-sandbag-single-grip-row": {
+  "n": "rowing penché une poignée au sac de sable",
+  "st": [
+   "Tiens un sac de sable par une poignée et penche-toi en avant, le dos plat.",
+   "Tire le sac vers la hanche.",
+   "Redescends de façon contrôlée en résistant à la rotation.",
+   "Termine la série, puis change de main."
+  ]
+ },
+ "gf-sandbag-single-leg-deadlift": {
+  "n": "soulevé de terre sur une jambe au sac de sable",
+  "st": [
+   "Descends en squat correctement, saisis le sac de sable en prise neutre (paumes face à face) et redresse-toi, les pieds, les hanches et les épaules alignés.",
+   "Engage les épaules en les abaissant et en les ramenant vers l'arrière, le sac tenu à mi-cuisse.",
+   "Transfère ton poids sur la jambe droite ou gauche.",
+   "Déverrouille le genou et fléchis les hanches en levant la jambe opposée à l'horizontale.",
+   "Garde le dos plat, les épaules et les hanches parallèles au sol.",
+   "Lorsque les hanches cessent de reculer, contracte le fessier et reviens à la position de départ.",
+   "À éviter : arrondir le dos ; tourner les épaules ou les hanches ; trop fléchir le genou de la jambe d'appui."
+  ]
+ },
+ "gf-sandbag-standing-around-world": {
+  "n": "tour du monde debout au sac de sable",
+  "st": [
+   "Tiens-toi bien droit en tenant un sac de sable devant la poitrine.",
+   "Fais-le tourner autour de la tête en gardant les hanches immobiles.",
+   "Ramène-le devant toi.",
+   "Alterne les sens."
+  ]
+ },
+ "gf-sandbag-suitcase-lunge": {
+  "n": "fente valise au sac de sable",
+  "st": [
+   "Saisis le sac de sable d'une main en prise pronation.",
+   "Selon la marque du sac, tu devras peut-être rapprocher les deux poignées vers le centre en pliant le sac en deux.",
+   "Fais un grand pas en avant en posant le pied avant à plat au sol, les orteils orientés vers l'avant.",
+   "Une fois le pied à plat au sol, descends les hanches vers le sol en gardant le genou avant au-dessus de la cheville.",
+   "Le genou de la jambe arrière se fléchit à 90 degrés et s'arrête juste avant de toucher le sol.",
+   "Le talon du pied arrière se soulève.",
+   "Depuis la position basse, remonte d'un seul mouvement en position debout, les pieds joints.",
+   "À éviter : ne pas garder les épaules de face ; ne pas poser le pied avant à plat ; laisser le genou arrière toucher le sol."
+  ]
+ },
+ "gf-roll-calf": {
+  "n": "rouleau de massage mollets",
+  "st": [
+   "Place un rouleau de massage sous tes mollets.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-roll-forearm": {
+  "n": "massage des avant-bras au rouleau",
+  "st": [
+   "Place un rouleau double ou deux balles attachées ensemble sous ton avant-bras.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-roll-glute": {
+  "n": "rouleau de massage fessiers",
+  "st": [
+   "Place un rouleau de massage sous ton fessier, en croisant la cheville de ce côté sur l'autre genou.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-roll-hamstring": {
+  "n": "rouleau de massage ischio-jambiers",
+  "st": [
+   "Place un rouleau de massage sous tes ischio-jambiers.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-roll-it-band": {
+  "n": "rouleau de massage extérieur de la cuisse",
+  "st": [
+   "Allonge-toi sur le côté et place un rouleau de massage sous l'extérieur de ta cuisse.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-roll-lower-back": {
+  "n": "rouleau de massage bas du dos",
+  "st": [
+   "Place un rouleau de massage sous le bas de ton dos, en serrant les genoux contre toi.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-roll-quad": {
+  "n": "rouleau de massage quadriceps",
+  "st": [
+   "Allonge-toi sur le ventre et place un rouleau de massage sous tes cuisses.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-roll-t-spine": {
+  "n": "rouleau de massage haut du dos",
+  "st": [
+   "Place un rouleau de massage sous le haut de ton dos, les mains derrière la tête.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-roll-triceps": {
+  "n": "rouleau de massage triceps",
+  "st": [
+   "Allonge-toi sur le côté et place un rouleau de massage sous l'arrière de ton bras.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-roll-hip-flexor": {
+  "n": "massage des fléchisseurs de hanche au rouleau",
+  "st": [
+   "Allonge-toi sur le ventre et place un rouleau de massage sous l'avant de ta hanche.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-ball-roll-lats": {
+  "n": "massage des dorsaux à la balle",
+  "st": [
+   "Allonge-toi sur le côté et place une balle de crosse sous le côté de ton dos, sous l'aisselle.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-ball-roll-glute": {
+  "n": "massage des fessiers à la balle",
+  "st": [
+   "Assieds-toi sur une balle de crosse placée sous ton fessier, puis penche-toi vers l'avant.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-ball-roll-foot": {
+  "n": "massage des ischio-jambiers à la balle",
+  "st": [
+   "En position assise, place une balle de crosse sous l'arrière de ta cuisse.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-stick-quad": {
+  "n": "massage des quadriceps au bâton",
+  "st": [
+   "En position assise, place un bâton de massage sur ta cuisse et appuie dessus.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-stick-shin": {
+  "n": "massage des tibias au bâton",
+  "st": [
+   "En position assise, place un bâton de massage sur ton tibia et appuie dessus.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-stick-hamstring": {
+  "n": "massage des ischio-jambiers au bâton",
+  "st": [
+   "À genoux, place un bâton de massage contre l'arrière de ta cuisse et appuie dessus.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-stick-lower-back": {
+  "n": "massage du bas du dos au bâton",
+  "st": [
+   "En position assise, place un bâton de massage contre le bas de ton dos et appuie dessus.",
+   "Soutiens-toi avec les mains et les pieds et roule lentement de haut en bas sur la zone.",
+   "Marque une pause sur les points tendus et respire quelques secondes.",
+   "Roule pendant 30 à 60 secondes ; évite les articulations et les os."
+  ]
+ },
+ "gf-suspension-assisted-squat": {
+  "n": "squat assisté aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage, penche-toi légèrement en arrière, les bras tendus et les pieds écartés à la largeur des hanches.",
+   "Descends en squat profond en t'aidant des sangles pour rester équilibré et droit.",
+   "Pousse sur les talons pour te relever.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-squat-to-press": {
+  "n": "squat assisté avec développé aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage, les poignées au niveau de la poitrine.",
+   "Descends en squat, puis relève-toi en poussant les poignées au-dessus de la tête pendant la montée.",
+   "Redescends les mains en enchaînant le squat suivant.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-balance-lunge": {
+  "n": "fente en équilibre aux sangles de suspension",
+  "st": [
+   "Place-toi face au point d'ancrage, les sangles de suspension à mi-longueur, les bras fléchis le long du corps.",
+   "Mets les sangles sous tension en te penchant légèrement en arrière.",
+   "Recule une jambe et descends les hanches vers le sol.",
+   "Descends aussi bas que possible, sans aller plus bas que la cuisse parallèle au sol.",
+   "Le pied arrière ne se pose pas au sol mais reste à 2 à 5 cm (1 à 2 pouces) au-dessus.",
+   "Depuis la position basse, remonte avec force à la position de départ.",
+   "À éviter : laisser tomber la poitrine ; laisser la pointe du pied arrière toucher le sol ; ne pas descendre les hanches."
+  ]
+ },
+ "gf-suspension-crossing-balance-lunge": {
+  "n": "fente croisée en équilibre aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage, les bras tendus.",
+   "Recule une jambe en la croisant derrière l'autre en fente croisée arrière, et descends bas.",
+   "Pousse sur le pied avant pour te relever et répète de l'autre côté.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-biceps-curl": {
+  "n": "curl biceps aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage et penche-toi en arrière, les bras tendus devant toi, paumes vers le haut.",
+   "Ramène les mains vers le front en gardant les coudes hauts et immobiles.",
+   "Reviens bras tendus de façon contrôlée.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-burpee": {
+  "n": "burpee aux sangles de suspension",
+  "st": [
+   "Place un pied dans le repose-pied des sangles de suspension, dos au point d'ancrage.",
+   "Descends en squat, pose les mains au sol et saute avec la jambe libre vers l'arrière pour passer en planche.",
+   "Fais une pompe, ramène la jambe en sautant et saute vers le haut sur la jambe d'appui.",
+   "Termine la série, puis change de jambe."
+  ]
+ },
+ "gf-suspension-chest-press": {
+  "n": "développé poitrine aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi dos au point d'ancrage et penche-toi en avant, les bras tendus, le corps aligné.",
+   "Descends la poitrine entre les poignées en fléchissant les coudes.",
+   "Pousse pour revenir bras tendus.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-clock-press": {
+  "n": "développé horloge aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi dos au point d'ancrage et penche-toi en avant, les bras tendus.",
+   "Ouvre un bras sur le côté comme une aiguille d'horloge en descendant le corps, en gardant l'autre bras tendu.",
+   "Pousse pour revenir au centre et répète de l'autre côté.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-cossack-squat": {
+  "n": "squat cosaque aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage, les pieds bien écartés.",
+   "Transfère ton poids d'un côté et descends profondément sur cette jambe, en gardant l'autre jambe tendue, orteils vers le haut.",
+   "Repasse par le centre en poussant pour aller de l'autre côté.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-curtsy-lunge": {
+  "n": "fente croisée arrière aux sangles de suspension",
+  "st": [
+   "Place-toi face au point d'ancrage, les sangles de suspension à mi-longueur et les bras fléchis le long du corps.",
+   "Mets les sangles sous tension en te penchant légèrement en arrière.",
+   "Recule une jambe et croise-la derrière la jambe d'appui.",
+   "Descends les hanches vers le sol en gardant la poitrine relevée.",
+   "Descends aussi bas que possible, sans aller plus bas que la cuisse parallèle au sol.",
+   "Le pied arrière reste à 2 à 5 cm (1 à 2 pouces) au-dessus du sol.",
+   "Depuis la position basse, remonte avec force à la position de départ.",
+   "À éviter : laisser le genou de la jambe d'appui dépasser les orteils ; laisser tomber la poitrine ; laisser la pointe du pied arrière toucher le sol."
+  ]
+ },
+ "gf-suspension-forward-lunge-hip-flexor": {
+  "n": "fente avant avec étirement des fléchisseurs de hanche aux sangles de suspension",
+  "st": [
+   "Place-toi dos au point d'ancrage des sangles de suspension.",
+   "Tiens une poignée dans chaque main, paumes vers l'avant.",
+   "Avance la jambe droite et descends en fente en gardant le genou avant au-dessus de la cheville.",
+   "En avançant, tends la main gauche vers le haut en poussant contre les sangles.",
+   "Active le fessier de la jambe gauche pour améliorer l'étirement.",
+   "À éviter : laisser du mou dans les sangles ; ne pas garder le pied avant à plat au sol."
+  ]
+ },
+ "gf-suspension-half-kneeling-rollout": {
+  "n": "rollout en semi-agenouillé aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Mets-toi un genou au sol, dos au point d'ancrage, les bras tendus devant toi en tenant les poignées.",
+   "Penche-toi en avant et laisse les bras monter au-dessus de la tête, en gardant le corps aligné du genou à la tête.",
+   "Reviens à la position de départ en tirant avec les abdominaux et les dorsaux.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-half-kneeling-y-fly": {
+  "n": "écarté en Y en semi-agenouillé aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Mets-toi un genou au sol face au point d'ancrage et penche-toi en arrière, les bras tendus devant toi.",
+   "Lève les bras vers le haut et l'extérieur en forme de Y, en tirant la poitrine vers le point d'ancrage.",
+   "Reviens de façon contrôlée.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-half-kneeling-split-squat": {
+  "n": "squat fendu aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage en position de fente, les bras tendus.",
+   "Descends le genou arrière vers le sol en gardant la poitrine relevée.",
+   "Pousse sur le pied avant pour te relever ; termine la série et change de jambe.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-high-row": {
+  "n": "tirage haut aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage et penche-toi en arrière, les bras tendus devant toi à hauteur d'épaules, paumes vers le bas.",
+   "Tire les poignées vers le visage, les coudes hauts et écartés.",
+   "Reviens bras tendus.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-hip-abduction": {
+  "n": "abduction de hanches aux sangles de suspension",
+  "st": [
+   "Allonge-toi sur le dos, les talons dans les repose-pieds des sangles de suspension.",
+   "Décolle les hanches du sol pour former une ligne droite.",
+   "Écarte largement les jambes, puis rapproche-les.",
+   "Garde les hanches levées tout au long du mouvement."
+  ]
+ },
+ "gf-suspension-hip-drop": {
+  "n": "bascule des hanches aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi de profil par rapport au point d'ancrage, les poignées au-dessus de la tête.",
+   "Laisse les hanches partir à l'opposé du point d'ancrage pour étirer le côté du corps.",
+   "Ramène les hanches sous toi pour te redresser.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-hip-hinge": {
+  "n": "charnière de hanche aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage, les bras tendus et légèrement levés.",
+   "Pousse les hanches vers l'arrière, le dos plat, en laissant les bras monter au-dessus de la tête.",
+   "Pousse les hanches vers l'avant pour te redresser.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-single-leg-hip-hinge": {
+  "n": "charnière de hanche sur une jambe aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage, sur une jambe, les bras tendus.",
+   "Penche-toi en avant en tendant l'autre jambe vers l'arrière, jusqu'à ce que ton corps soit presque à l'horizontale.",
+   "Redresse-toi ; termine la série et change de jambe.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-hip-press": {
+  "n": "pont des hanches aux sangles de suspension",
+  "st": [
+   "Allonge-toi sur le dos, les talons dans les repose-pieds et les genoux fléchis.",
+   "Appuie les talons vers le bas et soulève les hanches jusqu'à ce que le corps soit aligné des genoux aux épaules.",
+   "Redescends lentement.",
+   "Garde les bras au sol pour l'équilibre."
+  ]
+ },
+ "gf-suspension-hamstring-curl": {
+  "n": "leg curl aux sangles de suspension",
+  "st": [
+   "Allonge-toi sur le dos, les talons dans les repose-pieds et les jambes tendues.",
+   "Soulève les hanches, puis ramène les talons vers les fessiers.",
+   "Tends de nouveau les jambes en gardant les hanches levées.",
+   "Bouge de façon contrôlée."
+  ]
+ },
+ "gf-suspension-incline-press": {
+  "n": "développé incliné aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi dos au point d'ancrage et penche-toi en avant, les poignées tenues en hauteur.",
+   "Descends en fléchissant les coudes, en poussant selon un angle orienté vers le haut.",
+   "Pousse pour revenir bras tendus.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-jump-squat": {
+  "n": "squat sauté aux sangles de suspension",
+  "st": [
+   "Place-toi face au point d'ancrage, les pieds écartés à la largeur des hanches et les sangles de suspension à mi-longueur.",
+   "Tiens les poignées, paumes face à face et coudes fléchis le long du corps.",
+   "Mets les sangles sous tension en te penchant légèrement en arrière.",
+   "Descends les hanches vers le sol en essayant de faire tourner les pieds vers l'extérieur, ce qu'on appelle « déchirer le journal », pendant la descente.",
+   "Garde la poitrine relevée et les pieds à plat au sol.",
+   "Pendant la descente, les bras montent en gardant les coudes fléchis.",
+   "Arrivé en bas du squat, pousse dans le sol et saute aussi haut que possible.",
+   "Fléchis les hanches pour amortir la réception et essaie de réduire au minimum le temps de contact au sol.",
+   "À éviter : laisser tomber la poitrine ; ne pas fléchir les hanches pour amortir la réception."
+  ]
+ },
+ "gf-suspension-long-torso-stretch": {
+  "n": "étirement long du buste aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi de profil par rapport au point d'ancrage, les deux poignées au-dessus de la tête.",
+   "Croise la jambe extérieure derrière l'autre et éloigne les hanches pour former une longue courbe sur le côté du corps.",
+   "Tiens, puis change de côté.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-lunge": {
+  "n": "fente aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à mi-longueur en mode poignée unique.",
+   "Tiens-toi dos aux sangles, à l'opposé du point d'ancrage.",
+   "Place un pied dans le repose-pied pour n'avoir qu'un seul pied au sol.",
+   "Tiens-toi bien droit, les pieds, les hanches et les épaules alignés.",
+   "Descends en position de fente tout en poussant la jambe suspendue vers l'arrière.",
+   "Veille à ce que le genou de la jambe d'appui ne dépasse pas les orteils.",
+   "Balance les bras en alternance comme lors d'un sprint.",
+   "À éviter : ne pas garder le pied d'appui à plat ; laisser tomber la poitrine ; ne pas laisser la jambe suspendue partir vers l'arrière."
+  ]
+ },
+ "gf-suspension-lunge-hop": {
+  "n": "fente avec saut aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à mi-longueur en mode poignée unique.",
+   "Tiens-toi dos aux sangles, à l'opposé du point d'ancrage.",
+   "Place un pied dans le repose-pied pour n'avoir qu'un seul pied au sol.",
+   "Tiens-toi bien droit, les pieds, les hanches et les épaules alignés.",
+   "Descends en position de fente tout en poussant la jambe suspendue vers l'arrière.",
+   "Veille à ce que le genou de la jambe d'appui ne dépasse pas les orteils.",
+   "Balance les bras en alternance comme lors d'un sprint.",
+   "Depuis la position basse, pousse sur la jambe avant en essayant de sauter le plus haut possible.",
+   "À éviter : laisser tomber la poitrine ; ne pas fléchir la hanche et le genou à la réception."
+  ]
+ },
+ "gf-suspension-mid-row": {
+  "n": "tirage horizontal aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage et penche-toi en arrière, les bras tendus, paumes face à face.",
+   "Tire la poitrine jusqu'aux poignées en serrant les omoplates.",
+   "Reviens bras tendus.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-overhead-back-extension": {
+  "n": "extension du dos bras au-dessus de la tête aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage et penche-toi en arrière, les bras tendus.",
+   "Monte les bras au-dessus de la tête en les gardant tendus et redresse le corps.",
+   "Reviens lentement en arrière.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-pendulum": {
+  "n": "pendule aux sangles de suspension",
+  "st": [
+   "Place les pieds dans les repose-pieds et tiens une planche haute, les mains sous les épaules.",
+   "Balance les jambes d'un côté et reviens, puis de l'autre côté.",
+   "Garde les hanches à niveau et les bras tendus.",
+   "Bouge de façon contrôlée."
+  ]
+ },
+ "gf-suspension-power-pull": {
+  "n": "power pull aux sangles de suspension",
+  "st": [
+   "Place-toi face au point d'ancrage en tenant une poignée d'une main et penche-toi en arrière.",
+   "Laisse le bras libre partir vers l'arrière et ouvre le corps en rotation vers le sol.",
+   "Tire ton corps vers le haut et reviens face au point d'ancrage, en tendant la main libre vers l'avant.",
+   "Termine la série, puis change de main."
+  ]
+ },
+ "gf-suspension-assisted-pull-up": {
+  "n": "traction assistée aux sangles de suspension",
+  "st": [
+   "Règle les sangles en position basse et assieds-toi dessous, en tenant les poignées bras tendus.",
+   "Tire la poitrine entre les poignées en t'aidant le moins possible des jambes.",
+   "Redescends lentement jusqu'à avoir les bras tendus.",
+   "Garde les épaules basses."
+  ]
+ },
+ "gf-suspension-resisted-torso-rotation": {
+  "n": "rotation du buste contre résistance aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi de profil par rapport au point d'ancrage en tenant les deux poignées bras tendus devant la poitrine.",
+   "Fais pivoter le buste à l'opposé du point d'ancrage, puis reviens au centre en tirant.",
+   "Termine la série, puis change de côté.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-reverse-lunge": {
+  "n": "fente arrière aux sangles de suspension",
+  "st": [
+   "Place-toi face au point d'ancrage, les sangles de suspension à mi-longueur, les bras fléchis le long du corps.",
+   "Mets les sangles sous tension en te penchant légèrement en arrière.",
+   "Fais un grand pas en arrière en gardant le pied avant à plat au sol, les orteils orientés vers l'avant.",
+   "Une fois l'avant du pied arrière posé au sol, descends les hanches en gardant le genou avant au-dessus de la cheville.",
+   "Le genou de la jambe arrière se fléchit à 90 degrés et s'arrête juste avant de toucher le sol.",
+   "Depuis la position basse, remonte d'un seul mouvement à la position de départ.",
+   "À éviter : trop tirer sur les sangles depuis la position basse ; ne pas garder le pied avant à plat."
+  ]
+ },
+ "gf-suspension-single-arm-row": {
+  "n": "tirage à un bras aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage en tenant une poignée et penche-toi en arrière, le bras tendu.",
+   "Tire ton corps vers le haut en gardant les hanches et les épaules de face.",
+   "Redescends lentement ; termine la série et change de main.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-single-leg-jump-squat": {
+  "n": "squat sauté sur une jambe aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage, sur une jambe.",
+   "Descends en squat sur la jambe d'appui et saute de façon explosive.",
+   "Réceptionne-toi en douceur sur la même jambe ; termine la série et change de jambe.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-single-leg-squat": {
+  "n": "squat sur une jambe aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage, sur une jambe, l'autre tendue devant toi.",
+   "Descends lentement aussi bas que possible sur la jambe d'appui.",
+   "Pousse pour te relever ; termine la série et change de jambe.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-speed-skater": {
+  "n": "patineur aux sangles de suspension",
+  "st": [
+   "Place-toi face au point d'ancrage, les sangles de suspension à mi-longueur et les bras fléchis le long du corps.",
+   "Mets les sangles sous tension en te penchant légèrement en arrière.",
+   "En équilibre sur une jambe, saute latéralement aussi loin que possible, en croisant la jambe opposée derrière la jambe de réception et en fléchissant les hanches et les genoux pour amortir l'impact.",
+   "Garde la poitrine relevée et, dès la réception, saute dans la direction opposée.",
+   "À éviter : laisser tomber la poitrine ; rester trop longtemps au sol ; ne pas fléchir les hanches et les genoux à l'impact."
+  ]
+ },
+ "gf-suspension-spiderman-push-up": {
+  "n": "pompe spiderman aux sangles de suspension",
+  "st": [
+   "Place les pieds dans les repose-pieds et pars en position de pompe.",
+   "En descendant dans la pompe, amène un genou vers le coude du même côté.",
+   "Pousse pour remonter et ramène la jambe, puis répète de l'autre côté.",
+   "Garde les hanches à niveau."
+  ]
+ },
+ "gf-suspension-split-fly": {
+  "n": "écarté alterné aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi dos au point d'ancrage et penche-toi en avant, les bras tendus.",
+   "Ouvre un bras sur le côté tandis que l'autre reste devant, en descendant la poitrine.",
+   "Ramène le bras et répète de l'autre côté.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-split-squat-m-fly": {
+  "n": "squat fendu avec écarté en M aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage en position de fente, penché en arrière, les bras tendus.",
+   "Descends en squat fendu tout en tirant les coudes vers le bas et l'arrière pour former un M.",
+   "Redresse-toi et tends les bras ; termine la série et change de jambe.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-split-squat-t-fly": {
+  "n": "squat fendu avec écarté en T aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage en position de fente, penché en arrière, les bras tendus.",
+   "Descends en squat fendu tout en ouvrant les bras tendus sur les côtés pour former un T.",
+   "Redresse-toi et rapproche les bras ; termine la série et change de jambe.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-split-squat-y-fly": {
+  "n": "squat fendu avec écarté en Y aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage en position de fente, penché en arrière, les bras tendus.",
+   "Descends en squat fendu tout en levant les bras tendus au-dessus de la tête pour former un Y.",
+   "Redresse-toi et baisse les bras ; termine la série et change de jambe.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-squat": {
+  "n": "squat aux sangles de suspension",
+  "st": [
+   "Place-toi face au point d'ancrage, les pieds écartés à la largeur des hanches et les sangles de suspension à mi-longueur.",
+   "Tiens les poignées, paumes face à face et coudes fléchis le long du corps.",
+   "Mets les sangles sous tension en te penchant légèrement en arrière.",
+   "Descends les hanches vers le sol en essayant de faire tourner les pieds vers l'extérieur, ce qu'on appelle « déchirer le journal », pendant la descente.",
+   "Garde la poitrine relevée et les pieds à plat au sol.",
+   "Pendant la descente, les bras montent en gardant les coudes fléchis.",
+   "Arrivé en bas du squat, pousse dans le sol et remonte les hanches jusqu'à la position de départ.",
+   "À éviter : laisser tomber la poitrine ; ne pas garder les pieds à plat ; laisser du mou dans les sangles."
+  ]
+ },
+ "gf-suspension-step-back-lunge": {
+  "n": "fente arrière avec pas aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi face au point d'ancrage, les bras tendus.",
+   "Recule un pied et descends en fente.",
+   "Pousse sur le pied avant pour revenir ; alterne les jambes.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-supine-plank": {
+  "n": "planche dorsale aux sangles de suspension",
+  "st": [
+   "Allonge-toi sur le dos, les talons dans les repose-pieds et les bras au sol.",
+   "Soulève les hanches jusqu'à ce que le corps soit aligné des talons aux épaules.",
+   "Tiens sans laisser les hanches s'affaisser.",
+   "Redescends lentement."
+  ]
+ },
+ "gf-suspension-t-spine-rotation": {
+  "n": "rotation thoracique aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi de profil par rapport au point d'ancrage en tenant une poignée avec la main la plus proche, penché en arrière.",
+   "Passe l'autre bras en dessous et en travers, puis ouvre en rotation et tends-le vers le haut et l'arrière.",
+   "Suis la main du regard ; termine la série et change de côté.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-triceps-press": {
+  "n": "extension des triceps aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à la bonne longueur et tiens les deux poignées.",
+   "Place-toi dos au point d'ancrage et penche-toi en avant, les bras tendus à hauteur d'épaules.",
+   "Fléchis uniquement les coudes en amenant les mains vers le front.",
+   "Tends les bras pour remonter.",
+   "Garde les sangles tendues en permanence ; rapproche ou éloigne les pieds pour modifier la difficulté."
+  ]
+ },
+ "gf-suspension-v-sit": {
+  "n": "v-sit aux sangles de suspension",
+  "st": [
+   "Allonge-toi sur le dos, les talons dans les repose-pieds.",
+   "Soulève le haut du corps et tends les mains vers les pieds pour former un V.",
+   "Redescends lentement.",
+   "Garde les jambes tendues."
+  ]
+ },
+ "gf-suspension-abducted-lunge": {
+  "n": "fente en abduction aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension à mi-longueur en mode poignée unique.",
+   "Place-toi l'épaule droite ou gauche tournée vers le point d'ancrage.",
+   "Place le pied intérieur dans le repose-pied.",
+   "Stabilise le buste en tendant les bras devant toi et en pressant les paumes l'une contre l'autre en contraction isométrique.",
+   "Pousse la jambe suspendue sur le côté et descends les hanches vers le sol jusqu'à ce que le genou avant soit fléchi à 90 degrés.",
+   "Depuis la position basse, remonte les hanches jusqu'à la position de départ et ramène la jambe suspendue en position neutre.",
+   "À éviter : ne pas garder le pied d'appui à plat ; laisser tomber la poitrine."
+  ]
+ },
+ "gf-suspension-active-straight-leg-raise": {
+  "n": "relevé actif de jambe tendue aux sangles de suspension",
+  "st": [
+   "Règle les sangles de suspension en mode poignée unique.",
+   "Allonge-toi à plat au sol et place le pied droit dans le repose-pied des sangles.",
+   "Fais glisser ton corps jusqu'à ce que la jambe dans les sangles soit tendue et que tu sentes un étirement dans les ischio-jambiers.",
+   "Appuie les mains au sol et engage les abdominaux.",
+   "Monte la jambe libre aussi haut que possible en gardant les deux jambes complètement tendues et les hanches au contact du sol.",
+   "Tiens sur un compte de 2 et reviens à la position de départ.",
+   "À éviter : laisser les hanches se décoller du sol ; laisser la jambe libre tourner vers l'extérieur."
+  ]
+ },
+ "gf-walking-plank": {
+  "n": "marche des mains en planche",
+  "st": [
+   "Tiens-toi bien droit, puis penche-toi en avant et pose les mains au sol.",
+   "Avance les mains jusqu'à être en planche haute.",
+   "Ramène-les vers les pieds et redresse-toi.",
+   "Garde les jambes aussi tendues que possible."
+  ]
+ },
+ "gf-wall-ball": {
+  "n": "wall ball",
+  "st": [
+   "Place-toi face à un mur en tenant un médecine-ball contre la poitrine.",
+   "Descends en squat, puis relève-toi de façon explosive et lance le ballon vers une cible sur le mur.",
+   "Rattrape-le et enchaîne directement le squat suivant.",
+   "Garde la poitrine relevée."
+  ]
+ },
+ "gf-warrior-stretch": {
+  "n": "world's greatest stretch",
+  "st": [
+   "Avance en fente profonde et pose les deux mains au sol à l'intérieur du pied avant.",
+   "Descends le coude du même côté vers le cou-de-pied avant.",
+   "Pivote et tends ce bras vers le plafond en le suivant du regard.",
+   "Reviens et passe de l'autre côté."
+  ]
+ },
+ "gf-wide-outs": {
+  "n": "squat sauté écarté",
+  "st": [
+   "Pars en quart de squat, les pieds joints et les mains devant la poitrine.",
+   "Saute en écartant largement les pieds et réceptionne-toi dans un squat plus profond.",
+   "Saute pour rapprocher les pieds et répète rapidement.",
+   "Reste bas tout au long du mouvement."
+  ]
+ }
+}

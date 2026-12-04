@@ -5,6 +5,9 @@ public struct ExerciseBrief: Codable, Hashable, Sendable, Identifiable {
     public var id: String
     /// openGym's English name, lower case ("barbell bench press"), as the catalogue has it.
     public var n: String
+    /// The name in the engine's language, cased for display ("Barbell Bench Press",
+    /// "Bankdrücken mit Langhantel"). Nil only from an engine older than the language packs.
+    public var name: String?
     /// Body part ("chest", "upper legs").
     public var bp: String
     public var eq: String?
@@ -14,27 +17,30 @@ public struct ExerciseBrief: Codable, Hashable, Sendable, Identifiable {
     public var custom: Bool
     public var cardio: Bool
 
-    /// The name as openGym shows it: every word capitalised, like CSS `text-transform: capitalize`.
-    public var displayName: String { n.capitalizedWords }
+    /// The name as openGym shows it, in the current language: translated where the language has
+    /// a name for it, every word capitalised like CSS `text-transform: capitalize` where its
+    /// language is written lower case.
+    public var displayName: String { name ?? n.capitalizedWords }
 }
 
 public struct ExerciseDetail: Codable, Hashable, Sendable {
     public var id: String
     public var n: String
+    public var name: String?
     public var bp: String
     public var eq: String?
     public var tg: String?
     public var sm: [String]
     public var custom: Bool
     public var cardio: Bool
-    /// Step-by-step instructions.
+    /// Step-by-step instructions, in the current language (English where it has none).
     public var st: [String]
     public var desc: String?
     public var best: Double
     public var fav: Bool
     public var note: String?
 
-    public var displayName: String { n.capitalizedWords }
+    public var displayName: String { name ?? n.capitalizedWords }
 }
 
 public struct LibraryResult: Codable, Hashable, Sendable {
@@ -109,6 +115,8 @@ extension Dictionary where Key == String, Value == JSONValue {
 extension GymStore {
     public func catalogue() -> [ExerciseBrief] { query("library", "catalogue", as: [ExerciseBrief].self) ?? [] }
     public func bodyParts() -> [String] { query("library", "bodyParts", as: [String].self) ?? [] }
+    /// Body part, equipment and muscle words in the current language, by their English value.
+    public func labels() -> [String: String] { query("library", "labels", as: [String: String].self) ?? [:] }
 
     public func browse(query q: String, bodyPart: String, equipment: String, showAll: Bool) -> LibraryResult? {
         query("library", "browse", [["q": q, "bp": bodyPart, "eq": equipment, "showAll": showAll]], as: LibraryResult.self)

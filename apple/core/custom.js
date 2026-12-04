@@ -7,10 +7,11 @@ import { ALL_EQUIPMENT } from '../../frontend/src/lib/equipment.js'
 import { MUSCLES, MUSCLE_NAME, inMuscleOrder, exerciseMuscleSnapshot } from '../../frontend/src/lib/muscles.js'
 import { cleanupSg } from '../../frontend/src/lib/history.js'
 import { uid } from '../../frontend/src/lib/format.js'
+import { t } from './i18n-native.js'
 
 /** What the form offers: body parts, equipment, muscles with their display names. */
 export function options() {
-  return { bodyParts: BODYPARTS, equipment: ALL_EQUIPMENT, muscles: MUSCLES.map(id => ({ id, name: MUSCLE_NAME[id] || id })) }
+  return { bodyParts: BODYPARTS, equipment: ALL_EQUIPMENT, muscles: MUSCLES.map(id => ({ id, name: t(MUSCLE_NAME[id] || id) })) }
 }
 
 /** A custom exercise as stored, or null. */

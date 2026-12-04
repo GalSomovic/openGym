@@ -104,7 +104,7 @@ struct ExerciseDetailView: View {
         var out: [String] = []
         if d.cardio { out.append(String(localized: "Cardio")) }
         out.append(catalog.muscleName(d.tg ?? d.bp))
-        if let eq = d.eq { out.append(eq.capitalizedWords) }
+        if let eq = d.eq { out.append(catalog.muscleName(eq)) }
         out += d.sm.prefix(3).map { catalog.muscleName($0) }
         return out
     }

@@ -4,6 +4,7 @@
 // saves it, and logs grams. Stored in the profile as `gfFoods` and `gfFoodLog`, so backups carry
 // it and openGym ignores it. `src` (e.g. "usda:168878") records where bundled values came from.
 import { need } from './actions.js'
+import { t } from './i18n-native.js'
 
 const KCAL = { p: 4, c: 4, f: 9 }
 const round1 = x => Math.round(x * 10) / 10
@@ -47,7 +48,7 @@ export function savedFoods() {
 export function saveFood({ id, name, per100, src }) {
   const S = need()
   const list = foods(S)
-  const clean = { name: String(name || '').trim() || 'Food', per100: normalizePer100(per100) }
+  const clean = { name: String(name || '').trim() || t('Food'), per100: normalizePer100(per100) }
   if (src) clean.src = String(src)
   const existing = (id && list.find(x => x.id === id)) || (src && list.find(x => x.src === String(src)))
   if (existing) { Object.assign(existing, clean); return existing }
@@ -71,7 +72,7 @@ export function logFood(iso, { foodId, name, per100, grams, save, src }) {
   let food = foodId ? foods(S).find(x => x.id === foodId) : null
   if (!food && save) food = saveFood({ name, per100, src })
   const label = food ? food.per100 : normalizePer100(per100)
-  const entry = { id: newId('fe'), name: food ? food.name : String(name || '').trim() || 'Food', grams: +grams || 0, per100: label }
+  const entry = { id: newId('fe'), name: food ? food.name : String(name || '').trim() || t('Food'), grams: +grams || 0, per100: label }
   if (src || food?.src) entry.src = String(src || food.src)
   if (food) {
     entry.foodId = food.id
