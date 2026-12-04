@@ -24,6 +24,10 @@ struct BodyMapView: View {
                     BodySide(view: view, key: "\(fig).\(side)", info: info, levels: levels, palette: palette,
                              selected: selected, onMuscle: onMuscle)
                         .aspectRatio(view.viewBox.width / max(1, view.viewBox.height), contentMode: .fit)
+                        // The drawing is placed by coordinates from its left edge: in a right-to-left
+                        // language only the order of the two figures follows the reading direction,
+                        // never the anatomy inside one.
+                        .environment(\.layoutDirection, .leftToRight)
                 }
             }
         }

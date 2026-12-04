@@ -289,9 +289,9 @@ struct ImportSummaryView: View {
         var out = [String]()
         let unit = p.unit ?? "kg"
         if p.mixedUnits == true {
-            out.append(String(localized: "The file mixes kg and lb — each set is converted to \(unit)."))
+            out.append(String(localized: "The file mixes kg and lb — each set is converted to \(Fmt.unit(unit))."))
         } else if p.converted == true {
-            out.append(String(localized: "The file is in \(p.fileUnit ?? "") and your profile is in \(unit) — weights will be converted."))
+            out.append(String(localized: "The file is in \(Fmt.unit(p.fileUnit)) and your profile is in \(Fmt.unit(unit)) — weights will be converted."))
         } else if !p.isBodyweight, p.fileUnit == nil {
             out.append(String(localized: "The file does not say which unit it uses — numbers are imported as they are."))
         }

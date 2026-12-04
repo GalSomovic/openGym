@@ -29,7 +29,7 @@ struct LogPastWorkoutSheet: View {
                     DatePicker("Start time", selection: Binding(get: { Day.time(time) }, set: { time = Day.hhmm($0) }),
                                displayedComponents: .hourAndMinute)
                     NumberStepper(label: "Duration", value: Binding(get: { Double(minutes) }, set: { minutes = Int($0.rounded()) }),
-                                  step: 5, range: 0...1440, unit: String(localized: "min"))
+                                  step: 5, range: 0...1440, unit: Fmt.unitSymbol(UnitDuration.minutes))
                 } footer: {
                     if minutes < 1 { Text("Enter how long it took — at least 1 minute.").foregroundStyle(.red) }
                 }

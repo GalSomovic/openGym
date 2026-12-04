@@ -23,8 +23,8 @@ struct FinishSummaryView: View {
                 Text(w.name ?? "").font(.title3).foregroundStyle(.secondary)
                 HStack(spacing: 12) {
                     stat(w.durationSeconds.map { Self.duration($0) } ?? "—", "Time")
-                    stat("\(Fmt.num((w.vol ?? 0).rounded(), decimals: 0)) \(unit)", "Volume")
-                    stat("\(sets)", "Sets")
+                    stat(Fmt.weight((w.vol ?? 0).rounded(), unit: unit, decimals: 0), "Volume")
+                    stat(sets.formatted(), "Sets")
                 }
                 if !summary.prs.isEmpty || !summary.e1prs.isEmpty {
                     VStack(alignment: .leading, spacing: 10) {
@@ -38,7 +38,7 @@ struct FinishSummaryView: View {
                             Label {
                                 VStack(alignment: .leading) {
                                     Text(catalog.name(r.id))
-                                    Text("Estimated 1RM \(Fmt.num(r.est)) \(unit)").font(.footnote).foregroundStyle(.secondary)
+                                    Text("Estimated 1RM \(Fmt.weight(r.est, unit: unit))").font(.footnote).foregroundStyle(.secondary)
                                 }
                             } icon: { Image(systemName: "chart.line.uptrend.xyaxis").foregroundStyle(Color.accentColor) }
                         }
@@ -68,8 +68,5 @@ struct FinishSummaryView: View {
         .background(.background.secondary, in: .rect(cornerRadius: 14))
     }
 
-    static func duration(_ s: Double) -> String {
-        let m = Int(s / 60)
-        return m >= 60 ? "\(m / 60)h \(m % 60)m" : "\(m) min"
-    }
+    static func duration(_ s: Double) -> String { Fmt.duration(Int(s / 60)) }
 }

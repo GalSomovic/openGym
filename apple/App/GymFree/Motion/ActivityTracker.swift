@@ -276,13 +276,13 @@ final class ActivityTracker {
         let moving = movingSeconds(at: now)
         let detail: String
         if kind == .cycle {
-            detail = "\(f.speed(kmh: RouteMath.speedKmh(seconds: moving, meters: meters))) \(f.speedUnit)"
+            detail = f.speedText(kmh: RouteMath.speedKmh(seconds: moving, meters: meters))
         } else {
-            detail = "\(f.pace(RouteMath.pace(seconds: moving, meters: meters, perMeters: f.perMeters))) /\(f.distanceUnit)"
+            detail = f.paceText(RouteMath.pace(seconds: moving, meters: meters, perMeters: f.perMeters))
         }
         let state = MotionActivityAttributes.ContentState(
-            distance: "\(f.distance(meters)) \(f.distanceUnit)", detail: detail,
-            clockStart: now.addingTimeInterval(-moving), pausedClock: phase == .paused ? MotionFormat.clock(moving) : nil)
+            distance: f.distanceText(meters), detail: detail,
+            clockStart: now.addingTimeInterval(-moving), pausedClock: phase == .paused ? Fmt.clock(moving) : nil)
         live.update(kind: kind.rawValue, name: kind.title, startedAt: start, state: state)
     }
 }

@@ -124,12 +124,12 @@ private struct StepPanel: View {
     /// The numbers for this set, adjustable before ticking it.
     @ViewBuilder
     private var targets: some View {
-        let unitLabel = unit
+        let unitLabel = Fmt.unit(unit)
         HStack(spacing: 14) {
             if step.cardio {
-                BigValue(value: step.min ?? 0, label: "min", decimals: 0) { bump("min", $0) }
+                BigValue(value: step.min ?? 0, label: Fmt.unitSymbol(UnitDuration.minutes), decimals: 0) { bump("min", $0) }
             } else if step.timed {
-                BigValue(value: step.sec ?? 0, label: "sec", decimals: 0) { bump("sec", $0) }
+                BigValue(value: step.sec ?? 0, label: Fmt.unitSymbol(UnitDuration.seconds), decimals: 0) { bump("sec", $0) }
                 if !step.bw || (step.w ?? 0) > 0 {
                     BigValue(value: step.w ?? 0, label: unitLabel, decimals: 2) { bump("w", $0) }
                 }

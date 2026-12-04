@@ -38,7 +38,7 @@ struct ProgressChart: View {
                     .foregroundStyle(.secondary.opacity(0.4))
                     .annotation(position: .top, overflowResolution: .init(x: .fit(to: .chart), y: .disabled)) {
                         VStack(spacing: 1) {
-                            Text("\(Fmt.num(picked.y)) \(unit)").font(.caption.weight(.semibold))
+                            Text("\(Fmt.num(picked.y)) \(Fmt.unit(unit))").font(.caption.weight(.semibold))
                             Text(picked.date, format: .dateTime.day().month(.abbreviated).year(.twoDigits))
                                 .font(.caption2).foregroundStyle(.secondary)
                             if let note = picked.note { Text(note).font(.caption2).foregroundStyle(.secondary) }
@@ -71,6 +71,6 @@ struct ProgressChart: View {
 
     private var summary: String {
         guard let first = points.first, let last = points.last else { return String(localized: "No data yet") }
-        return "\(points.count) · \(Fmt.num(first.y)) → \(Fmt.num(last.y)) \(unit)"
+        return String(localized: "\(points.count) sessions · \(Fmt.num(first.y)) → \(Fmt.num(last.y)) \(Fmt.unit(unit))", comment: "Progress chart for VoiceOver: how many sessions, first value → last value with unit")
     }
 }

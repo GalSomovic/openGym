@@ -12,12 +12,12 @@ struct RouteMapView: View {
         Map(initialPosition: .automatic, interactionModes: interactive ? .all : []) {
             RouteLines(segments: segments)
             if let first = segments.first(where: { !$0.isEmpty })?.first {
-                Annotation("Start", coordinate: first.coordinate, anchor: .center) {
+                Annotation(String(localized: "map.start", defaultValue: "Start", comment: "Map marker where a route began"), coordinate: first.coordinate, anchor: .center) {
                     Circle().fill(.green).stroke(.white, lineWidth: 2).frame(width: 14, height: 14)
                 }
             }
             if let last = segments.last(where: { !$0.isEmpty })?.last {
-                Annotation("Finish", coordinate: last.coordinate, anchor: .center) {
+                Annotation(String(localized: "map.finish", defaultValue: "Finish", comment: "Map marker where a route ended"), coordinate: last.coordinate, anchor: .center) {
                     Circle().fill(.red).stroke(.white, lineWidth: 2).frame(width: 14, height: 14)
                 }
             }

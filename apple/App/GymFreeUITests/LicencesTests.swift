@@ -6,7 +6,7 @@ final class LicencesTests: XCTestCase {
 
     private func openAbout() -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFReset", "YES", "-GFTab", "settings", "-AppleLocale", "en_US"]
+        app.launchArguments = Launch.english + ["-GFReset", "YES", "-GFTab", "settings", "-AppleLocale", "en_US"]
         app.launch()
         let about = app.buttons["settings.about"]
         for _ in 0..<4 where !about.exists { app.swipeUp() }

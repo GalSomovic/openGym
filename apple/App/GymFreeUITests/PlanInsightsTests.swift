@@ -6,7 +6,7 @@ final class PlanInsightsTests: XCTestCase {
 
     private func launch(_ extra: [String]) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFReset", "YES", "-GFTab", "plan"] + extra
+        app.launchArguments = Launch.englishUS + ["-GFReset", "YES", "-GFTab", "plan"] + extra
         app.launch()
         return app
     }

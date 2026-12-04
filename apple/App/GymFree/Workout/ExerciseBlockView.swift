@@ -347,7 +347,7 @@ struct ExerciseHistorySheet: View {
                     }
                 } else {
                     ContentUnavailableView("No history yet", systemImage: "clock",
-                                           description: Text(h?.empty ?? "Sessions with this exercise show up here."))
+                                           description: Text(h?.empty ?? String(localized: "Sessions with this exercise show up here.")))
                 }
             }
             .navigationTitle(h?.name ?? catalog.name(exerciseId))

@@ -52,7 +52,7 @@ struct PlateLoadingSection: View {
                     }
                     if !l.noBar {
                         Stepper(value: Binding(get: { l.base }, set: { store.perform("platesActions", "setBase", [exerciseId, $0], as: JSONValue.self) }), in: 0...100, step: 2.5) {
-                            LabeledContent(l.bar ? "Bar" : "Base weight", value: "\(Fmt.num(l.base)) \(l.unit)")
+                            LabeledContent(l.bar ? "Bar" : "Base weight", value: Fmt.weight(l.base, unit: l.unit))
                         }
                     }
                 }

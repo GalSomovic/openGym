@@ -120,7 +120,8 @@ final class WorkoutSession {
         var detail = ""
         if let step, let g {
             let setText = step.warm ? String(localized: "Warm-up \(step.num) of \(step.count)") : String(localized: "Set \(step.num) of \(step.count)")
-            detail = "\(setText) · \(Self.shortTarget(step, unit: g.unit))"
+            detail = String(localized: "\(setText) · \(Self.shortTarget(step, unit: g.unit))",
+                            comment: "Live Activity line: which set, then its target (e.g. Set 2 of 4 · 60 kg × 8)")
         }
         let r = rest.flatMap { $0.running ? $0 : nil }
         let state = GymActivityAttributes.ContentState(
@@ -132,10 +133,11 @@ final class WorkoutSession {
     }
 
     static func shortTarget(_ s: GuideStep, unit: String) -> String {
-        if s.cardio { return "\(Fmt.num(s.min ?? 0)) min" }
-        let w = (s.w ?? 0) > 0 ? "\(Fmt.num(s.w!, decimals: 2)) \(unit)" : nil
-        if s.timed { return ["\(Int(s.sec ?? 0)) s", w].compactMap { $0 }.joined(separator: " · ") }
-        return [w, "× \(Int(s.r ?? 0))"].compactMap { $0 }.joined(separator: " ")
+        if s.cardio { return Fmt.minutes(s.min ?? 0) }
+        let w = (s.w ?? 0) > 0 ? Fmt.weight(s.w!, unit: unit, decimals: 2) : nil
+        if s.timed { return [Fmt.seconds(s.sec ?? 0), w].compactMap { $0 }.joined(separator: " · ") }
+        let reps = String(localized: "× \(Int(s.r ?? 0))", comment: "Reps of a set after its weight, e.g. 60 kg × 8")
+        return [w, reps].compactMap { $0 }.joined(separator: " ")
     }
 
     /// The workout was finished or discarded.

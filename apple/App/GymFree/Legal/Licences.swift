@@ -3,7 +3,8 @@ import SwiftUI
 /// Every third-party source GymFree uses, the terms it is used under, and the authoritative
 /// text of each. Researched and checked on 2026-10-08; see apple/research/COMPLIANCE.md §9.
 extension LegalLinks {
-    static let checked = "8 October 2026"
+    /// When the licences and terms were last checked (8 October 2026).
+    static let checked = DateComponents(calendar: Calendar(identifier: .gregorian), year: 2026, month: 10, day: 8).date ?? .now
 
     // GymFree and openGym (AGPL-3.0-or-later).
     static let sourceCode = URL(string: "https://github.com/GalSomovic/openGym/tree/native-apple")!
@@ -48,12 +49,37 @@ extension LegalLinks {
 /// disclaimer").
 enum Disclaimers {
     static let dvids = "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement."
+    /// The same disclaimer in the device language, for running text (footers). Where it is
+    /// quoted as the required wording, the English original is shown, with this under it.
+    static var dvidsTranslated: String {
+        String(localized: "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.",
+               comment: "Disclaimer required by DVIDS for U.S. military footage. Translate accurately; DoW = Department of War.")
+    }
+    /// Whether the app is running in another language than English (the licence texts, the
+    /// privacy policy and required quotes are in English only).
+    static var notEnglish: Bool { Bundle.main.preferredLocalizations.first?.hasPrefix("en") == false }
+}
+
+/// "The licence text is provided in English", shown above an English-only text when the app
+/// runs in another language.
+struct EnglishOnlyNote: View {
+    var text: LocalizedStringKey = "The licence text is provided in English."
+
+    var body: some View {
+        if Disclaimers.notEnglish {
+            Label(text, systemImage: "globe")
+                .font(.footnote).foregroundStyle(.secondary)
+        }
+    }
 }
 
 /// A licence text bundled with the app (Legal/Licenses/*.txt, the root LICENSE and NOTICE.md).
 struct LicenceText: Hashable {
-    let title: String
+    let title: LocalizedStringResource
     let file: String
+
+    static func == (a: LicenceText, b: LicenceText) -> Bool { a.file == b.file }
+    func hash(into h: inout Hasher) { h.combine(file) }
 
     static let agpl = LicenceText(title: "GNU Affero General Public License v3.0", file: "LICENSE")
     static let openGymNotice = LicenceText(title: "openGym notices", file: "NOTICE.md")
@@ -73,9 +99,13 @@ struct LicenceText: Hashable {
 
 /// One source of content in the app and the terms it is used under.
 struct ContentSource: Identifiable {
-    struct Ref: Hashable {
-        let title: String
+    struct Ref {
+        let title: LocalizedStringResource
         let url: URL
+
+        init(title: LocalizedStringResource, url: URL) { self.title = title; self.url = url }
+        /// A proper name, the same in every language.
+        init(name: String, url: URL) { title = LocalizedStringResource(String.LocalizationValue(name)); self.url = url }
     }
 
     let id: String
@@ -126,7 +156,7 @@ struct ContentSource: Identifiable {
             links: [Ref(title: "CC BY-SA 4.0 licence", url: LegalLinks.ccBySA4),
                     Ref(title: "CC BY-SA 3.0 licence", url: LegalLinks.ccBySA3),
                     Ref(title: "wger: licences of its exercise media", url: LegalLinks.wgerLicences),
-                    Ref(title: "wger.de", url: LegalLinks.wger)],
+                    Ref(name: "wger.de", url: LegalLinks.wger)],
             mediaSource: "wger"),
         ContentSource(
             id: "feeel", name: "Feeel",
@@ -154,8 +184,8 @@ struct ContentSource: Identifiable {
             summary: "AscendAPI's terms for the free V1 dataset allow personal projects, educational tools, non-commercial apps and community fitness platforms. Commercial or monetised products need a paid plan. Credit to AscendAPI is required in any project that uses it.",
             compliance: "GymFree is free, with no ads, no in-app purchases and nothing to pay for, and credits AscendAPI on every Classic animation and in the exercise library. The animations aren't part of GymFree's public source code. The exercise text reached openGym through the exercises-dataset project, under the MIT licence below; openGym's notice explains where the media comes from.",
             links: [Ref(title: "ExerciseDB V1 terms (\"Usage Restrictions\")", url: LegalLinks.exerciseDBTerms),
-                    Ref(title: "AscendAPI", url: LegalLinks.ascendAPI),
-                    Ref(title: "exercises-dataset", url: LegalLinks.exercisesDataset)],
+                    Ref(name: "AscendAPI", url: LegalLinks.ascendAPI),
+                    Ref(name: "exercises-dataset", url: LegalLinks.exercisesDataset)],
             text: .exercisesDataset),
         ContentSource(
             id: "usda", name: "USDA FoodData Central",
@@ -163,8 +193,8 @@ struct ContentSource: Identifiable {
             licence: "Public domain (CC0 1.0)",
             summary: "No permission is needed. USDA asks that FoodData Central be named as the source.",
             compliance: "Credited in the food search and here: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov.",
-            links: [Ref(title: "FoodData Central", url: LegalLinks.usda),
-                    Ref(title: "CC0 1.0", url: LegalLinks.cc0)]),
+            links: [Ref(name: "FoodData Central", url: LegalLinks.usda),
+                    Ref(name: "CC0 1.0", url: LegalLinks.cc0)]),
         ContentSource(
             id: "musclemap", name: "MuscleMap by Melih Colpan",
             use: "The muscle outlines in the body diagrams (through openGym).",
@@ -193,7 +223,7 @@ struct LicencesView: View {
                 Text("GymFree is built from free and openly licensed work. Here is where each part comes from, the licence it is used under, what that licence asks, and what GymFree does about it. Links open the licence or terms themselves.")
                     .font(.subheadline)
             } footer: {
-                Text("Licences and terms checked on \(LegalLinks.checked).")
+                Text("Licences and terms checked on \(LegalLinks.checked.formatted(date: .long, time: .omitted)).")
             }
             ForEach(ContentSource.all) { source in
                 Section {
@@ -206,10 +236,13 @@ struct LicencesView: View {
                         if let quote = source.quote {
                             Text(verbatim: "“\(quote)”").font(.footnote.italic())
                                 .accessibilityIdentifier("licences.\(source.id).quote")
+                            if Disclaimers.notEnglish, quote == Disclaimers.dvids {
+                                Text(verbatim: Disclaimers.dvidsTranslated).font(.footnote).foregroundStyle(.secondary)
+                            }
                         }
                     }
                     .padding(.vertical, 4)
-                    ForEach(source.links, id: \.self) { ref in
+                    ForEach(source.links, id: \.url) { ref in
                         Link(destination: ref.url) {
                             Label(ref.title, systemImage: "safari").font(.subheadline)
                         }
@@ -285,9 +318,10 @@ struct OpenSourceLicencesView: View {
                     Text(verbatim: "GymFree changes — Copyright (C) 2026 the GymFree contributors").font(.subheadline.weight(.semibold))
                     Text("GymFree is a modified version of openGym. It replaces openGym's web interface with a native iPhone and iPad app that runs openGym's own training engine, and adds guided workouts, exercise videos, walks with GPS, Apple Health, calories & food and more. The changes were made in 2026; the dated history of every change is public.")
                         .font(.footnote)
-                    Text("This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.")
+                    Text(verbatim: "This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.")
                         .font(.footnote)
                         .accessibilityIdentifier("openSource.agplNotice")
+                    EnglishOnlyNote()
                     Text("openGym's author allows distribution through app stores as an additional permission under section 7 of the licence, provided the source code stays available under the AGPL. It is.")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
@@ -342,10 +376,14 @@ struct LicenceTextView: View {
         ScrollView {
             Group {
                 if let text = licence.text {
-                    Text(verbatim: text)
-                        .font(.system(.caption, design: .monospaced))
-                        .textSelection(.enabled)
-                        .accessibilityIdentifier("licence.text")
+                    VStack(alignment: .leading, spacing: 12) {
+                        EnglishOnlyNote()
+                        Text(verbatim: text)
+                            .font(.system(.caption, design: .monospaced))
+                            .textSelection(.enabled)
+                            .accessibilityIdentifier("licence.text")
+                            .environment(\.layoutDirection, .leftToRight)
+                    }
                 } else {
                     Text("This licence text is missing from the app.").foregroundStyle(.secondary)
                 }
@@ -353,7 +391,7 @@ struct LicenceTextView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding()
         }
-        .navigationTitle(Text(verbatim: licence.title))
+        .navigationTitle(Text(licence.title))
         .navigationBarTitleDisplayMode(.inline)
     }
 }
@@ -381,6 +419,9 @@ struct LegalNoticesView: View {
                 Text("GymFree is an independent app. It is not affiliated with, sponsored by or endorsed by the U.S. Department of War (Department of Defense), the U.S. Marine Corps, Army, Navy or Air Force, DVIDS, the U.S. Department of Agriculture, AscendAPI or ExerciseDB, wger, the Wikimedia Foundation, Feeel, Pixabay, Airbnb or Apple. It isn't an official openGym app either: it is an independent version of it.")
                 Text(verbatim: Disclaimers.dvids).italic()
                     .accessibilityIdentifier("legal.dvidsDisclaimer")
+                if Disclaimers.notEnglish {
+                    Text(verbatim: Disclaimers.dvidsTranslated).foregroundStyle(.secondary)
+                }
             }
             Section("Trademarks") {
                 Text("Names, logos, insignia and uniforms that appear in the app or its videos belong to their owners. They are shown only to credit where content comes from or because they appear in the original footage, never to suggest a connection. Apple, iPhone, iPad and Apple Health are trademarks of Apple Inc.")

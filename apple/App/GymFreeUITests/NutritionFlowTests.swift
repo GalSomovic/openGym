@@ -11,7 +11,7 @@ final class NutritionFlowTests: XCTestCase {
 
     func testSetUpTargetsThenLogAFood() {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFReset", "YES", "-GFStarter", "full-body", "-GFTab", "settings"]
+        app.launchArguments = Launch.englishUS + ["-GFReset", "YES", "-GFStarter", "full-body", "-GFTab", "settings"]
         app.launch()
         let setup = app.buttons["nutrition.setup"]
         for _ in 0..<5 where !setup.waitForExistence(timeout: 1.5) { app.swipeUp() }
@@ -55,7 +55,7 @@ final class NutritionFlowTests: XCTestCase {
     /// Add food → search the bundled USDA list → pick → a portion sets the grams → edit → Add.
     func testSearchFoodDatabaseAndLog() {
         let app = XCUIApplication()
-        app.launchArguments = ["-GFReset", "YES", "-GFStarter", "full-body", "-GFTab", "settings"]
+        app.launchArguments = Launch.englishUS + ["-GFReset", "YES", "-GFStarter", "full-body", "-GFTab", "settings"]
         app.launch()
         let setup = app.buttons["nutrition.setup"]
         for _ in 0..<5 where !setup.waitForExistence(timeout: 1.5) { app.swipeUp() }
