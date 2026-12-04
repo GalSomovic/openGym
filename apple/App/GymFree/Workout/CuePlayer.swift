@@ -12,19 +12,19 @@ final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
     /// Speak cues ("Rest over", "Set 2 of 4") as well as chiming.
     var voice = true
 
-    private let engine = AVAudioEngine()
-    private let node = AVAudioPlayerNode()
-    /// The engine is wired on the first chime, not at launch: touching the audio graph at launch
-    /// blocks on the system audio service, and a stuck service would take the whole app down.
+    /// Nothing audio is created until the first cue: touching the audio graph at launch blocks on
+    /// the system audio service (a stuck service would take the whole app down), and anything
+    /// audio that exists before the app has set its resting mode can stop the user's music.
+    private lazy var engine = AVAudioEngine()
+    private lazy var node = AVAudioPlayerNode()
     private var wired = false
-    private let speech = AVSpeechSynthesizer()
+    private lazy var speech: AVSpeechSynthesizer = {
+        let s = AVSpeechSynthesizer()
+        s.delegate = self
+        return s
+    }()
     private var pending = 0
     private var releaseTask: Task<Void, Never>?
-
-    override init() {
-        super.init()
-        speech.delegate = self
-    }
 
     private func wireIfNeeded() {
         guard !wired else { return }
@@ -114,16 +114,24 @@ final class CuePlayer: NSObject, AVSpeechSynthesizerDelegate {
         releaseTask = Task { [weak self] in
             try? await Task.sleep(for: .milliseconds(350))
             guard !Task.isCancelled, let self, self.pending == 0 else { return }
-            self.engine.pause()
+            if self.wired { self.engine.pause() }
             try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
             Self.mixWithMusic()
         }
     }
 
+    /// Back to the resting mode when the app comes forward, unless a cue is sounding: another app
+    /// or a failed switch at launch may have left a mode that stops music.
+    func keepMixing() {
+        if pending == 0 { Self.mixWithMusic() }
+    }
+
     /// The app's resting audio mode: mixes with whatever music is playing and never stops it, so
     /// the silent demo videos can play over it. Set at launch and again after every cue.
     static func mixWithMusic() {
-        try? AVAudioSession.sharedInstance().setCategory(.ambient, mode: .default, options: [.mixWithOthers])
+        let session = AVAudioSession.sharedInstance()
+        guard session.category != .ambient else { return }
+        try? session.setCategory(.ambient, mode: .default, options: [.mixWithOthers])
     }
 
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {

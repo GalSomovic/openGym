@@ -14,6 +14,9 @@ final class AppServices {
     let tracker: ActivityTracker
 
     private init() {
+        // First thing, before the workout session builds its cue player: the default audio mode
+        // stops the user's music the moment anything touches audio.
+        CuePlayer.mixWithMusic()
         let storage: StateStorage = (try? FileStateStorage.standard())
             ?? FileStateStorage(url: URL.temporaryDirectory.appending(path: "gym_state_v1.json"))
         store = GymStore(storage: storage)
