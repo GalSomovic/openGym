@@ -107,7 +107,11 @@ extension MotionFormat {
     /// "km" or "mi" as the language writes it.
     var distanceLabel: String { Fmt.unitSymbol(lengthUnit) }
     /// "km/h" or "mph" as the language writes it.
-    var speedLabel: String { Fmt.unitSymbol(speedUnitValue) }
+    /// "km/h" or "mph" in English (iOS writes "mi/hr" for US English), as the language writes it otherwise.
+    var speedLabel: String {
+        if Bundle.main.preferredLocalizations.first == "en" { return imperial ? "mph" : "km/h" }
+        return Fmt.unitSymbol(speedUnitValue)
+    }
 
     /// "2.34 km".
     func distanceText(_ meters: Double) -> String {

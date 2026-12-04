@@ -25,6 +25,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = json.load(open(os.path.join(HERE, "listing.json")))
 L10N = json.load(open(os.path.join(HERE, "listing_l10n.json")))
 DISPLAY = "APP_IPHONE_67"
+# The store languages: the ones the app's screens are translated into. listing_l10n.json keeps the
+# rest ready for when their screens are; a locale on the store but not here is removed.
+SHIP = ["en-US", "he", "fr-FR", "ru"]
 
 
 def ok(tag, result):
@@ -95,7 +98,13 @@ def ids():
 def text(info, version, shots):
     info_locs = by_locale(f"/v1/appInfos/{info}/appInfoLocalizations")
     version_locs = by_locale(f"/v1/appStoreVersions/{version}/appStoreVersionLocalizations")
-    for locale, v in L10N.items():
+    for locale in set(info_locs) - set(SHIP):
+        print("remove", locale)
+        ok(f"remove info {locale}", asc.call("DELETE", f"/v1/appInfoLocalizations/{info_locs[locale]}"))
+    for locale in set(version_locs) - set(SHIP):
+        ok(f"remove version {locale}", asc.call("DELETE", f"/v1/appStoreVersionLocalizations/{version_locs[locale]}"))
+    for locale in SHIP:
+        v = L10N[locale]
         print(locale)
         upsert("appInfoLocalizations", "appInfo", "appInfos", info, info_locs, locale,
                {"name": v["name"], "subtitle": v["subtitle"], "privacyPolicyUrl": BASE["privacyUrl"]})
